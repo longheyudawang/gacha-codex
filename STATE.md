@@ -12,7 +12,7 @@
   "entries": 205477,
   "curated": 2678,
   "works": 22160,
-  "lock": { "owner": null, "task": null, "since": null },
+  "lock": { "owner": "doubao-v212", "task": "v212 六品类再扩充（≥300 条 / ≥20 新作品）", "since": "2026-12-19T03:00:00+08:00" },
   "updated": "2026-12-19T02:25:00+08:00"
 }
 STATE:JSON -->
