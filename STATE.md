@@ -7,13 +7,13 @@
 {
   "version": 209,
   "codename": "web-split",
-  "index_sha256_16": "2c3263927cb26e27",
+  "index_sha256_16": "9f5052684f48c5c4",
   "art_count": 2261,
   "entries": 205058,
   "curated": 2259,
   "works": 22117,
   "lock": { "owner": null, "task": null, "since": null },
-  "updated": "2026-12-18T21:20:00+08:00"
+  "updated": "2026-12-18T21:55:00+08:00"
 }
 STATE:JSON -->
 

@@ -8166,6 +8166,22 @@ window.artFail = function (img) {
     return;
   }
   const list = artSources(it);
+  /* v210：拆分成站点后，立绘是独立文件（art/NNNN.webp），CDN 偶发 5xx 时
+     只重试一次就够——既不会一次抖动永久判死，也不会在真没图时无限重试。 */
+  {
+    const cur = img.currentSrc || img.src || '';
+    if (list.length === 1 && /\/art\/\d+\.webp/.test(cur) && !img.dataset.artRetry) {
+      img.dataset.artRetry = '1';
+      img.classList.remove('img-fail');
+      setTimeout(() => {
+        try {
+          img.src = cur.replace(/[?&]r=\d+$/, '') + (cur.indexOf('?') < 0 ? '?r=1' : '&r=1');
+          armArtTimeout(img, 8000);
+        } catch (e) { /* 忽略 */ }
+      }, 900);
+      return;
+    }
+  }
   const n = Number(img.dataset.artStep || 0) + 1;
   img.classList.remove('loaded');
   /* 外链一失败就先垫上亮色程序化档案卡，不让卡片空着等超时 */

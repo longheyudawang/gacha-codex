@@ -2,6 +2,11 @@
 
 一行一条，最新在上。格式：`版本 · 一句话` + 必要的破折号说明。
 
+## v209-web.1（2026-12-18）
+- 上线 GitHub Pages：https://longheyudawang.github.io/gacha-codex/
+- 立绘加载加一次失败重试（`?r=1`，900ms 后），CDN 偶发 5xx 不再一次判死
+- 根目录加跳转页 → `./web/`；Actions workflow 改为 docs 内示例（token 无 workflow 权限时不被拦）
+
 ## v209-web（2026-12-18）
 - 项目从「147 MB 单文件」拆成 `web/index.html` + `art/` + `data/`，源码可版本化、可部署
   - index.html 9.44 MB（原 147.04 MB）；立绘 2,261 张独立 webp；档案数据外置为两个 .b64.txt

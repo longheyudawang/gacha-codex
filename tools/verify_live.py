@@ -1,0 +1,89 @@
+# -*- coding: utf-8 -*-
+"""verify_live.py — 线上站点实测（真实 Chromium，桌面 + 手机两个视口）。"""
+import time, json, sys
+from playwright.sync_api import sync_playwright
+
+URL = sys.argv[1] if len(sys.argv) > 1 else "https://longheyudawang.github.io/gacha-codex/"
+SHOTS = "/home/user/Doubao/chats/38460879645333506/work/shots/"
+
+
+def run(tag, vp, dsf, mobile=False):
+    print("=" * 56, flush=True)
+    print("[%s] %dx%d dpr%d  %s" % (tag, vp[0], vp[1], dsf, URL), flush=True)
+    logs, failed, okreq, badreq = [], [], [], []
+    with sync_playwright() as p:
+        b = p.chromium.launch(executable_path="/usr/local/bin/chromium", headless=True,
+            args=["--no-sandbox", "--use-gl=angle", "--use-angle=swiftshader",
+                  "--enable-unsafe-swiftshader", "--ignore-gpu-blocklist"])
+        ctx = b.new_context(viewport={"width": vp[0], "height": vp[1]}, device_scale_factor=dsf,
+                            locale="zh-CN", is_mobile=mobile, has_touch=mobile)
+        pg = ctx.new_page()
+        pg.on("console", lambda m: logs.append(m.type + ": " + m.text[:200]) if m.type == "error" else None)
+        pg.on("pageerror", lambda e: logs.append("PAGEERR: " + str(e)[:250]))
+        pg.on("requestfailed", lambda r: failed.append(("FAIL", r.url[:130])))
+        pg.on("response", lambda r: badreq.append((r.status, r.url[:130])) if r.status >= 400 else None)
+        pg.on("response", lambda r: okreq.append(r.url[:110]) if "/art/" in r.url else None)
+
+        t0 = time.time()
+        pg.goto(URL, timeout=300000, wait_until="domcontentloaded")
+        # 根目录跳转页 → ./web/
+        time.sleep(0.8)
+        print("落地 URL:", pg.url, flush=True)
+        pg.wait_for_function("!!(window.__gacha&&window.__gacha.UI&&window.__gacha.UI.bootReady)", timeout=300000)
+        print("BOOT s", round(time.time() - t0, 2), flush=True)
+        d = pg.evaluate("""() => ({resolved: window.__ART_RESOLVED__, miss: window.__ART_MISS__,
+             total: window.__gacha.CONFIG.items.length,
+             curated: window.__gacha.CONFIG.items.filter(x=>x.curated).length,
+             heap: performance.memory? Math.round(performance.memory.usedJSHeapSize/1048576):null})""")
+        print("DATA", json.dumps(d), flush=True)
+
+        pg.wait_for_function("getComputedStyle(document.getElementById('btnStart')).opacity==='1'", timeout=90000)
+        time.sleep(0.3); pg.click("#btnStart")
+        pg.wait_for_function("window.__gacha.Store.state==='idle'", timeout=40000); time.sleep(1.0)
+        pg.screenshot(path=SHOTS + "live_%s_floor.png" % tag)
+
+        r = pg.evaluate("""async () => {
+          const out = {};
+          document.getElementById('btnDraw1') && document.getElementById('btnDraw1').click();
+          await new Promise(r => setTimeout(r, 2600));
+          out.drawn = document.querySelectorAll('.holo-card, .card-3d, canvas').length > 0;
+          return out;
+        }""")
+        print("DRAW", json.dumps(r), flush=True)
+        pg.screenshot(path=SHOTS + "live_%s_draw.png" % tag)
+
+        c = pg.evaluate("""async () => {
+          const out = {};
+          const G = window.__gacha;
+          G.UI.openCodex && G.UI.openCodex();
+          await new Promise(r => setTimeout(r, 1600));
+          const cards = document.querySelectorAll('#codexGrid .codex-card, #codexGrid .cc');
+          out.codexShown = cards.length;
+          const im = [...document.querySelectorAll('#codexGrid img')].slice(0, 24);
+          out.imgOk = im.filter(i => i.complete && i.naturalWidth > 0).length;
+          out.imgTotal = im.length;
+          out.srcs = im.slice(0, 4).map(i => (i.currentSrc || i.src || '').slice(-28));
+          const withArt = [...document.querySelectorAll('#codexGrid .codex-card, #codexGrid .cc')]
+            .find(el => { const g = el.querySelector('img'); return g && /art\\//.test(g.currentSrc || g.src || ''); });
+          (withArt || cards[0]) && (withArt || cards[0]).click();
+          await new Promise(r => setTimeout(r, 1800));
+          const det = document.querySelector('.codex-detail');
+          out.detailOpen = !!det && det.offsetParent !== null;
+          const di = det && det.querySelector('img');
+          if (di) { out.w = di.naturalWidth; out.h = di.naturalHeight;
+                    out.ok = di.complete && di.naturalWidth > 0;
+                    out.src = (di.currentSrc || di.src || '').slice(-30); }
+          out.title = ((det && det.querySelector('h3, .cc-name')) || {}).textContent || '';
+          return out;
+        }""")
+        print("CODEX", json.dumps(c, ensure_ascii=False), flush=True)
+        pg.screenshot(path=SHOTS + "live_%s_detail.png" % tag)
+
+        print("ART 请求数", len(okreq), "| 样例", okreq[:3], flush=True)
+        print("LOGS", logs[:6], "| COUNT", len(logs), flush=True)
+        print("FAILED", (failed + badreq)[:6], "| COUNT", len(failed) + len(badreq), flush=True)
+        ctx.close(); b.close()
+
+
+run("desk", (1440, 900), 1)
+run("mob", (390, 844), 2, mobile=True)
