@@ -8463,8 +8463,17 @@ try {
     let __json = '';
     let __gzOk = false;
     try {
+      /* 兜底：预取请求如果被网络卡住（弱网 / 代理 503 半挂），最多等 25 秒就换一条路走，
+         绝不能像拉死的 fetch 一样把整个启动挂在原地 */
+      const __race = (pr, ms) => Promise.race([pr, new Promise((_, rej) => setTimeout(() => rej(new Error('fetch timeout')), ms))]);
       const __pre = window.__GZPRE__;
-      const __res = __pre ? await __pre : await fetch('data/gachaData.gz', { cache: 'force-cache' });
+      let __res;
+      try {
+        __res = __pre ? await __race(__pre, 25000) : null;
+      } catch (e) { console.warn('[boot] 预取超时，改走直连', e); __res = null; }
+      if (!__res || !__res.ok) {
+        __res = await __race(fetch('data/gachaData.gz', { cache: 'force-cache' }), 45000);
+      }
       if (__res && __res.ok) {
         __T.dl = Math.round(performance.now());
         __json = await new Response(__res.body.pipeThrough(new DecompressionStream('gzip'))).text();

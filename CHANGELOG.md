@@ -11,6 +11,7 @@
 - **着色器编译异步**：优先 `renderer.compileAsync()`，不长时间堵死主线程。
 - **软件渲染自动降档**：检测到 SwiftShader / llvmpipe / WARP 时降到流畅档（DPR 1、阴影 512、无体积光、辉光减半）。
 - **Service Worker**：`web/sw.js` 只缓存 `art/*.webp`（上限 2600），滚动图鉴与反复开详情不再重复下载。
+- **弱网兜底**：预取请求最多等 25 秒、直连 45 秒，超时自动换路，避免一条挂死的 fetch 把启动卡在原地（线上代理偶发 503 时实测必要）。
 
 实测（本机 Chromium + swiftshader，同一口径，各跑 2 次取最优）：
 
