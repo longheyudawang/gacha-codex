@@ -1,0 +1,24 @@
+var __ART__ = (function () {
+  var el = document.getElementById('artPack');
+  var ix = document.getElementById('artIdx');
+  if (!el || !ix) return { n: 0, url: function () { return ''; }, free: function () {} };
+  var PACK = el.textContent || '';
+  var IDX = [];
+  try { IDX = JSON.parse(ix.textContent || '[]') || []; } catch (e) { IDX = []; }
+  try { el.textContent = ''; el.remove(); ix.remove(); } catch (e) {}
+  var CACHE = new Map();
+  return {
+    n: IDX.length,
+    url: function (i) {
+      var u = CACHE.get(i);
+      if (u !== undefined) return u;
+      var e = IDX[i];
+      if (!e) return '';
+      u = 'data:image/webp;base64,' + PACK.substr(e[0], e[1]);
+      CACHE.set(i, u);
+      return u;
+    },
+    /* 全量还原后释放包体，回收约 110MB 字符串堆 */
+    free: function () { PACK = ''; CACHE.clear(); }
+  };
+})();

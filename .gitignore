@@ -1,0 +1,6 @@
+__pycache__/
+*.pyc
+*.log
+shots/
+.tmp-tool-results/
+tools/_art_block_web.txt
