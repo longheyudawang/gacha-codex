@@ -5,15 +5,15 @@
 
 <!-- STATE:JSON
 {
-  "version": 209,
-  "codename": "web-split",
-  "index_sha256_16": "0644709639757373",
+  "version": 210,
+  "codename": "fast-boot",
+  "index_sha256_16": "3342eb8e8dca9985",
   "art_count": 2261,
   "entries": 205058,
   "curated": 2259,
   "works": 22117,
   "lock": { "owner": null, "task": null, "since": null },
-  "updated": "2026-12-18T22:25:00+08:00"
+  "updated": "2026-12-18T23:20:00+08:00"
 }
 STATE:JSON -->
 
@@ -23,12 +23,28 @@ STATE:JSON -->
 
 | 项 | 值 |
 |---|---|
-| 当前版本 | **v209**（web 拆分结构 / web-split） |
-| 源码主体 | `web/index.html`（9.44 MB，全部玩法与 UI） |
+| 当前版本 | **v210**（首屏提速 / fast-boot） |
+| 源码主体 | `web/index.html`（9.91 MB，全部玩法与 UI） |
 | 立绘 | `web/art/0000.webp` … `web/art/2260.webp`，共 **2,261** 张，82.75 MB |
-| 档案数据 | `web/data/gachaData.b64.txt`（18.07 MB，20.5 万条）、`scrapeData.b64.txt`（2.38 MB） |
+| 档案数据 | `web/data/gachaData.gz`（14.06 MB，裸 gzip，首屏用）+ `gachaData.b64.txt`（18.07 MB，老浏览器回退）；`scrapeData.gz` / `.b64.txt` 同理由进厅后才拉 |
+| 立绘缓存 | `web/sw.js`（Service Worker，只缓存 `art/*.webp`，上限 2600 条） |
 | 离线单文件 | 由 `tools/pack_single.py` 打包产出（与 v209 单文件 **1 字节级一致**，已实测） |
 | 数据规模 | 条目 205,058 / 星穹珍藏 2,259 / 作品 22,117 |
+
+## 一·五、v210 首屏提速做了什么（实测数据见 CHANGELOG）
+
+| 改动 | 之前 | 之后 |
+|---|---|---|
+| 档案数据格式 | `gachaData.b64.txt` 18.9 MB，先下文本再 atob 再解压 | `gachaData.gz` 14.06 MB 裸 gzip，`fetch().body.pipeThrough(DecompressionStream)` 流式解压 |
+| 数据请求时机 | 模块跑到解压那行才发起 | `<head>` 里第一行就发起（`window.__GZPRE__`），与 9.9 MB HTML 解析并行 |
+| 角色资料补全 1.87 MB | 首屏必等 | 进厅后 `__loadScrape__()` 才拉 |
+| 20.5 万条建对象 | 每条 `new URL()` + `cat` 查表 | host 手切 + `cat` 记忆化 |
+| 着色器编译 | `renderer.compile()` 同步堵主线程 | `compileAsync()`（支持并行编译扩展时） |
+| 软件渲染设备 | 与独显同档 | 自动降「流畅档」（DPR 1、阴影 512、无体积光、辉光减半） |
+| 立绘请求 | 每次重下 | `sw.js` 缓存 `art/*.webp`（上限 2600 张，超了自动淘汰最早） |
+
+> 注意：`tools/pack_single.py` 仍按 v209 的 base64 内嵌结构回打包，**尚未跟随 v210**。
+> 需要离线单文件时，继续用 `🐉🐟の后宫与奴隶_v209.html`，或先补 pack 脚本再打。
 
 ## 二、写作锁（防止两个 AI 同时改同一份文件）
 

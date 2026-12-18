@@ -49,6 +49,13 @@ if idx_m:
 for fn in ("gachaData.b64.txt", "scrapeData.b64.txt"):
     p = os.path.join(DATA, fn)
     ok(os.path.isfile(p) and os.path.getsize(p) > 1000, "%s %.2f MB" % (fn, os.path.getsize(p) / 1048576 if os.path.isfile(p) else 0))
+# v210：首屏走裸 gzip，b64 只是老浏览器回退；两者必须都在，否则要么慢要么不支持
+for fn in ("gachaData.gz", "scrapeData.gz"):
+    p = os.path.join(DATA, fn)
+    ok(os.path.isfile(p) and os.path.getsize(p) > 1000, "%s %.2f MB（首屏用）" % (fn, os.path.getsize(p) / 1048576 if os.path.isfile(p) else 0))
+    if os.path.isfile(p):
+        ok(open(p, "rb").read(2) == b"\x1f\x8b", "%s 是合法 gzip" % fn)
+ok(os.path.isfile(os.path.join(WEB, "sw.js")), "web/sw.js（立绘缓存 Service Worker）存在")
 
 print("== 2. 规模（与 STATE.md 对账）==")
 s = open(STATE).read() if os.path.isfile(STATE) else ""

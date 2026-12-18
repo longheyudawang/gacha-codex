@@ -9,6 +9,8 @@
 <link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin/>
 <link rel="dns-prefetch" href="https://cdn.jsdelivr.net"/>
 <link rel="dns-prefetch" href="https://images.weserv.nl"/>
+<!-- v210：页面刚开始解析就把 14.2MB 档案拉起来，与 index.html 的解析/编译并行 -->
+<script>window.__GZPRE__=fetch('data/gachaData.gz',{cache:'force-cache'}).catch(function(){return null;});</script>
 <meta name="description" content="深夜街机厅里的 3D 扭蛋剧场：68 位带内嵌立绘的星穹珍藏 × 20 万+ 位角色档案 × 2.2 万部作品档案，中文译名 / 作品简介 / 角色介绍 / 六维属性 / 来源归档、立绘缺失明确标注与失效兜底、手机竖屏适配；离线引擎，单文件即开即玩。"/>
 <meta name="robots" content="index,follow,max-image-preview:large"/>
 <meta name="author" content="STARGA WORKS"/>
@@ -8456,44 +8458,72 @@ try {
     /* v122：优先让浏览器原生解码 base64（比逐字节 charCodeAt 快数倍、少占主线程），
        不支持 data: fetch 的环境自动回退到旧路径。 */
     const __T = (window.__T__ = { start: Math.round(performance.now()) });
-    const __b64 = __el ? __el.textContent.trim() : (await (await fetch('data/gachaData.b64.txt')).text()).trim();
-    let __buf = null;
+    /* v210：优先取裸 gzip 二进制（14.2MB，比 base64 18.9MB 少 25%，还省掉 3 秒多的 atob 解码）；
+       无 DecompressionStream 的老浏览器自动回退到 base64 老路径 */
+    let __json = '';
+    let __gzOk = false;
     try {
-      __buf = await (await fetch('data:application/octet-stream;base64,' + __b64)).arrayBuffer();
-    } catch (e) {
-      const __bin = atob(__b64);
-      const __bytes = new Uint8Array(__bin.length);
-      for (let i = 0; i < __bin.length; i += 1) __bytes[i] = __bin.charCodeAt(i);
-      __buf = __bytes.buffer;
+      const __pre = window.__GZPRE__;
+      const __res = __pre ? await __pre : await fetch('data/gachaData.gz', { cache: 'force-cache' });
+      if (__res && __res.ok) {
+        __T.dl = Math.round(performance.now());
+        __json = await new Response(__res.body.pipeThrough(new DecompressionStream('gzip'))).text();
+        __gzOk = true;
+      }
+    } catch (e) { console.warn('[boot] gz 取数失败，回退 base64', e); }
+    if (!__gzOk) {
+      const __b64 = __el ? __el.textContent.trim() : (await (await fetch('data/gachaData.b64.txt')).text()).trim();
+      let __buf = null;
+      try {
+        __buf = await (await fetch('data:application/octet-stream;base64,' + __b64)).arrayBuffer();
+      } catch (e) {
+        const __bin = atob(__b64);
+        const __bytes = new Uint8Array(__bin.length);
+        for (let i = 0; i < __bin.length; i += 1) __bytes[i] = __bin.charCodeAt(i);
+        __buf = __bytes.buffer;
+      }
+      __json = await new Response(new Blob([__buf]).stream().pipeThrough(new DecompressionStream('gzip'))).text();
     }
-    __T.b64 = Math.round(performance.now());
-    const __json = await new Response(new Blob([__buf]).stream().pipeThrough(new DecompressionStream('gzip'))).text();
+    __T.b64 = __T.dl || Math.round(performance.now());
     __T.unzip = Math.round(performance.now()); __T.jsonLen = __json.length;
     const __cat = JSON.parse(__json);
     __T.parse = Math.round(performance.now());
     window.__CI__ = __cat.ci || {};
 Object.assign(window.__CI__, {"c141133": {"d": "外观上，一护长发披散垂落，左臂缠满白色绷带，身穿破损的黑色死霸装，周身笼罩暗红与漆黑色的灵压，身后拖出如墨般翻卷的斩击轨迹。能力上，这是斩魄刀与斩术的终极姿态「最后的月牙天冲（无月）」，一护将自身化为斩击本身，以手刀释放足以斩裂天空的一击，代价是使用后失去全部死神之力。剧情中，空座町决战前，一护在精神世界向斩月求得这一力量，最终以此击败进化后的蓝染惣右介，却陷入力量尽失的低谷。识别要点：披散长发、左臂绷带、漆黑灵压与持刀的冷峻侧影。", "q": "「这就是……最后的月牙天冲。」"}, "c141134": {"d": "外观上，一护身着黑色死霸装，外披白色长袍与红色肩甲，双肩与袖口点缀红色纹样，双手各持一柄漆黑长刃——真正的双刀斩月，白色衣摆随风扬起。能力上，这是千年血战篇中觉醒的斩月真正形态，融合死神、虚与灭却师的力量，可双刀齐挥施展月牙天冲与高速斩击。剧情中，在友哈巴赫率领无形帝国入侵尸魂界后，一护于灵王宫修炼并重锻斩魄刀，以双刀姿态重返战场，面对灭却师骑士团与友哈巴赫的决战。识别要点：白色披风与红色肩甲、双持黑色长刀、橙发与冷冽神情。", "q": "「两把刀，才是我真正的斩月。」"}});
 Object.assign(window.__CI__, {"c141131": {"d": "外观上，炭治郎双手持日轮刀大幅回旋，刀身与斩击轨迹被赤红与金黄交织的烈焰包裹，额前伤疤与花札耳饰清晰可见，绿色市松纹羽织随斩击翻卷。能力上，这是灶门家世代相传的「火之神神乐」（日之呼吸）剑术，以十二型连舞将呼吸转化为灼热斩击，威力足以压制下弦之鬼，但对心肺负担极大。剧情中，那田蜘蛛山一战后，炭治郎在绝境中忆起亡父雪夜起舞的身影，将神乐舞步融入剑技，首次施展火之神神乐扭转战局。识别要点：环绕全身的红黄火焰斩击轨迹、回转挥刀姿态与花札耳饰。", "q": "「父亲的神乐舞，绝不会断在这里！」"}, "c141132": {"d": "外观上，炭治郎身着深色队服，额前伤疤与花札耳饰依旧醒目，咬紧牙关的神情透出决意；手中日轮刀斩出粉红与赤红交织的赫刀般火焰，巨大炎龙般的轨迹横扫四周。能力上，刀匠村篇中他掌握「火之神神乐」多型连舞，并在与上弦之鬼的激战中觉醒斑纹，斩击速度与威力大幅提升。剧情中，他随祢豆子前往刀匠村，在村庄遭上弦袭击时与霞柱时透无一郎、恋柱甘露寺蜜璃并肩死战，最终守护村民与祢豆子。识别要点：深色队服、赤红火焰与粉红刃光、全力挥砍的咬紧牙关神情。", "q": "「无论多少次，我都会站起来——把恶鬼斩尽！」"}});
-    /* v172 · 载入 charfetch 角色资料补全（gzip+base64，独立于主档案，失败不影响游戏） */
-    try {
-      const __se = document.getElementById('scrapeData');
-      if (typeof DecompressionStream !== 'undefined') {
-        const __sb64 = __se ? __se.textContent.trim() : (await (await fetch('data/scrapeData.b64.txt')).text()).trim();
-        let __sbuf = null;
+    /* v210：charfetch 角色资料补全（1.87MB）从首屏挪走 —— 改成进厅后才拉，失败不影响游戏 */
+    window.__loadScrape__ = async function __loadScrape__() {
+      if (window.__SCRAPE__ || window.__scrapeBusy__) return;
+      if (typeof DecompressionStream === 'undefined') return;
+      window.__scrapeBusy__ = true;
+      try {
+        const __se = document.getElementById('scrapeData');
+        let __stxt = '';
         try {
-          __sbuf = await (await fetch('data:application/octet-stream;base64,' + __sb64)).arrayBuffer();
-        } catch (e) {
-          const __sbin = atob(__sb64);
-          const __sbytes = new Uint8Array(__sbin.length);
-          for (let i = 0; i < __sbin.length; i += 1) __sbytes[i] = __sbin.charCodeAt(i);
-          __sbuf = __sbytes.buffer;
+          const __sres = await fetch('data/scrapeData.gz', { cache: 'force-cache' });
+          if (__sres && __sres.ok) __stxt = await new Response(__sres.body.pipeThrough(new DecompressionStream('gzip'))).text();
+        } catch (e) { console.warn('[scrape] gz 取数失败，回退 base64', e); }
+        if (!__stxt) {
+          const __sb64 = __se ? __se.textContent.trim() : (await (await fetch('data/scrapeData.b64.txt')).text()).trim();
+          let __sbuf = null;
+          try {
+            __sbuf = await (await fetch('data:application/octet-stream;base64,' + __sb64)).arrayBuffer();
+          } catch (e) {
+            const __sbin = atob(__sb64);
+            const __sbytes = new Uint8Array(__sbin.length);
+            for (let i = 0; i < __sbin.length; i += 1) __sbytes[i] = __sbin.charCodeAt(i);
+            __sbuf = __sbytes.buffer;
+          }
+          __stxt = await new Response(new Blob([__sbuf]).stream().pipeThrough(new DecompressionStream('gzip'))).text();
         }
-        window.__SCRAPE__ = JSON.parse(await new Response(new Blob([__sbuf]).stream().pipeThrough(new DecompressionStream('gzip'))).text());
+        window.__SCRAPE__ = JSON.parse(__stxt);
         __T.scrape = Math.round(performance.now());
+      } catch (e) {
+        console.warn('[scrape] 角色资料补全载入失败，已跳过', e);
+      } finally {
+        window.__scrapeBusy__ = false;
       }
-    } catch (e) {
-      console.warn('[scrape] 角色资料补全载入失败，已跳过', e);
-    }
+    };
     /* 星穹珍藏与存档同名的角色：显式映射到资料表条目（人工核对，避免误配） */
     window.__CI_CURATED__ = { a01: 'c00001', n31: 'c00001', a04: 'c00067', n30: 'c00033' };
 
@@ -8569,9 +8599,17 @@ Object.assign(window.__CI__, {"c141131": {"d": "外观上，炭治郎双手持�
       'dragonball-api.com': '龙珠公开 API 角色图',
       'gitee.com': 'Gitee 归档直链',
     };
+    const __HOST_NOTE_CACHE = new Map();
     function hostNote(artUrl) {
       if (!artUrl) return '';
-      try { return HOST_NOTE[new URL(artUrl).host] || ''; } catch (e) { return ''; }
+      /* v210：原来每条都 new URL()（20.5 万次，纯浪费），改成手切 host + 记忆化 */
+      const i = artUrl.indexOf('://');
+      if (i < 0) return '';
+      const j = artUrl.indexOf('/', i + 3);
+      const host = artUrl.slice(i + 3, j < 0 ? artUrl.length : j);
+      let v = __HOST_NOTE_CACHE.get(host);
+      if (v === undefined) { v = HOST_NOTE[host] || ''; __HOST_NOTE_CACHE.set(host, v); }
+      return v;
     }
     /* v124：source 里除 work/form/image 外的字段只由 cat 决定，按 cat 缓存后共享，
        省下 57 万份重复对象；个体字段（作品 / 形态 / 图源）在读取时按 item 现取。 */
@@ -8605,12 +8643,17 @@ Object.assign(window.__CI__, {"c141131": {"d": "外观上，炭治郎双手持�
       /* 个体部分只留 3 个轻量键，读取时由 item 自身字段补 */
       return base;
     }
+    /* v210：cat 只有几十种，classOfCat/seriesName 却被循环算了 20 万遍，加记忆化 */
+    const __CLS_CACHE = new Map(), __SER_CACHE = new Map();
+    const clsOfCat = (cat) => { let v = __CLS_CACHE.get(cat); if (v === undefined) { v = classOfCat(cat); __CLS_CACHE.set(cat, v); } return v; };
+    const serOfCat = (cat) => { let v = __SER_CACHE.get(cat); if (v === undefined) { v = seriesName(cat); __SER_CACHE.set(cat, v); } return v; };
     const mkArchive = (o, id) => {
       const rarity = o.rarity || 'common';
       const h = hash32(id + o.name);
-      const cls = classOfCat(o.cat);
-      const series = seriesName(o.cat);
-      const from = o.from || series || (o.cat && CONFIG.cats[o.cat] ? CONFIG.cats[o.cat].name : '其他作品');
+      const cat = o.cat || 'oth';
+      const cls = clsOfCat(cat);
+      const series = serOfCat(cat);
+      const from = o.from || series || (CONFIG.cats[cat] ? CONFIG.cats[cat].name : '其他作品');
       const role = o.role || GENDER_CN[o.g] || '角色';
       const artUrl = artOf(o);
       const fromZh = series || zhWork(from);
@@ -8619,7 +8662,7 @@ Object.assign(window.__CI__, {"c141131": {"d": "外观上，炭治郎双手持�
       const bio = '';  // v4：介绍在 redefine 阶段按新模板重写
       /* 用 Object.create 挂原型 getter，跳过 stats/bio/description/quote 四个字段 */
       const item = Object.create(ITEM_PROTO);
-      item.id = id; item.name = String(o.name || '未命名角色'); item.cat = o.cat || 'oth';
+      item.id = id; item.name = String(o.name || '未命名角色'); item.cat = cat;
       item.img = o.img || ''; item.artUrl = artUrl; item.fav = fav;
       item.al = o.al || '';
       item.from = from; item.role = role; item.rarity = rarity;
@@ -10612,6 +10655,28 @@ function targetDpr() {
 }
 renderer.setPixelRatio(targetDpr());
 renderer.setSize(window.innerWidth, window.innerHeight);
+/* v210：识别软件渲染（无独显 / 老手机 / SwiftShader / llvmpipe）。
+   这类设备首帧要几秒到十几秒，自动降到「流畅档」：DPR 1、阴影 512、无体积光、辉光减半。
+   有正常显卡时这段什么也不做。 */
+(function detectSoftGPU() {
+  if (QUALITY_PARAM === 'low') return;
+  try {
+    const gl = renderer.getContext();
+    const ext = gl.getExtension('WEBGL_debug_renderer_info');
+    const name = ext ? String(gl.getParameter(ext.UNMASKED_RENDERER_WEBGL)) : '';
+    if (!/swiftshader|llvmpipe|softpipe|software|basic render|warp/i.test(name)) return;
+    window.__SOFTGPU__ = name;
+    QUALITY.tier = 'low';
+    QUALITY.dof = false;
+    QUALITY.volumetrics = false;
+    QUALITY.shadow = 512;
+    QUALITY.dust = Math.min(QUALITY.dust, 48);
+    CONFIG.post.bloom.strength = Math.min(CONFIG.post.bloom.strength, 0.14);
+    DPR_CAP = 1;
+    renderer.setPixelRatio(1);
+    renderer.setSize(window.innerWidth, window.innerHeight);
+  } catch (e) {}
+})();
 renderer.outputColorSpace = THREE.SRGBColorSpace;
 renderer.toneMapping = THREE.ACESFilmicToneMapping;
 renderer.toneMappingExposure = CONFIG.post.exposure;
@@ -18599,7 +18664,9 @@ async function boot() {
 
   UI.boot(64, '正在编译着色器');
   try {
-    renderer.compile(scene, camera);
+    /* v210：能用并行编译扩展就走 compileAsync（不长时间堵死主线程，进度条还在动），否则退回同步 */
+    if (typeof renderer.compileAsync === 'function') await renderer.compileAsync(scene, camera);
+    else renderer.compile(scene, camera);
   } catch (e) { console.warn('[boot] 着色器预编译跳过', e); }
   await wait(0.1);
 
@@ -18612,6 +18679,8 @@ async function boot() {
 
   UI.boot(100, '准备就绪 · 点击进入');
   animate();
+  /* v210：进厅之后再补 1.87MB 角色资料，不占首屏时间 */
+  try { window.__loadScrape__ && window.__loadScrape__(); } catch (e) {}
 }
 
 window.addEventListener('error', (e) => {
@@ -20034,6 +20103,17 @@ boot().catch((err) => {
     </div>
   </div>
 </div>
+<script>
+/* v210 · 注册 Service Worker：立绘与档案落本地缓存，第二次打开基本不用再下载 24MB */
+(function () {
+  if (!('serviceWorker' in navigator)) return;
+  window.addEventListener('load', function () {
+    setTimeout(function () {
+      try { navigator.serviceWorker.register('sw.js').catch(function () {}); } catch (e) {}
+    }, 1500);
+  });
+})();
+</script>
 </body>
 <script>
 /* ==================================================================
