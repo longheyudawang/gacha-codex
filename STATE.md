@@ -12,8 +12,8 @@
   "entries": 207119,
   "curated": 4320,
   "works": 22460,
-  "lock": null,
-  "updated": "2026-12-19T10:20:00+08:00"
+  "lock": { "owner": "doubao-v216", "task": "v216 六品类再扩充（第六轮）", "since": "2026-12-19T10:55:00+08:00" },
+  "updated": "2026-12-19T10:55:00+08:00"
 }
 STATE:JSON -->
 
