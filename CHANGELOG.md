@@ -7,6 +7,7 @@
 - **实测（verify_web.py，Chromium + swiftshader，本地 http）**：BOOT 桌面 **18.23 s**（`__T__` start 882 → unzip 1314 → parse 1579 → archive 6535 → loop 8511 → map 8635 → ready 18135）、手机 **14.48 s**（852 → 1328 → 1552 → 4932 → 6409 → 6472 → 14451）；ART_RESOLVED 4446 MISS 0；DATA total 210,759 / curated 7,960 / works 23,140 / artTok 6,935；LOG_COUNT 0 / FAIL_COUNT 0。同机 `bench_v210` 桌面两次 16.83 / 17.15 s（最优 16.83 s，v225 最优 16.18 s，+0.65 s 对应 index +0.91 MB 新立绘/新内容，启动逻辑未变）。
 - **探针**：60/60 新条目运行时在册，60 条 bio 唯一；《天元突破 红莲螺岩》西蒙详情正常显示「暂无立绘 · 程序化档案卡」+ 同作品 4 位；`UI.openWorks('天元突破 红莲螺岩')` 简介/关键词/4 位代表角色正常；新作品在作品页可打开。截图 `work/exp_v229/`。
 - index.html 15,389,262 → **16,300,193 B**（sha16 `25b432a75317f9d4`）；entries 210,699 → **210,759**；curated 7,900 → **7,960**；works 23,132 → **23,140**；art 6,761 → **6,849**。
+- **线上复核（29a59dd，Pages built 2026-12-19T20:17:41Z，commit 匹配）**：`verify_live.py` 桌面 BOOT 17.92 s / 手机 14.97 s，DATA resolved 4,446 / miss 0 / total 210,759 / curated 7,960，DRAW/CODEX/DETAIL 全部通过；桌面 LOGS 1 为既有 `/favicon.ico` 404；手机 LOGS 1 + FAILED 1 为 Pages 边缘对 `art/0005.webp` 的偶发 503，随后线上探针 HEAD 该文件 200，resolved 4,446 / miss 0 未受影响。线上探针确认 `__V228_CONTENT_ADDED__=60`、`__V228_ART_BOUND__=88`、`v228-mobile-hud-fix` 已生效、`art/6761.webp`/`art/6848.webp` HEAD 200、暂无立绘 2,958，手机实屏截图 `work/exp_v229/live_mobile_floor.png` 无遮挡、console 0 error。
 
 ## v227 · art-fill-1 六品类缺图补齐第一轮（1,413 条 / 新增 1,413 张）（2026-12-20）
 
