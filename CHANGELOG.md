@@ -8,7 +8,7 @@
 - **实测（verify_web.py，Chromium + swiftshader，本地 http）**：BOOT 桌面 **26.81 s**（start 3247 → unzip 5699 → parse 6432 → archive 10052 → loop 11698 → map 11803 → ready 26765）、手机 **28.11 s**（5600 → 9307 → 10249 → 12750 → 14193 → 14313 → 28055）；ART_RESOLVED 4446 MISS 0；DATA total 209,727 / curated 6,928 / works 22,917 / artTok 4,072；LOG_COUNT 0 / FAIL_COUNT 0。对比 v222 31.24/27.91 s、v221 26.9/26.58 s，无系统性倒退。
 - **浏览器实测（probe_v223.py 双视口）**：359 主条目在册、bioBad 0、badSource 0、works 1,175→1,178；《十日终焉》齐夏详情「暂无立绘 · 程序化档案卡」+ 作品档案正常；经典扭蛋十连双视口 10 张卡、overlay 开；截图 `work/shots/v223_{desk,mob}_{detail_new,classic10}.png`。
 - index.html 13,941,801 → **14,538,454 B**（+0.58 MB，sha16 `63e61ca717c3743f`）；art/ 3,959 张不变；entries 209,341 → 209,727；curated 6,542 → 6,928；works 22,811 → 22,917；暂无立绘 3,001 → 3,387。
-- 线上复核：待推送后填写。
+- **线上复核（d30347b 推送后 Pages build `built` 2026-12-19T14:56:05Z）**：线上 index.html 14,538,454 B / sha16 `63e61ca717c3743f` 与本地逐字节一致（含 `__V223_NEW__` / `__V223_JP_NEW__`）；`verify_live.py` 双视口实测：DATA total 209,727 / curated 6,928 / resolved 4,446 / miss 0（确认线上为 v223）；桌面 BOOT 30.66/30.8 s，手机 26.82/30.02 s；DRAW / CODEX / DETAIL 全部通过（详情初音未来 art/0007.webp 420×588）。期间 GitHub Pages CDN 对 art/0024、0025、0005 偶发 503（同一文件稍后 curl 200，属 CDN 边缘抖动，非仓库问题，应用内 `?r=1` 重试接管后 resolved 4446 / miss 0）；控制台另有浏览器自动请求 `/favicon.ico` 的 404（既有问题，不影响功能）。
 
 ## v222 · 立绘补齐第三轮（artfill-3）
 - 对 v221 遗留 3,710 条「暂无立绘 · 程序化档案卡」做公开人物资料页直查（Playwright Chromium 直连百度百科，低频+回收 context；后期限流后停止）。
