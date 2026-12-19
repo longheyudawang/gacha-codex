@@ -12,7 +12,7 @@
   "entries": 208106,
   "curated": 5307,
   "works": 22631,
-  "lock": null,
+  "lock": { "owner": "doubao-v218", "task": "v218 立绘补齐：为 3,606 条暂无立绘条目补公开立绘", "since": "2026-12-19T16:15:47+08:00" },
   "updated": "2026-12-19T14:33:00+08:00"
 }
 STATE:JSON -->
