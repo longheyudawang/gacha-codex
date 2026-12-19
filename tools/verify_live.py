@@ -24,11 +24,18 @@ def run(tag, vp, dsf, mobile=False):
         pg.on("response", lambda r: badreq.append((r.status, r.url[:130])) if r.status >= 400 else None)
         pg.on("response", lambda r: okreq.append(r.url[:110]) if "/art/" in r.url else None)
 
+        # GitHub Pages 偶发 503（upstream connect error），主文档非 200 时重试
+        for _try in range(8):
+            resp = pg.goto(URL, timeout=300000, wait_until="domcontentloaded")
+            st = resp.status if resp else 0
+            if st < 400:
+                break
+            print("主文档 %s，%ds 后重试" % (st, 8), flush=True)
+            time.sleep(8)
         t0 = time.time()
-        pg.goto(URL, timeout=300000, wait_until="domcontentloaded")
         # 根目录跳转页 → ./web/
         time.sleep(0.8)
-        print("落地 URL:", pg.url, flush=True)
+        print("落地 URL:", pg.url, "HTTP", st, flush=True)
         pg.wait_for_function("!!(window.__gacha&&window.__gacha.UI&&window.__gacha.UI.bootReady)", timeout=300000)
         print("BOOT s", round(time.time() - t0, 2), flush=True)
         d = pg.evaluate("""() => ({resolved: window.__ART_RESOLVED__, miss: window.__ART_MISS__,
