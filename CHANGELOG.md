@@ -8,6 +8,7 @@
 - **实测（verify_web.py，Chromium + swiftshader，本地 http）**：BOOT 桌面 **27.25 s** / 手机 **22.61 s**；T 桌面 start 4473 → dl 4473 → unzip 6227 → parse 6703 → archive 10519 → loop 12335 → map 12441 → ready 27189 ms；手机 3294 → 3295 → 5169 → 5646 → 9727 → 11195 → 11365 → 22559 ms；DATA total 208,570 / curated 5,771 / works 22,698 / artTok 3,134 / heap 182·180 MB；ART_RESOLVED 4446 MISS 0；LOG_COUNT 0 / FAIL_COUNT 0。同机交替 A/B（v218 备份 vs v219，各 2 次）：v218 26.27 / 26.08 s，v219 25.86 / 25.33 s → 未倒退。index.html 12,818,861 B → 13,213,128 B（+0.39 MB，+3.1%，<1 MB 门槛）。
 - **浏览器实测（双视口 1440×900 / 390×844 DPR2）**：图鉴搜「许七安」出 3 卡，详情显示「暂无立绘 · 程序化档案卡」+ 作品档案卡《大奉打更人》+ 同作品 8 位；`workInfo` 926 键全部非空；经典十连双视口均「新收录 10 / 10」；LOGS [] / FAIL []；截图 `work/shots/v219_{desk,mob}_{detail,classic10,codexdetail}.png`。
 - index.html sha16 `1a79484f911fa1e6` → `b1cd9f22a0816bbc`；art/ 3,147 张（0–3146）未动；「暂无立绘」2,720 → 3,184。
+- **线上实测（verify_live.py，d6d867b Pages built 后）**：线上 index sha16 `b1cd9f22a0816bbc` 与本地一致；total 208,570 / curated 5,771 / resolved 4,446 / miss 0；桌面 BOOT 22.15 s / 手机 18.40 s；桌面 LOGS 0 / FAILED 0；手机与个别轮次偶发 GitHub Pages CDN 对单张 art/*.webp 返回 503（同一文件复测多为 200，属上游抖动；?r=1 重试后正常）。
 
 ## v218 · art-backfill-1 立绘补齐第一轮（2026-12-19）
 

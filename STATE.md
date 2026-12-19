@@ -149,6 +149,7 @@ STATE:JSON -->
 - **性能（verify_web.py，Chromium + swiftshader，本地 http）**：BOOT 桌面 **27.25 s** / 手机 **22.61 s**；T 各阶段（桌面）：start 4473 → dl 4473 → unzip 6227 → parse 6703 → archive 10519 → loop 12335 → map 12441 → ready 27189 ms；手机：3294 → 3295 → 5169 → 5646 → 9727 → 11195 → 11365 → 22559 ms；DATA total 208,570 / curated 5,771 / works 22,698 / artTok 3,134 / heap 182·180 MB；ART_RESOLVED 4446 MISS 0；LOG_COUNT 0 / FAIL_COUNT 0。同机交替 A/B（v218 备份 vs v219，各 2 次）：v218 26.27 / 26.08 s，v219 25.86 / 25.33 s —— **未倒退**。index.html 12,818,861 B → 13,213,128 B（+0.39 MB，+3.1%，低于 1 MB 评估门槛）。
 - **浏览器实测（双视口 1440×900 / 390×844 DPR2）**：`__V219_NEW__` 464 条全部在册，`source.form/kind` 均空、无「卍解/BLEACH」字样（badSource 0）；图鉴搜索「许七安」出 3 卡，详情正常显示「暂无立绘 · 程序化档案卡」、作品档案卡（《大奉打更人》）、同作品收录 8 位；`workInfo` 926 键全部非空；`setGachaMode('classic')` 十连双视口均「新收录 10 / 10」；LOGS [] / FAIL []。截图 `work/shots/v219_{desk,mob}_{detail,classic10,codexdetail}.png`。
 - 暂无立绘 2,720 → 3,184（v219 新增 464 条全部为暂无立绘，如实标注待补官方公开立绘；本轮未生成、未下载任何图片）。
+- **线上实测（verify_live.py，d6d867b 推送后 Pages built — 构建 commit d6d867b）**：线上 index sha16 `b1cd9f22a0816bbc` 与本地一致；DATA total 208,570 / curated 5,771 / resolved 4,446 / miss 0；桌面 BOOT 22.15 s、手机 18.40 s，DRAW / CODEX / DETAIL 全部通过；桌面一次 LOGS 0 / FAILED 0；手机端与个别轮次出现 GitHub Pages CDN 对单张 art/*.webp 的偶发 503（同一文件多次 curl 多为 200，属上游抖动，非本轮改动；应用内 ?r=1 重试机制后仍 resolved 4446 / miss 0）。
 
 ## 三、下一步待办（谁抢到锁谁做）
 
