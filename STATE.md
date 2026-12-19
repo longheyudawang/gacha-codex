@@ -173,6 +173,8 @@ STATE:JSON -->
 - **性能（verify_web.py，Chromium + swiftshader，本地 http，空载；连续三轮：29.71/27.12、29.05/26.44、最终轮 26.9/26.58）**：最终轮桌面 **26.9 s**（start 3715 → unzip 5978 → parse 6718 → archive 10273 → loop 11647 → map 11752 → ready 26713）、手机 **26.58 s**（start 5412 → unzip 7946 → parse 8640 → archive 11410 → loop 13217 → map 13351 → ready 26543）；v220 同机 26.9 / 26.25 s → 桌面持平、手机 +0.33 s 在噪声内；前两轮的 29s 高值落在 unzip/archive 阶段（宿主负载波动）。ART_RESOLVED 4446 MISS 0，jsonLen 31.80 MB（+约 0.06 MB）。
 - **浏览器实测（verify_web.py + probe_v221.py，桌面 1440×900 / 手机 390×844 DPR2）**：FAIL_COUNT 0 / LOG_COUNT 0；`__V221_NEW__` 323/323 在册、bio 0 条越界；`__V221_ART_BOUND__` 18、`itemOk` 20（含 v220 20 条对照）中 18 条绑定成功；18 条继承立绘逐张 `<img>` 真加载桌面 18/18、手机 18/18（漫威争锋两条剔除后），超人 600×900、谜语人 300×447、吉尔伽美什/贞德 512×724；图鉴搜「聊天棒」详情正常显示「暂无立绘 · 程序化档案卡」；经典扭蛋模式切换 + 十连按钮可用；截图 `work/shots/v210_{desk,mob}_{floor,draw,detail,classic}.png`、`work/shots/v221_{desk,mob}_detail_new1.png`、`work/shots/v221_{desk,mob}_classic10.png`。
 
+- **线上复核（0eab919 → Pages built 2026-12-19T12:25:02Z）**：线上 index.html 13,941,801 B / sha16 `406aa315a5aaa511` 与本地逐字节一致；verify_live 双视口桌面 BOOT 22.03 s / 手机 20.8 s，DATA 209,341 / 6,542，resolved 4446 miss 0；CDN 瞬时 503（art/0025.webp）已由 `?r=1` 重试接管，复测 ranged GET 206（同时段 0026 也出现 CDN 超时，属 CDN 抖动非仓库问题）。
+
 ## 三、下一步待办（谁抢到锁谁做）
 
 - [ ] 继续扩充《海贼王》《火影忍者》《鬼灭之刃》《咒术回战》《进击的巨人》《死神》《名侦探柯南》的形态条目与独立介绍
