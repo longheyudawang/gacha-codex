@@ -194,6 +194,7 @@ STATE:JSON -->
 - **实测（verify_web.py，Chromium + swiftshader，本地 http）**：BOOT 桌面 **16.39 s**（start 806 → unzip 1317 → parse 1565 → archive 5639 → loop 6904 → map 6970 → ready 16370）、手机 **12.60 s**（769 → 1167 → 1396 → 4789 → 6012 → 6124 → 12576）；ART_RESOLVED 4446 MISS 0；DATA total 210,249 / curated 7,450 / works 23,047 / artTok 4,072；LOG_COUNT 0 / FAIL_COUNT 0。较 v223（26.81/28.11 s）无倒退。
 - **浏览器实测（probe_v224.py 双视口）**：522/522 新条目在册、bioBad 0、badSource 0、bio 均长 70；`workInfo` 1,332 键，《金牌得主》《碧蓝档案》新作品档案正常；结束祈详情「暂无立绘 · 程序化档案卡」+ 作品档案卡（同作品收录 37 位）正常；v222 709/709 绑定保持，g70784 详情 `art/3375.webp` 531×900 加载成功；经典扭蛋十连双视口 10 张卡、overlay 开、新收录 10/10；LOGS [] / FAIL []。截图 `work/shots/v224_{desk,mob}_{detail_new,classic10}.png`。
 - index.html 14,538,454 → **15,002,483 B**（+0.46 MB，sha16 `dae11eba2d50f77b`）；art/ 3,959 张不变；entries 209,727 → 210,249；curated 6,928 → 7,450；works 22,917 → 23,047；暂无立绘 3,387 → **3,909**（本轮新增 522 条暂无立绘，未生成/未下载任何图片，全部如实标注「暂无立绘 · 程序化档案卡」）。
+- **线上复核（4c40152，Pages built 且 commit 匹配）**：线上 DATA total 210,249 / curated 7,450 / resolved 4,446 / miss 0；桌面 BOOT 23.18 s，手机 73.45 s（冷启动抖动）复测 28.56 s；DRAW / CODEX / DETAIL 全部通过；桌面 LOGS 0，手机首测 LOGS 0（复测出现既有 `/favicon.ico` 404）。
 
 ## 三、下一步待办（谁抢到锁谁做）
 
