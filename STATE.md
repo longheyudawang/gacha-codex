@@ -230,6 +230,7 @@ STATE:JSON -->
 - **体验与底层优化**：v229 新增 246 条全部通过统一注入器原型继承生成，只写必要字段；按品类写回准确 clsName/channel 便于筛选与详情展示；作品搜索「原神」显示 12/12 部、workInfo 1,505 键；`__V228_*` / v216 source 清洗 / 全息层关闭 / 手机 HUD 修复均保留；无新增冗余请求。
 - **内容增量**：新增 **246 条**（id `c149025…c149270`，`tools/v229/content_*.py` + `content_r3.py` + `tools/v229/patch_v229_content.py`）：漫画 23 / 动画 23 / 电影 41 / 电视剧 24 / **游戏 60** / **名人 75**；地域：欧美 83 / 日本 69 / 中国大陆 63 / 韩国 20 / 中国香港 8 / 东南亚 3 —— 欧美、日本、中国大陆三类均 ≥ 总新增 1/4（61.5），韩国、中国香港、东南亚非 0。新增 **63 部作品档案**（workInfo 1,442→1,505；另 7 个既有作品名跳过合并）。代表作见 CHANGELOG。旧最低线 300 条：v228 60 + v229 246 = 306 条，累计已回补；本轮单轮 246 条未达 300，按「质量与体验优先」如实记录。
 - **守卫/实测**：`tools/check_state.py` fails=0；`tools/verify_web.py` 双视口 LOG_COUNT 0 / FAIL_COUNT 0（数字见 CHANGELOG 实测行）；`tools/bench_v210.py` 桌面最优见 CHANGELOG；`git push` 后 `tools/verify_live.py` 双视口复核并核对 Pages build commit。
+- **线上复核**：推送 `6c7075f` 后 Pages build built，线上 index sha16 `bf3f585ebd2fb2a9` 与本地一致；`verify_live.py` 桌面 BOOT 26.82 s（另一次 28.22 s），DATA total 211264 / curated 8465 / resolved 4446 / miss 0，DRAW true，FAILED 0，LOGS 1 为既有 favicon 404；手机端两次遇到 Pages 边缘瞬时 503（只到落地页），独立手机视口线上探针复测落地 200 / BOOT 29.3 s / bootReady=true，仅 favicon 404。
 
 ## 二·二十一、v230 本轮做了什么（立绘补齐第四轮 627 映射 / +575 张 + 六品类 259 条 / 52 部组作品档案）
 
