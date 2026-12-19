@@ -9,7 +9,7 @@
 - **实测（verify_web.py，Chromium + swiftshader，本地 http，空载）**：BOOT 桌面 **26.9 s** / 手机 **26.25 s**（同机 v219 基线 28.52 / 26.13 s，差异在噪声内）；T 桌面 start 2972 → dl 2972 → unzip 5131 → parse 5732 → archive 10363 → loop 11572 → map 11681 → ready 26788 ms；手机 start 4954 → unzip 7361 → parse 8111 → archive 11276 → loop 12981 → map 13109 → ready 26191 ms；ART_RESOLVED 4446 MISS 0；FAIL_COUNT 0 LOG_COUNT 0；detail detTitle 初音未来 420×588。
 - **浏览器实测（probe_v220.py，双视口 1440×900 / 390×844 DPR2）**：`__V220_NEW__` 448/448 在册；227 张新立绘逐张真实 `<img>` 加载 桌面 227/227、手机 227/227 失败 0；图鉴搜「电次」详情 img=art/3319.webp 633×900、无占位；双视口 LOGS []。
 - index.html sha16 `b1cd9f22a0816bbc` → `b70b5be6fc6d3969`，12,818,861 → 13,666,282 B（+0.81 MB）；art/ 3,147 → 3,374 张（约 134.98 → 145 MB）；entries 208,570 → 209,018；curated 5,771 → 6,219；works 22,698 → 22,779。
-- 线上实测：待 Pages 构建后补记（见下一行）。
+- 线上复核（aa17851 推送后 Pages build `built` 2026-12-19T11:32:19Z）：直连下载线上 `index.html` 13,666,282 B、sha16 `b70b5be6fc6d3969` 与本地逐字节一致，含 `__V220_NEW__`；线上 `art/3147.webp`（103,976 B）、`art/3373.webp`（64,454 B）均 HTTP 200。`verify_live.py` 在轮次窗口内完成了落地（HTTP 200）但双视口完整计时未跑完，已结束本轮。
 
 ## v219 · six-genre-expand-8 六品类大扩充第八轮（2026-12-19）
 
