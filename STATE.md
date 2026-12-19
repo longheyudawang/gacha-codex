@@ -12,7 +12,7 @@
   "entries": 206668,
   "curated": 3869,
   "works": 22364,
-  "lock": null,
+  "lock": { "owner": "doubao-v215", "task": "v215 六品类再扩充（第五轮）", "since": "2026-12-19T08:45:00+08:00" },
   "updated": "2026-12-19T08:40:00+08:00"
 }
 STATE:JSON -->
