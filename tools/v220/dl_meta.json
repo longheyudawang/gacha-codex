@@ -1,0 +1,8492 @@
+[
+{
+"id": "x00041",
+"name": "武松",
+"from": "水浒传",
+"cat": "extra",
+"title": "武松",
+"kind": "exact",
+"rel": true,
+"src": "https://storage.moegirl.org.cn/moegirl/commons/0/04/%E6%AD%A6%E6%9D%BE.jpg",
+"w": 500,
+"h": 716,
+"cats": [],
+"catmatch": false,
+"key": "e6f1ee7625246a",
+"err": "<urlopen error _ssl.c:993: The handshake operation timed out>",
+"raw": "/tmp/v220/dl/e6f1ee7625246a.bin",
+"orig": [
+500,
+716
+],
+"fmt": "JPEG",
+"size": [
+500,
+716
+],
+"webp": "/tmp/v220/webp/e6f1ee7625246a.webp",
+"bytes": 103976
+},
+{
+"id": "x00042",
+"name": "林冲",
+"from": "水浒传",
+"cat": "extra",
+"title": "林冲",
+"kind": "exact",
+"rel": true,
+"src": "https://storage.moegirl.org.cn/moegirl/commons/b/bd/%E6%9E%97%E5%86%B2.jpg",
+"w": 358,
+"h": 512,
+"cats": [
+"军官",
+"凛娇",
+"帽子",
+"御姐",
+"林姓",
+"枪(冷兵器)",
+"水浒人物娘化",
+"紫发",
+"绝对领域",
+"绿瞳",
+"长直"
+],
+"catmatch": false,
+"key": "336096de06643c",
+"err": "<urlopen error _ssl.c:993: The handshake operation timed out>",
+"raw": "/tmp/v220/dl/336096de06643c.bin",
+"orig": [
+358,
+512
+],
+"fmt": "JPEG",
+"size": [
+358,
+512
+],
+"webp": "/tmp/v220/webp/336096de06643c.webp",
+"bytes": 56126
+},
+{
+"id": "x00043",
+"name": "鲁智深",
+"from": "水浒传",
+"cat": "extra",
+"title": "鲁智深",
+"kind": "exact",
+"rel": true,
+"src": "https://storage.moegirl.org.cn/moegirl/commons/5/5f/Luzhishen.jpg",
+"w": 700,
+"h": 1000,
+"cats": [],
+"catmatch": false,
+"key": "cb9444f3d39b92",
+"err": "<urlopen error _ssl.c:993: The handshake operation timed out>",
+"raw": "/tmp/v220/dl/cb9444f3d39b92.bin",
+"orig": [
+700,
+1000
+],
+"fmt": "JPEG",
+"size": [
+630,
+900
+],
+"webp": "/tmp/v220/webp/cb9444f3d39b92.webp",
+"bytes": 123266
+},
+{
+"id": "x00049",
+"name": "公孙胜",
+"from": "水浒传",
+"cat": "extra",
+"title": "公孙胜",
+"kind": "exact",
+"rel": true,
+"src": "https://storage.moegirl.org.cn/moegirl/commons/1/14/Gongsunsheng.jpg",
+"w": 849,
+"h": 1200,
+"cats": [],
+"catmatch": false,
+"key": "86abcaec992e60",
+"raw": "/tmp/v220/dl/86abcaec992e60.bin",
+"orig": [
+849,
+1200
+],
+"fmt": "JPEG",
+"size": [
+637,
+900
+],
+"webp": "/tmp/v220/webp/86abcaec992e60.webp",
+"bytes": 40362
+},
+{
+"id": "x00188",
+"name": "夜翼",
+"from": "DC",
+"cat": "extra",
+"title": "夜翼",
+"kind": "exact",
+"rel": true,
+"src": "https://storage.moegirl.org.cn/moegirl/commons/b/b2/%E5%A4%9C%E7%BF%BC.jpg",
+"w": 236,
+"h": 359,
+"cats": [],
+"catmatch": false,
+"key": "17008b9d2cfb4b",
+"err": "<urlopen error _ssl.c:993: The handshake operation timed out>",
+"raw": "/tmp/v220/dl/17008b9d2cfb4b.bin",
+"orig": [
+236,
+359
+],
+"fmt": "JPEG",
+"size": [
+236,
+359
+],
+"webp": "/tmp/v220/webp/17008b9d2cfb4b.webp",
+"bytes": 18116
+},
+{
+"id": "x00194",
+"name": "罗恩·韦斯莱",
+"from": "哈利·波特",
+"cat": "extra",
+"title": "罗恩·韦斯莱",
+"kind": "exact",
+"rel": true,
+"src": "https://storage.moegirl.org.cn/moegirl/commons/8/85/Ron_Weasley.jpg",
+"w": 580,
+"h": 326,
+"cats": [],
+"catmatch": false,
+"key": "7ceffb81d2f319",
+"raw": "/tmp/v220/dl/7ceffb81d2f319.bin",
+"orig": [
+580,
+326
+],
+"fmt": "JPEG",
+"size": [
+580,
+326
+],
+"webp": "/tmp/v220/webp/7ceffb81d2f319.webp",
+"bytes": 18574
+},
+{
+"id": "x00211",
+"name": "咕噜",
+"from": "指环王",
+"cat": "extra",
+"title": "咕噜",
+"kind": "exact",
+"rel": true,
+"src": "https://storage.moegirl.org.cn/moegirl/commons/5/57/Q%E7%89%88%E5%92%95%E5%99%9C.png",
+"w": 512,
+"h": 512,
+"cats": [],
+"catmatch": false,
+"key": "419298b9ae70bf",
+"err": "<urlopen error _ssl.c:993: The handshake operation timed out>",
+"raw": "/tmp/v220/dl/419298b9ae70bf.bin",
+"orig": [
+512,
+512
+],
+"fmt": "PNG",
+"size": [
+512,
+512
+],
+"webp": "/tmp/v220/webp/419298b9ae70bf.webp",
+"bytes": 40298
+},
+{
+"id": "x00263",
+"name": "泰罗奥特曼",
+"from": "奥特曼",
+"cat": "extra",
+"title": "泰罗奥特曼",
+"kind": "exact",
+"rel": true,
+"src": "https://storage.moegirl.org.cn/moegirl/commons/3/30/%E6%B3%B0%E7%BD%97%E6%A0%87%E9%A2%98%E5%89%AA%E5%BD%B1.png",
+"w": 960,
+"h": 720,
+"cats": [],
+"catmatch": false,
+"key": "4474f92f071a92",
+"err": "<urlopen error _ssl.c:993: The handshake operation timed out>",
+"raw": "/tmp/v220/dl/4474f92f071a92.bin",
+"orig": [
+960,
+720
+],
+"fmt": "PNG",
+"size": [
+900,
+675
+],
+"webp": "/tmp/v220/webp/4474f92f071a92.webp",
+"bytes": 31912
+},
+{
+"id": "x00271",
+"name": "假面骑士空我",
+"from": "假面骑士",
+"cat": "extra",
+"title": "假面骑士空我",
+"kind": "exact",
+"rel": true,
+"src": "https://storage.moegirl.org.cn/moegirl/commons/8/8f/%E4%BB%AE%E9%9D%A2%E3%83%A9%E3%82%A4%E3%83%80%E3%83%BC%E3%82%AF%E3%82%A6%E3%82%AC.png",
+"w": 645,
+"h": 366,
+"cats": [],
+"catmatch": false,
+"key": "7e7d81c13cd0a7",
+"err": "<urlopen error _ssl.c:993: The handshake operation timed out>",
+"raw": "/tmp/v220/dl/7e7d81c13cd0a7.bin",
+"orig": [
+645,
+366
+],
+"fmt": "PNG",
+"size": [
+645,
+366
+],
+"webp": "/tmp/v220/webp/7e7d81c13cd0a7.webp",
+"bytes": 35418
+},
+{
+"id": "x00384",
+"name": "朱迪",
+"from": "赛博朋克2077",
+"cat": "extra",
+"title": "朱迪",
+"kind": "exact",
+"rel": true,
+"src": "https://storage.moegirl.org.cn/moegirl/commons/2/20/Zhudi.jpg",
+"w": 897,
+"h": 1034,
+"cats": [],
+"catmatch": false,
+"key": "9009380b99d07e",
+"raw": "/tmp/v220/dl/9009380b99d07e.bin",
+"orig": [
+897,
+1034
+],
+"fmt": "JPEG",
+"size": [
+781,
+900
+],
+"webp": "/tmp/v220/webp/9009380b99d07e.webp",
+"bytes": 34160
+},
+{
+"id": "x00440",
+"name": "静凛",
+"from": "Nijisanji",
+"cat": "extra",
+"title": "静凛",
+"kind": "exact",
+"rel": true,
+"src": "https://storage.moegirl.org.cn/moegirl/commons/5/5c/%E9%9D%99%E5%87%9B%E5%8D%8A%E8%BA%AB%E5%9B%BE.jpg",
+"w": 288,
+"h": 288,
+"cats": [],
+"catmatch": false,
+"key": "1f3f3e99ae3147",
+"err": "<urlopen error _ssl.c:993: The handshake operation timed out>",
+"raw": "/tmp/v220/dl/1f3f3e99ae3147.bin",
+"orig": [
+288,
+288
+],
+"fmt": "JPEG",
+"size": [
+288,
+288
+],
+"webp": "/tmp/v220/webp/1f3f3e99ae3147.webp",
+"bytes": 15608
+},
+{
+"id": "x00508",
+"name": "猫咪老师",
+"from": "夏目友人帐",
+"cat": "extra",
+"title": "猫咪老师",
+"kind": "exact",
+"rel": true,
+"src": "https://storage.moegirl.org.cn/moegirl/commons/4/41/%E8%B2%93%E5%92%AA%E8%80%81%E5%B8%AB%28%E6%96%91%29.gif",
+"w": 700,
+"h": 393,
+"cats": [],
+"catmatch": false,
+"key": "0927381f2906e6",
+"raw": "/tmp/v220/dl/0927381f2906e6.bin",
+"orig": [
+700,
+393
+],
+"fmt": "GIF",
+"size": [
+700,
+393
+],
+"webp": "/tmp/v220/webp/0927381f2906e6.webp",
+"bytes": 17040
+},
+{
+"id": "x00529",
+"name": "藏原走",
+"from": "强风吹拂",
+"cat": "extra",
+"title": "藏原走",
+"kind": "exact",
+"rel": true,
+"src": "https://storage.moegirl.org.cn/moegirl/commons/d/d6/Kurahara_Kakeru.png",
+"w": 500,
+"h": 1051,
+"cats": [],
+"catmatch": false,
+"key": "5caf8631b67af6",
+"raw": "/tmp/v220/dl/5caf8631b67af6.bin",
+"orig": [
+500,
+1051
+],
+"fmt": "PNG",
+"size": [
+428,
+900
+],
+"webp": "/tmp/v220/webp/5caf8631b67af6.webp",
+"bytes": 28936
+},
+{
+"id": "x00530",
+"name": "清濑灰二",
+"from": "强风吹拂",
+"cat": "extra",
+"title": "清濑灰二",
+"kind": "exact",
+"rel": true,
+"src": "https://storage.moegirl.org.cn/moegirl/commons/4/44/Kiyose_Haiji.png",
+"w": 447,
+"h": 1051,
+"cats": [],
+"catmatch": false,
+"key": "02ad35248bd236",
+"raw": "/tmp/v220/dl/02ad35248bd236.bin",
+"orig": [
+447,
+1051
+],
+"fmt": "PNG",
+"size": [
+383,
+900
+],
+"webp": "/tmp/v220/webp/02ad35248bd236.webp",
+"bytes": 26734
+},
+{
+"id": "c143369",
+"name": "早乙女乱马",
+"from": "乱马1/2",
+"cat": "curated",
+"title": "早乙女乱马",
+"kind": "exact",
+"rel": true,
+"src": "https://storage.moegirl.org.cn/moegirl/commons/9/90/-DPG-Ranma-023.jpg",
+"w": 1200,
+"h": 1750,
+"cats": [],
+"catmatch": false,
+"key": "61fa96ac98ccd6",
+"raw": "/tmp/v220/dl/61fa96ac98ccd6.bin",
+"orig": [
+1200,
+1750
+],
+"fmt": "JPEG",
+"size": [
+617,
+900
+],
+"webp": "/tmp/v220/webp/61fa96ac98ccd6.webp",
+"bytes": 61162
+},
+{
+"id": "c143370",
+"name": "天道茜",
+"from": "乱马1/2",
+"cat": "curated",
+"title": "天道茜",
+"kind": "exact",
+"rel": true,
+"src": "https://storage.moegirl.org.cn/moegirl/commons/5/57/%E5%B0%8F%E8%8C%9C2.jpg",
+"w": 1000,
+"h": 744,
+"cats": [],
+"catmatch": false,
+"key": "2eb1e8a964d9c1",
+"raw": "/tmp/v220/dl/2eb1e8a964d9c1.bin",
+"orig": [
+1000,
+744
+],
+"fmt": "JPEG",
+"size": [
+900,
+670
+],
+"webp": "/tmp/v220/webp/2eb1e8a964d9c1.webp",
+"bytes": 29620
+},
+{
+"id": "c143372",
+"name": "珊璞",
+"from": "乱马1/2",
+"cat": "curated",
+"title": "珊璞",
+"kind": "exact",
+"rel": true,
+"src": "https://storage.moegirl.org.cn/moegirl/commons/a/a7/SHAMPOO.jpg",
+"w": 318,
+"h": 220,
+"cats": [
+"6月20日",
+"中国人",
+"乱马1/2",
+"佐久间丽配音角色",
+"双丸子头",
+"双子座",
+"变身",
+"外卖员",
+"旗袍",
+"束鬓",
+"格斗家",
+"猫娘"
+],
+"catmatch": true,
+"key": "51ad6c1e05c529",
+"raw": "/tmp/v220/dl/51ad6c1e05c529.bin",
+"orig": [
+318,
+220
+],
+"fmt": "JPEG",
+"size": [
+318,
+220
+],
+"webp": "/tmp/v220/webp/51ad6c1e05c529.webp",
+"bytes": 19202
+},
+{
+"id": "c143390",
+"name": "菜月昴",
+"from": "Re:从零开始的异世界生活",
+"cat": "curated",
+"title": "菜月昴",
+"kind": "exact",
+"rel": true,
+"src": "https://storage.moegirl.org.cn/moegirl/commons/3/3c/%E8%8F%9C%E6%9C%88%E6%98%B401.jpg",
+"w": 260,
+"h": 276,
+"cats": [],
+"catmatch": false,
+"key": "e444ee4707a853",
+"raw": "/tmp/v220/dl/e444ee4707a853.bin",
+"orig": [
+260,
+276
+],
+"fmt": "JPEG",
+"size": [
+260,
+276
+],
+"webp": "/tmp/v220/webp/e444ee4707a853.webp",
+"bytes": 9146
+},
+{
+"id": "c143433",
+"name": "罗恩·韦斯莱",
+"from": "哈利·波特",
+"cat": "curated",
+"title": "罗恩·韦斯莱",
+"kind": "exact",
+"rel": true,
+"src": "https://storage.moegirl.org.cn/moegirl/commons/8/85/Ron_Weasley.jpg",
+"w": 580,
+"h": 326,
+"cats": [],
+"catmatch": false,
+"key": "7ceffb81d2f319",
+"raw": "/tmp/v220/dl/7ceffb81d2f319.bin",
+"orig": [
+580,
+326
+],
+"fmt": "JPEG",
+"size": [
+580,
+326
+],
+"webp": "/tmp/v220/webp/7ceffb81d2f319.webp",
+"bytes": 18574
+},
+{
+"id": "c143467",
+"name": "刘培强",
+"from": "流浪地球",
+"cat": "curated",
+"title": "刘培强",
+"kind": "exact",
+"rel": true,
+"src": "https://storage.moegirl.org.cn/moegirl/commons/1/1e/%E8%8E%AB%E5%BC%BA%E6%B1%82_%E6%B0%91_by_%F0%9D%94%BC%F0%9D%95%9D%F0%9D%95%AA%F0%9D%95%A3%F0%9D%95%A4.png",
+"w": 2149,
+"h": 3035,
+"cats": [],
+"catmatch": false,
+"key": "ddea26d2129af5",
+"raw": "/tmp/v220/dl/ddea26d2129af5.bin",
+"orig": [
+2149,
+3035
+],
+"fmt": "PNG",
+"size": [
+637,
+900
+],
+"webp": "/tmp/v220/webp/ddea26d2129af5.webp",
+"bytes": 52496
+},
+{
+"id": "c143552",
+"name": "劫",
+"from": "英雄联盟",
+"cat": "curated",
+"title": "劫",
+"kind": "exact",
+"rel": true,
+"src": "https://storage.moegirl.org.cn/moegirl/commons/4/45/Zed.png",
+"w": 834,
+"h": 896,
+"cats": [
+"乃村健次配音角色",
+"刘以嘉配音角色",
+"影子能力者",
+"忍者",
+"手里剑",
+"拳剑",
+"津田健次郎配音角色",
+"组织领导人",
+"胡平智配音角色",
+"英雄联盟角色"
+],
+"catmatch": true,
+"key": "eadd9237798380",
+"raw": "/tmp/v220/dl/eadd9237798380.bin",
+"orig": [
+834,
+896
+],
+"fmt": "PNG",
+"size": [
+834,
+896
+],
+"webp": "/tmp/v220/webp/eadd9237798380.webp",
+"bytes": 94684
+},
+{
+"id": "c143675",
+"name": "刘慈欣",
+"from": "文学与思想",
+"cat": "curated",
+"title": "刘慈欣",
+"kind": "exact",
+"rel": true,
+"src": "https://storage.moegirl.org.cn/moegirl/commons/a/a9/Liucixin.jpg",
+"w": 455,
+"h": 270,
+"cats": [
+"1963年出生",
+"6月23日",
+"作家",
+"刘姓"
+],
+"catmatch": false,
+"key": "018804f7a9c162",
+"raw": "/tmp/v220/dl/018804f7a9c162.bin",
+"orig": [
+455,
+270
+],
+"fmt": "JPEG",
+"size": [
+455,
+270
+],
+"webp": "/tmp/v220/webp/018804f7a9c162.webp",
+"bytes": 20934
+},
+{
+"id": "c143698",
+"name": "雷军",
+"from": "商界传奇",
+"cat": "curated",
+"title": "雷军",
+"kind": "exact",
+"rel": true,
+"src": "https://storage.moegirl.org.cn/moegirl/commons/1/15/Lj5.jpg",
+"w": 380,
+"h": 600,
+"cats": [],
+"catmatch": false,
+"key": "1557b81f8f1ad2",
+"raw": "/tmp/v220/dl/1557b81f8f1ad2.bin",
+"orig": [
+380,
+600
+],
+"fmt": "JPEG",
+"size": [
+380,
+600
+],
+"webp": "/tmp/v220/webp/1557b81f8f1ad2.webp",
+"bytes": 28212
+},
+{
+"id": "c143730",
+"name": "米津玄师",
+"from": "世界乐坛",
+"cat": "curated",
+"title": "米津玄师",
+"kind": "exact",
+"rel": true,
+"src": "https://storage.moegirl.org.cn/moegirl/commons/e/e9/Hachi_08.jpg",
+"w": 369,
+"h": 369,
+"cats": [
+"1991年出生",
+"3月10日",
+"VOCALOID职人",
+"插画家"
+],
+"catmatch": false,
+"key": "aebb4b7dff0cbd",
+"raw": "/tmp/v220/dl/aebb4b7dff0cbd.bin",
+"orig": [
+369,
+369
+],
+"fmt": "JPEG",
+"size": [
+369,
+369
+],
+"webp": "/tmp/v220/webp/aebb4b7dff0cbd.webp",
+"bytes": 9824
+},
+{
+"id": "c143743",
+"name": "格斯",
+"from": "剑风传奇",
+"cat": "curated",
+"title": "格斯",
+"kind": "exact",
+"rel": true,
+"src": "https://storage.moegirl.org.cn/moegirl/commons/1/11/%E6%A0%BC%E6%96%AF.jpg",
+"w": 268,
+"h": 395,
+"cats": [],
+"catmatch": false,
+"key": "ad54533a24e04a",
+"raw": "/tmp/v220/dl/ad54533a24e04a.bin",
+"orig": [
+268,
+395
+],
+"fmt": "JPEG",
+"size": [
+268,
+395
+],
+"webp": "/tmp/v220/webp/ad54533a24e04a.webp",
+"bytes": 36144
+},
+{
+"id": "c143753",
+"name": "步惊云",
+"from": "风云",
+"cat": "curated",
+"title": "步惊云",
+"kind": "exact",
+"rel": true,
+"src": "https://storage.moegirl.org.cn/moegirl/commons/8/8c/Fybju.png",
+"w": 205,
+"h": 205,
+"cats": [],
+"catmatch": false,
+"key": "0487eee7be5e93",
+"raw": "/tmp/v220/dl/0487eee7be5e93.bin",
+"orig": [
+205,
+205
+],
+"fmt": "PNG",
+"size": [
+205,
+205
+],
+"webp": "/tmp/v220/webp/0487eee7be5e93.webp",
+"bytes": 11576
+},
+{
+"id": "c143766",
+"name": "麦兜",
+"from": "麦兜",
+"cat": "curated",
+"title": "麦兜",
+"kind": "exact",
+"rel": true,
+"src": "https://storage.moegirl.org.cn/moegirl/commons/4/48/%E9%BA%A6%E5%85%9C.jpg",
+"w": 270,
+"h": 364,
+"cats": [],
+"catmatch": false,
+"key": "1ae4e535be7306",
+"raw": "/tmp/v220/dl/1ae4e535be7306.bin",
+"orig": [
+270,
+364
+],
+"fmt": "JPEG",
+"size": [
+270,
+364
+],
+"webp": "/tmp/v220/webp/1ae4e535be7306.webp",
+"bytes": 9484
+},
+{
+"id": "c143795",
+"name": "东方月初",
+"from": "狐妖小红娘",
+"cat": "curated",
+"title": "东方月初",
+"kind": "exact",
+"rel": true,
+"src": "https://storage.moegirl.org.cn/moegirl/commons/e/ed/Touhoutsukihatsu.jpg",
+"w": 960,
+"h": 600,
+"cats": [
+"东方姓",
+"两根呆毛",
+"前世",
+"张予佟配音角色",
+"狐妖小红娘",
+"田中爱美配音角色",
+"组织领导人",
+"羽多野涉配音角色",
+"道士",
+"阿杰配音角色",
+"黑发",
+"黑瞳"
+],
+"catmatch": true,
+"key": "c43d584fe60a6a",
+"raw": "/tmp/v220/dl/c43d584fe60a6a.bin",
+"orig": [
+960,
+600
+],
+"fmt": "JPEG",
+"size": [
+900,
+563
+],
+"webp": "/tmp/v220/webp/c43d584fe60a6a.webp",
+"bytes": 61520
+},
+{
+"id": "c143853",
+"name": "里昂",
+"from": "这个杀手不太冷",
+"cat": "curated",
+"title": "里昂",
+"kind": "exact",
+"rel": true,
+"src": "https://storage.moegirl.org.cn/moegirl/commons/a/af/Leon_brawlstar.png",
+"w": 201,
+"h": 201,
+"cats": [],
+"catmatch": false,
+"key": "92c4f6e1a975dc",
+"raw": "/tmp/v220/dl/92c4f6e1a975dc.bin",
+"orig": [
+201,
+201
+],
+"fmt": "PNG",
+"size": [
+201,
+201
+],
+"webp": "/tmp/v220/webp/92c4f6e1a975dc.webp",
+"bytes": 5822
+},
+{
+"id": "c143859",
+"name": "李慕白",
+"from": "卧虎藏龙",
+"cat": "curated",
+"title": "李慕白",
+"kind": "exact",
+"rel": true,
+"src": "https://storage.moegirl.org.cn/moegirl/commons/6/67/%E6%89%98bsdbsdb.png",
+"w": 238,
+"h": 303,
+"cats": [],
+"catmatch": false,
+"key": "163d31f87f302e",
+"raw": "/tmp/v220/dl/163d31f87f302e.bin",
+"orig": [
+238,
+303
+],
+"fmt": "PNG",
+"size": [
+238,
+303
+],
+"webp": "/tmp/v220/webp/163d31f87f302e.webp",
+"bytes": 11778
+},
+{
+"id": "c143902",
+"name": "白展堂",
+"from": "武林外传",
+"cat": "curated",
+"title": "白展堂",
+"kind": "exact",
+"rel": true,
+"src": "https://storage.moegirl.org.cn/moegirl/commons/2/27/Fe1e.jpg",
+"w": 231,
+"h": 327,
+"cats": [],
+"catmatch": false,
+"key": "4e75a9b5161321",
+"raw": "/tmp/v220/dl/4e75a9b5161321.bin",
+"orig": [
+231,
+327
+],
+"fmt": "JPEG",
+"size": [
+231,
+327
+],
+"webp": "/tmp/v220/webp/4e75a9b5161321.webp",
+"bytes": 7712
+},
+{
+"id": "c143903",
+"name": "郭芙蓉",
+"from": "武林外传",
+"cat": "curated",
+"title": "郭芙蓉",
+"kind": "exact",
+"rel": true,
+"src": "https://storage.moegirl.org.cn/moegirl/commons/9/98/27892f07082938fe1e.jpg",
+"w": 248,
+"h": 352,
+"cats": [],
+"catmatch": false,
+"key": "d57eed88f67193",
+"raw": "/tmp/v220/dl/d57eed88f67193.bin",
+"orig": [
+248,
+352
+],
+"fmt": "JPEG",
+"size": [
+248,
+352
+],
+"webp": "/tmp/v220/webp/d57eed88f67193.webp",
+"bytes": 21122
+},
+{
+"id": "c143961",
+"name": "萨尔",
+"from": "魔兽世界",
+"cat": "curated",
+"title": "萨尔",
+"kind": "exact",
+"rel": true,
+"src": "https://storage.moegirl.org.cn/moegirl/commons/4/4a/Thrall_Wei.jpg",
+"w": 271,
+"h": 270,
+"cats": [
+"克里斯·梅森配音角色",
+"半兽人",
+"奴隶",
+"手冢秀彰配音角色",
+"蓝瞳",
+"袁国庆配音角色",
+"酋长",
+"风暴英雄",
+"魔兽系列",
+"黑发"
+],
+"catmatch": false,
+"key": "afc2128fc93f17",
+"raw": "/tmp/v220/dl/afc2128fc93f17.bin",
+"orig": [
+271,
+270
+],
+"fmt": "JPEG",
+"size": [
+271,
+270
+],
+"webp": "/tmp/v220/webp/afc2128fc93f17.webp",
+"bytes": 22032
+},
+{
+"id": "c144046",
+"name": "巴金",
+"from": "文学与思想",
+"cat": "curated",
+"title": "巴金",
+"kind": "exact",
+"rel": true,
+"src": "https://storage.moegirl.org.cn/moegirl/commons/2/21/Bakin_Infobox.png",
+"w": 401,
+"h": 513,
+"cats": [],
+"catmatch": false,
+"key": "eaef902df84a9b",
+"raw": "/tmp/v220/dl/eaef902df84a9b.bin",
+"orig": [
+401,
+513
+],
+"fmt": "PNG",
+"size": [
+401,
+513
+],
+"webp": "/tmp/v220/webp/eaef902df84a9b.webp",
+"bytes": 28434
+},
+{
+"id": "c144065",
+"name": "特斯拉",
+"from": "科学殿堂",
+"cat": "curated",
+"title": "特斯拉",
+"kind": "exact",
+"rel": true,
+"src": "https://storage.moegirl.org.cn/moegirl/commons/1/1f/Phive_tesila.jpeg",
+"w": 226,
+"h": 225,
+"cats": [],
+"catmatch": false,
+"key": "994e1f408e09a8",
+"raw": "/tmp/v220/dl/994e1f408e09a8.bin",
+"orig": [
+226,
+225
+],
+"fmt": "JPEG",
+"size": [
+226,
+225
+],
+"webp": "/tmp/v220/webp/994e1f408e09a8.webp",
+"bytes": 4558
+},
+{
+"id": "c144092",
+"name": "刘易斯·汉密尔顿",
+"from": "世界体坛",
+"cat": "curated",
+"title": "刘易斯·汉密尔顿",
+"kind": "exact",
+"rel": true,
+"src": "https://storage.moegirl.org.cn/moegirl/commons/a/a1/HAM2023.webp",
+"w": 1024,
+"h": 596,
+"cats": [],
+"catmatch": false,
+"key": "7de8ef44f694a6",
+"raw": "/tmp/v220/dl/7de8ef44f694a6.bin",
+"orig": [
+1024,
+596
+],
+"fmt": "WEBP",
+"size": [
+900,
+524
+],
+"webp": "/tmp/v220/webp/7de8ef44f694a6.webp",
+"bytes": 55536
+},
+{
+"id": "c144111",
+"name": "鹤见笃四郎",
+"from": "黄金神威",
+"cat": "curated",
+"title": "鹤见笃四郎",
+"kind": "exact",
+"rel": true,
+"src": "https://storage.moegirl.org.cn/moegirl/commons/f/fc/%E9%B9%A4%E8%A7%81%E7%AC%83%E5%9B%9B%E9%83%8E.jpeg",
+"w": 400,
+"h": 225,
+"cats": [],
+"catmatch": false,
+"key": "423a6666cc6780",
+"raw": "/tmp/v220/dl/423a6666cc6780.bin",
+"orig": [
+400,
+225
+],
+"fmt": "JPEG",
+"size": [
+400,
+225
+],
+"webp": "/tmp/v220/webp/423a6666cc6780.webp",
+"bytes": 9082
+},
+{
+"id": "c144131",
+"name": "阎风吒",
+"from": "镇魂街",
+"cat": "curated",
+"title": "阎风吒",
+"kind": "exact",
+"rel": true,
+"src": "https://storage.moegirl.org.cn/moegirl/commons/6/65/%E9%95%87%E9%AD%82%E8%A1%97_10_6.jpg",
+"w": 393,
+"h": 254,
+"cats": [
+"姐控",
+"无口",
+"正太",
+"真心配音角色",
+"蓝瞳",
+"锦鲤配音角色",
+"镇魂街",
+"阎姓",
+"黑发"
+],
+"catmatch": true,
+"key": "5010c15469f1d7",
+"raw": "/tmp/v220/dl/5010c15469f1d7.bin",
+"orig": [
+393,
+254
+],
+"fmt": "JPEG",
+"size": [
+393,
+254
+],
+"webp": "/tmp/v220/webp/5010c15469f1d7.webp",
+"bytes": 28066
+},
+{
+"id": "c144133",
+"name": "陈浩南",
+"from": "古惑仔",
+"cat": "curated",
+"title": "陈浩南",
+"kind": "exact",
+"rel": true,
+"src": "https://storage.moegirl.org.cn/moegirl/commons/c/c9/%E9%99%88%E6%B5%A9%E5%8D%97.jpg",
+"w": 265,
+"h": 450,
+"cats": [],
+"catmatch": false,
+"key": "6b0b98a73bb3dc",
+"raw": "/tmp/v220/dl/6b0b98a73bb3dc.bin",
+"orig": [
+265,
+450
+],
+"fmt": "JPEG",
+"size": [
+265,
+450
+],
+"webp": "/tmp/v220/webp/6b0b98a73bb3dc.webp",
+"bytes": 15162
+},
+{
+"id": "c144137",
+"name": "王小虎",
+"from": "龙虎门",
+"cat": "curated",
+"title": "王小虎",
+"kind": "exact",
+"rel": true,
+"src": "https://storage.moegirl.org.cn/moegirl/commons/b/b3/%E7%8E%8B%E5%B0%8F%E8%99%8E.webp",
+"w": 640,
+"h": 360,
+"cats": [],
+"catmatch": false,
+"key": "502f18f4ea81cd",
+"raw": "/tmp/v220/dl/502f18f4ea81cd.bin",
+"orig": [
+640,
+360
+],
+"fmt": "WEBP",
+"size": [
+640,
+360
+],
+"webp": "/tmp/v220/webp/502f18f4ea81cd.webp",
+"bytes": 18906
+},
+{
+"id": "c144171",
+"name": "久川铁道",
+"from": "未闻花名",
+"cat": "curated",
+"title": "久川铁道",
+"kind": "exact",
+"rel": true,
+"src": "https://storage.moegirl.org.cn/moegirl/commons/f/fb/%E4%B9%85%E5%B7%9D%E9%93%81%E9%81%932.jpg",
+"w": 280,
+"h": 281,
+"cats": [
+"丰崎爱生配音角色",
+"久川姓",
+"初中生",
+"我们仍未知道那天所看见的花的名字。",
+"棕发",
+"棕瞳",
+"近藤孝行配音角色"
+],
+"catmatch": false,
+"key": "a89f12bdde5449",
+"raw": "/tmp/v220/dl/a89f12bdde5449.bin",
+"orig": [
+280,
+281
+],
+"fmt": "JPEG",
+"size": [
+280,
+281
+],
+"webp": "/tmp/v220/webp/a89f12bdde5449.webp",
+"bytes": 9764
+},
+{
+"id": "c144188",
+"name": "乐乐",
+"from": "头脑特工队",
+"cat": "curated",
+"title": "乐乐",
+"kind": "exact",
+"rel": true,
+"src": "https://storage.moegirl.org.cn/moegirl/commons/6/6b/%E5%8F%AF%E7%88%B1%E7%9A%84%E4%B9%90%E4%B9%90.jpg",
+"w": 268,
+"h": 380,
+"cats": [
+"女儿",
+"棕发",
+"棕瞳",
+"熊出没系列",
+"饶依格配音角色"
+],
+"catmatch": false,
+"key": "69447e3c384fce",
+"raw": "/tmp/v220/dl/69447e3c384fce.bin",
+"orig": [
+268,
+380
+],
+"fmt": "JPEG",
+"size": [
+268,
+380
+],
+"webp": "/tmp/v220/webp/69447e3c384fce.webp",
+"bytes": 9376
+},
+{
+"id": "c144228",
+"name": "丹尼",
+"from": "海上钢琴师",
+"cat": "curated",
+"title": "丹尼",
+"kind": "exact",
+"rel": true,
+"src": "https://storage.moegirl.org.cn/moegirl/commons/4/45/190119344_115832.jpg",
+"w": 589,
+"h": 327,
+"cats": [],
+"catmatch": false,
+"key": "978bdeebfd5057",
+"raw": "/tmp/v220/dl/978bdeebfd5057.bin",
+"orig": [
+589,
+327
+],
+"fmt": "JPEG",
+"size": [
+589,
+327
+],
+"webp": "/tmp/v220/webp/978bdeebfd5057.webp",
+"bytes": 27464
+},
+{
+"id": "c144325",
+"name": "达里尔",
+"from": "行尸走肉",
+"cat": "curated",
+"title": "达里尔",
+"kind": "exact",
+"rel": true,
+"src": "https://storage.moegirl.org.cn/moegirl/commons/f/f9/Brawl_Stars_Darryl_Icon.png",
+"w": 747,
+"h": 534,
+"cats": [],
+"catmatch": false,
+"key": "43e837da09d2eb",
+"raw": "/tmp/v220/dl/43e837da09d2eb.bin",
+"orig": [
+747,
+534
+],
+"fmt": "PNG",
+"size": [
+747,
+534
+],
+"webp": "/tmp/v220/webp/43e837da09d2eb.webp",
+"bytes": 26256
+},
+{
+"id": "c144332",
+"name": "伊丽莎白二世",
+"from": "王冠",
+"cat": "curated",
+"title": "伊丽莎白二世",
+"kind": "exact",
+"rel": true,
+"src": "https://storage.moegirl.org.cn/moegirl/commons/c/c7/Elisabeth_II.jpg",
+"w": 817,
+"h": 1200,
+"cats": [],
+"catmatch": false,
+"key": "0c15c6c6938140",
+"raw": "/tmp/v220/dl/0c15c6c6938140.bin",
+"orig": [
+817,
+1200
+],
+"fmt": "JPEG",
+"size": [
+613,
+900
+],
+"webp": "/tmp/v220/webp/0c15c6c6938140.webp",
+"bytes": 93518
+},
+{
+"id": "c144352",
+"name": "格雷格",
+"from": "勇者斗恶龙",
+"cat": "curated",
+"title": "格雷格",
+"kind": "exact",
+"rel": true,
+"src": "https://storage.moegirl.org.cn/moegirl/commons/c/c4/Greg_Flipdeck.jpg",
+"w": 272,
+"h": 380,
+"cats": [],
+"catmatch": false,
+"key": "1342b5a5004740",
+"raw": "/tmp/v220/dl/1342b5a5004740.bin",
+"orig": [
+272,
+380
+],
+"fmt": "JPEG",
+"size": [
+272,
+380
+],
+"webp": "/tmp/v220/webp/1342b5a5004740.webp",
+"bytes": 21606
+},
+{
+"id": "c144435",
+"name": "阿信",
+"from": "华语乐坛",
+"cat": "curated",
+"title": "阿信",
+"kind": "exact",
+"rel": true,
+"src": "https://storage.moegirl.org.cn/moegirl/commons/a/a3/Oshin.jpg",
+"w": 295,
+"h": 450,
+"cats": [
+"阿信的故事"
+],
+"catmatch": false,
+"key": "d7fb7ffa629b2a",
+"raw": "/tmp/v220/dl/d7fb7ffa629b2a.bin",
+"orig": [
+295,
+450
+],
+"fmt": "JPEG",
+"size": [
+295,
+450
+],
+"webp": "/tmp/v220/webp/d7fb7ffa629b2a.webp",
+"bytes": 26856
+},
+{
+"id": "c144595",
+"name": "娜乌西卡",
+"from": "风之谷",
+"cat": "curated",
+"title": "娜乌西卡",
+"kind": "exact",
+"rel": true,
+"src": "https://storage.moegirl.org.cn/moegirl/commons/f/f2/Cbc17b382d23a24996ddd8fb.jpg",
+"w": 855,
+"h": 1280,
+"cats": [],
+"catmatch": false,
+"key": "cb0efee3c8c29c",
+"raw": "/tmp/v220/dl/cb0efee3c8c29c.bin",
+"orig": [
+855,
+1280
+],
+"fmt": "JPEG",
+"size": [
+601,
+900
+],
+"webp": "/tmp/v220/webp/cb0efee3c8c29c.webp",
+"bytes": 86424
+},
+{
+"id": "c144622",
+"name": "贝儿",
+"from": "美女与野兽",
+"cat": "curated",
+"title": "贝儿",
+"kind": "exact",
+"rel": true,
+"src": "https://storage.moegirl.org.cn/moegirl/commons/4/4f/Bada_TR01.png",
+"w": 250,
+"h": 462,
+"cats": [],
+"catmatch": false,
+"key": "3a917b4c1ecbbd",
+"raw": "/tmp/v220/dl/3a917b4c1ecbbd.bin",
+"orig": [
+250,
+462
+],
+"fmt": "PNG",
+"size": [
+250,
+462
+],
+"webp": "/tmp/v220/webp/3a917b4c1ecbbd.webp",
+"bytes": 7288
+},
+{
+"id": "c144627",
+"name": "圭多",
+"from": "美丽人生",
+"cat": "curated",
+"title": "圭多",
+"kind": "exact",
+"rel": true,
+"src": "https://storage.moegirl.org.cn/moegirl/commons/a/a0/%E5%9C%AD%E5%A4%9A%E5%89%A7%E6%83%85%E7%AB%8B%E7%BB%98.png",
+"w": 1820,
+"h": 2048,
+"cats": [],
+"catmatch": false,
+"key": "8542cedc824cfb",
+"raw": "/tmp/v220/dl/8542cedc824cfb.bin",
+"orig": [
+1820,
+2048
+],
+"fmt": "PNG",
+"size": [
+800,
+900
+],
+"webp": "/tmp/v220/webp/8542cedc824cfb.webp",
+"bytes": 63250
+},
+{
+"id": "c144802",
+"name": "莉亚拉",
+"from": "质量效应",
+"cat": "curated",
+"title": "莉亚拉",
+"kind": "exact",
+"rel": true,
+"src": "https://storage.moegirl.org.cn/moegirl/commons/8/8d/TOD2_Reala.jpg",
+"w": 259,
+"h": 471,
+"cats": [],
+"catmatch": false,
+"key": "4f86490db46674",
+"raw": "/tmp/v220/dl/4f86490db46674.bin",
+"orig": [
+259,
+471
+],
+"fmt": "JPEG",
+"size": [
+259,
+471
+],
+"webp": "/tmp/v220/webp/4f86490db46674.webp",
+"bytes": 12230
+},
+{
+"id": "c144943",
+"name": "舅舅",
+"from": "异世界舅舅",
+"cat": "curated",
+"title": "舅舅",
+"kind": "exact",
+"rel": true,
+"src": "https://storage.moegirl.org.cn/moegirl/commons/9/97/Josukecomic2.jpg",
+"w": 247,
+"h": 204,
+"cats": [],
+"catmatch": false,
+"key": "76ca30d181aad9",
+"raw": "/tmp/v220/dl/76ca30d181aad9.bin",
+"orig": [
+247,
+204
+],
+"fmt": "JPEG",
+"size": [
+247,
+204
+],
+"webp": "/tmp/v220/webp/76ca30d181aad9.webp",
+"bytes": 19082
+},
+{
+"id": "c144957",
+"name": "小昭",
+"from": "如来神掌",
+"cat": "curated",
+"title": "小昭",
+"kind": "exact",
+"rel": true,
+"src": "https://storage.moegirl.org.cn/moegirl/commons/a/ac/Xiaozhao-shengnv.jpg",
+"w": 800,
+"h": 1209,
+"cats": [],
+"catmatch": false,
+"key": "9ea852e5b6b357",
+"raw": "/tmp/v220/dl/9ea852e5b6b357.bin",
+"orig": [
+800,
+1209
+],
+"fmt": "JPEG",
+"size": [
+596,
+900
+],
+"webp": "/tmp/v220/webp/9ea852e5b6b357.webp",
+"bytes": 58568
+},
+{
+"id": "c144998",
+"name": "穗月枫",
+"from": "别当欧尼酱了",
+"cat": "curated",
+"title": "穗月枫",
+"kind": "exact",
+"rel": true,
+"src": "https://storage.moegirl.org.cn/moegirl/commons/5/58/HozukiKaede.jpg",
+"w": 269,
+"h": 596,
+"cats": [],
+"catmatch": false,
+"key": "2ce50babff68c1",
+"raw": "/tmp/v220/dl/2ce50babff68c1.bin",
+"orig": [
+269,
+596
+],
+"fmt": "JPEG",
+"size": [
+269,
+596
+],
+"webp": "/tmp/v220/webp/2ce50babff68c1.webp",
+"bytes": 23320
+},
+{
+"id": "c145054",
+"name": "蓝德",
+"from": "灰与幻想的格林姆迦尔",
+"cat": "curated",
+"title": "蓝德",
+"kind": "exact",
+"rel": true,
+"src": "https://storage.moegirl.org.cn/moegirl/commons/a/a9/%E7%81%B0%E5%B9%BB%E8%93%9D%E5%BE%B7.jpg",
+"w": 293,
+"h": 429,
+"cats": [
+"吉野裕行配音角色",
+"失忆",
+"欺软怕硬",
+"灰与幻想的格林姆迦尔",
+"穿越者",
+"红发",
+"红瞳",
+"黑暗骑士"
+],
+"catmatch": true,
+"key": "8a73c3e38ac5a4",
+"raw": "/tmp/v220/dl/8a73c3e38ac5a4.bin",
+"orig": [
+293,
+429
+],
+"fmt": "JPEG",
+"size": [
+293,
+429
+],
+"webp": "/tmp/v220/webp/8a73c3e38ac5a4.webp",
+"bytes": 18686
+},
+{
+"id": "c145086",
+"name": "龙五",
+"from": "赌神",
+"cat": "curated",
+"title": "龙五",
+"kind": "exact",
+"rel": true,
+"src": "https://storage.moegirl.org.cn/moegirl/commons/6/60/%E9%BE%99%E4%BA%94.png",
+"w": 897,
+"h": 897,
+"cats": [],
+"catmatch": false,
+"key": "1a2bcbd54d756c",
+"raw": "/tmp/v220/dl/1a2bcbd54d756c.bin",
+"orig": [
+897,
+897
+],
+"fmt": "PNG",
+"size": [
+897,
+897
+],
+"webp": "/tmp/v220/webp/1a2bcbd54d756c.webp",
+"bytes": 90526
+},
+{
+"id": "c145116",
+"name": "查克",
+"from": "心灵捕手",
+"cat": "curated",
+"title": "查克",
+"kind": "exact",
+"rel": true,
+"src": "https://storage.moegirl.org.cn/moegirl/commons/1/1b/Chuckpalo.png",
+"w": 447,
+"h": 578,
+"cats": [],
+"catmatch": false,
+"key": "259ca1744287a0",
+"raw": "/tmp/v220/dl/259ca1744287a0.bin",
+"orig": [
+447,
+578
+],
+"fmt": "PNG",
+"size": [
+447,
+578
+],
+"webp": "/tmp/v220/webp/259ca1744287a0.webp",
+"bytes": 33920
+},
+{
+"id": "c145120",
+"name": "安吉尔",
+"from": "致命魔术",
+"cat": "curated",
+"title": "安吉尔",
+"kind": "exact",
+"rel": true,
+"src": "https://storage.moegirl.org.cn/moegirl/commons/8/87/OMORI-angel.png",
+"w": 290,
+"h": 356,
+"cats": [],
+"catmatch": false,
+"key": "4eb48a18fc29c3",
+"raw": "/tmp/v220/dl/4eb48a18fc29c3.bin",
+"orig": [
+290,
+356
+],
+"fmt": "PNG",
+"size": [
+290,
+356
+],
+"webp": "/tmp/v220/webp/4eb48a18fc29c3.webp",
+"bytes": 18996
+},
+{
+"id": "c145122",
+"name": "奥利维亚",
+"from": "致命魔术",
+"cat": "curated",
+"title": "奥利维亚",
+"kind": "exact",
+"rel": true,
+"src": "https://storage.moegirl.org.cn/moegirl/commons/7/7a/Olivia_Flipdeck.webp",
+"w": 272,
+"h": 380,
+"cats": [],
+"catmatch": false,
+"key": "b4e41e0ee86f58",
+"raw": "/tmp/v220/dl/b4e41e0ee86f58.bin",
+"orig": [
+272,
+380
+],
+"fmt": "WEBP",
+"size": [
+272,
+380
+],
+"webp": "/tmp/v220/webp/b4e41e0ee86f58.webp",
+"bytes": 23484
+},
+{
+"id": "c145213",
+"name": "罗丹",
+"from": "猎天使魔女",
+"cat": "curated",
+"title": "罗丹",
+"kind": "exact",
+"rel": true,
+"src": "https://storage.moegirl.org.cn/moegirl/commons/4/49/%E7%BB%88%E6%9C%AB%E5%9C%B0%E6%95%8C%E6%96%B9_%E7%BD%97%E4%B8%B9.png",
+"w": 256,
+"h": 256,
+"cats": [],
+"catmatch": false,
+"key": "14454adc344fd7",
+"raw": "/tmp/v220/dl/14454adc344fd7.bin",
+"orig": [
+256,
+256
+],
+"fmt": "PNG",
+"size": [
+256,
+256
+],
+"webp": "/tmp/v220/webp/14454adc344fd7.webp",
+"bytes": 14346
+},
+{
+"id": "c145233",
+"name": "内森·德雷克",
+"from": "神秘海域",
+"cat": "curated",
+"title": "内森·德雷克",
+"kind": "exact",
+"rel": true,
+"src": "https://storage.moegirl.org.cn/moegirl/commons/9/90/Uncharted4-a-thief-s-end-nathan-drake.png",
+"w": 251,
+"h": 395,
+"cats": [],
+"catmatch": false,
+"key": "df33a1f9f7a789",
+"raw": "/tmp/v220/dl/df33a1f9f7a789.bin",
+"orig": [
+251,
+395
+],
+"fmt": "PNG",
+"size": [
+251,
+395
+],
+"webp": "/tmp/v220/webp/df33a1f9f7a789.webp",
+"bytes": 7462
+},
+{
+"id": "c145241",
+"name": "G-Man",
+"from": "半条命",
+"cat": "curated",
+"title": "G-Man",
+"kind": "exact",
+"rel": true,
+"src": "https://storage.moegirl.org.cn/moegirl/commons/f/ff/HLA_G-Man_Cropped_%281%29.jpg",
+"w": 250,
+"h": 354,
+"cats": [],
+"catmatch": false,
+"key": "6677940d11395b",
+"raw": "/tmp/v220/dl/6677940d11395b.bin",
+"orig": [
+250,
+354
+],
+"fmt": "JPEG",
+"size": [
+250,
+354
+],
+"webp": "/tmp/v220/webp/6677940d11395b.webp",
+"bytes": 6560
+},
+{
+"id": "c145245",
+"name": "茶杯头",
+"from": "茶杯头",
+"cat": "curated",
+"title": "茶杯头",
+"kind": "exact",
+"rel": true,
+"src": "https://storage.moegirl.org.cn/moegirl/commons/7/72/Cuphead_cover.png",
+"w": 270,
+"h": 358,
+"cats": [],
+"catmatch": false,
+"key": "217ebab7a61770",
+"raw": "/tmp/v220/dl/217ebab7a61770.bin",
+"orig": [
+270,
+358
+],
+"fmt": "PNG",
+"size": [
+270,
+358
+],
+"webp": "/tmp/v220/webp/217ebab7a61770.webp",
+"bytes": 19850
+},
+{
+"id": "c145248",
+"name": "奥日",
+"from": "奥日",
+"cat": "curated",
+"title": "奥日",
+"kind": "exact",
+"rel": true,
+"src": "https://storage.moegirl.org.cn/moegirl/commons/b/bb/Ori.Jpg",
+"w": 352,
+"h": 220,
+"cats": [
+"奥日与萤火意志",
+"奥日与黑暗森林",
+"游戏角色"
+],
+"catmatch": true,
+"key": "cc296d55d28d3a",
+"raw": "/tmp/v220/dl/cc296d55d28d3a.bin",
+"orig": [
+352,
+220
+],
+"fmt": "JPEG",
+"size": [
+352,
+220
+],
+"webp": "/tmp/v220/webp/cc296d55d28d3a.webp",
+"bytes": 7328
+},
+{
+"id": "c145259",
+"name": "雷克萨",
+"from": "炉石传说",
+"cat": "curated",
+"title": "雷克萨",
+"kind": "exact",
+"rel": true,
+"src": "https://storage.moegirl.org.cn/moegirl/commons/e/ed/%E9%9B%B7%E5%85%8B%E8%90%A8.png",
+"w": 354,
+"h": 290,
+"cats": [],
+"catmatch": false,
+"key": "e016523b6279f6",
+"raw": "/tmp/v220/dl/e016523b6279f6.bin",
+"orig": [
+354,
+290
+],
+"fmt": "PNG",
+"size": [
+354,
+290
+],
+"webp": "/tmp/v220/webp/e016523b6279f6.webp",
+"bytes": 17844
+},
+{
+"id": "c145346",
+"name": "王石",
+"from": "商界传奇",
+"cat": "curated",
+"title": "王石",
+"kind": "exact",
+"rel": true,
+"src": "https://storage.moegirl.org.cn/moegirl/commons/a/ac/%E7%8E%8B%E7%9F%B3.png",
+"w": 290,
+"h": 394,
+"cats": [
+"11月21日",
+"配音演员"
+],
+"catmatch": true,
+"key": "bb5f89f7ed9ca6",
+"raw": "/tmp/v220/dl/bb5f89f7ed9ca6.bin",
+"orig": [
+290,
+394
+],
+"fmt": "PNG",
+"size": [
+290,
+394
+],
+"webp": "/tmp/v220/webp/bb5f89f7ed9ca6.webp",
+"bytes": 8332
+},
+{
+"id": "c145403",
+"name": "白小飞",
+"from": "尸兄",
+"cat": "curated",
+"title": "白小飞",
+"kind": "exact",
+"rel": true,
+"src": "https://storage.moegirl.org.cn/moegirl/commons/c/c7/%E7%99%BD%E5%B0%8F%E9%A3%9E%EF%BC%884%EF%BC%89.JPG",
+"w": 200,
+"h": 200,
+"cats": [],
+"catmatch": false,
+"key": "97f458e324b98f",
+"raw": "/tmp/v220/dl/97f458e324b98f.bin",
+"orig": [
+200,
+200
+],
+"fmt": "JPEG",
+"size": [
+200,
+200
+],
+"webp": "/tmp/v220/webp/97f458e324b98f.webp",
+"bytes": 4122
+},
+{
+"id": "c145462",
+"name": "芬恩",
+"from": "探险活宝",
+"cat": "curated",
+"title": "芬恩",
+"kind": "exact",
+"rel": true,
+"src": "https://storage.moegirl.org.cn/moegirl/commons/b/ba/%E8%8A%AC%E6%81%A9.png",
+"w": 250,
+"h": 293,
+"cats": [],
+"catmatch": false,
+"key": "1981b0ad1e37f4",
+"raw": "/tmp/v220/dl/1981b0ad1e37f4.bin",
+"orig": [
+250,
+293
+],
+"fmt": "PNG",
+"size": [
+250,
+293
+],
+"webp": "/tmp/v220/webp/1981b0ad1e37f4.webp",
+"bytes": 4806
+},
+{
+"id": "c145479",
+"name": "海螺小姐",
+"from": "海螺小姐",
+"cat": "curated",
+"title": "海螺小姐",
+"kind": "exact",
+"rel": true,
+"src": "https://storage.moegirl.org.cn/moegirl/commons/e/e6/Sazaesan.jpg",
+"w": 490,
+"h": 343,
+"cats": [
+"家庭题材",
+"日常题材",
+"日本动画作品",
+"日本漫画作品",
+"海螺小姐",
+"社会题材"
+],
+"catmatch": true,
+"key": "72bde05c6c9b45",
+"raw": "/tmp/v220/dl/72bde05c6c9b45.bin",
+"orig": [
+490,
+343
+],
+"fmt": "JPEG",
+"size": [
+490,
+343
+],
+"webp": "/tmp/v220/webp/72bde05c6c9b45.webp",
+"bytes": 29992
+},
+{
+"id": "c145494",
+"name": "镜心",
+"from": "魁拔",
+"cat": "curated",
+"title": "镜心",
+"kind": "exact",
+"rel": true,
+"src": "https://storage.moegirl.org.cn/moegirl/commons/2/27/Jingxin.jpg",
+"w": 640,
+"h": 273,
+"cats": [
+"6月20日",
+"万年萝莉",
+"三无",
+"刘校妤配音角色",
+"双子座",
+"双马尾",
+"山口理惠配音角色",
+"粉发",
+"红瞳",
+"萝莉",
+"贫乳",
+"魁拔"
+],
+"catmatch": true,
+"key": "3605905d6882ae",
+"raw": "/tmp/v220/dl/3605905d6882ae.bin",
+"orig": [
+640,
+273
+],
+"fmt": "JPEG",
+"size": [
+640,
+273
+],
+"webp": "/tmp/v220/webp/3605905d6882ae.webp",
+"bytes": 38532
+},
+{
+"id": "c145578",
+"name": "兰斯",
+"from": "现代启示录",
+"cat": "curated",
+"title": "兰斯",
+"kind": "exact",
+"rel": true,
+"src": "https://storage.moegirl.org.cn/moegirl/commons/8/89/%E5%85%B0%E6%96%AF%E7%AB%8B%E7%BB%98R10.png",
+"w": 600,
+"h": 587,
+"cats": [
+"主仆恋",
+"兰斯系列角色",
+"棕发",
+"棕瞳",
+"玩家角色",
+"由嘉钝配音角色",
+"矢尾一树配音角色",
+"锯齿牙"
+],
+"catmatch": false,
+"key": "051028a9b53bc6",
+"raw": "/tmp/v220/dl/051028a9b53bc6.bin",
+"orig": [
+600,
+587
+],
+"fmt": "PNG",
+"size": [
+600,
+587
+],
+"webp": "/tmp/v220/webp/051028a9b53bc6.webp",
+"bytes": 42196
+},
+{
+"id": "c145745",
+"name": "黄磊",
+"from": "华语影坛",
+"cat": "curated",
+"title": "黄磊",
+"kind": "exact",
+"rel": true,
+"src": "https://storage.moegirl.org.cn/moegirl/commons/4/42/Huangle.jpg",
+"w": 230,
+"h": 306,
+"cats": [],
+"catmatch": false,
+"key": "4605279d0ae351",
+"raw": "/tmp/v220/dl/4605279d0ae351.bin",
+"orig": [
+230,
+306
+],
+"fmt": "JPEG",
+"size": [
+230,
+306
+],
+"webp": "/tmp/v220/webp/4605279d0ae351.webp",
+"bytes": 7074
+},
+{
+"id": "c145803",
+"name": "铃木一朗",
+"from": "日本名人",
+"cat": "curated",
+"title": "铃木一朗",
+"kind": "exact",
+"rel": true,
+"src": "https://storage.moegirl.org.cn/moegirl/commons/8/84/Shumatsu_Suzukishi.jpg",
+"w": 236,
+"h": 342,
+"cats": [],
+"catmatch": false,
+"key": "45015684fc6f70",
+"raw": "/tmp/v220/dl/45015684fc6f70.bin",
+"orig": [
+236,
+342
+],
+"fmt": "JPEG",
+"size": [
+236,
+342
+],
+"webp": "/tmp/v220/webp/45015684fc6f70.webp",
+"bytes": 27198
+},
+{
+"id": "c145838",
+"name": "七濑美雪",
+"from": "金田一少年事件簿",
+"cat": "curated",
+"title": "七濑美雪",
+"kind": "exact",
+"rel": true,
+"src": "https://storage.moegirl.org.cn/moegirl/commons/2/21/MIYUKI.jpg",
+"w": 200,
+"h": 312,
+"cats": [
+"11月24日",
+"七濑姓",
+"中川亚纪子配音角色",
+"优等生",
+"冰上恭子配音角色",
+"发夹",
+"宫村优子配音角色",
+"棕瞳",
+"相貌相似",
+"金田一少年事件簿",
+"青梅竹马",
+"饭冢雅弓配音角色"
+],
+"catmatch": true,
+"key": "e0466370aa4be3",
+"raw": "/tmp/v220/dl/e0466370aa4be3.bin",
+"orig": [
+200,
+312
+],
+"fmt": "JPEG",
+"size": [
+200,
+312
+],
+"webp": "/tmp/v220/webp/e0466370aa4be3.webp",
+"bytes": 13364
+},
+{
+"id": "c145900",
+"name": "黑沼爽子",
+"from": "好想告诉你",
+"cat": "curated",
+"title": "黑沼爽子",
+"kind": "exact",
+"rel": true,
+"src": "https://storage.moegirl.org.cn/moegirl/commons/1/18/KuronumaSawako.jpg",
+"w": 500,
+"h": 279,
+"cats": [],
+"catmatch": false,
+"key": "741fd2e2ee572d",
+"raw": "/tmp/v220/dl/741fd2e2ee572d.bin",
+"orig": [
+500,
+279
+],
+"fmt": "JPEG",
+"size": [
+500,
+279
+],
+"webp": "/tmp/v220/webp/741fd2e2ee572d.webp",
+"bytes": 12966
+},
+{
+"id": "c145931",
+"name": "高野千鹤",
+"from": "徒然喜欢你",
+"cat": "curated",
+"title": "高野千鹤",
+"kind": "exact",
+"rel": true,
+"src": "https://storage.moegirl.org.cn/moegirl/commons/8/84/%E9%AB%98%E9%87%8E%E5%8D%83%E9%B9%A41.png",
+"w": 261,
+"h": 319,
+"cats": [],
+"catmatch": false,
+"key": "5962b8c46f798b",
+"raw": "/tmp/v220/dl/5962b8c46f798b.bin",
+"orig": [
+261,
+319
+],
+"fmt": "PNG",
+"size": [
+261,
+319
+],
+"webp": "/tmp/v220/webp/5962b8c46f798b.webp",
+"bytes": 9410
+},
+{
+"id": "c145932",
+"name": "皆川由纪",
+"from": "徒然喜欢你",
+"cat": "curated",
+"title": "皆川由纪",
+"kind": "exact",
+"rel": true,
+"src": "https://storage.moegirl.org.cn/moegirl/commons/e/e8/%E7%9A%86%E5%B7%9D.jpg",
+"w": 251,
+"h": 300,
+"cats": [],
+"catmatch": false,
+"key": "4898429a9235c2",
+"raw": "/tmp/v220/dl/4898429a9235c2.bin",
+"orig": [
+251,
+300
+],
+"fmt": "JPEG",
+"size": [
+251,
+300
+],
+"webp": "/tmp/v220/webp/4898429a9235c2.webp",
+"bytes": 14478
+},
+{
+"id": "c145934",
+"name": "上根绫香",
+"from": "徒然喜欢你",
+"cat": "curated",
+"title": "上根绫香",
+"kind": "exact",
+"rel": true,
+"src": "https://storage.moegirl.org.cn/moegirl/commons/f/f5/%E4%B8%8A%E6%A0%B9%E7%BB%AB%E9%A6%99.jpg",
+"w": 262,
+"h": 430,
+"cats": [],
+"catmatch": false,
+"key": "86128b94dcfa5f",
+"raw": "/tmp/v220/dl/86128b94dcfa5f.bin",
+"orig": [
+262,
+430
+],
+"fmt": "JPEG",
+"size": [
+262,
+430
+],
+"webp": "/tmp/v220/webp/86128b94dcfa5f.webp",
+"bytes": 15488
+},
+{
+"id": "c145946",
+"name": "宫本琉璃",
+"from": "伪恋",
+"cat": "curated",
+"title": "宫本琉璃",
+"kind": "exact",
+"rel": true,
+"src": "https://storage.moegirl.org.cn/moegirl/commons/2/2d/6FV6iqR.jpg",
+"w": 250,
+"h": 300,
+"cats": [
+"12月24日",
+"A型",
+"优等生",
+"伪恋",
+"内山夕实配音角色",
+"反差萌",
+"口嫌体正直",
+"叶于嘉配音角色",
+"宫本姓",
+"摩羯座",
+"无口",
+"棕发"
+],
+"catmatch": true,
+"key": "fc3b4a50ab1967",
+"raw": "/tmp/v220/dl/fc3b4a50ab1967.bin",
+"orig": [
+250,
+300
+],
+"fmt": "JPEG",
+"size": [
+250,
+300
+],
+"webp": "/tmp/v220/webp/fc3b4a50ab1967.webp",
+"bytes": 8584
+},
+{
+"id": "c145958",
+"name": "星马豪",
+"from": "四驱兄弟",
+"cat": "curated",
+"title": "星马豪",
+"kind": "exact",
+"rel": true,
+"src": "https://storage.moegirl.org.cn/moegirl/commons/a/a8/T01a73799cb1444181c.jpg",
+"w": 283,
+"h": 400,
+"cats": [],
+"catmatch": false,
+"key": "969559611cda07",
+"raw": "/tmp/v220/dl/969559611cda07.bin",
+"orig": [
+283,
+400
+],
+"fmt": "JPEG",
+"size": [
+283,
+400
+],
+"webp": "/tmp/v220/webp/969559611cda07.webp",
+"bytes": 12820
+},
+{
+"id": "c145959",
+"name": "星马烈",
+"from": "四驱兄弟",
+"cat": "curated",
+"title": "星马烈",
+"kind": "exact",
+"rel": true,
+"src": "https://storage.moegirl.org.cn/moegirl/commons/b/b7/T01b5fef55907c7610d.jpg",
+"w": 283,
+"h": 400,
+"cats": [
+"4月10日",
+"A型",
+"元气",
+"四驱兄弟",
+"实兄",
+"帽子",
+"怕鬼",
+"正太"
+],
+"catmatch": true,
+"key": "5d8e94ada259d2",
+"raw": "/tmp/v220/dl/5d8e94ada259d2.bin",
+"orig": [
+283,
+400
+],
+"fmt": "JPEG",
+"size": [
+283,
+400
+],
+"webp": "/tmp/v220/webp/5d8e94ada259d2.webp",
+"bytes": 25194
+},
+{
+"id": "c145999",
+"name": "老铁",
+"from": "八佰",
+"cat": "curated",
+"title": "老铁",
+"kind": "exact",
+"rel": true,
+"src": "https://storage.moegirl.org.cn/moegirl/commons/e/e4/Orochihime_SasukeGirl.jpg",
+"w": 895,
+"h": 705,
+"cats": [],
+"catmatch": false,
+"key": "4176f12f9ffd52",
+"raw": "/tmp/v220/dl/4176f12f9ffd52.bin",
+"orig": [
+895,
+705
+],
+"fmt": "JPEG",
+"size": [
+895,
+705
+],
+"webp": "/tmp/v220/webp/4176f12f9ffd52.webp",
+"bytes": 72794
+},
+{
+"id": "c146064",
+"name": "太平公主",
+"from": "大明宫词",
+"cat": "curated",
+"title": "太平公主",
+"kind": "exact",
+"rel": true,
+"src": "https://storage.moegirl.org.cn/moegirl/commons/4/48/%E5%BF%98%E5%B7%9D%E9%A3%8E%E5%8D%8E%E5%BD%95_%E5%A4%AA%E5%B9%B3%E5%85%AC%E4%B8%BB.png",
+"w": 1220,
+"h": 905,
+"cats": [],
+"catmatch": false,
+"key": "fc76830b312dbf",
+"raw": "/tmp/v220/dl/fc76830b312dbf.bin",
+"orig": [
+1220,
+905
+],
+"fmt": "PNG",
+"size": [
+900,
+668
+],
+"webp": "/tmp/v220/webp/fc76830b312dbf.webp",
+"bytes": 38960
+},
+{
+"id": "c146165",
+"name": "艾登·皮尔斯",
+"from": "看门狗",
+"cat": "curated",
+"title": "艾登·皮尔斯",
+"kind": "exact",
+"rel": true,
+"src": "https://storage.moegirl.org.cn/moegirl/commons/6/66/Watch_Dogs_Aiden_Pearce.jpg",
+"w": 5000,
+"h": 3125,
+"cats": [],
+"catmatch": false,
+"key": "ceff968ccff486",
+"raw": "/tmp/v220/dl/ceff968ccff486.bin",
+"orig": [
+5000,
+3125
+],
+"fmt": "JPEG",
+"size": [
+900,
+563
+],
+"webp": "/tmp/v220/webp/ceff968ccff486.webp",
+"bytes": 52588
+},
+{
+"id": "c146171",
+"name": "帅杰克",
+"from": "无主之地2",
+"cat": "curated",
+"title": "帅杰克",
+"kind": "exact",
+"rel": true,
+"src": "https://storage.moegirl.org.cn/moegirl/commons/0/01/%E5%B8%85%E6%9D%B0%E5%85%8B_01.png",
+"w": 243,
+"h": 409,
+"cats": [],
+"catmatch": false,
+"key": "dfd4240e0f0e7f",
+"raw": "/tmp/v220/dl/dfd4240e0f0e7f.bin",
+"orig": [
+243,
+409
+],
+"fmt": "PNG",
+"size": [
+243,
+409
+],
+"webp": "/tmp/v220/webp/dfd4240e0f0e7f.webp",
+"bytes": 19874
+},
+{
+"id": "c146172",
+"name": "小吵闹",
+"from": "无主之地2",
+"cat": "curated",
+"title": "小吵闹",
+"kind": "exact",
+"rel": true,
+"src": "https://storage.moegirl.org.cn/moegirl/commons/9/9e/%E5%B0%8F%E5%90%B5%E9%97%B9233.jpg",
+"w": 500,
+"h": 288,
+"cats": [],
+"catmatch": false,
+"key": "c1c59051cad5b9",
+"raw": "/tmp/v220/dl/c1c59051cad5b9.bin",
+"orig": [
+500,
+288
+],
+"fmt": "JPEG",
+"size": [
+500,
+288
+],
+"webp": "/tmp/v220/webp/c1c59051cad5b9.webp",
+"bytes": 24034
+},
+{
+"id": "c146185",
+"name": "三角头",
+"from": "寂静岭",
+"cat": "curated",
+"title": "三角头",
+"kind": "exact",
+"rel": true,
+"src": "https://storage.moegirl.org.cn/moegirl/commons/5/52/%E4%B8%89%E8%A7%92%E5%A4%B4_.jpg",
+"w": 224,
+"h": 224,
+"cats": [],
+"catmatch": false,
+"key": "8ce951b5077853",
+"raw": "/tmp/v220/dl/8ce951b5077853.bin",
+"orig": [
+224,
+224
+],
+"fmt": "JPEG",
+"size": [
+224,
+224
+],
+"webp": "/tmp/v220/webp/8ce951b5077853.webp",
+"bytes": 3192
+},
+{
+"id": "c146248",
+"name": "傅园慧",
+"from": "华语体坛",
+"cat": "curated",
+"title": "傅园慧",
+"kind": "exact",
+"rel": true,
+"src": "https://storage.moegirl.org.cn/moegirl/commons/f/f4/Fuyuanhui.gif",
+"w": 1200,
+"h": 1224,
+"cats": [],
+"catmatch": false,
+"key": "f3272f4305fea9",
+"raw": "/tmp/v220/dl/f3272f4305fea9.bin",
+"orig": [
+1200,
+1224
+],
+"fmt": "GIF",
+"size": [
+882,
+900
+],
+"webp": "/tmp/v220/webp/f3272f4305fea9.webp",
+"bytes": 113276
+},
+{
+"id": "c146291",
+"name": "卡梅隆",
+"from": "世界导演",
+"cat": "curated",
+"title": "卡梅隆",
+"kind": "exact",
+"rel": true,
+"src": "https://storage.moegirl.org.cn/moegirl/commons/7/7a/8b47102e02f868c3cec3fdfc032360.png",
+"w": 271,
+"h": 219,
+"cats": [],
+"catmatch": false,
+"key": "c697444fc395ef",
+"raw": "/tmp/v220/dl/c697444fc395ef.bin",
+"orig": [
+271,
+219
+],
+"fmt": "PNG",
+"size": [
+271,
+219
+],
+"webp": "/tmp/v220/webp/c697444fc395ef.webp",
+"bytes": 7216
+},
+{
+"id": "c146356",
+"name": "邓肯",
+"from": "世界体坛",
+"cat": "curated",
+"title": "邓肯",
+"kind": "exact",
+"rel": true,
+"src": "https://storage.moegirl.org.cn/moegirl/commons/1/17/Frieren_anime_%E9%82%93%E8%82%AF.png",
+"w": 750,
+"h": 683,
+"cats": [],
+"catmatch": false,
+"key": "eae2f228a84a3d",
+"raw": "/tmp/v220/dl/eae2f228a84a3d.bin",
+"orig": [
+750,
+683
+],
+"fmt": "PNG",
+"size": [
+750,
+683
+],
+"webp": "/tmp/v220/webp/eae2f228a84a3d.webp",
+"bytes": 20330
+},
+{
+"id": "c146372",
+"name": "恩匹希",
+"from": "勇者传",
+"cat": "curated",
+"title": "恩匹希",
+"kind": "exact",
+"rel": true,
+"src": "https://storage.moegirl.org.cn/moegirl/commons/0/05/%E6%81%A9%E5%8C%B9%E5%B8%8C%E6%89%91%E5%85%8B%E7%89%8C2.jpg",
+"w": 1016,
+"h": 1531,
+"cats": [],
+"catmatch": false,
+"key": "66d97bf11bae73",
+"raw": "/tmp/v220/dl/66d97bf11bae73.bin",
+"orig": [
+1016,
+1531
+],
+"fmt": "JPEG",
+"size": [
+597,
+900
+],
+"webp": "/tmp/v220/webp/66d97bf11bae73.webp",
+"bytes": 70396
+},
+{
+"id": "c146373",
+"name": "晚岚",
+"from": "勇者传",
+"cat": "curated",
+"title": "晚岚",
+"kind": "exact",
+"rel": true,
+"src": "https://storage.moegirl.org.cn/moegirl/commons/7/74/%E6%99%9A%E5%B2%9A%E6%89%91%E5%85%8B%E7%89%8C.jpg",
+"w": 921,
+"h": 1322,
+"cats": [],
+"catmatch": false,
+"key": "e4dc1757700c7d",
+"raw": "/tmp/v220/dl/e4dc1757700c7d.bin",
+"orig": [
+921,
+1322
+],
+"fmt": "JPEG",
+"size": [
+627,
+900
+],
+"webp": "/tmp/v220/webp/e4dc1757700c7d.webp",
+"bytes": 81984
+},
+{
+"id": "c146374",
+"name": "赛宁",
+"from": "勇者传",
+"cat": "curated",
+"title": "赛宁",
+"kind": "exact",
+"rel": true,
+"src": "https://storage.moegirl.org.cn/moegirl/commons/6/6a/%E8%B5%9B%E5%AE%81%E6%89%91%E5%85%8B%E7%89%8C.jpg",
+"w": 1015,
+"h": 1531,
+"cats": [],
+"catmatch": false,
+"key": "03e9373f919500",
+"raw": "/tmp/v220/dl/03e9373f919500.bin",
+"orig": [
+1015,
+1531
+],
+"fmt": "JPEG",
+"size": [
+597,
+900
+],
+"webp": "/tmp/v220/webp/03e9373f919500.webp",
+"bytes": 69584
+},
+{
+"id": "c146375",
+"name": "秋礼",
+"from": "勇者传",
+"cat": "curated",
+"title": "秋礼",
+"kind": "exact",
+"rel": true,
+"src": "https://storage.moegirl.org.cn/moegirl/commons/3/30/%E7%A7%8B%E7%A4%BC%E5%A4%A9%E7%BD%9A%E7%AC%AC%E4%B8%83%E5%9B%9E%E6%89%89%E9%A1%B5.jpg",
+"w": 1080,
+"h": 1378,
+"cats": [],
+"catmatch": false,
+"key": "f2dc398f2da8ca",
+"raw": "/tmp/v220/dl/f2dc398f2da8ca.bin",
+"orig": [
+1080,
+1378
+],
+"fmt": "JPEG",
+"size": [
+705,
+900
+],
+"webp": "/tmp/v220/webp/f2dc398f2da8ca.webp",
+"bytes": 108920
+},
+{
+"id": "c146376",
+"name": "莫伊丝特",
+"from": "勇者传",
+"cat": "curated",
+"title": "莫伊丝特",
+"kind": "exact",
+"rel": true,
+"src": "https://storage.moegirl.org.cn/moegirl/commons/8/80/%E8%8E%AB%E4%BC%8A%E4%B8%9D%E7%89%B9%E6%89%91%E5%85%8B%E7%89%8C.jpg",
+"w": 595,
+"h": 831,
+"cats": [],
+"catmatch": false,
+"key": "b4ddcef05ff715",
+"raw": "/tmp/v220/dl/b4ddcef05ff715.bin",
+"orig": [
+595,
+831
+],
+"fmt": "JPEG",
+"size": [
+595,
+831
+],
+"webp": "/tmp/v220/webp/b4ddcef05ff715.webp",
+"bytes": 81814
+},
+{
+"id": "c146377",
+"name": "卡乐否",
+"from": "勇者传",
+"cat": "curated",
+"title": "卡乐否",
+"kind": "exact",
+"rel": true,
+"src": "https://storage.moegirl.org.cn/moegirl/commons/2/23/%E5%8B%87%E8%80%85%E4%BC%A0-%E5%8D%95%E8%A1%8C%E6%9C%AC8%E5%B0%81%E9%9D%A2.jpg",
+"w": 564,
+"h": 800,
+"cats": [],
+"catmatch": false,
+"key": "c32ac5c7d9b792",
+"raw": "/tmp/v220/dl/c32ac5c7d9b792.bin",
+"orig": [
+564,
+800
+],
+"fmt": "JPEG",
+"size": [
+564,
+800
+],
+"webp": "/tmp/v220/webp/c32ac5c7d9b792.webp",
+"bytes": 81552
+},
+{
+"id": "c146378",
+"name": "艾因涸",
+"from": "勇者传",
+"cat": "curated",
+"title": "艾因涸",
+"kind": "exact",
+"rel": true,
+"src": "https://storage.moegirl.org.cn/moegirl/commons/5/50/%E8%89%BE%E5%9B%A0%E6%B6%B8%E5%88%9D%E7%99%BB%E5%9C%BA.jpg",
+"w": 1114,
+"h": 1681,
+"cats": [],
+"catmatch": false,
+"key": "964d41cb72990f",
+"raw": "/tmp/v220/dl/964d41cb72990f.bin",
+"orig": [
+1114,
+1681
+],
+"fmt": "JPEG",
+"size": [
+596,
+900
+],
+"webp": "/tmp/v220/webp/964d41cb72990f.webp",
+"bytes": 103048
+},
+{
+"id": "c146379",
+"name": "司辈斯",
+"from": "勇者传",
+"cat": "curated",
+"title": "司辈斯",
+"kind": "exact",
+"rel": true,
+"src": "https://storage.moegirl.org.cn/moegirl/commons/d/d9/%E5%8F%B8%E8%BE%88%E6%96%AF%E6%89%91%E5%85%8B%E7%89%8C.jpg",
+"w": 946,
+"h": 1416,
+"cats": [],
+"catmatch": false,
+"key": "c863570c8ddb21",
+"raw": "/tmp/v220/dl/c863570c8ddb21.bin",
+"orig": [
+946,
+1416
+],
+"fmt": "JPEG",
+"size": [
+601,
+900
+],
+"webp": "/tmp/v220/webp/c863570c8ddb21.webp",
+"bytes": 83236
+},
+{
+"id": "c146380",
+"name": "桃乐西",
+"from": "勇者传",
+"cat": "curated",
+"title": "桃乐西",
+"kind": "exact",
+"rel": true,
+"src": "https://storage.moegirl.org.cn/moegirl/commons/b/b4/%E6%A1%83%E4%B9%90%E8%A5%BF%E6%89%91%E5%85%8B%E7%89%8C.jpg",
+"w": 879,
+"h": 1233,
+"cats": [],
+"catmatch": false,
+"key": "008d653942c913",
+"raw": "/tmp/v220/dl/008d653942c913.bin",
+"orig": [
+879,
+1233
+],
+"fmt": "JPEG",
+"size": [
+642,
+900
+],
+"webp": "/tmp/v220/webp/008d653942c913.webp",
+"bytes": 87968
+},
+{
+"id": "c146408",
+"name": "托比亚·阿罗纳克斯",
+"from": "海盗高达",
+"cat": "curated",
+"title": "托比亚·阿罗纳克斯",
+"kind": "exact",
+"rel": true,
+"src": "https://storage.moegirl.org.cn/moegirl/commons/a/a3/Tobia.png",
+"w": 328,
+"h": 463,
+"cats": [],
+"catmatch": false,
+"key": "e8e03e6d2d73e0",
+"raw": "/tmp/v220/dl/e8e03e6d2d73e0.bin",
+"orig": [
+328,
+463
+],
+"fmt": "PNG",
+"size": [
+328,
+463
+],
+"webp": "/tmp/v220/webp/e8e03e6d2d73e0.webp",
+"bytes": 17330
+},
+{
+"id": "c146413",
+"name": "墨多多",
+"from": "查理九世",
+"cat": "curated",
+"title": "墨多多",
+"kind": "exact",
+"rel": true,
+"src": "https://storage.moegirl.org.cn/moegirl/commons/7/71/%E5%A2%A8%E5%A4%9A%E5%A4%9A.jpg",
+"w": 292,
+"h": 500,
+"cats": [],
+"catmatch": false,
+"key": "8e53c381c3c53f",
+"raw": "/tmp/v220/dl/8e53c381c3c53f.bin",
+"orig": [
+292,
+500
+],
+"fmt": "JPEG",
+"size": [
+292,
+500
+],
+"webp": "/tmp/v220/webp/8e53c381c3c53f.webp",
+"bytes": 16302
+},
+{
+"id": "c146417",
+"name": "唐晓翼",
+"from": "查理九世",
+"cat": "curated",
+"title": "唐晓翼",
+"kind": "exact",
+"rel": true,
+"src": "https://storage.moegirl.org.cn/moegirl/commons/5/5d/%E5%94%90%E6%99%93%E7%BF%BC1.jpg",
+"w": 1242,
+"h": 1679,
+"cats": [],
+"catmatch": false,
+"key": "7304f4c6e3d22e",
+"raw": "/tmp/v220/dl/7304f4c6e3d22e.bin",
+"orig": [
+1242,
+1679
+],
+"fmt": "JPEG",
+"size": [
+666,
+900
+],
+"webp": "/tmp/v220/webp/7304f4c6e3d22e.webp",
+"bytes": 44554
+},
+{
+"id": "c146437",
+"name": "生驹",
+"from": "甲铁城的卡巴内瑞",
+"cat": "curated",
+"title": "生驹",
+"kind": "exact",
+"rel": true,
+"src": "https://storage.moegirl.org.cn/moegirl/commons/0/00/Ikoma2.png",
+"w": 782,
+"h": 940,
+"cats": [
+"2月28日",
+"双鱼座",
+"技术宅",
+"棕瞳",
+"甲铁城的卡巴内瑞",
+"畠中祐配音角色",
+"眼镜",
+"红瞳",
+"绿发"
+],
+"catmatch": true,
+"key": "4ce469f8a81c85",
+"raw": "/tmp/v220/dl/4ce469f8a81c85.bin",
+"orig": [
+782,
+940
+],
+"fmt": "PNG",
+"size": [
+749,
+900
+],
+"webp": "/tmp/v220/webp/4ce469f8a81c85.webp",
+"bytes": 57842
+},
+{
+"id": "c146438",
+"name": "鳅",
+"from": "甲铁城的卡巴内瑞",
+"cat": "curated",
+"title": "鳅",
+"kind": "exact",
+"rel": true,
+"src": "https://storage.moegirl.org.cn/moegirl/commons/e/ea/Kajika.png",
+"w": 804,
+"h": 919,
+"cats": [
+"人妻",
+"侧单马尾",
+"冲佳苗配音角色",
+"棕发",
+"棕瞳",
+"甲铁城的卡巴内瑞"
+],
+"catmatch": true,
+"key": "2a4722ebf452a4",
+"raw": "/tmp/v220/dl/2a4722ebf452a4.bin",
+"orig": [
+804,
+919
+],
+"fmt": "PNG",
+"size": [
+787,
+900
+],
+"webp": "/tmp/v220/webp/2a4722ebf452a4.webp",
+"bytes": 60198
+},
+{
+"id": "c146440",
+"name": "辛耶·诺赞",
+"from": "86-不存在的战区",
+"cat": "curated",
+"title": "辛耶·诺赞",
+"kind": "exact",
+"rel": true,
+"src": "https://storage.moegirl.org.cn/moegirl/commons/5/53/%E8%BE%9B%E8%80%B6%E8%AF%BA%E8%B5%9E.jpeg",
+"w": 310,
+"h": 482,
+"cats": [],
+"catmatch": false,
+"key": "fece2ffd292d86",
+"raw": "/tmp/v220/dl/fece2ffd292d86.bin",
+"orig": [
+310,
+482
+],
+"fmt": "JPEG",
+"size": [
+310,
+482
+],
+"webp": "/tmp/v220/webp/fece2ffd292d86.webp",
+"bytes": 17838
+},
+{
+"id": "c146444",
+"name": "环彩羽",
+"from": "魔法纪录",
+"cat": "curated",
+"title": "环彩羽",
+"kind": "exact",
+"rel": true,
+"src": "https://storage.moegirl.org.cn/moegirl/commons/c/cc/%E5%B0%8F%E7%8E%AF%E7%9A%845%E6%98%9F%E5%8D%A1%E7%89%8C%E7%AB%8B%E7%BB%98.png",
+"w": 652,
+"h": 990,
+"cats": [
+"8月22日",
+"兜帽",
+"初中生",
+"妹妹头",
+"妹控",
+"姐姐",
+"安全裤",
+"小天使",
+"平假名名字",
+"手套",
+"时间倒流能力者",
+"治愈系"
+],
+"catmatch": false,
+"key": "ad8108ddc326dd",
+"raw": "/tmp/v220/dl/ad8108ddc326dd.bin",
+"orig": [
+652,
+990
+],
+"fmt": "PNG",
+"size": [
+593,
+900
+],
+"webp": "/tmp/v220/webp/ad8108ddc326dd.webp",
+"bytes": 57110
+},
+{
+"id": "c146445",
+"name": "七海八千代",
+"from": "魔法纪录",
+"cat": "curated",
+"title": "七海八千代",
+"kind": "exact",
+"rel": true,
+"src": "https://storage.moegirl.org.cn/moegirl/commons/7/7b/Nanami.Yachiyo.full.2228015.png",
+"w": 1956,
+"h": 2605,
+"cats": [],
+"catmatch": false,
+"key": "d18a77e09eef64",
+"raw": "/tmp/v220/dl/d18a77e09eef64.bin",
+"orig": [
+1956,
+2605
+],
+"fmt": "PNG",
+"size": [
+676,
+900
+],
+"webp": "/tmp/v220/webp/d18a77e09eef64.webp",
+"bytes": 52588
+},
+{
+"id": "c146446",
+"name": "由比鹤乃",
+"from": "魔法纪录",
+"cat": "curated",
+"title": "由比鹤乃",
+"kind": "exact",
+"rel": true,
+"src": "https://storage.moegirl.org.cn/moegirl/commons/0/01/97d6f288de6ec4a2f5e382f26cb316c3cd84557d.png",
+"w": 988,
+"h": 1006,
+"cats": [],
+"catmatch": false,
+"key": "6d3df41c2c1cd9",
+"raw": "/tmp/v220/dl/6d3df41c2c1cd9.bin",
+"orig": [
+988,
+1006
+],
+"fmt": "PNG",
+"size": [
+884,
+900
+],
+"webp": "/tmp/v220/webp/6d3df41c2c1cd9.webp",
+"bytes": 58888
+},
+{
+"id": "c146447",
+"name": "二叶莎奈",
+"from": "魔法纪录",
+"cat": "curated",
+"title": "二叶莎奈",
+"kind": "exact",
+"rel": true,
+"src": "https://storage.moegirl.org.cn/moegirl/commons/e/e3/4e4d3cdc14f21f17c8f868d7c829912bb6eaff2d.jpg",
+"w": 1448,
+"h": 2048,
+"cats": [],
+"catmatch": false,
+"key": "3175732d9ab35d",
+"raw": "/tmp/v220/dl/3175732d9ab35d.bin",
+"orig": [
+1448,
+2048
+],
+"fmt": "JPEG",
+"size": [
+636,
+900
+],
+"webp": "/tmp/v220/webp/3175732d9ab35d.webp",
+"bytes": 62514
+},
+{
+"id": "c146448",
+"name": "深月菲莉希亚",
+"from": "魔法纪录",
+"cat": "curated",
+"title": "深月菲莉希亚",
+"kind": "exact",
+"rel": true,
+"src": "https://storage.moegirl.org.cn/moegirl/commons/f/f9/Card_10055_ll.png",
+"w": 850,
+"h": 761,
+"cats": [],
+"catmatch": false,
+"key": "d4405a96a5b6f2",
+"raw": "/tmp/v220/dl/d4405a96a5b6f2.bin",
+"orig": [
+850,
+761
+],
+"fmt": "PNG",
+"size": [
+850,
+761
+],
+"webp": "/tmp/v220/webp/d4405a96a5b6f2.webp",
+"bytes": 85492
+},
+{
+"id": "c146449",
+"name": "雪村葵",
+"from": "向山进发",
+"cat": "curated",
+"title": "雪村葵",
+"kind": "exact",
+"rel": true,
+"src": "https://storage.moegirl.org.cn/moegirl/commons/7/7c/%E9%9B%AA%E6%9D%91%E8%91%B52.png",
+"w": 500,
+"h": 781,
+"cats": [],
+"catmatch": false,
+"key": "cba5d066cffaff",
+"raw": "/tmp/v220/dl/cba5d066cffaff.bin",
+"orig": [
+500,
+781
+],
+"fmt": "PNG",
+"size": [
+500,
+781
+],
+"webp": "/tmp/v220/webp/cba5d066cffaff.webp",
+"bytes": 24904
+},
+{
+"id": "c146450",
+"name": "仓上日向",
+"from": "向山进发",
+"cat": "curated",
+"title": "仓上日向",
+"kind": "exact",
+"rel": true,
+"src": "https://storage.moegirl.org.cn/moegirl/commons/9/92/102681300_p0.jpg",
+"w": 2186,
+"h": 2842,
+"cats": [],
+"catmatch": false,
+"key": "e90a168a28ef16",
+"raw": "/tmp/v220/dl/e90a168a28ef16.bin",
+"orig": [
+2186,
+2842
+],
+"fmt": "JPEG",
+"size": [
+692,
+900
+],
+"webp": "/tmp/v220/webp/e90a168a28ef16.webp",
+"bytes": 63636
+},
+{
+"id": "c146452",
+"name": "青羽心夏",
+"from": "向山进发",
+"cat": "curated",
+"title": "青羽心夏",
+"kind": "exact",
+"rel": true,
+"src": "https://storage.moegirl.org.cn/moegirl/commons/8/80/%E9%9D%92%E7%BE%BD%E5%BF%83%E5%A4%8F%E5%9B%9B%E6%9C%9F.png",
+"w": 760,
+"h": 1486,
+"cats": [],
+"catmatch": false,
+"key": "d2e541f1cd81f5",
+"raw": "/tmp/v220/dl/d2e541f1cd81f5.bin",
+"orig": [
+760,
+1486
+],
+"fmt": "PNG",
+"size": [
+460,
+900
+],
+"webp": "/tmp/v220/webp/d2e541f1cd81f5.webp",
+"bytes": 22838
+},
+{
+"id": "c146456",
+"name": "完颜政",
+"from": "杯莫停",
+"cat": "curated",
+"title": "完颜政",
+"kind": "exact",
+"rel": true,
+"src": "https://storage.moegirl.org.cn/moegirl/commons/e/ed/Wanyanvt.jpg",
+"w": 720,
+"h": 1280,
+"cats": [],
+"catmatch": false,
+"key": "9b13f7b2750da0",
+"raw": "/tmp/v220/dl/9b13f7b2750da0.bin",
+"orig": [
+720,
+1280
+],
+"fmt": "JPEG",
+"size": [
+506,
+900
+],
+"webp": "/tmp/v220/webp/9b13f7b2750da0.webp",
+"bytes": 71676
+},
+{
+"id": "c146457",
+"name": "文婧",
+"from": "杯莫停",
+"cat": "curated",
+"title": "文婧",
+"kind": "exact",
+"rel": true,
+"src": "https://storage.moegirl.org.cn/moegirl/commons/9/95/Wenjq.jpg",
+"w": 720,
+"h": 1218,
+"cats": [],
+"catmatch": false,
+"key": "332735bc0ced83",
+"raw": "/tmp/v220/dl/332735bc0ced83.bin",
+"orig": [
+720,
+1218
+],
+"fmt": "JPEG",
+"size": [
+532,
+900
+],
+"webp": "/tmp/v220/webp/332735bc0ced83.webp",
+"bytes": 80078
+},
+{
+"id": "c146458",
+"name": "完颜龙",
+"from": "杯莫停",
+"cat": "curated",
+"title": "完颜龙",
+"kind": "exact",
+"rel": true,
+"src": "https://storage.moegirl.org.cn/moegirl/commons/9/95/Wanyanlong.jpg",
+"w": 750,
+"h": 1334,
+"cats": [],
+"catmatch": false,
+"key": "408baac1f8f3d8",
+"raw": "/tmp/v220/dl/408baac1f8f3d8.bin",
+"orig": [
+750,
+1334
+],
+"fmt": "JPEG",
+"size": [
+506,
+900
+],
+"webp": "/tmp/v220/webp/408baac1f8f3d8.webp",
+"bytes": 96964
+},
+{
+"id": "c146459",
+"name": "凝蓉",
+"from": "杯莫停",
+"cat": "curated",
+"title": "凝蓉",
+"kind": "exact",
+"rel": true,
+"src": "https://storage.moegirl.org.cn/moegirl/commons/d/d4/Ningong.jpg",
+"w": 1080,
+"h": 1920,
+"cats": [],
+"catmatch": false,
+"key": "33be81128397d9",
+"raw": "/tmp/v220/dl/33be81128397d9.bin",
+"orig": [
+1080,
+1920
+],
+"fmt": "JPEG",
+"size": [
+506,
+900
+],
+"webp": "/tmp/v220/webp/33be81128397d9.webp",
+"bytes": 71522
+},
+{
+"id": "c146460",
+"name": "冷清雪",
+"from": "杯莫停",
+"cat": "curated",
+"title": "冷清雪",
+"kind": "exact",
+"rel": true,
+"src": "https://storage.moegirl.org.cn/moegirl/commons/e/e1/Qingxue.jpg",
+"w": 720,
+"h": 1280,
+"cats": [],
+"catmatch": false,
+"key": "d5b14bafac97b9",
+"raw": "/tmp/v220/dl/d5b14bafac97b9.bin",
+"orig": [
+720,
+1280
+],
+"fmt": "JPEG",
+"size": [
+506,
+900
+],
+"webp": "/tmp/v220/webp/d5b14bafac97b9.webp",
+"bytes": 58676
+},
+{
+"id": "c146465",
+"name": "马场善治",
+"from": "博多豚骨拉面团",
+"cat": "curated",
+"title": "马场善治",
+"kind": "exact",
+"rel": true,
+"src": "https://storage.moegirl.org.cn/moegirl/commons/1/19/%E9%A9%AC%E5%9C%BA%E5%96%84%E6%B2%BB.jpg",
+"w": 444,
+"h": 604,
+"cats": [],
+"catmatch": false,
+"key": "1de1f8db35b601",
+"raw": "/tmp/v220/dl/1de1f8db35b601.bin",
+"orig": [
+444,
+604
+],
+"fmt": "JPEG",
+"size": [
+444,
+604
+],
+"webp": "/tmp/v220/webp/1de1f8db35b601.webp",
+"bytes": 32800
+},
+{
+"id": "c146466",
+"name": "林宪明",
+"from": "博多豚骨拉面团",
+"cat": "curated",
+"title": "林宪明",
+"kind": "exact",
+"rel": true,
+"src": "https://storage.moegirl.org.cn/moegirl/commons/e/ec/%E6%9E%97%E5%AE%AA%E6%98%8E.jpg",
+"w": 740,
+"h": 1200,
+"cats": [],
+"catmatch": false,
+"key": "c435e9513057de",
+"raw": "/tmp/v220/dl/c435e9513057de.bin",
+"orig": [
+740,
+1200
+],
+"fmt": "JPEG",
+"size": [
+555,
+900
+],
+"webp": "/tmp/v220/webp/c435e9513057de.webp",
+"bytes": 61110
+},
+{
+"id": "c146467",
+"name": "齐藤和树",
+"from": "博多豚骨拉面团",
+"cat": "curated",
+"title": "齐藤和树",
+"kind": "exact",
+"rel": true,
+"src": "https://storage.moegirl.org.cn/moegirl/commons/2/2a/Hakata_tonkotsu_ramenzu_Saito.jpg",
+"w": 922,
+"h": 1200,
+"cats": [],
+"catmatch": false,
+"key": "1daf2a12216d0c",
+"raw": "/tmp/v220/dl/1daf2a12216d0c.bin",
+"orig": [
+922,
+1200
+],
+"fmt": "JPEG",
+"size": [
+691,
+900
+],
+"webp": "/tmp/v220/webp/1daf2a12216d0c.webp",
+"bytes": 34168
+},
+{
+"id": "c146472",
+"name": "立花响",
+"from": "战姬绝唱",
+"cat": "curated",
+"title": "立花响",
+"kind": "exact",
+"rel": true,
+"src": "https://storage.moegirl.org.cn/moegirl/commons/7/7c/Hibiki_gear_XV.png",
+"w": 400,
+"h": 600,
+"cats": [
+"9月13日",
+"O型",
+"两根呆毛",
+"元气",
+"变身",
+"吃货",
+"处女座",
+"悠木碧配音角色",
+"战姬绝唱",
+"立花姓",
+"笨蛋",
+"自带BGM"
+],
+"catmatch": true,
+"key": "1cafd9197c9179",
+"raw": "/tmp/v220/dl/1cafd9197c9179.bin",
+"orig": [
+400,
+600
+],
+"fmt": "PNG",
+"size": [
+400,
+600
+],
+"webp": "/tmp/v220/webp/1cafd9197c9179.webp",
+"bytes": 28378
+},
+{
+"id": "c146473",
+"name": "风鸣翼",
+"from": "战姬绝唱",
+"cat": "curated",
+"title": "风鸣翼",
+"kind": "exact",
+"rel": true,
+"src": "https://storage.moegirl.org.cn/moegirl/commons/8/82/Tsubasa_gear_XV.png",
+"w": 400,
+"h": 600,
+"cats": [
+"5月25日",
+"B型",
+"傲娇",
+"冰美人",
+"凛娇",
+"刀剑",
+"半马尾",
+"双子座",
+"变身",
+"大小姐",
+"战姬绝唱",
+"歌姬"
+],
+"catmatch": true,
+"key": "8fdd531411a083",
+"raw": "/tmp/v220/dl/8fdd531411a083.bin",
+"orig": [
+400,
+600
+],
+"fmt": "PNG",
+"size": [
+400,
+600
+],
+"webp": "/tmp/v220/webp/8fdd531411a083.webp",
+"bytes": 24712
+},
+{
+"id": "c146474",
+"name": "雪音克莉丝",
+"from": "战姬绝唱",
+"cat": "curated",
+"title": "雪音克莉丝",
+"kind": "exact",
+"rel": true,
+"src": "https://storage.moegirl.org.cn/moegirl/commons/e/e3/Chris_gear_XV.png",
+"w": 400,
+"h": 600,
+"cats": [
+"12月28日",
+"A型",
+"下双马尾",
+"傲娇",
+"变身",
+"呆毛"
+],
+"catmatch": false,
+"key": "5512212771399d",
+"raw": "/tmp/v220/dl/5512212771399d.bin",
+"orig": [
+400,
+600
+],
+"fmt": "PNG",
+"size": [
+400,
+600
+],
+"webp": "/tmp/v220/webp/5512212771399d.webp",
+"bytes": 25590
+},
+{
+"id": "c146475",
+"name": "晓切歌",
+"from": "战姬绝唱",
+"cat": "curated",
+"title": "晓切歌",
+"kind": "exact",
+"rel": true,
+"src": "https://storage.moegirl.org.cn/moegirl/commons/3/3e/Kirika_gear_XV.png",
+"w": 400,
+"h": 600,
+"cats": [],
+"catmatch": false,
+"key": "53c67772e8c865",
+"raw": "/tmp/v220/dl/53c67772e8c865.bin",
+"orig": [
+400,
+600
+],
+"fmt": "PNG",
+"size": [
+400,
+600
+],
+"webp": "/tmp/v220/webp/53c67772e8c865.webp",
+"bytes": 19756
+},
+{
+"id": "c146476",
+"name": "月读调",
+"from": "战姬绝唱",
+"cat": "curated",
+"title": "月读调",
+"kind": "exact",
+"rel": true,
+"src": "https://storage.moegirl.org.cn/moegirl/commons/7/75/Shirabe_gear_XV.png",
+"w": 400,
+"h": 600,
+"cats": [],
+"catmatch": false,
+"key": "8b83e67f652309",
+"raw": "/tmp/v220/dl/8b83e67f652309.bin",
+"orig": [
+400,
+600
+],
+"fmt": "PNG",
+"size": [
+400,
+600
+],
+"webp": "/tmp/v220/webp/8b83e67f652309.webp",
+"bytes": 23542
+},
+{
+"id": "c146477",
+"name": "玛丽亚·卡登扎夫娜·伊芙",
+"from": "战姬绝唱",
+"cat": "curated",
+"title": "玛丽亚·卡登扎夫娜·伊芙",
+"kind": "exact",
+"rel": true,
+"src": "https://storage.moegirl.org.cn/moegirl/commons/3/3b/Maria_gear_XV.png",
+"w": 400,
+"h": 600,
+"cats": [],
+"catmatch": false,
+"key": "010713fa7b950c",
+"raw": "/tmp/v220/dl/010713fa7b950c.bin",
+"orig": [
+400,
+600
+],
+"fmt": "PNG",
+"size": [
+400,
+600
+],
+"webp": "/tmp/v220/webp/010713fa7b950c.webp",
+"bytes": 27922
+},
+{
+"id": "c146478",
+"name": "花园多惠",
+"from": "BanG Dream",
+"cat": "curated",
+"title": "花园多惠",
+"kind": "exact",
+"rel": true,
+"src": "https://storage.moegirl.org.cn/moegirl/commons/7/73/%E8%8A%B1%E5%9B%AD%E5%A4%9A%E6%83%A0_1930_%E7%89%B9%E8%AE%AD%E5%89%8D.png",
+"w": 2672,
+"h": 4008,
+"cats": [],
+"catmatch": false,
+"key": "eac1306c12411f",
+"raw": "/tmp/v220/dl/eac1306c12411f.bin",
+"orig": [
+2672,
+4008
+],
+"fmt": "PNG",
+"size": [
+600,
+900
+],
+"webp": "/tmp/v220/webp/eac1306c12411f.webp",
+"bytes": 80446
+},
+{
+"id": "c146479",
+"name": "牛込里美",
+"from": "BanG Dream",
+"cat": "curated",
+"title": "牛込里美",
+"kind": "exact",
+"rel": true,
+"src": "https://storage.moegirl.org.cn/moegirl/commons/4/4a/%E7%89%9B%E8%BE%BC%E9%87%8C%E7%BE%8E-%E5%BF%83%E6%B8%A9%E3%81%BE%E3%82%8B%E4%B8%80%E7%9A%BF%E3%82%92.jpg",
+"w": 564,
+"h": 1002,
+"cats": [],
+"catmatch": false,
+"key": "ddc1966a887619",
+"raw": "/tmp/v220/dl/ddc1966a887619.bin",
+"orig": [
+564,
+1002
+],
+"fmt": "JPEG",
+"size": [
+507,
+900
+],
+"webp": "/tmp/v220/webp/ddc1966a887619.webp",
+"bytes": 48192
+},
+{
+"id": "c146480",
+"name": "市谷有咲",
+"from": "BanG Dream",
+"cat": "curated",
+"title": "市谷有咲",
+"kind": "exact",
+"rel": true,
+"src": "https://storage.moegirl.org.cn/moegirl/commons/a/a0/%E5%B8%82%E8%B0%B7_%E6%9C%89%E5%92%B2_-_%E5%A4%B1%E6%8E%A7%E6%97%A0%E6%B3%95%E5%81%9C%E6%AD%A2%EF%BC%81.jpg",
+"w": 564,
+"h": 1002,
+"cats": [],
+"catmatch": false,
+"key": "0a2c5c693428f7",
+"raw": "/tmp/v220/dl/0a2c5c693428f7.bin",
+"orig": [
+564,
+1002
+],
+"fmt": "JPEG",
+"size": [
+507,
+900
+],
+"webp": "/tmp/v220/webp/0a2c5c693428f7.webp",
+"bytes": 55618
+},
+{
+"id": "c146481",
+"name": "凑友希那",
+"from": "BanG Dream",
+"cat": "curated",
+"title": "凑友希那",
+"kind": "exact",
+"rel": true,
+"src": "https://storage.moegirl.org.cn/moegirl/commons/b/b6/%E5%87%91%E5%8F%8B%E5%B8%8C%E9%82%A3-%E5%8E%8B%E6%8A%91%E7%9A%84%E5%BF%83%E6%83%85.jpg",
+"w": 564,
+"h": 1002,
+"cats": [],
+"catmatch": false,
+"key": "f3311ed3bbb407",
+"raw": "/tmp/v220/dl/f3311ed3bbb407.bin",
+"orig": [
+564,
+1002
+],
+"fmt": "JPEG",
+"size": [
+507,
+900
+],
+"webp": "/tmp/v220/webp/f3311ed3bbb407.webp",
+"bytes": 37052
+},
+{
+"id": "c146482",
+"name": "弦卷心",
+"from": "BanG Dream",
+"cat": "curated",
+"title": "弦卷心",
+"kind": "exact",
+"rel": true,
+"src": "https://storage.moegirl.org.cn/moegirl/commons/2/21/%E5%BC%A6%E5%8D%B7%E5%BF%83-%E9%9D%92%E6%A2%85%E7%AB%B9%E9%A9%AC%E6%98%AF%E7%95%99%E5%AD%A6%E7%94%9F.jpg",
+"w": 564,
+"h": 1002,
+"cats": [],
+"catmatch": false,
+"key": "205eaca525636d",
+"raw": "/tmp/v220/dl/205eaca525636d.bin",
+"orig": [
+564,
+1002
+],
+"fmt": "JPEG",
+"size": [
+507,
+900
+],
+"webp": "/tmp/v220/webp/205eaca525636d.webp",
+"bytes": 68826
+},
+{
+"id": "c146483",
+"name": "美竹兰",
+"from": "BanG Dream",
+"cat": "curated",
+"title": "美竹兰",
+"kind": "exact",
+"rel": true,
+"src": "https://storage.moegirl.org.cn/moegirl/commons/b/bd/%E7%BE%8E%E7%AB%B9%E5%85%B0_-_%E8%BF%87%E5%8E%BB%E7%9A%84%E6%86%A7%E6%86%AC.png",
+"w": 564,
+"h": 1002,
+"cats": [],
+"catmatch": false,
+"key": "e81fea0531dd4a",
+"raw": "/tmp/v220/dl/e81fea0531dd4a.bin",
+"orig": [
+564,
+1002
+],
+"fmt": "PNG",
+"size": [
+507,
+900
+],
+"webp": "/tmp/v220/webp/e81fea0531dd4a.webp",
+"bytes": 50172
+},
+{
+"id": "c146484",
+"name": "白鹭千圣",
+"from": "BanG Dream",
+"cat": "curated",
+"title": "白鹭千圣",
+"kind": "exact",
+"rel": true,
+"src": "https://storage.moegirl.org.cn/moegirl/commons/2/2e/%E7%99%BD%E9%B9%AD%E5%8D%83%E5%9C%A3-%E6%AD%A3%E5%9B%A0%E4%B8%BA%E6%83%B3%E8%A6%81%E5%AE%88%E6%8A%A4.jpg",
+"w": 564,
+"h": 1002,
+"cats": [],
+"catmatch": false,
+"key": "9a69c8ef6eaa3b",
+"raw": "/tmp/v220/dl/9a69c8ef6eaa3b.bin",
+"orig": [
+564,
+1002
+],
+"fmt": "JPEG",
+"size": [
+507,
+900
+],
+"webp": "/tmp/v220/webp/9a69c8ef6eaa3b.webp",
+"bytes": 50690
+},
+{
+"id": "c146485",
+"name": "若宫伊芙",
+"from": "BanG Dream",
+"cat": "curated",
+"title": "若宫伊芙",
+"kind": "exact",
+"rel": true,
+"src": "https://storage.moegirl.org.cn/moegirl/commons/3/31/%E8%8B%A5%E5%AE%AB%E4%BC%8A%E8%8A%99-%E8%BD%AC%E5%9C%88%E5%9C%88%E2%99%AA.jpg",
+"w": 564,
+"h": 1002,
+"cats": [],
+"catmatch": false,
+"key": "ec53187e1d9922",
+"raw": "/tmp/v220/dl/ec53187e1d9922.bin",
+"orig": [
+564,
+1002
+],
+"fmt": "JPEG",
+"size": [
+507,
+900
+],
+"webp": "/tmp/v220/webp/ec53187e1d9922.webp",
+"bytes": 55994
+},
+{
+"id": "c146486",
+"name": "冰川纱夜",
+"from": "BanG Dream",
+"cat": "curated",
+"title": "冰川纱夜",
+"kind": "exact",
+"rel": true,
+"src": "https://storage.moegirl.org.cn/moegirl/commons/6/63/%E5%86%B0%E5%B7%9D%E7%BA%B1%E5%A4%9C-%E6%91%87%E6%91%86%E4%B8%8D%E5%AE%9A%E7%9A%84%E5%A4%A9%E5%B9%B3.jpg",
+"w": 564,
+"h": 1002,
+"cats": [],
+"catmatch": false,
+"key": "a4964ed554f02d",
+"raw": "/tmp/v220/dl/a4964ed554f02d.bin",
+"orig": [
+564,
+1002
+],
+"fmt": "JPEG",
+"size": [
+507,
+900
+],
+"webp": "/tmp/v220/webp/a4964ed554f02d.webp",
+"bytes": 91006
+},
+{
+"id": "c146487",
+"name": "宇田川亚子",
+"from": "BanG Dream",
+"cat": "curated",
+"title": "宇田川亚子",
+"kind": "exact",
+"rel": true,
+"src": "https://storage.moegirl.org.cn/moegirl/commons/b/b3/%E5%AE%87%E7%94%B0%E5%B7%9D%E4%BA%9A%E5%AD%90-%E6%B1%BA%E6%84%8F%E3%81%AE%E7%96%BE%E8%B5%B0.jpg",
+"w": 564,
+"h": 1002,
+"cats": [],
+"catmatch": false,
+"key": "2895be284f108f",
+"raw": "/tmp/v220/dl/2895be284f108f.bin",
+"orig": [
+564,
+1002
+],
+"fmt": "JPEG",
+"size": [
+507,
+900
+],
+"webp": "/tmp/v220/webp/2895be284f108f.webp",
+"bytes": 87824
+},
+{
+"id": "c146488",
+"name": "千早爱音",
+"from": "BanG Dream",
+"cat": "curated",
+"title": "千早爱音",
+"kind": "exact",
+"rel": true,
+"src": "https://storage.moegirl.org.cn/moegirl/commons/c/c4/Anon230916.png",
+"w": 668,
+"h": 1002,
+"cats": [],
+"catmatch": false,
+"key": "12d0bee291bb15",
+"raw": "/tmp/v220/dl/12d0bee291bb15.bin",
+"orig": [
+668,
+1002
+],
+"fmt": "PNG",
+"size": [
+600,
+900
+],
+"webp": "/tmp/v220/webp/12d0bee291bb15.webp",
+"bytes": 74496
+},
+{
+"id": "c146489",
+"name": "蔻蔻·海克梅迪亚",
+"from": "军火女王",
+"cat": "curated",
+"title": "蔻蔻·海克梅迪亚",
+"kind": "exact",
+"rel": true,
+"src": "https://storage.moegirl.org.cn/moegirl/commons/9/96/Koko_Hekmatyar.gif",
+"w": 724,
+"h": 469,
+"cats": [
+"Dom",
+"井上麻里奈配音角色",
+"伊藤静配音角色",
+"军火商",
+"军火女王",
+"厚睫毛",
+"商人",
+"女王(性格)",
+"姬发式",
+"御姐",
+"枪械"
+],
+"catmatch": true,
+"key": "d7f722de0db918",
+"raw": "/tmp/v220/dl/d7f722de0db918.bin",
+"orig": [
+724,
+469
+],
+"fmt": "GIF",
+"size": [
+724,
+469
+],
+"webp": "/tmp/v220/webp/d7f722de0db918.webp",
+"bytes": 34152
+},
+{
+"id": "c146490",
+"name": "约拿",
+"from": "军火女王",
+"cat": "curated",
+"title": "约拿",
+"kind": "exact",
+"rel": true,
+"src": "https://storage.moegirl.org.cn/moegirl/commons/5/5e/%E7%BA%A6%E6%8B%BF.jpg",
+"w": 268,
+"h": 270,
+"cats": [],
+"catmatch": false,
+"key": "6c6d3781e21778",
+"raw": "/tmp/v220/dl/6c6d3781e21778.bin",
+"orig": [
+268,
+270
+],
+"fmt": "JPEG",
+"size": [
+268,
+270
+],
+"webp": "/tmp/v220/webp/6c6d3781e21778.webp",
+"bytes": 5962
+},
+{
+"id": "c146491",
+"name": "法尔梅",
+"from": "军火女王",
+"cat": "curated",
+"title": "法尔梅",
+"kind": "exact",
+"rel": true,
+"src": "https://storage.moegirl.org.cn/moegirl/commons/2/23/Valmet.gif",
+"w": 724,
+"h": 469,
+"cats": [],
+"catmatch": false,
+"key": "5e10fb89f2f10f",
+"raw": "/tmp/v220/dl/5e10fb89f2f10f.bin",
+"orig": [
+724,
+469
+],
+"fmt": "GIF",
+"size": [
+724,
+469
+],
+"webp": "/tmp/v220/webp/5e10fb89f2f10f.webp",
+"bytes": 23178
+},
+{
+"id": "c146493",
+"name": "樱市子",
+"from": "贫乏神来了",
+"cat": "curated",
+"title": "樱市子",
+"kind": "exact",
+"rel": true,
+"src": "https://storage.moegirl.org.cn/moegirl/commons/a/a6/%E6%AB%BB%E5%B8%82%E5%AD%90%E7%9A%84%E5%B9%B8%E7%A6%8F%E8%83%BD%E9%87%8F%E9%81%8E%E8%BC%89%E6%99%82.png",
+"w": 2292,
+"h": 3828,
+"cats": [
+"4月16日",
+"B型",
+"巨乳",
+"强运",
+"拜金",
+"棕瞳",
+"樱姓",
+"白羊座",
+"绿瞳",
+"花泽香菜配音角色",
+"贫乏神来了",
+"银发"
+],
+"catmatch": true,
+"key": "1bbf3909a636fe",
+"raw": "/tmp/v220/dl/1bbf3909a636fe.bin",
+"orig": [
+2292,
+3828
+],
+"fmt": "PNG",
+"size": [
+539,
+900
+],
+"webp": "/tmp/v220/webp/1bbf3909a636fe.webp",
+"bytes": 43232
+},
+{
+"id": "c146495",
+"name": "折部安奈",
+"from": "爱杀宝贝",
+"cat": "curated",
+"title": "折部安奈",
+"kind": "exact",
+"rel": true,
+"src": "https://storage.moegirl.org.cn/moegirl/commons/d/d3/Yasuna.jpg",
+"w": 776,
+"h": 1024,
+"cats": [
+"作死",
+"天然呆",
+"搞事",
+"棕发",
+"棕瞳",
+"爱杀宝贝",
+"笨蛋",
+"赤崎千夏配音角色"
+],
+"catmatch": true,
+"key": "7c1a243ba17847",
+"raw": "/tmp/v220/dl/7c1a243ba17847.bin",
+"orig": [
+776,
+1024
+],
+"fmt": "JPEG",
+"size": [
+682,
+900
+],
+"webp": "/tmp/v220/webp/7c1a243ba17847.webp",
+"bytes": 42678
+},
+{
+"id": "c146496",
+"name": "吴织亚切",
+"from": "爱杀宝贝",
+"cat": "curated",
+"title": "吴织亚切",
+"kind": "exact",
+"rel": true,
+"src": "https://storage.moegirl.org.cn/moegirl/commons/8/8d/Agiri_.jpg",
+"w": 588,
+"h": 883,
+"cats": [
+"4月1日",
+"忍者",
+"爱杀宝贝",
+"眯眯眼",
+"篠田南配音角色",
+"紫发",
+"紫瞳",
+"腹黑",
+"高部爱配音角色"
+],
+"catmatch": true,
+"key": "dc4cb6316daf28",
+"raw": "/tmp/v220/dl/dc4cb6316daf28.bin",
+"orig": [
+588,
+883
+],
+"fmt": "JPEG",
+"size": [
+588,
+883
+],
+"webp": "/tmp/v220/webp/dc4cb6316daf28.webp",
+"bytes": 36714
+},
+{
+"id": "c146497",
+"name": "卫藤可奈美",
+"from": "刀使巫女",
+"cat": "curated",
+"title": "卫藤可奈美",
+"kind": "exact",
+"rel": true,
+"src": "https://storage.moegirl.org.cn/moegirl/commons/1/14/%E5%8D%AB%E8%97%A4%E5%8F%AF%E5%A5%88%E7%BE%8E001.jpg",
+"w": 248,
+"h": 610,
+"cats": [],
+"catmatch": false,
+"key": "9ec2604595bed0",
+"raw": "/tmp/v220/dl/9ec2604595bed0.bin",
+"orig": [
+248,
+610
+],
+"fmt": "JPEG",
+"size": [
+248,
+610
+],
+"webp": "/tmp/v220/webp/9ec2604595bed0.webp",
+"bytes": 14028
+},
+{
+"id": "c146498",
+"name": "十条姬和",
+"from": "刀使巫女",
+"cat": "curated",
+"title": "十条姬和",
+"kind": "exact",
+"rel": true,
+"src": "https://storage.moegirl.org.cn/moegirl/commons/3/30/%E5%8D%81%E6%9D%A1%E5%A7%AC%E5%92%8C002.jpg",
+"w": 260,
+"h": 618,
+"cats": [],
+"catmatch": false,
+"key": "1ed6e0619a181d",
+"raw": "/tmp/v220/dl/1ed6e0619a181d.bin",
+"orig": [
+260,
+618
+],
+"fmt": "JPEG",
+"size": [
+260,
+618
+],
+"webp": "/tmp/v220/webp/1ed6e0619a181d.webp",
+"bytes": 12894
+},
+{
+"id": "c146499",
+"name": "柳濑舞衣",
+"from": "刀使巫女",
+"cat": "curated",
+"title": "柳濑舞衣",
+"kind": "exact",
+"rel": true,
+"src": "https://storage.moegirl.org.cn/moegirl/commons/b/b5/%E6%9F%B3%E6%BF%91%E8%88%9E%E8%A1%A303.jpg",
+"w": 278,
+"h": 630,
+"cats": [],
+"catmatch": false,
+"key": "d8284b3a8bb233",
+"raw": "/tmp/v220/dl/d8284b3a8bb233.bin",
+"orig": [
+278,
+630
+],
+"fmt": "JPEG",
+"size": [
+278,
+630
+],
+"webp": "/tmp/v220/webp/d8284b3a8bb233.webp",
+"bytes": 14510
+},
+{
+"id": "c146500",
+"name": "糸见沙耶香",
+"from": "刀使巫女",
+"cat": "curated",
+"title": "糸见沙耶香",
+"kind": "exact",
+"rel": true,
+"src": "https://storage.moegirl.org.cn/moegirl/commons/8/8b/%E7%B3%B8%E8%A7%81%E6%B2%99%E8%80%B6%E9%A6%9904.jpg",
+"w": 248,
+"h": 620,
+"cats": [],
+"catmatch": false,
+"key": "d302d56d3afb78",
+"raw": "/tmp/v220/dl/d302d56d3afb78.bin",
+"orig": [
+248,
+620
+],
+"fmt": "JPEG",
+"size": [
+248,
+620
+],
+"webp": "/tmp/v220/webp/d302d56d3afb78.webp",
+"bytes": 14726
+},
+{
+"id": "c146501",
+"name": "右代宫战人",
+"from": "海猫鸣泣之时",
+"cat": "curated",
+"title": "右代宫战人",
+"kind": "exact",
+"rel": true,
+"src": "https://storage.moegirl.org.cn/moegirl/commons/e/ec/Battler.jpg",
+"w": 400,
+"h": 566,
+"cats": [],
+"catmatch": false,
+"key": "3cb4bf6d49c0e9",
+"raw": "/tmp/v220/dl/3cb4bf6d49c0e9.bin",
+"orig": [
+400,
+566
+],
+"fmt": "JPEG",
+"size": [
+400,
+566
+],
+"webp": "/tmp/v220/webp/3cb4bf6d49c0e9.webp",
+"bytes": 47706
+},
+{
+"id": "c146503",
+"name": "右代宫朱志香",
+"from": "海猫鸣泣之时",
+"cat": "curated",
+"title": "右代宫朱志香",
+"kind": "exact",
+"rel": true,
+"src": "https://storage.moegirl.org.cn/moegirl/commons/d/dc/Jessica_Ushiromiya.jpg",
+"w": 605,
+"h": 1077,
+"cats": [],
+"catmatch": false,
+"key": "54f4c2f65c9b1c",
+"raw": "/tmp/v220/dl/54f4c2f65c9b1c.bin",
+"orig": [
+605,
+1077
+],
+"fmt": "JPEG",
+"size": [
+506,
+900
+],
+"webp": "/tmp/v220/webp/54f4c2f65c9b1c.webp",
+"bytes": 15818
+},
+{
+"id": "c146504",
+"name": "右代宫真里亚",
+"from": "海猫鸣泣之时",
+"cat": "curated",
+"title": "右代宫真里亚",
+"kind": "exact",
+"rel": true,
+"src": "https://storage.moegirl.org.cn/moegirl/commons/c/c1/Maria_Ushiromiya.jpg",
+"w": 637,
+"h": 1130,
+"cats": [],
+"catmatch": false,
+"key": "8114e671ae5f5e",
+"raw": "/tmp/v220/dl/8114e671ae5f5e.bin",
+"orig": [
+637,
+1130
+],
+"fmt": "JPEG",
+"size": [
+507,
+900
+],
+"webp": "/tmp/v220/webp/8114e671ae5f5e.webp",
+"bytes": 16016
+},
+{
+"id": "c146505",
+"name": "真宫寺樱",
+"from": "樱花大战",
+"cat": "curated",
+"title": "真宫寺樱",
+"kind": "exact",
+"rel": true,
+"src": "https://storage.moegirl.org.cn/moegirl/commons/7/7f/Yingat3.jpeg",
+"w": 640,
+"h": 480,
+"cats": [],
+"catmatch": false,
+"key": "433c3ab3d3e0ed",
+"raw": "/tmp/v220/dl/433c3ab3d3e0ed.bin",
+"orig": [
+640,
+480
+],
+"fmt": "JPEG",
+"size": [
+640,
+480
+],
+"webp": "/tmp/v220/webp/433c3ab3d3e0ed.webp",
+"bytes": 53122
+},
+{
+"id": "c146506",
+"name": "神崎堇",
+"from": "樱花大战",
+"cat": "curated",
+"title": "神崎堇",
+"kind": "exact",
+"rel": true,
+"src": "https://storage.moegirl.org.cn/moegirl/commons/8/8c/Sumire.jpg",
+"w": 638,
+"h": 446,
+"cats": [],
+"catmatch": false,
+"key": "9f42f98af145ac",
+"raw": "/tmp/v220/dl/9f42f98af145ac.bin",
+"orig": [
+638,
+446
+],
+"fmt": "JPEG",
+"size": [
+638,
+446
+],
+"webp": "/tmp/v220/webp/9f42f98af145ac.webp",
+"bytes": 51070
+},
+{
+"id": "c146507",
+"name": "玛丽亚·橘",
+"from": "樱花大战",
+"cat": "curated",
+"title": "玛丽亚·橘",
+"kind": "exact",
+"rel": true,
+"src": "https://storage.moegirl.org.cn/moegirl/commons/7/74/Mariatachibana.jpg",
+"w": 640,
+"h": 446,
+"cats": [],
+"catmatch": false,
+"key": "e015382ac63479",
+"raw": "/tmp/v220/dl/e015382ac63479.bin",
+"orig": [
+640,
+446
+],
+"fmt": "JPEG",
+"size": [
+640,
+446
+],
+"webp": "/tmp/v220/webp/e015382ac63479.webp",
+"bytes": 42214
+},
+{
+"id": "c146510",
+"name": "水篠飒太",
+"from": "RE:CREATORS",
+"cat": "curated",
+"title": "水篠飒太",
+"kind": "exact",
+"rel": true,
+"src": "https://storage.moegirl.org.cn/moegirl/commons/9/96/%E6%B0%B4%E7%AF%A0%E9%A3%92%E5%A4%AA2.jpg",
+"w": 864,
+"h": 720,
+"cats": [],
+"catmatch": false,
+"key": "95a7149d658ab4",
+"raw": "/tmp/v220/dl/95a7149d658ab4.bin",
+"orig": [
+864,
+720
+],
+"fmt": "JPEG",
+"size": [
+864,
+720
+],
+"webp": "/tmp/v220/webp/95a7149d658ab4.webp",
+"bytes": 30266
+},
+{
+"id": "c146513",
+"name": "米特奥拉·艾斯特莱希",
+"from": "RE:CREATORS",
+"cat": "curated",
+"title": "米特奥拉·艾斯特莱希",
+"kind": "exact",
+"rel": true,
+"src": "https://storage.moegirl.org.cn/moegirl/commons/6/6c/%E7%B1%B3%E7%89%B9%E5%A5%A5%E6%8B%89.png",
+"w": 663,
+"h": 699,
+"cats": [],
+"catmatch": false,
+"key": "b6a961d4c4772c",
+"raw": "/tmp/v220/dl/b6a961d4c4772c.bin",
+"orig": [
+663,
+699
+],
+"fmt": "PNG",
+"size": [
+663,
+699
+],
+"webp": "/tmp/v220/webp/b6a961d4c4772c.webp",
+"bytes": 45764
+},
+{
+"id": "c146517",
+"name": "花村阳介",
+"from": "女神异闻录4",
+"cat": "curated",
+"title": "花村阳介",
+"kind": "exact",
+"rel": true,
+"src": "https://storage.moegirl.org.cn/moegirl/commons/0/00/P4R_%E9%98%B3%E4%BB%8B%E6%80%BB%E6%94%BB%E5%87%BB.webp",
+"w": 2628,
+"h": 2100,
+"cats": [],
+"catmatch": false,
+"key": "bfbbe06efed7c0",
+"raw": "/tmp/v220/dl/bfbbe06efed7c0.bin",
+"orig": [
+2628,
+2100
+],
+"fmt": "WEBP",
+"size": [
+900,
+719
+],
+"webp": "/tmp/v220/webp/bfbbe06efed7c0.webp",
+"bytes": 43964
+},
+{
+"id": "c146518",
+"name": "关之原瑛",
+"from": "十三机兵防卫圈",
+"cat": "curated",
+"title": "关之原瑛",
+"kind": "exact",
+"rel": true,
+"src": "https://storage.moegirl.org.cn/moegirl/commons/f/f8/%E5%85%B3%E4%B9%8B%E5%8E%9F%E7%91%9B.jpg",
+"w": 1920,
+"h": 1080,
+"cats": [],
+"catmatch": false,
+"key": "8ebc5561a7fb1e",
+"raw": "/tmp/v220/dl/8ebc5561a7fb1e.bin",
+"orig": [
+1920,
+1080
+],
+"fmt": "JPEG",
+"size": [
+900,
+506
+],
+"webp": "/tmp/v220/webp/8ebc5561a7fb1e.webp",
+"bytes": 20760
+},
+{
+"id": "c146519",
+"name": "药师寺惠",
+"from": "十三机兵防卫圈",
+"cat": "curated",
+"title": "药师寺惠",
+"kind": "exact",
+"rel": true,
+"src": "https://storage.moegirl.org.cn/moegirl/commons/b/b0/%E8%8D%AF%E5%B8%88%E5%AF%BA%E6%83%A0.jpg",
+"w": 1920,
+"h": 1080,
+"cats": [],
+"catmatch": false,
+"key": "2e090a6e98b442",
+"raw": "/tmp/v220/dl/2e090a6e98b442.bin",
+"orig": [
+1920,
+1080
+],
+"fmt": "JPEG",
+"size": [
+900,
+506
+],
+"webp": "/tmp/v220/webp/2e090a6e98b442.webp",
+"bytes": 25740
+},
+{
+"id": "c146520",
+"name": "西住美穗",
+"from": "少女与战车",
+"cat": "curated",
+"title": "西住美穗",
+"kind": "exact",
+"rel": true,
+"src": "https://storage.moegirl.org.cn/moegirl/commons/3/32/54709113_p0.png",
+"w": 708,
+"h": 1000,
+"cats": [
+"PTSD",
+"中靴",
+"垂眼",
+"大小姐",
+"天秤座",
+"妹妹",
+"小熊玩偶",
+"少女与战车",
+"巨乳",
+"弱气",
+"棕发",
+"棕瞳"
+],
+"catmatch": true,
+"key": "2d119271d56fd3",
+"raw": "/tmp/v220/dl/2d119271d56fd3.bin",
+"orig": [
+708,
+1000
+],
+"fmt": "PNG",
+"size": [
+637,
+900
+],
+"webp": "/tmp/v220/webp/2d119271d56fd3.webp",
+"bytes": 46162
+},
+{
+"id": "c146521",
+"name": "秋山优花里",
+"from": "少女与战车",
+"cat": "curated",
+"title": "秋山优花里",
+"kind": "exact",
+"rel": true,
+"src": "https://storage.moegirl.org.cn/moegirl/commons/f/f0/%E7%A7%8B%E5%B1%B1%E4%BC%98%E8%8A%B1%E9%87%8C.jpg",
+"w": 465,
+"h": 600,
+"cats": [],
+"catmatch": false,
+"key": "de299417b73777",
+"raw": "/tmp/v220/dl/de299417b73777.bin",
+"orig": [
+465,
+600
+],
+"fmt": "JPEG",
+"size": [
+465,
+600
+],
+"webp": "/tmp/v220/webp/de299417b73777.webp",
+"bytes": 26364
+},
+{
+"id": "c146522",
+"name": "武部沙织",
+"from": "少女与战车",
+"cat": "curated",
+"title": "武部沙织",
+"kind": "exact",
+"rel": true,
+"src": "https://storage.moegirl.org.cn/moegirl/commons/9/96/%E7%9C%BC%E9%8F%A1%E6%B2%99%E7%B9%94.jpg",
+"w": 939,
+"h": 1200,
+"cats": [],
+"catmatch": false,
+"key": "f8a3b970b0685b",
+"raw": "/tmp/v220/dl/f8a3b970b0685b.bin",
+"orig": [
+939,
+1200
+],
+"fmt": "JPEG",
+"size": [
+704,
+900
+],
+"webp": "/tmp/v220/webp/f8a3b970b0685b.webp",
+"bytes": 102286
+},
+{
+"id": "c146523",
+"name": "五十铃华",
+"from": "少女与战车",
+"cat": "curated",
+"title": "五十铃华",
+"kind": "exact",
+"rel": true,
+"src": "https://storage.moegirl.org.cn/moegirl/commons/3/39/Pixiv_63610982.jpg",
+"w": 858,
+"h": 1200,
+"cats": [],
+"catmatch": false,
+"key": "ba2bf4f3aaa024",
+"raw": "/tmp/v220/dl/ba2bf4f3aaa024.bin",
+"orig": [
+858,
+1200
+],
+"fmt": "JPEG",
+"size": [
+643,
+900
+],
+"webp": "/tmp/v220/webp/ba2bf4f3aaa024.webp",
+"bytes": 76874
+},
+{
+"id": "c146524",
+"name": "西住真穗",
+"from": "少女与战车",
+"cat": "curated",
+"title": "西住真穗",
+"kind": "exact",
+"rel": true,
+"src": "https://storage.moegirl.org.cn/moegirl/commons/7/75/55255440_p0_master1200.jpg",
+"w": 850,
+"h": 1200,
+"cats": [],
+"catmatch": false,
+"key": "ded46ab6901789",
+"raw": "/tmp/v220/dl/ded46ab6901789.bin",
+"orig": [
+850,
+1200
+],
+"fmt": "JPEG",
+"size": [
+638,
+900
+],
+"webp": "/tmp/v220/webp/ded46ab6901789.webp",
+"bytes": 29782
+},
+{
+"id": "c146525",
+"name": "逸见艾丽卡",
+"from": "少女与战车",
+"cat": "curated",
+"title": "逸见艾丽卡",
+"kind": "exact",
+"rel": true,
+"src": "https://storage.moegirl.org.cn/moegirl/commons/c/c7/Pixiv_62529442.png",
+"w": 900,
+"h": 1200,
+"cats": [],
+"catmatch": false,
+"key": "53fe48ee21d7e9",
+"raw": "/tmp/v220/dl/53fe48ee21d7e9.bin",
+"orig": [
+900,
+1200
+],
+"fmt": "PNG",
+"size": [
+675,
+900
+],
+"webp": "/tmp/v220/webp/53fe48ee21d7e9.webp",
+"bytes": 64862
+},
+{
+"id": "c146527",
+"name": "宫藤芳佳",
+"from": "强袭魔女",
+"cat": "curated",
+"title": "宫藤芳佳",
+"kind": "exact",
+"rel": true,
+"src": "https://storage.moegirl.org.cn/moegirl/commons/3/3a/%E6%96%B0%E5%AE%AB%E8%97%A4%E8%8A%B3%E4%BD%B3.jpg",
+"w": 375,
+"h": 700,
+"cats": [
+"8月18日",
+"军人",
+"宫藤姓",
+"幼儿体型",
+"强袭魔女",
+"棕发",
+"棕瞳",
+"水手服配学校泳装",
+"治愈能力者",
+"狮子座",
+"福圆美里配音角色"
+],
+"catmatch": true,
+"key": "775f91367ed810",
+"raw": "/tmp/v220/dl/775f91367ed810.bin",
+"orig": [
+375,
+700
+],
+"fmt": "JPEG",
+"size": [
+375,
+700
+],
+"webp": "/tmp/v220/webp/775f91367ed810.webp",
+"bytes": 25432
+},
+{
+"id": "c146528",
+"name": "坂本美绪",
+"from": "强袭魔女",
+"cat": "curated",
+"title": "坂本美绪",
+"kind": "exact",
+"rel": true,
+"src": "https://storage.moegirl.org.cn/moegirl/commons/3/34/12823236pixiv%E4%BD%9C%E8%80%85%E3%81%8F%E3%81%BF%E3%81%A1%E3%82%87%E3%81%86.jpg",
+"w": 700,
+"h": 904,
+"cats": [],
+"catmatch": false,
+"key": "6afbd79d9a14b0",
+"raw": "/tmp/v220/dl/6afbd79d9a14b0.bin",
+"orig": [
+700,
+904
+],
+"fmt": "JPEG",
+"size": [
+697,
+900
+],
+"webp": "/tmp/v220/webp/6afbd79d9a14b0.webp",
+"bytes": 42388
+},
+{
+"id": "c146529",
+"name": "萨妮娅·V·利特维亚克",
+"from": "强袭魔女",
+"cat": "curated",
+"title": "萨妮娅·V·利特维亚克",
+"kind": "exact",
+"rel": true,
+"src": "https://storage.moegirl.org.cn/moegirl/commons/7/74/%E8%90%A8%E5%A6%AE%E5%A8%8511.png",
+"w": 500,
+"h": 720,
+"cats": [
+"8月18日",
+"军人",
+"强袭魔女",
+"门胁舞以配音角色",
+"阿卡林",
+"饰品尾巴",
+"饰品猫耳",
+"黑色连裤袜"
+],
+"catmatch": true,
+"key": "8c2bcb01338db1",
+"raw": "/tmp/v220/dl/8c2bcb01338db1.bin",
+"orig": [
+500,
+720
+],
+"fmt": "PNG",
+"size": [
+500,
+720
+],
+"webp": "/tmp/v220/webp/8c2bcb01338db1.webp",
+"bytes": 28620
+},
+{
+"id": "c146530",
+"name": "莉涅特·毕晓普",
+"from": "强袭魔女",
+"cat": "curated",
+"title": "莉涅特·毕晓普",
+"kind": "exact",
+"rel": true,
+"src": "https://storage.moegirl.org.cn/moegirl/commons/d/d8/Lynette_Bishop1947.jpg",
+"w": 450,
+"h": 635,
+"cats": [],
+"catmatch": false,
+"key": "8e6095b59dc3d0",
+"raw": "/tmp/v220/dl/8e6095b59dc3d0.bin",
+"orig": [
+450,
+635
+],
+"fmt": "JPEG",
+"size": [
+450,
+635
+],
+"webp": "/tmp/v220/webp/8e6095b59dc3d0.webp",
+"bytes": 17664
+},
+{
+"id": "c146531",
+"name": "佩琳·H·克洛斯特曼",
+"from": "强袭魔女",
+"cat": "curated",
+"title": "佩琳·H·克洛斯特曼",
+"kind": "exact",
+"rel": true,
+"src": "https://storage.moegirl.org.cn/moegirl/commons/d/d5/67351750_%E3%81%82%E3%82%93%E3%81%93%E5%BC%8F%E9%83%A8.jpg",
+"w": 975,
+"h": 1200,
+"cats": [
+"2月28日",
+"军人",
+"双鱼座",
+"大小姐",
+"强袭魔女",
+"泽城美雪配音角色",
+"眼镜",
+"贵族",
+"黑色连裤袜"
+],
+"catmatch": true,
+"key": "da044edfb66db6",
+"raw": "/tmp/v220/dl/da044edfb66db6.bin",
+"orig": [
+975,
+1200
+],
+"fmt": "JPEG",
+"size": [
+731,
+900
+],
+"webp": "/tmp/v220/webp/da044edfb66db6.webp",
+"bytes": 32780
+},
+{
+"id": "c146532",
+"name": "夏洛特·E·叶格",
+"from": "强袭魔女",
+"cat": "curated",
+"title": "夏洛特·E·叶格",
+"kind": "exact",
+"rel": true,
+"src": "https://storage.moegirl.org.cn/moegirl/commons/4/40/%E8%80%B6%E6%A0%BC%E5%B0%94.jpg",
+"w": 651,
+"h": 960,
+"cats": [],
+"catmatch": false,
+"key": "4089bcab21ff11",
+"raw": "/tmp/v220/dl/4089bcab21ff11.bin",
+"orig": [
+651,
+960
+],
+"fmt": "JPEG",
+"size": [
+610,
+900
+],
+"webp": "/tmp/v220/webp/4089bcab21ff11.webp",
+"bytes": 53866
+},
+{
+"id": "c146533",
+"name": "美墨渚",
+"from": "光之美少女",
+"cat": "curated",
+"title": "美墨渚",
+"kind": "exact",
+"rel": true,
+"src": "https://storage.moegirl.org.cn/moegirl/commons/a/ac/Cure_Black_GoGo_Dream_Live.png",
+"w": 241,
+"h": 379,
+"cats": [],
+"catmatch": false,
+"key": "327e73827ad653",
+"raw": "/tmp/v220/dl/327e73827ad653.bin",
+"orig": [
+241,
+379
+],
+"fmt": "PNG",
+"size": [
+241,
+379
+],
+"webp": "/tmp/v220/webp/327e73827ad653.webp",
+"bytes": 13188
+},
+{
+"id": "c146534",
+"name": "雪城穗乃香",
+"from": "光之美少女",
+"cat": "curated",
+"title": "雪城穗乃香",
+"kind": "exact",
+"rel": true,
+"src": "https://storage.moegirl.org.cn/moegirl/commons/6/6d/Cure_White_GoGo_Dream_Live.png",
+"w": 224,
+"h": 426,
+"cats": [],
+"catmatch": false,
+"key": "c07616970a244c",
+"raw": "/tmp/v220/dl/c07616970a244c.bin",
+"orig": [
+224,
+426
+],
+"fmt": "PNG",
+"size": [
+224,
+426
+],
+"webp": "/tmp/v220/webp/c07616970a244c.webp",
+"bytes": 17750
+},
+{
+"id": "c146536",
+"name": "水无月香恋",
+"from": "光之美少女",
+"cat": "curated",
+"title": "水无月香恋",
+"kind": "exact",
+"rel": true,
+"src": "https://storage.moegirl.org.cn/moegirl/commons/a/ad/Cure_aqua.jpg",
+"w": 864,
+"h": 1134,
+"cats": [],
+"catmatch": false,
+"key": "69d9c2640bc39a",
+"raw": "/tmp/v220/dl/69d9c2640bc39a.bin",
+"orig": [
+864,
+1134
+],
+"fmt": "JPEG",
+"size": [
+686,
+900
+],
+"webp": "/tmp/v220/webp/69d9c2640bc39a.webp",
+"bytes": 63920
+},
+{
+"id": "c146537",
+"name": "桃园爱",
+"from": "光之美少女",
+"cat": "curated",
+"title": "桃园爱",
+"kind": "exact",
+"rel": true,
+"src": "https://storage.moegirl.org.cn/moegirl/commons/3/3a/Cure_peach.jpg",
+"w": 710,
+"h": 1286,
+"cats": [],
+"catmatch": false,
+"key": "96ec081ca36910",
+"raw": "/tmp/v220/dl/96ec081ca36910.bin",
+"orig": [
+710,
+1286
+],
+"fmt": "JPEG",
+"size": [
+497,
+900
+],
+"webp": "/tmp/v220/webp/96ec081ca36910.webp",
+"bytes": 44628
+},
+{
+"id": "c146538",
+"name": "各务原抚子",
+"from": "摇曳露营",
+"cat": "curated",
+"title": "各务原抚子",
+"kind": "exact",
+"rel": true,
+"src": "https://storage.moegirl.org.cn/moegirl/commons/6/67/Chara1_full_Nadeshiko.png",
+"w": 700,
+"h": 974,
+"cats": [],
+"catmatch": false,
+"key": "a3201599e76769",
+"raw": "/tmp/v220/dl/a3201599e76769.bin",
+"orig": [
+700,
+974
+],
+"fmt": "PNG",
+"size": [
+647,
+900
+],
+"webp": "/tmp/v220/webp/a3201599e76769.webp",
+"bytes": 25512
+},
+{
+"id": "c146539",
+"name": "志摩凛",
+"from": "摇曳露营",
+"cat": "curated",
+"title": "志摩凛",
+"kind": "exact",
+"rel": true,
+"src": "https://storage.moegirl.org.cn/moegirl/commons/0/00/Chara2_full_Rin.png",
+"w": 700,
+"h": 974,
+"cats": [],
+"catmatch": false,
+"key": "3efec6ccc3825a",
+"raw": "/tmp/v220/dl/3efec6ccc3825a.bin",
+"orig": [
+700,
+974
+],
+"fmt": "PNG",
+"size": [
+647,
+900
+],
+"webp": "/tmp/v220/webp/3efec6ccc3825a.webp",
+"bytes": 19250
+},
+{
+"id": "c146540",
+"name": "犬山葵",
+"from": "摇曳露营",
+"cat": "curated",
+"title": "犬山葵",
+"kind": "exact",
+"rel": true,
+"src": "https://storage.moegirl.org.cn/moegirl/commons/3/33/Chara4_full_aoi.png",
+"w": 700,
+"h": 974,
+"cats": [],
+"catmatch": false,
+"key": "bc727eb1507e90",
+"raw": "/tmp/v220/dl/bc727eb1507e90.bin",
+"orig": [
+700,
+974
+],
+"fmt": "PNG",
+"size": [
+647,
+900
+],
+"webp": "/tmp/v220/webp/bc727eb1507e90.webp",
+"bytes": 23712
+},
+{
+"id": "c146541",
+"name": "齐藤惠那",
+"from": "摇曳露营",
+"cat": "curated",
+"title": "齐藤惠那",
+"kind": "exact",
+"rel": true,
+"src": "https://storage.moegirl.org.cn/moegirl/commons/2/21/Chara5_full_ena.png",
+"w": 700,
+"h": 974,
+"cats": [],
+"catmatch": false,
+"key": "14e030962ef593",
+"raw": "/tmp/v220/dl/14e030962ef593.bin",
+"orig": [
+700,
+974
+],
+"fmt": "PNG",
+"size": [
+647,
+900
+],
+"webp": "/tmp/v220/webp/14e030962ef593.webp",
+"bytes": 18408
+},
+{
+"id": "c146542",
+"name": "土岐绫乃",
+"from": "摇曳露营",
+"cat": "curated",
+"title": "土岐绫乃",
+"kind": "exact",
+"rel": true,
+"src": "https://storage.moegirl.org.cn/moegirl/commons/b/b4/Chara6_full_ayano.png",
+"w": 700,
+"h": 974,
+"cats": [],
+"catmatch": false,
+"key": "20dfc90c889f80",
+"raw": "/tmp/v220/dl/20dfc90c889f80.bin",
+"orig": [
+700,
+974
+],
+"fmt": "PNG",
+"size": [
+647,
+900
+],
+"webp": "/tmp/v220/webp/20dfc90c889f80.webp",
+"bytes": 21094
+},
+{
+"id": "c146543",
+"name": "水濑伊织",
+"from": "偶像大师",
+"cat": "curated",
+"title": "水濑伊织",
+"kind": "exact",
+"rel": true,
+"src": "https://storage.moegirl.org.cn/moegirl/commons/6/60/N_%E6%B0%B4%E7%80%AC%E4%BC%8A%E7%B9%94.png",
+"w": 642,
+"h": 802,
+"cats": [],
+"catmatch": false,
+"key": "29586b2c0790ed",
+"raw": "/tmp/v220/dl/29586b2c0790ed.bin",
+"orig": [
+642,
+802
+],
+"fmt": "PNG",
+"size": [
+642,
+802
+],
+"webp": "/tmp/v220/webp/29586b2c0790ed.webp",
+"bytes": 62858
+},
+{
+"id": "c146544",
+"name": "三浦梓",
+"from": "偶像大师",
+"cat": "curated",
+"title": "三浦梓",
+"kind": "exact",
+"rel": true,
+"src": "https://storage.moegirl.org.cn/moegirl/commons/6/61/N_%E4%B8%89%E6%B5%A6%E3%81%82%E3%81%9A%E3%81%95.png",
+"w": 642,
+"h": 802,
+"cats": [
+"7月19日",
+"O型",
+"三浦姓",
+"偶像(萌属性)",
+"偶像大师 百万现场系列",
+"偶像大师本家系列",
+"凉鞋",
+"剪发",
+"口癖",
+"吊坠",
+"吸引动物"
+],
+"catmatch": true,
+"key": "95ea0541986412",
+"raw": "/tmp/v220/dl/95ea0541986412.bin",
+"orig": [
+642,
+802
+],
+"fmt": "PNG",
+"size": [
+642,
+802
+],
+"webp": "/tmp/v220/webp/95ea0541986412.webp",
+"bytes": 54576
+},
+{
+"id": "c146545",
+"name": "萩原雪步",
+"from": "偶像大师",
+"cat": "curated",
+"title": "萩原雪步",
+"kind": "exact",
+"rel": true,
+"src": "https://storage.moegirl.org.cn/moegirl/commons/4/4c/N_%E8%90%A9%E5%8E%9F%E9%9B%AA%E6%AD%A9.png",
+"w": 642,
+"h": 802,
+"cats": [
+"12月24日",
+"A型",
+"偶像(萌属性)",
+"偶像大师 百万现场系列",
+"偶像大师本家系列",
+"大小姐",
+"带有失效视频的条目",
+"异性恐惧症",
+"弱气",
+"怕羞",
+"摩羯座",
+"棕发"
+],
+"catmatch": true,
+"key": "752cb8e4682b84",
+"raw": "/tmp/v220/dl/752cb8e4682b84.bin",
+"orig": [
+642,
+802
+],
+"fmt": "PNG",
+"size": [
+642,
+802
+],
+"webp": "/tmp/v220/webp/752cb8e4682b84.webp",
+"bytes": 51778
+},
+{
+"id": "c146546",
+"name": "进藤光",
+"from": "棋魂",
+"cat": "curated",
+"title": "进藤光",
+"kind": "exact",
+"rel": true,
+"src": "https://storage.moegirl.org.cn/moegirl/commons/5/5f/%E8%BF%9B%E8%97%A4%E5%85%89.jpg",
+"w": 425,
+"h": 645,
+"cats": [],
+"catmatch": false,
+"key": "3641c9e3dadb70",
+"raw": "/tmp/v220/dl/3641c9e3dadb70.bin",
+"orig": [
+425,
+645
+],
+"fmt": "JPEG",
+"size": [
+425,
+645
+],
+"webp": "/tmp/v220/webp/3641c9e3dadb70.webp",
+"bytes": 30812
+},
+{
+"id": "c146548",
+"name": "塔矢亮",
+"from": "棋魂",
+"cat": "curated",
+"title": "塔矢亮",
+"kind": "exact",
+"rel": true,
+"src": "https://storage.moegirl.org.cn/moegirl/commons/6/60/%E5%A1%94%E7%9F%A2%E4%BA%AE.jpg",
+"w": 640,
+"h": 480,
+"cats": [],
+"catmatch": false,
+"key": "a67974086824e0",
+"raw": "/tmp/v220/dl/a67974086824e0.bin",
+"orig": [
+640,
+480
+],
+"fmt": "JPEG",
+"size": [
+640,
+480
+],
+"webp": "/tmp/v220/webp/a67974086824e0.webp",
+"bytes": 19788
+},
+{
+"id": "c146550",
+"name": "赤羽业",
+"from": "暗杀教室",
+"cat": "curated",
+"title": "赤羽业",
+"kind": "exact",
+"rel": true,
+"src": "https://storage.moegirl.org.cn/moegirl/commons/1/1c/53399977.png",
+"w": 800,
+"h": 480,
+"cats": [],
+"catmatch": false,
+"key": "702dde0b04441a",
+"raw": "/tmp/v220/dl/702dde0b04441a.bin",
+"orig": [
+800,
+480
+],
+"fmt": "PNG",
+"size": [
+800,
+480
+],
+"webp": "/tmp/v220/webp/702dde0b04441a.webp",
+"bytes": 40008
+},
+{
+"id": "c146551",
+"name": "茅野枫",
+"from": "暗杀教室",
+"cat": "curated",
+"title": "茅野枫",
+"kind": "exact",
+"rel": true,
+"src": "https://storage.moegirl.org.cn/moegirl/commons/a/a4/Pixiv35978303.jpg",
+"w": 480,
+"h": 682,
+"cats": [],
+"catmatch": false,
+"key": "43714f58df5e0f",
+"raw": "/tmp/v220/dl/43714f58df5e0f.bin",
+"orig": [
+480,
+682
+],
+"fmt": "JPEG",
+"size": [
+480,
+682
+],
+"webp": "/tmp/v220/webp/43714f58df5e0f.webp",
+"bytes": 88610
+},
+{
+"id": "c146552",
+"name": "乌间惟臣",
+"from": "暗杀教室",
+"cat": "curated",
+"title": "乌间惟臣",
+"kind": "exact",
+"rel": true,
+"src": "https://storage.moegirl.org.cn/moegirl/commons/4/4d/Ansatsu_chara2.png",
+"w": 535,
+"h": 1161,
+"cats": [],
+"catmatch": false,
+"key": "8a3e328483b999",
+"raw": "/tmp/v220/dl/8a3e328483b999.bin",
+"orig": [
+535,
+1161
+],
+"fmt": "PNG",
+"size": [
+415,
+900
+],
+"webp": "/tmp/v220/webp/8a3e328483b999.webp",
+"bytes": 12848
+},
+{
+"id": "c146553",
+"name": "伊莉娜·耶拉比琪",
+"from": "暗杀教室",
+"cat": "curated",
+"title": "伊莉娜·耶拉比琪",
+"kind": "exact",
+"rel": true,
+"src": "https://storage.moegirl.org.cn/moegirl/commons/a/af/%E4%BC%8A%E8%8E%89%E5%A8%9C%C2%B7%E8%80%B6%E6%8B%89%E6%AF%94%E7%90%AA.png",
+"w": 771,
+"h": 466,
+"cats": [],
+"catmatch": false,
+"key": "c6bbf79457312a",
+"raw": "/tmp/v220/dl/c6bbf79457312a.bin",
+"orig": [
+771,
+466
+],
+"fmt": "PNG",
+"size": [
+771,
+466
+],
+"webp": "/tmp/v220/webp/c6bbf79457312a.webp",
+"bytes": 42974
+},
+{
+"id": "c146555",
+"name": "川本日向",
+"from": "三月的狮子",
+"cat": "curated",
+"title": "川本日向",
+"kind": "exact",
+"rel": true,
+"src": "https://storage.moegirl.org.cn/moegirl/commons/7/7d/Kawamoto_hinata.PNG",
+"w": 763,
+"h": 975,
+"cats": [
+"3月的狮子",
+"元气",
+"剪发",
+"双马尾",
+"呆毛",
+"川本姓",
+"棕发",
+"棕瞳",
+"短发",
+"红晕",
+"花泽香菜配音角色"
+],
+"catmatch": false,
+"key": "a39d64a1b8f800",
+"raw": "/tmp/v220/dl/a39d64a1b8f800.bin",
+"orig": [
+763,
+975
+],
+"fmt": "PNG",
+"size": [
+704,
+900
+],
+"webp": "/tmp/v220/webp/a39d64a1b8f800.webp",
+"bytes": 54178
+},
+{
+"id": "c146557",
+"name": "城户丈",
+"from": "数码宝贝",
+"cat": "curated",
+"title": "城户丈",
+"kind": "exact",
+"rel": true,
+"src": "https://storage.moegirl.org.cn/moegirl/commons/1/16/%E3%80%8ALAST_EVOLUTION_%E7%BB%8A%E3%80%8B%E5%9F%8E%E6%88%B7%E4%B8%88.jpg",
+"w": 866,
+"h": 1152,
+"cats": [
+"城户姓",
+"手表",
+"数码宝贝系列",
+"池田纯矢配音角色",
+"眼镜",
+"草尾毅配音角色",
+"菊池正美配音角色",
+"蓝发"
+],
+"catmatch": true,
+"key": "00a4003381abad",
+"raw": "/tmp/v220/dl/00a4003381abad.bin",
+"orig": [
+866,
+1152
+],
+"fmt": "JPEG",
+"size": [
+677,
+900
+],
+"webp": "/tmp/v220/webp/00a4003381abad.webp",
+"bytes": 40322
+},
+{
+"id": "c146558",
+"name": "高石岳",
+"from": "数码宝贝",
+"cat": "curated",
+"title": "高石岳",
+"kind": "exact",
+"rel": true,
+"src": "https://storage.moegirl.org.cn/moegirl/commons/d/d3/%E3%80%8ALAST_EVOLUTION_%E7%BB%8A%E3%80%8B%E9%AB%98%E7%9F%B3%E5%B2%B3.png",
+"w": 700,
+"h": 932,
+"cats": [
+"小西宽子配音角色",
+"山本泰辅配音角色",
+"平田广明配音角色",
+"数码宝贝系列",
+"榎木淳弥配音角色",
+"潘惠美配音角色",
+"高石姓"
+],
+"catmatch": true,
+"key": "06f56a22d05c12",
+"raw": "/tmp/v220/dl/06f56a22d05c12.bin",
+"orig": [
+700,
+932
+],
+"fmt": "PNG",
+"size": [
+676,
+900
+],
+"webp": "/tmp/v220/webp/06f56a22d05c12.webp",
+"bytes": 45816
+},
+{
+"id": "c146595",
+"name": "大老板",
+"from": "九龙城寨之围城",
+"cat": "curated",
+"title": "大老板",
+"kind": "exact",
+"rel": true,
+"src": "https://storage.moegirl.org.cn/moegirl/commons/3/30/43308585_321318885331123_7483816354704283190_n.jpg",
+"w": 600,
+"h": 600,
+"cats": [],
+"catmatch": false,
+"key": "2a60b5e8aa8d47",
+"raw": "/tmp/v220/dl/2a60b5e8aa8d47.bin",
+"orig": [
+600,
+600
+],
+"fmt": "JPEG",
+"size": [
+600,
+600
+],
+"webp": "/tmp/v220/webp/2a60b5e8aa8d47.webp",
+"bytes": 49904
+},
+{
+"id": "c146645",
+"name": "若兰",
+"from": "步步惊心",
+"cat": "curated",
+"title": "若兰",
+"kind": "exact",
+"rel": true,
+"src": "https://storage.moegirl.org.cn/moegirl/commons/4/43/%E8%8B%A5%E5%85%B0.png",
+"w": 1004,
+"h": 920,
+"cats": [],
+"catmatch": false,
+"key": "dbf34bf465ac1f",
+"raw": "/tmp/v220/dl/dbf34bf465ac1f.bin",
+"orig": [
+1004,
+920
+],
+"fmt": "PNG",
+"size": [
+900,
+825
+],
+"webp": "/tmp/v220/webp/dbf34bf465ac1f.webp",
+"bytes": 62806
+},
+{
+"id": "c146649",
+"name": "黑娃",
+"from": "白鹿原",
+"cat": "curated",
+"title": "黑娃",
+"kind": "exact",
+"rel": true,
+"src": "https://storage.moegirl.org.cn/moegirl/commons/a/a9/%E6%B0%91%E9%96%93%E9%AC%BC%E8%A1%93S3EP1_%E9%BB%91%E5%A8%83.jpg",
+"w": 1438,
+"h": 811,
+"cats": [],
+"catmatch": false,
+"key": "8ec8767df004e1",
+"raw": "/tmp/v220/dl/8ec8767df004e1.bin",
+"orig": [
+1438,
+811
+],
+"fmt": "JPEG",
+"size": [
+900,
+508
+],
+"webp": "/tmp/v220/webp/8ec8767df004e1.webp",
+"bytes": 24894
+},
+{
+"id": "c146667",
+"name": "汉克·安德森",
+"from": "底特律：变人",
+"cat": "curated",
+"title": "汉克·安德森",
+"kind": "exact",
+"rel": true,
+"src": "https://storage.moegirl.org.cn/moegirl/commons/9/9b/Hank_mid-credit_cutscene.png",
+"w": 1280,
+"h": 716,
+"cats": [],
+"catmatch": false,
+"key": "d4e5ee49919292",
+"raw": "/tmp/v220/dl/d4e5ee49919292.bin",
+"orig": [
+1280,
+716
+],
+"fmt": "PNG",
+"size": [
+900,
+503
+],
+"webp": "/tmp/v220/webp/d4e5ee49919292.webp",
+"bytes": 11712
+},
+{
+"id": "c146678",
+"name": "奥尔芬",
+"from": "破晓传说",
+"cat": "curated",
+"title": "奥尔芬",
+"kind": "exact",
+"rel": true,
+"src": "https://storage.moegirl.org.cn/moegirl/commons/6/69/TALES_alphen.png",
+"w": 1125,
+"h": 1691,
+"cats": [],
+"catmatch": false,
+"key": "3948636d3e8b5a",
+"raw": "/tmp/v220/dl/3948636d3e8b5a.bin",
+"orig": [
+1125,
+1691
+],
+"fmt": "PNG",
+"size": [
+599,
+900
+],
+"webp": "/tmp/v220/webp/3948636d3e8b5a.webp",
+"bytes": 44332
+},
+{
+"id": "c146680",
+"name": "琳薇尔",
+"from": "破晓传说",
+"cat": "curated",
+"title": "琳薇尔",
+"kind": "exact",
+"rel": true,
+"src": "https://storage.moegirl.org.cn/moegirl/commons/d/d7/TALES_rinwell.png",
+"w": 570,
+"h": 1419,
+"cats": [],
+"catmatch": false,
+"key": "9e148cae811a0f",
+"raw": "/tmp/v220/dl/9e148cae811a0f.bin",
+"orig": [
+570,
+1419
+],
+"fmt": "PNG",
+"size": [
+362,
+900
+],
+"webp": "/tmp/v220/webp/9e148cae811a0f.webp",
+"bytes": 44202
+},
+{
+"id": "c146695",
+"name": "达米尔",
+"from": "地铁：离去",
+"cat": "curated",
+"title": "达米尔",
+"kind": "exact",
+"rel": true,
+"src": "https://storage.moegirl.org.cn/moegirl/commons/9/9b/DamirMetroExodus.png",
+"w": 296,
+"h": 480,
+"cats": [],
+"catmatch": false,
+"key": "5940effbcaa969",
+"raw": "/tmp/v220/dl/5940effbcaa969.bin",
+"orig": [
+296,
+480
+],
+"fmt": "PNG",
+"size": [
+296,
+480
+],
+"webp": "/tmp/v220/webp/5940effbcaa969.webp",
+"bytes": 16768
+},
+{
+"id": "c146706",
+"name": "瑞琪",
+"from": "往日不再",
+"cat": "curated",
+"title": "瑞琪",
+"kind": "exact",
+"rel": true,
+"src": "https://storage.moegirl.org.cn/moegirl/commons/5/5d/%E5%A4%A7%E5%B0%8F%E7%91%9E%E7%90%AA%E5%92%8C%E9%B8%A2%E5%B0%BE%E8%8A%B1.jpeg",
+"w": 1680,
+"h": 2147,
+"cats": [
+"3月13日",
+"刀剑",
+"刘杰配音角色",
+"双鱼座",
+"徐翔配音角色"
+],
+"catmatch": false,
+"key": "03e179132a87db",
+"raw": "/tmp/v220/dl/03e179132a87db.bin",
+"orig": [
+1680,
+2147
+],
+"fmt": "JPEG",
+"size": [
+704,
+900
+],
+"webp": "/tmp/v220/webp/03e179132a87db.webp",
+"bytes": 54642
+},
+{
+"id": "c146757",
+"name": "徐良",
+"from": "华语乐坛",
+"cat": "curated",
+"title": "徐良",
+"kind": "exact",
+"rel": true,
+"src": "https://storage.moegirl.org.cn/moegirl/commons/d/d3/%E5%BE%90%E8%89%AF.jpg",
+"w": 1125,
+"h": 1687,
+"cats": [],
+"catmatch": false,
+"key": "ea89cde64126e4",
+"raw": "/tmp/v220/dl/ea89cde64126e4.bin",
+"orig": [
+1125,
+1687
+],
+"fmt": "JPEG",
+"size": [
+600,
+900
+],
+"webp": "/tmp/v220/webp/ea89cde64126e4.webp",
+"bytes": 37988
+},
+{
+"id": "c146796",
+"name": "曹植",
+"from": "中国历史",
+"cat": "curated",
+"title": "曹植",
+"kind": "exact",
+"rel": true,
+"src": "https://storage.moegirl.org.cn/moegirl/commons/a/a1/%E6%9B%B9%E6%A4%8D_%E6%B4%9B%E7%A5%9E%E8%B5%8B%E5%9B%BE.jpg",
+"w": 312,
+"h": 598,
+"cats": [],
+"catmatch": false,
+"key": "bfe9d3a20398e1",
+"raw": "/tmp/v220/dl/bfe9d3a20398e1.bin",
+"orig": [
+312,
+598
+],
+"fmt": "JPEG",
+"size": [
+312,
+598
+],
+"webp": "/tmp/v220/webp/bfe9d3a20398e1.webp",
+"bytes": 72502
+},
+{
+"id": "c146820",
+"name": "吉冈里帆",
+"from": "日本名人",
+"cat": "curated",
+"title": "吉冈里帆",
+"kind": "exact",
+"rel": true,
+"src": "https://storage.moegirl.org.cn/moegirl/commons/1/18/YoshiokaRiho.jpeg",
+"w": 1005,
+"h": 1435,
+"cats": [],
+"catmatch": false,
+"key": "33c98316803e6e",
+"raw": "/tmp/v220/dl/33c98316803e6e.bin",
+"orig": [
+1005,
+1435
+],
+"fmt": "JPEG",
+"size": [
+630,
+900
+],
+"webp": "/tmp/v220/webp/33c98316803e6e.webp",
+"bytes": 31912
+},
+{
+"id": "c146822",
+"name": "广濑铃",
+"from": "日本名人",
+"cat": "curated",
+"title": "广濑铃",
+"kind": "exact",
+"rel": true,
+"src": "https://storage.moegirl.org.cn/moegirl/commons/e/ee/%E5%B9%BF%E6%BF%91%E9%93%83.jpeg",
+"w": 1000,
+"h": 936,
+"cats": [
+"1998年出生",
+"6月19日",
+"广濑姓",
+"配音演员"
+],
+"catmatch": true,
+"key": "03467ff340db74",
+"raw": "/tmp/v220/dl/03467ff340db74.bin",
+"orig": [
+1000,
+936
+],
+"fmt": "JPEG",
+"size": [
+900,
+842
+],
+"webp": "/tmp/v220/webp/03467ff340db74.webp",
+"bytes": 60738
+},
+{
+"id": "c146823",
+"name": "斋藤飞鸟",
+"from": "日本名人",
+"cat": "curated",
+"title": "斋藤飞鸟",
+"kind": "exact",
+"rel": true,
+"src": "https://storage.moegirl.org.cn/moegirl/commons/3/3a/%E6%8A%96%E9%9B%AA%E9%B8%9F.jpg",
+"w": 580,
+"h": 790,
+"cats": [],
+"catmatch": false,
+"key": "2e354a82b822ad",
+"raw": "/tmp/v220/dl/2e354a82b822ad.bin",
+"orig": [
+580,
+790
+],
+"fmt": "JPEG",
+"size": [
+580,
+790
+],
+"webp": "/tmp/v220/webp/2e354a82b822ad.webp",
+"bytes": 29742
+},
+{
+"id": "c146824",
+"name": "花泽香菜",
+"from": "日本名人",
+"cat": "curated",
+"title": "花泽香菜",
+"kind": "exact",
+"rel": true,
+"src": "https://storage.moegirl.org.cn/moegirl/commons/b/b0/%E3%81%AF%E3%81%AA%E3%81%96%E3%82%8F%E3%81%8B%E3%81%AA.png",
+"w": 1704,
+"h": 2556,
+"cats": [
+"1989年出生",
+"2月25日",
+"歌手",
+"花泽姓",
+"配音演员"
+],
+"catmatch": true,
+"key": "528dd45349949e",
+"raw": "/tmp/v220/dl/528dd45349949e.bin",
+"orig": [
+1704,
+2556
+],
+"fmt": "PNG",
+"size": [
+600,
+900
+],
+"webp": "/tmp/v220/webp/528dd45349949e.webp",
+"bytes": 33646
+},
+{
+"id": "c146834",
+"name": "凡尔纳",
+"from": "世界文学",
+"cat": "curated",
+"title": "凡尔纳",
+"kind": "exact",
+"rel": true,
+"src": "https://storage.moegirl.org.cn/moegirl/commons/c/c5/%E6%96%B0%E6%9C%88%E5%90%8C%E8%A1%8C-%E5%87%A1%E5%B0%94%E7%BA%B3-%E9%BB%98%E8%AE%A4%E8%A3%85%E6%9D%9F.jpg",
+"w": 1080,
+"h": 1920,
+"cats": [],
+"catmatch": false,
+"key": "665266f0640311",
+"raw": "/tmp/v220/dl/665266f0640311.bin",
+"orig": [
+1080,
+1920
+],
+"fmt": "JPEG",
+"size": [
+506,
+900
+],
+"webp": "/tmp/v220/webp/665266f0640311.webp",
+"bytes": 97754
+},
+{
+"id": "x00062",
+"name": "小龙女",
+"from": "神雕侠侣",
+"cat": "extra",
+"title": "小龙女(神雕侠侣)",
+"kind": "paren",
+"rel": true,
+"src": "https://storage.moegirl.org.cn/moegirl/commons/6/6f/%E5%B0%8F%E9%BE%99%E5%A5%B3.jpg",
+"w": 1253,
+"h": 959,
+"cats": [],
+"catmatch": false,
+"key": "4b20b6de5d5b1b",
+"raw": "/tmp/v220/dl/4b20b6de5d5b1b.bin",
+"orig": [
+1253,
+959
+],
+"fmt": "JPEG",
+"size": [
+900,
+689
+],
+"webp": "/tmp/v220/webp/4b20b6de5d5b1b.webp",
+"bytes": 55448
+},
+{
+"id": "x00088",
+"name": "景天",
+"from": "仙剑奇侠传三",
+"cat": "extra",
+"title": "景天(仙剑奇侠传)",
+"kind": "paren",
+"rel": true,
+"src": "https://storage.moegirl.org.cn/moegirl/commons/9/98/%E6%99%AF%E5%A4%A9.PNG",
+"w": 966,
+"h": 742,
+"cats": [],
+"catmatch": false,
+"key": "13d6d850d9ea4e",
+"raw": "/tmp/v220/dl/13d6d850d9ea4e.bin",
+"orig": [
+966,
+742
+],
+"fmt": "PNG",
+"size": [
+900,
+691
+],
+"webp": "/tmp/v220/webp/13d6d850d9ea4e.webp",
+"bytes": 36288
+},
+{
+"id": "x00096",
+"name": "龙葵",
+"from": "仙剑奇侠传三",
+"cat": "extra",
+"title": "龙葵(仙剑奇侠传)",
+"kind": "paren",
+"rel": true,
+"src": "https://storage.moegirl.org.cn/moegirl/commons/5/5b/1313372591_88686300.jpg",
+"w": 450,
+"h": 752,
+"cats": [
+"中长发",
+"仙剑奇侠传系列",
+"兄控",
+"公主",
+"凛娇",
+"单纯",
+"双胞胎",
+"双重人格",
+"发带",
+"坦率",
+"多重人格",
+"天然黑"
+],
+"catmatch": true,
+"key": "2bad5d3ad885bf",
+"raw": "/tmp/v220/dl/2bad5d3ad885bf.bin",
+"orig": [
+450,
+752
+],
+"fmt": "JPEG",
+"size": [
+450,
+752
+],
+"webp": "/tmp/v220/webp/2bad5d3ad885bf.webp",
+"bytes": 37146
+},
+{
+"id": "x00167",
+"name": "幻视",
+"from": "漫威",
+"cat": "extra",
+"title": "幻视(漫威)",
+"kind": "paren",
+"rel": true,
+"src": "https://storage.moegirl.org.cn/moegirl/commons/e/ea/Avengers_Vol_4_24.1.jpg",
+"w": 258,
+"h": 387,
+"cats": [],
+"catmatch": false,
+"key": "ab6a8a9733b240",
+"raw": "/tmp/v220/dl/ab6a8a9733b240.bin",
+"orig": [
+258,
+387
+],
+"fmt": "JPEG",
+"size": [
+258,
+387
+],
+"webp": "/tmp/v220/webp/ab6a8a9733b240.webp",
+"bytes": 23944
+},
+{
+"id": "x00178",
+"name": "超人",
+"from": "DC",
+"cat": "extra",
+"title": "超人(DC漫画)",
+"kind": "paren",
+"rel": true,
+"src": "https://storage.moegirl.org.cn/moegirl/commons/3/38/Superman_For_Tomorrow.jpg",
+"w": 794,
+"h": 1191,
+"cats": [],
+"catmatch": false,
+"key": "32ccdd003c9b9b",
+"raw": "/tmp/v220/dl/32ccdd003c9b9b.bin",
+"orig": [
+794,
+1191
+],
+"fmt": "JPEG",
+"size": [
+600,
+900
+],
+"webp": "/tmp/v220/webp/32ccdd003c9b9b.webp",
+"bytes": 98002
+},
+{
+"id": "x00185",
+"name": "谜语人",
+"from": "DC",
+"cat": "extra",
+"title": "谜语人(DC漫画)",
+"kind": "paren",
+"rel": true,
+"src": "https://storage.moegirl.org.cn/moegirl/commons/3/31/RiddlerDC.jpeg",
+"w": 300,
+"h": 447,
+"cats": [],
+"catmatch": false,
+"key": "000d26ec1b0de8",
+"raw": "/tmp/v220/dl/000d26ec1b0de8.bin",
+"orig": [
+300,
+447
+],
+"fmt": "JPEG",
+"size": [
+300,
+447
+],
+"webp": "/tmp/v220/webp/000d26ec1b0de8.webp",
+"bytes": 18296
+},
+{
+"id": "x00189",
+"name": "渡鸦",
+"from": "DC",
+"cat": "extra",
+"title": "渡鸦(DC漫画)",
+"kind": "paren",
+"rel": true,
+"src": "https://storage.moegirl.org.cn/moegirl/commons/3/34/Raven1.jpg",
+"w": 1543,
+"h": 2000,
+"cats": [],
+"catmatch": false,
+"key": "4232b72a1dd4d4",
+"raw": "/tmp/v220/dl/4232b72a1dd4d4.bin",
+"orig": [
+1543,
+2000
+],
+"fmt": "JPEG",
+"size": [
+694,
+900
+],
+"webp": "/tmp/v220/webp/4232b72a1dd4d4.webp",
+"bytes": 31328
+},
+{
+"id": "x00236",
+"name": "华生",
+"from": "福尔摩斯探案",
+"cat": "extra",
+"title": "华生(大侦探福尔马林)",
+"kind": "paren",
+"rel": true,
+"src": "https://storage.moegirl.org.cn/moegirl/commons/d/db/%E5%8D%8E%E7%94%9F%E9%A2%98%E5%9B%BE5%E6%97%A0%E5%AD%97.jpg",
+"w": 348,
+"h": 452,
+"cats": [],
+"catmatch": false,
+"key": "5383a264b4c89b",
+"raw": "/tmp/v220/dl/5383a264b4c89b.bin",
+"orig": [
+348,
+452
+],
+"fmt": "JPEG",
+"size": [
+348,
+452
+],
+"webp": "/tmp/v220/webp/5383a264b4c89b.webp",
+"bytes": 38200
+},
+{
+"id": "x00261",
+"name": "奥特曼",
+"from": "奥特曼",
+"cat": "extra",
+"title": "奥特曼(新·奥特曼)",
+"kind": "paren",
+"rel": true,
+"src": "https://storage.moegirl.org.cn/moegirl/commons/9/9c/Shin_Ultraman_Profile.jpg",
+"w": 1000,
+"h": 500,
+"cats": [],
+"catmatch": false,
+"key": "bcccb0c775efb0",
+"raw": "/tmp/v220/dl/bcccb0c775efb0.bin",
+"orig": [
+1000,
+500
+],
+"fmt": "JPEG",
+"size": [
+900,
+450
+],
+"webp": "/tmp/v220/webp/bcccb0c775efb0.webp",
+"bytes": 34764
+},
+{
+"id": "x00363",
+"name": "卡比",
+"from": "星之卡比",
+"cat": "extra",
+"title": "卡比(星之卡比)",
+"kind": "paren",
+"rel": true,
+"src": "https://storage.moegirl.org.cn/moegirl/commons/4/4f/%E3%80%90id62257518%EF%BC%8C%E4%BD%9C%E8%80%85%E3%83%9D%E3%83%B3%E3%80%91%E5%8D%A1%E6%AF%94.png",
+"w": 1600,
+"h": 1200,
+"cats": [],
+"catmatch": false,
+"key": "14ca21aa397a5a",
+"raw": "/tmp/v220/dl/14ca21aa397a5a.bin",
+"orig": [
+1600,
+1200
+],
+"fmt": "PNG",
+"size": [
+900,
+675
+],
+"webp": "/tmp/v220/webp/14ca21aa397a5a.webp",
+"bytes": 27792
+},
+{
+"id": "x00388",
+"name": "但丁",
+"from": "鬼泣",
+"cat": "extra",
+"title": "但丁(鬼泣)",
+"kind": "paren",
+"rel": true,
+"src": "https://storage.moegirl.org.cn/moegirl/commons/f/fc/Dante_Sama.png",
+"w": 1936,
+"h": 4662,
+"cats": [],
+"catmatch": false,
+"key": "f993983115c911",
+"raw": "/tmp/v220/dl/f993983115c911.bin",
+"orig": [
+1936,
+4662
+],
+"fmt": "PNG",
+"size": [
+374,
+900
+],
+"webp": "/tmp/v220/webp/f993983115c911.webp",
+"bytes": 29092
+},
+{
+"id": "x00445",
+"name": "一辉",
+"from": "圣斗士星矢",
+"cat": "extra",
+"title": "一辉(圣斗士星矢)",
+"kind": "paren",
+"rel": true,
+"src": "https://storage.moegirl.org.cn/moegirl/commons/7/7f/9939D007-A125-4C46-A091-1CC5E9DE145C.jpeg",
+"w": 614,
+"h": 430,
+"cats": [],
+"catmatch": false,
+"key": "a668562cbf7975",
+"raw": "/tmp/v220/dl/a668562cbf7975.bin",
+"orig": [
+614,
+430
+],
+"fmt": "JPEG",
+"size": [
+614,
+430
+],
+"webp": "/tmp/v220/webp/a668562cbf7975.webp",
+"bytes": 46828
+},
+{
+"id": "x00476",
+"name": "可可",
+"from": "尖帽子的魔法工房",
+"cat": "extra",
+"title": "可可(尖帽子的魔法工坊)",
+"kind": "paren",
+"rel": true,
+"src": "https://storage.moegirl.org.cn/moegirl/commons/0/00/Tongari_coco.png",
+"w": 642,
+"h": 938,
+"cats": [],
+"catmatch": false,
+"key": "5bc79938bc264b",
+"raw": "/tmp/v220/dl/5bc79938bc264b.bin",
+"orig": [
+642,
+938
+],
+"fmt": "PNG",
+"size": [
+616,
+900
+],
+"webp": "/tmp/v220/webp/5bc79938bc264b.webp",
+"bytes": 82438
+},
+{
+"id": "c143339",
+"name": "电次",
+"from": "电锯人",
+"cat": "curated",
+"title": "电次(电锯人)",
+"kind": "paren:电锯人",
+"rel": true,
+"src": "https://storage.moegirl.org.cn/moegirl/commons/6/66/%E6%88%91%E6%83%B3%E5%81%9A%E7%8E%9B%E5%A5%87%E7%8E%9B%E5%B0%8F%E5%A7%90%E7%9A%84%E7%8B%97.jpg",
+"w": 1034,
+"h": 1470,
+"cats": [],
+"catmatch": false,
+"key": "d820d861cb1398",
+"raw": "/tmp/v220/dl/d820d861cb1398.bin",
+"orig": [
+1034,
+1470
+],
+"fmt": "JPEG",
+"size": [
+633,
+900
+],
+"webp": "/tmp/v220/webp/d820d861cb1398.webp",
+"bytes": 90472
+},
+{
+"id": "c143343",
+"name": "岸边",
+"from": "电锯人",
+"cat": "curated",
+"title": "岸边(电锯人)",
+"kind": "paren:电锯人",
+"rel": true,
+"src": "https://storage.moegirl.org.cn/moegirl/commons/c/ca/Nanase_under_the_moon.png",
+"w": 600,
+"h": 507,
+"cats": [],
+"catmatch": false,
+"key": "1bfe1267833852",
+"raw": "/tmp/v220/dl/1bfe1267833852.bin",
+"orig": [
+600,
+507
+],
+"fmt": "PNG",
+"size": [
+600,
+507
+],
+"webp": "/tmp/v220/webp/1bfe1267833852.webp",
+"bytes": 49946
+},
+{
+"id": "c143417",
+"name": "刚田武",
+"from": "哆啦A梦",
+"cat": "curated",
+"title": "刚田武(哆啦A梦)",
+"kind": "paren:哆啦A梦",
+"rel": true,
+"src": "https://storage.moegirl.org.cn/moegirl/commons/0/04/2005%E5%B9%B4%E7%89%88%E5%8A%A8%E7%94%BB%E7%9A%84%E5%88%9A%E7%94%B0%E6%AD%A6.png",
+"w": 956,
+"h": 720,
+"cats": [],
+"catmatch": false,
+"key": "bd0a32f475c7fe",
+"raw": "/tmp/v220/dl/bd0a32f475c7fe.bin",
+"orig": [
+956,
+720
+],
+"fmt": "PNG",
+"size": [
+900,
+678
+],
+"webp": "/tmp/v220/webp/bd0a32f475c7fe.webp",
+"bytes": 28684
+},
+{
+"id": "c143445",
+"name": "黑寡妇",
+"from": "漫威电影宇宙",
+"cat": "curated",
+"title": "黑寡妇(漫威)",
+"kind": "paren:漫威",
+"rel": true,
+"src": "https://storage.moegirl.org.cn/moegirl/commons/f/ff/%E9%BB%91%E5%AF%A1%E5%A6%87.jpg",
+"w": 1073,
+"h": 1650,
+"cats": [],
+"catmatch": false,
+"key": "f8b3ac07bdb98e",
+"raw": "/tmp/v220/dl/f8b3ac07bdb98e.bin",
+"orig": [
+1073,
+1650
+],
+"fmt": "JPEG",
+"size": [
+585,
+900
+],
+"webp": "/tmp/v220/webp/f8b3ac07bdb98e.webp",
+"bytes": 97006
+},
+{
+"id": "c143553",
+"name": "拉克丝",
+"from": "英雄联盟",
+"cat": "curated",
+"title": "拉克丝(英雄联盟)",
+"kind": "paren:英雄联盟",
+"rel": true,
+"src": "https://storage.moegirl.org.cn/moegirl/commons/2/2a/43723434_big_p1.png",
+"w": 743,
+"h": 1263,
+"cats": [],
+"catmatch": false,
+"key": "336cefabf4c6d6",
+"raw": "/tmp/v220/dl/336cefabf4c6d6.bin",
+"orig": [
+743,
+1263
+],
+"fmt": "PNG",
+"size": [
+529,
+900
+],
+"webp": "/tmp/v220/webp/336cefabf4c6d6.webp",
+"bytes": 57494
+},
+{
+"id": "c143554",
+"name": "阿狸",
+"from": "英雄联盟",
+"cat": "curated",
+"title": "阿狸(英雄联盟)",
+"kind": "paren:英雄联盟",
+"rel": true,
+"src": "https://storage.moegirl.org.cn/moegirl/commons/b/b7/61294123_p0_master1200.jpg",
+"w": 660,
+"h": 885,
+"cats": [],
+"catmatch": false,
+"key": "c54d76a5da4994",
+"raw": "/tmp/v220/dl/c54d76a5da4994.bin",
+"orig": [
+660,
+885
+],
+"fmt": "JPEG",
+"size": [
+660,
+885
+],
+"webp": "/tmp/v220/webp/c54d76a5da4994.webp",
+"bytes": 137620
+},
+{
+"id": "c143604",
+"name": "天使",
+"from": "守望先锋",
+"cat": "curated",
+"title": "天使(守望先锋)",
+"kind": "paren:守望先锋",
+"rel": true,
+"src": "https://storage.moegirl.org.cn/moegirl/commons/3/3a/%E5%AE%88%E6%9C%9B%E5%A4%A9%E4%BD%BF01.jpg",
+"w": 1124,
+"h": 1100,
+"cats": [],
+"catmatch": false,
+"key": "af22a5f4ae4672",
+"raw": "/tmp/v220/dl/af22a5f4ae4672.bin",
+"orig": [
+1124,
+1100
+],
+"fmt": "JPEG",
+"size": [
+900,
+881
+],
+"webp": "/tmp/v220/webp/af22a5f4ae4672.webp",
+"bytes": 46096
+},
+{
+"id": "c143583",
+"name": "孙悟空",
+"from": "黑神话：悟空",
+"cat": "curated",
+"title": "孙悟空(黑神话)",
+"kind": "paren:黑神话",
+"rel": true,
+"src": "https://storage.moegirl.org.cn/moegirl/commons/8/8c/%E9%BB%91%E7%A5%9E%E8%AF%9D_%E5%AD%99%E6%82%9F%E7%A9%BA.jpg",
+"w": 1910,
+"h": 1080,
+"cats": [],
+"catmatch": false,
+"key": "e885a0a0cb0487",
+"raw": "/tmp/v220/dl/e885a0a0cb0487.bin",
+"orig": [
+1910,
+1080
+],
+"fmt": "JPEG",
+"size": [
+900,
+509
+],
+"webp": "/tmp/v220/webp/e885a0a0cb0487.webp",
+"bytes": 55014
+},
+{
+"id": "c143579",
+"name": "梅琳娜",
+"from": "艾尔登法环",
+"cat": "curated",
+"title": "梅琳娜(艾尔登法环)",
+"kind": "paren:艾尔登法环",
+"rel": true,
+"src": "https://storage.moegirl.org.cn/moegirl/commons/0/06/%E8%89%BE%E5%B0%94%E7%99%BB%E6%B3%95%E7%8E%AF%E6%A2%85%E7%90%B3%E5%A8%9C.jpg",
+"w": 1920,
+"h": 1080,
+"cats": [],
+"catmatch": false,
+"key": "50afb27aef1d85",
+"raw": "/tmp/v220/dl/50afb27aef1d85.bin",
+"orig": [
+1920,
+1080
+],
+"fmt": "JPEG",
+"size": [
+900,
+506
+],
+"webp": "/tmp/v220/webp/50afb27aef1d85.webp",
+"bytes": 22036
+},
+{
+"id": "c143584",
+"name": "猪八戒",
+"from": "黑神话：悟空",
+"cat": "curated",
+"title": "猪八戒(黑神话)",
+"kind": "paren:黑神话",
+"rel": true,
+"src": "https://storage.moegirl.org.cn/moegirl/commons/d/d9/%E9%BB%91%E7%A5%9E%E8%AF%9D_%E7%8C%AA%E5%85%AB%E6%88%92.jpg",
+"w": 1910,
+"h": 1080,
+"cats": [],
+"catmatch": false,
+"key": "30ecff9fc843ce",
+"raw": "/tmp/v220/dl/30ecff9fc843ce.bin",
+"orig": [
+1910,
+1080
+],
+"fmt": "JPEG",
+"size": [
+900,
+509
+],
+"webp": "/tmp/v220/webp/30ecff9fc843ce.webp",
+"bytes": 40234
+},
+{
+"id": "c143638",
+"name": "迪丽热巴",
+"from": "华语影坛",
+"cat": "curated",
+"title": "冷巴ACTION",
+"kind": "exact",
+"rel": true,
+"src": "https://storage.moegirl.org.cn/moegirl/commons/c/c5/Lb.jpg",
+"w": 420,
+"h": 560,
+"cats": [],
+"catmatch": false,
+"key": "42375953f8da69",
+"raw": "/tmp/v220/dl/42375953f8da69.bin",
+"orig": [
+420,
+560
+],
+"fmt": "JPEG",
+"size": [
+420,
+560
+],
+"webp": "/tmp/v220/webp/42375953f8da69.webp",
+"bytes": 53016
+},
+{
+"id": "c143704",
+"name": "乔布斯",
+"from": "商界传奇",
+"cat": "curated",
+"title": "乔布斯娘",
+"kind": "exact",
+"rel": true,
+"src": "https://storage.moegirl.org.cn/moegirl/commons/9/9e/R3.gif",
+"w": 418,
+"h": 587,
+"cats": [
+"2月24日",
+"双鱼座",
+"现实人物萌娘化"
+],
+"catmatch": false,
+"key": "925c9623eb1f7a",
+"raw": "/tmp/v220/dl/925c9623eb1f7a.bin",
+"orig": [
+418,
+587
+],
+"fmt": "GIF",
+"size": [
+418,
+587
+],
+"webp": "/tmp/v220/webp/925c9623eb1f7a.webp",
+"bytes": 21600
+},
+{
+"id": "c143712",
+"name": "巨石强森",
+"from": "世界影坛",
+"cat": "curated",
+"title": "道恩·强森",
+"kind": "exact",
+"rel": true,
+"src": "https://storage.moegirl.org.cn/moegirl/commons/a/a6/%E5%B7%A8%E7%9F%B3%E5%BC%BA%E6%A3%AE.jpg",
+"w": 1080,
+"h": 1305,
+"cats": [],
+"catmatch": false,
+"key": "6baaa57fb87dda",
+"raw": "/tmp/v220/dl/6baaa57fb87dda.bin",
+"orig": [
+1080,
+1305
+],
+"fmt": "JPEG",
+"size": [
+745,
+900
+],
+"webp": "/tmp/v220/webp/6baaa57fb87dda.webp",
+"bytes": 97714
+},
+{
+"id": "c143732",
+"name": "C罗",
+"from": "世界体坛",
+"cat": "curated",
+"title": "C萝",
+"kind": "exact",
+"rel": true,
+"src": "https://storage.moegirl.org.cn/moegirl/commons/1/1b/C%E7%BD%97%E5%A8%98%E5%8C%96.jpg",
+"w": 633,
+"h": 800,
+"cats": [],
+"catmatch": false,
+"key": "01bb7bd8bdd3a4",
+"raw": "/tmp/v220/dl/01bb7bd8bdd3a4.bin",
+"orig": [
+633,
+800
+],
+"fmt": "JPEG",
+"size": [
+633,
+800
+],
+"webp": "/tmp/v220/webp/01bb7bd8bdd3a4.webp",
+"bytes": 48040
+},
+{
+"id": "c143731",
+"name": "梅西",
+"from": "世界体坛",
+"cat": "curated",
+"title": "梅茜",
+"kind": "exact",
+"rel": true,
+"src": "https://storage.moegirl.org.cn/moegirl/commons/f/f2/Lionel_Messi.png",
+"w": 1000,
+"h": 1333,
+"cats": [],
+"catmatch": false,
+"key": "c48252f05ebaf1",
+"raw": "/tmp/v220/dl/c48252f05ebaf1.bin",
+"orig": [
+1000,
+1333
+],
+"fmt": "PNG",
+"size": [
+675,
+900
+],
+"webp": "/tmp/v220/webp/c48252f05ebaf1.webp",
+"bytes": 40806
+},
+{
+"id": "c143762",
+"name": "哪吒",
+"from": "罗小黑战记",
+"cat": "curated",
+"title": "哪吒(罗小黑战记)",
+"kind": "paren:罗小黑战记",
+"rel": true,
+"src": "https://storage.moegirl.org.cn/moegirl/commons/9/9e/Naza.jpg",
+"w": 1100,
+"h": 1103,
+"cats": [],
+"catmatch": false,
+"key": "eed630bc5d4fb9",
+"raw": "/tmp/v220/dl/eed630bc5d4fb9.bin",
+"orig": [
+1100,
+1103
+],
+"fmt": "JPEG",
+"size": [
+898,
+900
+],
+"webp": "/tmp/v220/webp/eed630bc5d4fb9.webp",
+"bytes": 61470
+},
+{
+"id": "c143759",
+"name": "无限",
+"from": "罗小黑战记",
+"cat": "curated",
+"title": "无限(罗小黑战记)",
+"kind": "paren:罗小黑战记",
+"rel": true,
+"src": "https://storage.moegirl.org.cn/moegirl/commons/1/12/Wuxian_madeByShungua.jpg",
+"w": 690,
+"h": 1022,
+"cats": [],
+"catmatch": false,
+"key": "8e4afcfdb591bb",
+"raw": "/tmp/v220/dl/8e4afcfdb591bb.bin",
+"orig": [
+690,
+1022
+],
+"fmt": "JPEG",
+"size": [
+608,
+900
+],
+"webp": "/tmp/v220/webp/8e4afcfdb591bb.webp",
+"bytes": 63516
+},
+{
+"id": "c143778",
+"name": "琉克",
+"from": "死亡笔记",
+"cat": "curated",
+"title": "琉克(死亡笔记)",
+"kind": "paren:死亡笔记",
+"rel": true,
+"src": "https://storage.moegirl.org.cn/moegirl/commons/3/32/Ryuk.jpg",
+"w": 516,
+"h": 634,
+"cats": [],
+"catmatch": false,
+"key": "55b20f7ec40dde",
+"raw": "/tmp/v220/dl/55b20f7ec40dde.bin",
+"orig": [
+516,
+634
+],
+"fmt": "JPEG",
+"size": [
+516,
+634
+],
+"webp": "/tmp/v220/webp/55b20f7ec40dde.webp",
+"bytes": 71900
+},
+{
+"id": "c143770",
+"name": "神乐",
+"from": "银魂",
+"cat": "curated",
+"title": "神乐(银魂)",
+"kind": "paren:银魂",
+"rel": true,
+"src": "https://storage.moegirl.org.cn/moegirl/commons/2/25/19599643.jpg",
+"w": 674,
+"h": 800,
+"cats": [
+"11月3日",
+"丘梅君配音角色",
+"中长发",
+"伞",
+"何宝珊配音角色",
+"何璐怡配音角色",
+"傲娇",
+"关西腔",
+"单纯",
+"双丸子头",
+"口癖",
+"吃货"
+],
+"catmatch": false,
+"key": "fb170a669b74c9",
+"raw": "/tmp/v220/dl/fb170a669b74c9.bin",
+"orig": [
+674,
+800
+],
+"fmt": "JPEG",
+"size": [
+674,
+800
+],
+"webp": "/tmp/v220/webp/fb170a669b74c9.webp",
+"bytes": 76528
+},
+{
+"id": "c143945",
+"name": "狼",
+"from": "只狼：影逝二度",
+"cat": "curated",
+"title": "狼(只狼)",
+"kind": "paren:只狼",
+"rel": true,
+"src": "https://storage.moegirl.org.cn/moegirl/commons/9/98/%E5%8F%AA%E7%8B%BC.jpg",
+"w": 658,
+"h": 787,
+"cats": [],
+"catmatch": false,
+"key": "9242e2ee01d4fe",
+"raw": "/tmp/v220/dl/9242e2ee01d4fe.bin",
+"orig": [
+658,
+787
+],
+"fmt": "JPEG",
+"size": [
+658,
+787
+],
+"webp": "/tmp/v220/webp/9242e2ee01d4fe.webp",
+"bytes": 34446
+},
+{
+"id": "c143960",
+"name": "伊利丹",
+"from": "魔兽世界",
+"cat": "curated",
+"title": "伊莉丹",
+"kind": "exact",
+"rel": true,
+"src": "https://storage.moegirl.org.cn/moegirl/commons/9/93/149e74897d45d5.jpg",
+"w": 200,
+"h": 264,
+"cats": [],
+"catmatch": false,
+"key": "3a360604bc6fbd",
+"raw": "/tmp/v220/dl/3a360604bc6fbd.bin",
+"orig": [
+200,
+264
+],
+"fmt": "JPEG",
+"size": [
+200,
+264
+],
+"webp": "/tmp/v220/webp/3a360604bc6fbd.webp",
+"bytes": 8244
+},
+{
+"id": "c143959",
+"name": "阿尔萨斯",
+"from": "魔兽世界",
+"cat": "curated",
+"title": "呜喵王",
+"kind": "paren:魔兽世界",
+"rel": true,
+"src": "https://storage.moegirl.org.cn/moegirl/commons/b/b4/7b8cf4a5c0568b5fd6263db7bf1149d8.jpg",
+"w": 1024,
+"h": 863,
+"cats": [
+"光能力者",
+"孤儿",
+"巫妖",
+"带孝子",
+"弟弟",
+"死亡骑士",
+"猫耳",
+"王子",
+"青梅竹马",
+"风暴英雄",
+"魔兽系列",
+"黑化"
+],
+"catmatch": false,
+"key": "3772bab051fd4d",
+"raw": "/tmp/v220/dl/3772bab051fd4d.bin",
+"orig": [
+1024,
+863
+],
+"fmt": "JPEG",
+"size": [
+900,
+758
+],
+"webp": "/tmp/v220/webp/3772bab051fd4d.webp",
+"bytes": 86468
+},
+{
+"id": "c143965",
+"name": "迦南",
+"from": "永劫无间",
+"cat": "curated",
+"title": "迦南(永劫无间)",
+"kind": "paren:永劫无间",
+"rel": true,
+"src": "https://storage.moegirl.org.cn/moegirl/commons/e/e1/Kv-jianan_a245fab3.webp",
+"w": 1423,
+"h": 936,
+"cats": [],
+"catmatch": false,
+"key": "94bd9a2acbe808",
+"raw": "/tmp/v220/dl/94bd9a2acbe808.bin",
+"orig": [
+1423,
+936
+],
+"fmt": "WEBP",
+"size": [
+900,
+592
+],
+"webp": "/tmp/v220/webp/94bd9a2acbe808.webp",
+"bytes": 39862
+},
+{
+"id": "c143972",
+"name": "迪亚波罗",
+"from": "暗黑破坏神",
+"cat": "curated",
+"title": "迪亚波罗(暗黑破坏神)",
+"kind": "paren:暗黑破坏神",
+"rel": true,
+"src": "https://storage.moegirl.org.cn/moegirl/commons/1/16/Diablo%E5%AE%8C%E5%85%A8%E4%BD%93.jpg",
+"w": 750,
+"h": 1094,
+"cats": [],
+"catmatch": false,
+"key": "cb5947f29b30a6",
+"raw": "/tmp/v220/dl/cb5947f29b30a6.bin",
+"orig": [
+750,
+1094
+],
+"fmt": "JPEG",
+"size": [
+617,
+900
+],
+"webp": "/tmp/v220/webp/cb5947f29b30a6.webp",
+"bytes": 53676
+},
+{
+"id": "c144007",
+"name": "姬莉叶",
+"from": "鬼泣",
+"cat": "curated",
+"title": "姬莉叶(鬼泣)",
+"kind": "paren:鬼泣",
+"rel": true,
+"src": "https://storage.moegirl.org.cn/moegirl/commons/3/36/Kyrie001.jpg",
+"w": 463,
+"h": 725,
+"cats": [],
+"catmatch": false,
+"key": "b370536fa18e3d",
+"raw": "/tmp/v220/dl/b370536fa18e3d.bin",
+"orig": [
+463,
+725
+],
+"fmt": "JPEG",
+"size": [
+463,
+725
+],
+"webp": "/tmp/v220/webp/b370536fa18e3d.webp",
+"bytes": 11372
+},
+{
+"id": "c144010",
+"name": "符华",
+"from": "崩坏3",
+"cat": "curated",
+"title": "符华(崩坏3)",
+"kind": "paren:崩坏3",
+"rel": true,
+"src": "https://storage.moegirl.org.cn/moegirl/commons/2/2c/Hk3%E5%B4%A9%E8%90%BD%E7%AC%A6.png",
+"w": 960,
+"h": 660,
+"cats": [],
+"catmatch": false,
+"key": "32119fce0aa24b",
+"raw": "/tmp/v220/dl/32119fce0aa24b.bin",
+"orig": [
+960,
+660
+],
+"fmt": "PNG",
+"size": [
+900,
+619
+],
+"webp": "/tmp/v220/webp/32119fce0aa24b.webp",
+"bytes": 51118
+},
+{
+"id": "c144013",
+"name": "铃",
+"from": "绝区零",
+"cat": "curated",
+"title": "铃(绝区零)",
+"kind": "paren:绝区零",
+"rel": true,
+"src": "https://storage.moegirl.org.cn/moegirl/commons/2/23/%E9%93%83_ZZZ.png",
+"w": 1800,
+"h": 2000,
+"cats": [],
+"catmatch": false,
+"key": "c366348a0ad390",
+"raw": "/tmp/v220/dl/c366348a0ad390.bin",
+"orig": [
+1800,
+2000
+],
+"fmt": "PNG",
+"size": [
+810,
+900
+],
+"webp": "/tmp/v220/webp/c366348a0ad390.webp",
+"bytes": 33620
+},
+{
+"id": "c144011",
+"name": "雷电芽衣",
+"from": "崩坏3",
+"cat": "curated",
+"title": "雷电芽衣(崩坏3)",
+"kind": "paren:崩坏3",
+"rel": true,
+"src": "https://storage.moegirl.org.cn/moegirl/commons/0/0a/MeiHoO.png",
+"w": 960,
+"h": 660,
+"cats": [
+"4月13日",
+"人妻",
+"崩坏3",
+"崩坏系列",
+"巨乳",
+"御姐",
+"料理达人",
+"泽城美雪配音角色",
+"电能力者",
+"白羊座",
+"百合",
+"菊花花配音角色"
+],
+"catmatch": true,
+"key": "16b907318ac0ea",
+"raw": "/tmp/v220/dl/16b907318ac0ea.bin",
+"orig": [
+960,
+660
+],
+"fmt": "PNG",
+"size": [
+900,
+619
+],
+"webp": "/tmp/v220/webp/16b907318ac0ea.webp",
+"bytes": 53786
+},
+{
+"id": "c144020",
+"name": "张家辉",
+"from": "华语影坛",
+"cat": "curated",
+"title": "渣渣辉",
+"kind": "exact",
+"rel": true,
+"src": "https://storage.moegirl.org.cn/moegirl/commons/3/36/%E6%88%91%E7%B3%BB%E6%B8%A3%E6%B8%A3%E8%BE%89.jpg",
+"w": 440,
+"h": 507,
+"cats": [],
+"catmatch": false,
+"key": "473d59432f1910",
+"raw": "/tmp/v220/dl/473d59432f1910.bin",
+"orig": [
+440,
+507
+],
+"fmt": "JPEG",
+"size": [
+440,
+507
+],
+"webp": "/tmp/v220/webp/473d59432f1910.webp",
+"bytes": 18254
+},
+{
+"id": "c144132",
+"name": "红莲",
+"from": "镇魂街",
+"cat": "curated",
+"title": "红莲(镇魂街)",
+"kind": "paren:镇魂街",
+"rel": true,
+"src": "https://storage.moegirl.org.cn/moegirl/commons/1/15/%E9%95%87%E9%AD%82%E8%A1%97_10_11.jpg",
+"w": 503,
+"h": 719,
+"cats": [],
+"catmatch": false,
+"key": "81bbca73e0f2d0",
+"raw": "/tmp/v220/dl/81bbca73e0f2d0.bin",
+"orig": [
+503,
+719
+],
+"fmt": "JPEG",
+"size": [
+503,
+719
+],
+"webp": "/tmp/v220/webp/81bbca73e0f2d0.webp",
+"bytes": 57162
+},
+{
+"id": "c144162",
+"name": "迪克·格雷森",
+"from": "蝙蝠侠",
+"cat": "curated",
+"title": "夜翼",
+"kind": "exact",
+"rel": true,
+"src": "https://storage.moegirl.org.cn/moegirl/commons/b/b2/%E5%A4%9C%E7%BF%BC.jpg",
+"w": 236,
+"h": 359,
+"cats": [],
+"catmatch": false,
+"key": "17008b9d2cfb4b",
+"raw": "/tmp/v220/dl/17008b9d2cfb4b.bin",
+"orig": [
+236,
+359
+],
+"fmt": "JPEG",
+"size": [
+236,
+359
+],
+"webp": "/tmp/v220/webp/17008b9d2cfb4b.webp",
+"bytes": 18116
+},
+{
+"id": "c144199",
+"name": "驴子",
+"from": "怪物史莱克",
+"cat": "curated",
+"title": "驴",
+"kind": "exact",
+"rel": true,
+"src": "https://storage.moegirl.org.cn/moegirl/commons/4/4f/%E4%B8%9C%E4%BA%AC%E7%B3%96%E8%A1%A3%E5%B7%A7%E5%85%8B%E5%8A%9B%E8%BF%B7%E4%BD%A0%E9%A9%B4.png",
+"w": 315,
+"h": 278,
+"cats": [],
+"catmatch": false,
+"key": "866c887d4df217",
+"raw": "/tmp/v220/dl/866c887d4df217.bin",
+"orig": [
+315,
+278
+],
+"fmt": "PNG",
+"size": [
+315,
+278
+],
+"webp": "/tmp/v220/webp/866c887d4df217.webp",
+"bytes": 10368
+},
+{
+"id": "c144307",
+"name": "相柳",
+"from": "长相思",
+"cat": "curated",
+"title": "九头蛇",
+"kind": "exact",
+"rel": true,
+"src": "https://storage.moegirl.org.cn/moegirl/commons/b/b1/%E4%B9%9D%E5%A4%B4%E8%9B%87.jpg",
+"w": 560,
+"h": 420,
+"cats": [],
+"catmatch": false,
+"key": "d4953639b76c5c",
+"raw": "/tmp/v220/dl/d4953639b76c5c.bin",
+"orig": [
+560,
+420
+],
+"fmt": "JPEG",
+"size": [
+560,
+420
+],
+"webp": "/tmp/v220/webp/d4953639b76c5c.webp",
+"bytes": 53126
+},
+{
+"id": "c144361",
+"name": "焰",
+"from": "异度神剑",
+"cat": "curated",
+"title": "焰(异度神剑)",
+"kind": "paren:异度神剑",
+"rel": true,
+"src": "https://storage.moegirl.org.cn/moegirl/commons/6/63/XC2_Pyra.png",
+"w": 2139,
+"h": 3977,
+"cats": [],
+"catmatch": false,
+"key": "b8a8444bc9b336",
+"raw": "/tmp/v220/dl/b8a8444bc9b336.bin",
+"orig": [
+2139,
+3977
+],
+"fmt": "PNG",
+"size": [
+484,
+900
+],
+"webp": "/tmp/v220/webp/b8a8444bc9b336.webp",
+"bytes": 52468
+},
+{
+"id": "c144380",
+"name": "小骑士",
+"from": "空洞骑士",
+"cat": "curated",
+"title": "小骑士(空洞骑士)",
+"kind": "paren:空洞骑士",
+"rel": true,
+"src": "https://storage.moegirl.org.cn/moegirl/commons/2/27/The_Knight.png",
+"w": 1070,
+"h": 1461,
+"cats": [],
+"catmatch": false,
+"key": "d84b9f8f37d0e6",
+"raw": "/tmp/v220/dl/d84b9f8f37d0e6.bin",
+"orig": [
+1070,
+1461
+],
+"fmt": "PNG",
+"size": [
+659,
+900
+],
+"webp": "/tmp/v220/webp/d84b9f8f37d0e6.webp",
+"bytes": 15658
+},
+{
+"id": "c144391",
+"name": "索拉",
+"from": "王国之心",
+"cat": "curated",
+"title": "索拉(王国之心)",
+"kind": "paren:王国之心",
+"rel": true,
+"src": "https://storage.moegirl.org.cn/moegirl/commons/2/22/Sora_KHHD.jpg",
+"w": 415,
+"h": 645,
+"cats": [],
+"catmatch": false,
+"key": "570280f661ee58",
+"raw": "/tmp/v220/dl/570280f661ee58.bin",
+"orig": [
+415,
+645
+],
+"fmt": "JPEG",
+"size": [
+415,
+645
+],
+"webp": "/tmp/v220/webp/570280f661ee58.webp",
+"bytes": 22196
+},
+{
+"id": "c144394",
+"name": "里克",
+"from": "王国之心",
+"cat": "curated",
+"title": "里克(王国之心)",
+"kind": "paren:王国之心",
+"rel": true,
+"src": "https://storage.moegirl.org.cn/moegirl/commons/2/27/Riku-khIII.jpg",
+"w": 408,
+"h": 600,
+"cats": [],
+"catmatch": false,
+"key": "34b4319aa068d4",
+"raw": "/tmp/v220/dl/34b4319aa068d4.bin",
+"orig": [
+408,
+600
+],
+"fmt": "JPEG",
+"size": [
+408,
+600
+],
+"webp": "/tmp/v220/webp/34b4319aa068d4.webp",
+"bytes": 17898
+},
+{
+"id": "c144521",
+"name": "尤莉亚",
+"from": "北斗神拳",
+"cat": "curated",
+"title": "尤莉亚(北斗神拳)",
+"kind": "paren:北斗神拳",
+"rel": true,
+"src": "https://storage.moegirl.org.cn/moegirl/commons/6/63/%E5%B0%A4%E8%8E%89%E4%BA%9A%E5%8E%9F%E4%BD%9C.jpg",
+"w": 369,
+"h": 608,
+"cats": [],
+"catmatch": false,
+"key": "114ddbc437c837",
+"raw": "/tmp/v220/dl/114ddbc437c837.bin",
+"orig": [
+369,
+608
+],
+"fmt": "JPEG",
+"size": [
+369,
+608
+],
+"webp": "/tmp/v220/webp/114ddbc437c837.webp",
+"bytes": 91974
+},
+{
+"id": "c144520",
+"name": "托奇",
+"from": "北斗神拳",
+"cat": "curated",
+"title": "托奇(北斗神拳)",
+"kind": "paren:北斗神拳",
+"rel": true,
+"src": "https://storage.moegirl.org.cn/moegirl/commons/a/ac/%E3%83%88%E3%82%AD%EF%BC%91.png",
+"w": 309,
+"h": 329,
+"cats": [],
+"catmatch": false,
+"key": "bbd20411ee6be6",
+"raw": "/tmp/v220/dl/bbd20411ee6be6.bin",
+"orig": [
+309,
+329
+],
+"fmt": "PNG",
+"size": [
+309,
+329
+],
+"webp": "/tmp/v220/webp/bbd20411ee6be6.webp",
+"bytes": 26572
+},
+{
+"id": "c144652",
+"name": "黑皮",
+"from": "疯狂的石头",
+"cat": "curated",
+"title": "黑色皮肤",
+"kind": "exact",
+"rel": true,
+"src": "https://storage.moegirl.org.cn/moegirl/commons/1/13/Shas-Pid%3D4842484.jpg",
+"w": 878,
+"h": 1200,
+"cats": [],
+"catmatch": false,
+"key": "b8838a6e2263f3",
+"raw": "/tmp/v220/dl/b8838a6e2263f3.bin",
+"orig": [
+878,
+1200
+],
+"fmt": "JPEG",
+"size": [
+658,
+900
+],
+"webp": "/tmp/v220/webp/b8838a6e2263f3.webp",
+"bytes": 60598
+},
+{
+"id": "c144682",
+"name": "菊千代",
+"from": "七武士",
+"cat": "curated",
+"title": "壬生菊千代",
+"kind": "exact",
+"rel": true,
+"src": "https://storage.moegirl.org.cn/moegirl/commons/4/41/%E5%A4%9A%E5%A8%9C%E5%A4%9A%E5%A8%9C_85980610_p3.jpg",
+"w": 650,
+"h": 919,
+"cats": [],
+"catmatch": false,
+"key": "2f32d0c3cbe72e",
+"raw": "/tmp/v220/dl/2f32d0c3cbe72e.bin",
+"orig": [
+650,
+919
+],
+"fmt": "JPEG",
+"size": [
+637,
+900
+],
+"webp": "/tmp/v220/webp/2f32d0c3cbe72e.webp",
+"bytes": 152966
+},
+{
+"id": "c144698",
+"name": "李云龙",
+"from": "亮剑",
+"cat": "curated",
+"title": "李Saber",
+"kind": "exact",
+"rel": true,
+"src": "https://storage.moegirl.org.cn/moegirl/commons/9/97/%E6%9D%8ESaber.jpg",
+"w": 411,
+"h": 559,
+"cats": [],
+"catmatch": false,
+"key": "9d6912031ed81d",
+"raw": "/tmp/v220/dl/9d6912031ed81d.bin",
+"orig": [
+411,
+559
+],
+"fmt": "JPEG",
+"size": [
+411,
+559
+],
+"webp": "/tmp/v220/webp/9d6912031ed81d.webp",
+"bytes": 34780
+},
+{
+"id": "c144843",
+"name": "夏诺雅",
+"from": "恶魔城",
+"cat": "curated",
+"title": "夏诺雅(恶魔城)",
+"kind": "paren:恶魔城",
+"rel": true,
+"src": "https://storage.moegirl.org.cn/moegirl/commons/3/3d/Shanoa.jpg",
+"w": 430,
+"h": 606,
+"cats": [
+"三无",
+"修女",
+"失忆",
+"女战士",
+"女神系",
+"妹妹",
+"孤僻",
+"御姐",
+"恶魔城系列",
+"打工族",
+"撩头发",
+"文身"
+],
+"catmatch": true,
+"key": "f94910922921e6",
+"raw": "/tmp/v220/dl/f94910922921e6.bin",
+"orig": [
+430,
+606
+],
+"fmt": "JPEG",
+"size": [
+430,
+606
+],
+"webp": "/tmp/v220/webp/f94910922921e6.webp",
+"bytes": 34628
+},
+{
+"id": "c144828",
+"name": "盖亚",
+"from": "赛尔号",
+"cat": "curated",
+"title": "盖亚(赛尔号)",
+"kind": "paren:赛尔号",
+"rel": true,
+"src": "https://storage.moegirl.org.cn/moegirl/commons/d/d6/%E7%8E%8B%C2%B7%E7%9B%96%E4%BA%9A%E5%B0%81%E9%9D%A2.jpg",
+"w": 1920,
+"h": 1120,
+"cats": [],
+"catmatch": false,
+"key": "be62600f61bebb",
+"raw": "/tmp/v220/dl/be62600f61bebb.bin",
+"orig": [
+1920,
+1120
+],
+"fmt": "JPEG",
+"size": [
+900,
+525
+],
+"webp": "/tmp/v220/webp/be62600f61bebb.webp",
+"bytes": 56470
+},
+{
+"id": "c144827",
+"name": "雷伊",
+"from": "赛尔号",
+"cat": "curated",
+"title": "雷伊(赛尔号)",
+"kind": "paren:赛尔号",
+"rel": true,
+"src": "https://storage.moegirl.org.cn/moegirl/commons/b/b6/%E7%8E%8B%C2%B7%E9%9B%B7%E4%BC%8A%E5%B0%81%E9%9D%A2.jpg",
+"w": 1920,
+"h": 1120,
+"cats": [],
+"catmatch": false,
+"key": "ab857397f53e82",
+"raw": "/tmp/v220/dl/ab857397f53e82.bin",
+"orig": [
+1920,
+1120
+],
+"fmt": "JPEG",
+"size": [
+900,
+525
+],
+"webp": "/tmp/v220/webp/ab857397f53e82.webp",
+"bytes": 79458
+},
+{
+"id": "c144960",
+"name": "蓝梦",
+"from": "海虎",
+"cat": "curated",
+"title": "蓝梦(海虎)",
+"kind": "paren:海虎",
+"rel": true,
+"src": "https://storage.moegirl.org.cn/moegirl/commons/e/e5/%E8%93%9D%E6%A2%A6%E4%BB%8B%E7%BB%8D%E5%9B%BE.png",
+"w": 786,
+"h": 1036,
+"cats": [],
+"catmatch": false,
+"key": "8d632493b68f6e",
+"raw": "/tmp/v220/dl/8d632493b68f6e.bin",
+"orig": [
+786,
+1036
+],
+"fmt": "PNG",
+"size": [
+683,
+900
+],
+"webp": "/tmp/v220/webp/8d632493b68f6e.webp",
+"bytes": 58674
+},
+{
+"id": "c145051",
+"name": "吉吉",
+"from": "熊出没",
+"cat": "curated",
+"title": "吉吉(熊出没)",
+"kind": "paren:熊出没",
+"rel": true,
+"src": "https://storage.moegirl.org.cn/moegirl/commons/f/f1/%E5%90%89%E5%90%89%E5%9B%BD%E7%8E%8B.jpg",
+"w": 651,
+"h": 430,
+"cats": [],
+"catmatch": false,
+"key": "da2c7e01029e01",
+"raw": "/tmp/v220/dl/da2c7e01029e01.bin",
+"orig": [
+651,
+430
+],
+"fmt": "JPEG",
+"size": [
+651,
+430
+],
+"webp": "/tmp/v220/webp/da2c7e01029e01.webp",
+"bytes": 17872
+},
+{
+"id": "c145040",
+"name": "菲菲",
+"from": "猪猪侠",
+"cat": "curated",
+"title": "菲菲(猪猪侠)",
+"kind": "paren:猪猪侠",
+"rel": true,
+"src": "https://storage.moegirl.org.cn/moegirl/commons/4/40/%E8%8F%B2%E8%8F%B2.jpeg",
+"w": 1000,
+"h": 1047,
+"cats": [],
+"catmatch": false,
+"key": "b547148db632b2",
+"raw": "/tmp/v220/dl/b547148db632b2.bin",
+"orig": [
+1000,
+1047
+],
+"fmt": "JPEG",
+"size": [
+860,
+900
+],
+"webp": "/tmp/v220/webp/b547148db632b2.webp",
+"bytes": 15224
+},
+{
+"id": "c145126",
+"name": "多多",
+"from": "天堂电影院",
+"cat": "curated",
+"title": "多多poi",
+"kind": "exact",
+"rel": true,
+"src": "https://storage.moegirl.org.cn/moegirl/commons/0/08/%E5%A4%9A%E5%A4%9A%E7%AB%8B%E7%BB%98.png",
+"w": 1080,
+"h": 1647,
+"cats": [],
+"catmatch": false,
+"key": "2263e3d4e0e163",
+"raw": "/tmp/v220/dl/2263e3d4e0e163.bin",
+"orig": [
+1080,
+1647
+],
+"fmt": "PNG",
+"size": [
+590,
+900
+],
+"webp": "/tmp/v220/webp/2263e3d4e0e163.webp",
+"bytes": 52296
+},
+{
+"id": "c145155",
+"name": "夏雪",
+"from": "家有儿女",
+"cat": "curated",
+"title": "夏雪(家有儿女)",
+"kind": "paren:家有儿女",
+"rel": true,
+"src": "https://storage.moegirl.org.cn/moegirl/commons/f/f6/%E5%AE%B6%E6%9C%89%E5%84%BF%E5%A5%B3%E5%A4%8F%E9%9B%AA.png",
+"w": 597,
+"h": 932,
+"cats": [],
+"catmatch": false,
+"key": "4c752081bc0577",
+"raw": "/tmp/v220/dl/4c752081bc0577.bin",
+"orig": [
+597,
+932
+],
+"fmt": "PNG",
+"size": [
+577,
+900
+],
+"webp": "/tmp/v220/webp/4c752081bc0577.webp",
+"bytes": 25880
+},
+{
+"id": "c145288",
+"name": "卡珊德拉",
+"from": "刺客信条",
+"cat": "curated",
+"title": "卡珊德拉(刺客信条)",
+"kind": "paren:刺客信条",
+"rel": true,
+"src": "https://storage.moegirl.org.cn/moegirl/commons/5/59/ACO%E5%8D%A1%E7%8F%8A%E5%BE%B7%E6%8B%89.jpg",
+"w": 1000,
+"h": 1294,
+"cats": [],
+"catmatch": false,
+"key": "f5a0932d02656c",
+"raw": "/tmp/v220/dl/f5a0932d02656c.bin",
+"orig": [
+1000,
+1294
+],
+"fmt": "JPEG",
+"size": [
+696,
+900
+],
+"webp": "/tmp/v220/webp/f5a0932d02656c.webp",
+"bytes": 51054
+},
+{
+"id": "c145289",
+"name": "局长",
+"from": "无期迷途",
+"cat": "curated",
+"title": "局长(无期迷途)",
+"kind": "paren:无期迷途",
+"rel": true,
+"src": "https://storage.moegirl.org.cn/moegirl/commons/1/1b/%E6%97%A0%E6%9C%9F%E8%BF%B7%E9%80%94-%E5%B1%80%E9%95%BF%EF%BC%88%E5%A5%B3%EF%BC%89-%E5%88%9D%E5%A7%8B.png",
+"w": 1200,
+"h": 1500,
+"cats": [],
+"catmatch": false,
+"key": "e635c1dba2521c",
+"raw": "/tmp/v220/dl/e635c1dba2521c.bin",
+"orig": [
+1200,
+1500
+],
+"fmt": "PNG",
+"size": [
+720,
+900
+],
+"webp": "/tmp/v220/webp/e635c1dba2521c.webp",
+"bytes": 15692
+},
+{
+"id": "c145275",
+"name": "春丽",
+"from": "街头霸王",
+"cat": "curated",
+"title": "春丽(街头霸王)",
+"kind": "paren:街头霸王",
+"rel": true,
+"src": "https://storage.moegirl.org.cn/moegirl/commons/9/91/Chunli.png",
+"w": 545,
+"h": 480,
+"cats": [
+"3月1日",
+"中国人",
+"双丸子头",
+"宫村优子配音角色",
+"巨乳",
+"强气",
+"折笠富美子配音角色",
+"旗袍",
+"根谷美智子配音角色",
+"格斗家",
+"横山智佐配音角色",
+"田中敦子配音角色"
+],
+"catmatch": false,
+"key": "489d5cc468978b",
+"raw": "/tmp/v220/dl/489d5cc468978b.bin",
+"orig": [
+545,
+480
+],
+"fmt": "PNG",
+"size": [
+545,
+480
+],
+"webp": "/tmp/v220/webp/489d5cc468978b.webp",
+"bytes": 26772
+},
+{
+"id": "c145292",
+"name": "向导",
+"from": "泰拉瑞亚",
+"cat": "curated",
+"title": "向导(泰拉瑞亚)",
+"kind": "paren:泰拉瑞亚",
+"rel": true,
+"src": "https://storage.moegirl.org.cn/moegirl/commons/5/5d/TR%E5%90%91%E5%AF%BC%E5%90%8C%E4%BA%BA.jpg",
+"w": 748,
+"h": 787,
+"cats": [],
+"catmatch": false,
+"key": "32224fc51b26a5",
+"raw": "/tmp/v220/dl/32224fc51b26a5.bin",
+"orig": [
+748,
+787
+],
+"fmt": "JPEG",
+"size": [
+748,
+787
+],
+"webp": "/tmp/v220/webp/32224fc51b26a5.webp",
+"bytes": 29502
+},
+{
+"id": "c145411",
+"name": "大飞",
+"from": "京剧猫",
+"cat": "curated",
+"title": "大飞(京剧猫)",
+"kind": "paren:京剧猫",
+"rel": true,
+"src": "https://storage.moegirl.org.cn/moegirl/commons/c/c4/%E5%A4%A7%E9%A3%9E%E5%B9%B3%E5%B8%B8%E5%BD%A2%E6%80%81.png",
+"w": 540,
+"h": 356,
+"cats": [],
+"catmatch": false,
+"key": "1cc03673a98fe3",
+"raw": "/tmp/v220/dl/1cc03673a98fe3.bin",
+"orig": [
+540,
+356
+],
+"fmt": "PNG",
+"size": [
+540,
+356
+],
+"webp": "/tmp/v220/webp/1cc03673a98fe3.webp",
+"bytes": 16396
+},
+{
+"id": "c145486",
+"name": "赤瞳",
+"from": "斩·赤红之瞳",
+"cat": "curated",
+"title": "赤瞳(斩赤红之瞳)",
+"kind": "paren:斩·赤红之瞳",
+"rel": true,
+"src": "https://storage.moegirl.org.cn/moegirl/commons/6/6e/%E8%B5%A4%E7%9E%B32.JPG",
+"w": 480,
+"h": 749,
+"cats": [],
+"catmatch": false,
+"key": "b73b76a10d834f",
+"raw": "/tmp/v220/dl/b73b76a10d834f.bin",
+"orig": [
+480,
+749
+],
+"fmt": "JPEG",
+"size": [
+480,
+749
+],
+"webp": "/tmp/v220/webp/b73b76a10d834f.webp",
+"bytes": 43262
+},
+{
+"id": "c145600",
+"name": "紫薇",
+"from": "还珠格格",
+"cat": "curated",
+"title": "自慰",
+"kind": "exact",
+"rel": true,
+"src": "https://storage.moegirl.org.cn/moegirl/commons/4/4b/Masturbation.jpg",
+"w": 878,
+"h": 666,
+"cats": [],
+"catmatch": false,
+"key": "a720aef413b47d",
+"raw": "/tmp/v220/dl/a720aef413b47d.bin",
+"orig": [
+878,
+666
+],
+"fmt": "JPEG",
+"size": [
+878,
+666
+],
+"webp": "/tmp/v220/webp/a720aef413b47d.webp",
+"bytes": 58046
+},
+{
+"id": "c145697",
+"name": "拉斯",
+"from": "第七史诗",
+"cat": "curated",
+"title": "金·布拉德雷",
+"kind": "exact",
+"rel": true,
+"src": "https://storage.moegirl.org.cn/moegirl/commons/d/da/%E9%87%91%C2%B7%E5%B8%83%E6%8B%89%E5%BE%B7%E9%9B%B7.jpeg",
+"w": 300,
+"h": 260,
+"cats": [],
+"catmatch": false,
+"key": "94dd99131afe9f",
+"raw": "/tmp/v220/dl/94dd99131afe9f.bin",
+"orig": [
+300,
+260
+],
+"fmt": "JPEG",
+"size": [
+300,
+260
+],
+"webp": "/tmp/v220/webp/94dd99131afe9f.webp",
+"bytes": 10292
+},
+{
+"id": "c145723",
+"name": "尤里",
+"from": "红色警戒",
+"cat": "curated",
+"title": "尤里(红色警戒2)",
+"kind": "paren:红色警戒",
+"rel": true,
+"src": "https://storage.moegirl.org.cn/moegirl/commons/c/c3/%E5%B0%A4%E9%87%8C%28%E7%BA%A2%E8%89%B2%E8%AD%A6%E6%88%922%29_1.webp",
+"w": 400,
+"h": 300,
+"cats": [],
+"catmatch": false,
+"key": "299b6f3109840c",
+"raw": "/tmp/v220/dl/299b6f3109840c.bin",
+"orig": [
+400,
+300
+],
+"fmt": "WEBP",
+"size": [
+400,
+300
+],
+"webp": "/tmp/v220/webp/299b6f3109840c.webp",
+"bytes": 6756
+},
+{
+"id": "c145739",
+"name": "王刚",
+"from": "华语影坛",
+"cat": "curated",
+"title": "美食作家王刚",
+"kind": "exact",
+"rel": true,
+"src": "https://storage.moegirl.org.cn/moegirl/commons/3/39/WangGang_by_Tanp-Hou.jpg",
+"w": 690,
+"h": 690,
+"cats": [],
+"catmatch": false,
+"key": "d3a21e7e72fad9",
+"raw": "/tmp/v220/dl/d3a21e7e72fad9.bin",
+"orig": [
+690,
+690
+],
+"fmt": "JPEG",
+"size": [
+690,
+690
+],
+"webp": "/tmp/v220/webp/d3a21e7e72fad9.webp",
+"bytes": 28612
+},
+{
+"id": "c145973",
+"name": "露易丝",
+"from": "零之使魔",
+"cat": "curated",
+"title": "露易丝(零之使魔)",
+"kind": "paren:零之使魔",
+"rel": true,
+"src": "https://storage.moegirl.org.cn/moegirl/commons/a/a3/Louise_francis.jpg",
+"w": 511,
+"h": 841,
+"cats": [
+"2月10日",
+"人妻",
+"修女",
+"傲娇",
+"卷发",
+"大小姐",
+"妹妹",
+"异世界人",
+"披风",
+"暴力女",
+"水瓶座",
+"粉发"
+],
+"catmatch": false,
+"key": "8c1d823f4a79f0",
+"raw": "/tmp/v220/dl/8c1d823f4a79f0.bin",
+"orig": [
+511,
+841
+],
+"fmt": "JPEG",
+"size": [
+511,
+841
+],
+"webp": "/tmp/v220/webp/8c1d823f4a79f0.webp",
+"bytes": 42704
+},
+{
+"id": "c146175",
+"name": "威尔逊",
+"from": "饥荒",
+"cat": "curated",
+"title": "威尔逊(饥荒)",
+"kind": "paren:饥荒",
+"rel": true,
+"src": "https://storage.moegirl.org.cn/moegirl/commons/1/15/Wilson_DS.png",
+"w": 560,
+"h": 720,
+"cats": [],
+"catmatch": false,
+"key": "f36850a15eff98",
+"raw": "/tmp/v220/dl/f36850a15eff98.bin",
+"orig": [
+560,
+720
+],
+"fmt": "PNG",
+"size": [
+560,
+720
+],
+"webp": "/tmp/v220/webp/f36850a15eff98.webp",
+"bytes": 53822
+},
+{
+"id": "c146196",
+"name": "柯尔特",
+"from": "荒野乱斗",
+"cat": "curated",
+"title": "柯尔特(荒野乱斗)",
+"kind": "paren:荒野乱斗",
+"rel": true,
+"src": "https://storage.moegirl.org.cn/moegirl/commons/4/44/BrawlStars_Colt_Icon.png",
+"w": 446,
+"h": 401,
+"cats": [],
+"catmatch": false,
+"key": "a7104a8ba63bca",
+"raw": "/tmp/v220/dl/a7104a8ba63bca.bin",
+"orig": [
+446,
+401
+],
+"fmt": "PNG",
+"size": [
+446,
+401
+],
+"webp": "/tmp/v220/webp/a7104a8ba63bca.webp",
+"bytes": 16212
+},
+{
+"id": "c146195",
+"name": "雪莉",
+"from": "荒野乱斗",
+"cat": "curated",
+"title": "雪莉(荒野乱斗)",
+"kind": "paren:荒野乱斗",
+"rel": true,
+"src": "https://storage.moegirl.org.cn/moegirl/commons/1/16/BrawlStars_Shelly_Icon.png",
+"w": 462,
+"h": 401,
+"cats": [],
+"catmatch": false,
+"key": "2985203a15b734",
+"raw": "/tmp/v220/dl/2985203a15b734.bin",
+"orig": [
+462,
+401
+],
+"fmt": "PNG",
+"size": [
+462,
+401
+],
+"webp": "/tmp/v220/webp/2985203a15b734.webp",
+"bytes": 15880
+},
+{
+"id": "c146198",
+"name": "斯派克",
+"from": "荒野乱斗",
+"cat": "curated",
+"title": "斯派克(荒野乱斗)",
+"kind": "paren:荒野乱斗",
+"rel": true,
+"src": "https://storage.moegirl.org.cn/moegirl/commons/9/90/Spike_Pin-Neutral.gif",
+"w": 240,
+"h": 240,
+"cats": [],
+"catmatch": false,
+"key": "09f9e46e67978d",
+"raw": "/tmp/v220/dl/09f9e46e67978d.bin",
+"orig": [
+240,
+240
+],
+"fmt": "GIF",
+"size": [
+240,
+240
+],
+"webp": "/tmp/v220/webp/09f9e46e67978d.webp",
+"bytes": 3670
+},
+{
+"id": "c146381",
+"name": "维克",
+"from": "勇者传",
+"cat": "curated",
+"title": "维克(勇者传)",
+"kind": "paren:勇者传",
+"rel": true,
+"src": "https://storage.moegirl.org.cn/moegirl/commons/6/6b/%E5%8B%87%E8%80%85%E7%BB%B4%E5%85%8B%E6%89%91%E5%85%8B%E7%89%8C.png",
+"w": 489,
+"h": 684,
+"cats": [],
+"catmatch": false,
+"key": "7165a69c528487",
+"raw": "/tmp/v220/dl/7165a69c528487.bin",
+"orig": [
+489,
+684
+],
+"fmt": "PNG",
+"size": [
+489,
+684
+],
+"webp": "/tmp/v220/webp/7165a69c528487.webp",
+"bytes": 55792
+},
+{
+"id": "c146416",
+"name": "查理九世",
+"from": "查理九世",
+"cat": "curated",
+"title": "墨多多谜境冒险",
+"kind": "exact",
+"rel": true,
+"src": "https://storage.moegirl.org.cn/moegirl/commons/9/9a/Charlie_IX_new_1.jpg",
+"w": 500,
+"h": 500,
+"cats": [],
+"catmatch": false,
+"key": "49dd05f6a1846f",
+"raw": "/tmp/v220/dl/49dd05f6a1846f.bin",
+"orig": [
+500,
+500
+],
+"fmt": "JPEG",
+"size": [
+500,
+500
+],
+"webp": "/tmp/v220/webp/49dd05f6a1846f.webp",
+"bytes": 46006
+},
+{
+"id": "c146439",
+"name": "美马",
+"from": "甲铁城的卡巴内瑞",
+"cat": "curated",
+"title": "天鸟美马",
+"kind": "exact",
+"rel": true,
+"src": "https://storage.moegirl.org.cn/moegirl/commons/a/a7/Biba.png",
+"w": 853,
+"h": 907,
+"cats": [],
+"catmatch": false,
+"key": "8881b6a0b85be9",
+"raw": "/tmp/v220/dl/8881b6a0b85be9.bin",
+"orig": [
+853,
+907
+],
+"fmt": "PNG",
+"size": [
+846,
+900
+],
+"webp": "/tmp/v220/webp/8881b6a0b85be9.webp",
+"bytes": 65244
+},
+{
+"id": "c146516",
+"name": "鸣上悠",
+"from": "女神异闻录4",
+"cat": "curated",
+"title": "主人公(女神异闻录4)",
+"kind": "exact",
+"rel": true,
+"src": "https://storage.moegirl.org.cn/moegirl/commons/1/17/P4R_%E4%B8%BB%E8%A7%92%E6%80%BB%E6%94%BB%E5%87%BB.webp",
+"w": 1476,
+"h": 2100,
+"cats": [],
+"catmatch": false,
+"key": "9a036e4b3a13cb",
+"raw": "/tmp/v220/dl/9a036e4b3a13cb.bin",
+"orig": [
+1476,
+2100
+],
+"fmt": "WEBP",
+"size": [
+633,
+900
+],
+"webp": "/tmp/v220/webp/9a036e4b3a13cb.webp",
+"bytes": 30958
+},
+{
+"id": "c146526",
+"name": "安丘比",
+"from": "少女与战车",
+"cat": "curated",
+"title": "安斋千代美",
+"kind": "exact",
+"rel": true,
+"src": "https://storage.moegirl.org.cn/moegirl/commons/7/73/54927021_p0.jpg",
+"w": 1413,
+"h": 2000,
+"cats": [
+"元气",
+"双马尾",
+"吃货",
+"安斋姓",
+"实姐",
+"少女与战车",
+"披风",
+"棕瞳",
+"比基尼",
+"白色连裤袜"
+],
+"catmatch": true,
+"key": "489d4b5b1b1d1f",
+"raw": "/tmp/v220/dl/489d4b5b1b1d1f.bin",
+"orig": [
+1413,
+2000
+],
+"fmt": "JPEG",
+"size": [
+636,
+900
+],
+"webp": "/tmp/v220/webp/489d4b5b1b1d1f.webp",
+"bytes": 65948
+},
+{
+"id": "c146535",
+"name": "梦原望美",
+"from": "光之美少女",
+"cat": "curated",
+"title": "梦原望",
+"kind": "exact",
+"rel": true,
+"src": "https://storage.moegirl.org.cn/moegirl/commons/b/bf/Precure_cure_dream.jpg",
+"w": 292,
+"h": 479,
+"cats": [
+"11月8日",
+"三瓶由布子配音角色",
+"中长发",
+"人字刘海",
+"元气",
+"光之美少女系列",
+"光能力者",
+"兔耳蝴蝶结",
+"动物发饰",
+"发珠",
+"变身",
+"吃货"
+],
+"catmatch": true,
+"key": "1926e92da9a37a",
+"raw": "/tmp/v220/dl/1926e92da9a37a.bin",
+"orig": [
+292,
+479
+],
+"fmt": "JPEG",
+"size": [
+292,
+479
+],
+"webp": "/tmp/v220/webp/1926e92da9a37a.webp",
+"bytes": 19218
+},
+{
+"id": "c146471",
+"name": "莉芙",
+"from": "拾荒者统治",
+"cat": "curated",
+"title": "莉芙丝拉希尔·冯·巴托罗谬",
+"kind": "exact",
+"rel": true,
+"src": "https://storage.moegirl.org.cn/moegirl/commons/2/2a/Rieve_0.png",
+"w": 778,
+"h": 1094,
+"cats": [],
+"catmatch": false,
+"key": "78315247a1ca73",
+"raw": "/tmp/v220/dl/78315247a1ca73.bin",
+"orig": [
+778,
+1094
+],
+"fmt": "PNG",
+"size": [
+640,
+900
+],
+"webp": "/tmp/v220/webp/78315247a1ca73.webp",
+"bytes": 39904
+},
+{
+"id": "c146559",
+"name": "八神光",
+"from": "数码宝贝",
+"cat": "curated",
+"title": "八神光(数码宝贝)",
+"kind": "paren:数码宝贝",
+"rel": true,
+"src": "https://storage.moegirl.org.cn/moegirl/commons/8/81/%E3%80%8ALAST_EVOLUTION_%E7%BB%8A%E3%80%8B%E5%85%AB%E7%A5%9E%E5%85%89.jpg",
+"w": 1088,
+"h": 1448,
+"cats": [],
+"catmatch": false,
+"key": "0a84747ecad1ad",
+"raw": "/tmp/v220/dl/0a84747ecad1ad.bin",
+"orig": [
+1088,
+1448
+],
+"fmt": "JPEG",
+"size": [
+676,
+900
+],
+"webp": "/tmp/v220/webp/0a84747ecad1ad.webp",
+"bytes": 50464
+},
+{
+"id": "c146699",
+"name": "外婆",
+"from": "蔚蓝",
+"cat": "curated",
+"title": "奶奶",
+"kind": "exact",
+"rel": true,
+"src": "https://storage.moegirl.org.cn/moegirl/commons/8/8d/Misae.jpg",
+"w": 918,
+"h": 701,
+"cats": [],
+"catmatch": false,
+"key": "1acbcb4493bdc4",
+"raw": "/tmp/v220/dl/1acbcb4493bdc4.bin",
+"orig": [
+918,
+701
+],
+"fmt": "JPEG",
+"size": [
+900,
+687
+],
+"webp": "/tmp/v220/webp/1acbcb4493bdc4.webp",
+"bytes": 34324
+},
+{
+"id": "c146722",
+"name": "薇尔贝特",
+"from": "绯夜传说",
+"cat": "curated",
+"title": "薇尔贝特·克拉弗",
+"kind": "exact",
+"rel": true,
+"src": "https://storage.moegirl.org.cn/moegirl/commons/5/54/Velvet_Crowe.png",
+"w": 1000,
+"h": 1267,
+"cats": [],
+"catmatch": false,
+"key": "dde783bc32607a",
+"raw": "/tmp/v220/dl/dde783bc32607a.bin",
+"orig": [
+1000,
+1267
+],
+"fmt": "PNG",
+"size": [
+710,
+900
+],
+"webp": "/tmp/v220/webp/dde783bc32607a.webp",
+"bytes": 64454
+}
+]
