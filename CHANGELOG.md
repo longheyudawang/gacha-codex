@@ -12,6 +12,7 @@
 - **修复**：v211–v216 自定义条目沿用模板 m07（黑崎一护·卍解形态）作原型，`source.form/work/kind` 误带「卍解形态 / BLEACH」，详情页定位旁多出「卍解形态」。已在注入块尾加 v216-fix 运行时清回，覆盖 v211 以来全部自定义条目；实测王选 / 钱学森 / 山本耀司详情不再出现该字样。
 - **实测（verify_web.py，Chromium + swiftshader，本地 http）**：本轮宿主重启后冷态绝对值 BOOT 桌面 **29.38 s** / 手机 **25.81 s**；T 各阶段（桌面）：start 4862 → unzip 7027 → parse 7671 → archive 11261 → loop 12509 → map 12621 → ready 29333 ms；手机：start 4817 → unzip 7269 → parse 7868 → archive 11425 → loop 12607 → map 12740 → ready 25762 ms；DATA total 207,563 / curated 4,764 / works 22,544；LOG_COUNT 0 / FAIL_COUNT 0。**同机同参数 A/B（v215 备份 vs v216，各 2 次）**：桌面 v215 19.40 / 16.60 s、v216 16.75 / 16.79 s；各阶段（start 2.3–2.5、unzip 4.3、parse 4.9、archive 7.1、loop 8.1、map 8.2 s）完全持平 → 未倒退。index.html 11,715,259 B → 12,103,391 B（+0.37 MB）。
 - **浏览器实测**：celebrity 详情（王选 星穹 5★、暂无立绘 · 程序化档案卡、作品档案）、`setGachaMode('classic')` 十连 10/10 新收录、形态时间线均正常；LOGS [] / FAIL []；截图 `work/shots/v216_{desk,mob}_celebrity.png`、`v210_classic10.png`。
+- **线上实测（verify_live.py，51a34db 推送后 Pages built）**：线上 index sha16 `bdfca3a0a18112b3` 与本地一致；BOOT 桌面 **23.53 s** / 手机 **19.83 s**；DATA total 207,563 / curated 4,764 / resolved 4,446 / miss 0；draw / codex / detail 正常，LOGS 0 / FAILED 0。
 
 ## v215 · six-genre-expand-5 六品类再扩充第五轮（2026-12-19）
 

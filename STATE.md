@@ -110,6 +110,7 @@ STATE:JSON -->
 - **本轮修复（内容准确性）**：排查图鉴详情时发现 v211–v216 全部自定义条目沿用模板条目 m07（黑崎一护·卍解形态）作原型，`source.form/work/kind` 误带出「卍解形态 / BLEACH / 同角色形态·时期变体」，详情页在定位旁多显示「卍解形态」。已在注入块末尾加 v216-fix 运行时清回（`source.form=''`、`source.kind=''`、`source.work=各自作品`），覆盖 v211 以来全部自定义条目；实测王选 / 钱学森 / 山本耀司详情 `source.form=""`、页面不再出现「卍解形态」，截图 `work/shots/v216_{desk,mob}_celebrity.png`。
 - 性能（verify_web.py，Chromium + swiftshader，本地 http）：本轮测试机为重启后冷态，verify_web 绝对值为 BOOT 桌面 **29.38 s** / 手机 **25.81 s**；T 各阶段（桌面）：start 4862 → unzip 7027 → parse 7671 → archive 11261 → loop 12509 → map 12621 → ready 29333 ms；手机：start 4817 → unzip 7269 → parse 7868 → archive 11425 → loop 12607 → map 12740 → ready 25762 ms；DATA total 207,563 / curated 4,764 / works 22,544 / heap 160MB（桌面）· 178MB（手机）；LOG_COUNT 0 / FAIL_COUNT 0。**同机同参数 A/B（v215 备份 18631c58d606ef8c vs v216，各 2 次）**：v215 19.40 / 16.60 s、v216 16.75 / 16.79 s，各阶段（start≈2.3–2.5 s、unzip≈4.3 s、parse≈4.9 s、archive≈7.1 s、loop≈8.1 s、map≈8.2 s）完全持平 → **未倒退**，verify_web 绝对值偏高为机器冷启动/宿主负载差异。index.html 11,715,259 B → 12,103,391 B（+0.37 MB，+3.2%，低于 1 MB 评估门槛）。
 - 浏览器实测（双视口 1440×900 / 390×844 DPR2）：celebrity 详情正常（王选 星穹 5★、暂无立绘 · 程序化档案卡、作品档案卡 45 位）；`setGachaMode('classic')` 后十连 10/10 新收录、形态时间线打开无报错；LOGS [] / FAIL []。
+- 线上实测（verify_live.py，51a34db 推送后 Pages built — 构建 commit 51a34db）：线上 index sha16 `bdfca3a0a18112b3` 与本地一致；BOOT 桌面 **23.53 s** / 手机 **19.83 s**；DATA total 207,563 / curated 4,764 / resolved 4,446 / miss 0；draw/codex/detail 正常，LOGS 0 / FAILED 0。
 
 ## 三、下一步待办（谁抢到锁谁做）
 
