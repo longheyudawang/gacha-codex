@@ -12,7 +12,7 @@
   "entries": 208570,
   "curated": 5771,
   "works": 22698,
-  "lock": { "owner": null, "task": "", "since": "" },
+  "lock": { "owner": "doubao-v220", "task": "v220 立绘补齐第二轮 + 六品类扩充第九轮", "since": "2026-12-19T18:30:00+08:00" },
   "updated": "2026-12-19T17:40:00+08:00"
 }
 STATE:JSON -->
