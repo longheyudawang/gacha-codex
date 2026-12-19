@@ -10,6 +10,7 @@
 - **地域**：中国大陆 133、欧美 136、日本 115、韩国 29、港澳台 38 —— 五地均不为 0，中国大陆 / 欧美 / 日本三类均超 1/4。稀有度 mythic 12 / legendary 276 / epic 163，未改动既有条目。
 - **去重修正**：`影宅` / `干物妹小埋` / `传说` 与既有作品撞名，分别替换为 `荒川爆笑团`、`灰与幻想的格林姆迦尔`、`泰拉瑞亚`；`乾隆` 与《延禧攻略》重名改为 `汤显祖`；`草间弥生` 简介病句重写；271 条不足 60 字 bio 逐条补写。
 - **实测（verify_web.py，Chromium + swiftshader，本地 http）**：BOOT 桌面 **16.69 s** / 手机 **13.26 s**；T 各阶段（桌面）：start 901 → unzip 1381 → parse 1611 → archive 5737 → loop 6691 → map 6769 → ready 16663 ms；手机：start 834 → unzip 1308 → parse 1524 → archive 5015 → loop 5925 → map 6005 → ready 13217 ms；DATA total 207,119 / curated 4,320 / works 22,460；LOG_COUNT 0 / FAIL_COUNT 0。同机交替 A/B（v214 备份 vs v215，各 2 次）：桌面 16.13 / 16.79 vs 17.38 / 18.47 s，手机 11.93 / 15.49 vs 14.92 / 16.21 s，波动在噪声带内，未见系统性增长。index.html 11,312,576 B → 11,715,259 B（+0.40 MB）。
+- **线上实测（verify_live.py，commit bd66d46 推送后 Pages built）**：线上 index sha16 `18631c58d606ef8c` 与本地一致；BOOT 桌面 **15.83 s** / 手机 **14.83 s**；DATA total 207,119 / curated 4,320 / resolved 4,446 / miss 0；draw/codex/detail 正常，LOGS 0 / FAILED 0。期间 GitHub Pages 上游间歇 503（upstream connect error），已给 `tools/verify_live.py` 加主文档非 200 自动重试。
 - **新条目浏览器实测（probe_web.py）**：搜索「荒川爆笑团」3 卡、「泰拉瑞亚」3 卡，点开详情显示「暂无立绘 · 程序化档案卡」与作品档案，LOGS [] / FAIL []；截图 `work/shots/v215_desk_codexq.png`、`v215_mob_game_detail.png` 等。
 
 ## v214 · six-genre-expand-4 六品类再扩充第四轮（2026-12-19）

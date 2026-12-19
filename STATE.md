@@ -96,6 +96,7 @@ STATE:JSON -->
 - 稀有度按 v181 规则归档：mythic 12 / legendary 276 / epic 163，未改动任何既有条目。
 - 撞名与其他修正：创作期逐条比对既有名称并做模糊包含检查；`影宅` / `干物妹小埋` / `传说` 与既有作品撞名，已分别替换为 `荒川爆笑团`（市宫行、接二连三、玛利亚）、`灰与幻想的格林姆迦尔`（哈尔希洛、马纳多、蓝德、席赫露）、`泰拉瑞亚`（向导、克苏鲁之眼、月之领主）；`乾隆` 与《延禧攻略》条目重名改为 `汤显祖`；`草间弥生` 简介病句已重写；271 条不足 60 字的 bio 已逐条补写定制句。
 - 性能（verify_web.py，Chromium + swiftshader，本地 http）：BOOT 桌面 **16.69 s** / 手机 **13.26 s**；T 各阶段（桌面）：start 901 → unzip 1381 → parse 1611 → archive 5737 → loop 6691 → map 6769 → ready 16663 ms；手机：start 834 → unzip 1308 → parse 1524 → archive 5015 → loop 5925 → map 6005 → ready 13217 ms；DATA total 207,119 / curated 4,320 / works 22,460 / heap 164MB（桌面）· 168MB（手机）；LOG_COUNT 0 / FAIL_COUNT 0。同机交替 A/B（v214 备份 vs v215，各 2 次）：桌面 v214 16.13 / 16.79 s、v215 17.38 / 18.47 s；手机 v214 11.93 / 15.49 s、v215 14.92 / 16.21 s —— 波动落在同机软件渲染噪声带内（同一版本自身波动可达 3.5 s），start/unzip/parse/archive/loop/map 各段未见系统性增长；index.html 11,312,576 B → 11,715,259 B（+0.40 MB，+3.5%）。
+- 线上实测（verify_live.py，bd66d46 推送后 Pages built）：线上 index sha16 `18631c58d606ef8c` 与本地一致；BOOT 桌面 15.83 s / 手机 14.83 s；total 207,119 / curated 4,320 / resolved 4,446 / miss 0；LOGS 0 / FAILED 0。
 - 浏览器实测（probe_web.py，双视口）：图鉴搜索「荒川爆笑团」出 3 卡、「泰拉瑞亚」出 3 卡，点开详情正常显示「暂无立绘 · 程序化档案卡」与作品档案；截图 `work/shots/v215_{desk,mob}_codexq.png`、`v215_{desk,mob}_game_detail.png`；LOGS [] / FAIL []。
 
 ## 三、下一步待办（谁抢到锁谁做）
