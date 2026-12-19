@@ -1,0 +1,182 @@
+[
+ {
+  "id": "c143608",
+  "name": "吉尔伽美什",
+  "from": "Fate/Grand Order",
+  "art": "https://static.atlasacademy.io/JP/CharaGraph/200200/200200b@1.png",
+  "src_id": "g1001",
+  "src_name": "吉尔伽美什",
+  "src_from": "Fate/Grand Order",
+  "src_src": "公开图片直链，联网加载；失效或无图自动使用程序化星轨档案卡。 图源：Atlas Academy 官方资料静态图。"
+ },
+ {
+  "id": "c143610",
+  "name": "贞德",
+  "from": "Fate/Grand Order",
+  "art": "https://static.atlasacademy.io/JP/CharaGraph/203200/203200b@1.png",
+  "src_id": "g1025",
+  "src_name": "贞德",
+  "src_from": "Fate/Grand Order",
+  "src_src": "公开图片直链，联网加载；失效或无图自动使用程序化星轨档案卡。 图源：Atlas Academy 官方资料静态图。"
+ },
+ {
+  "id": "c143570",
+  "name": "超梦",
+  "from": "宝可梦",
+  "art": "https://assets.pokemon.com/assets/cms2/img/pokedex/full/150.png",
+  "src_id": "g1480",
+  "src_name": "超梦",
+  "src_from": "宝可梦",
+  "src_src": "公开图片直链，联网加载；失效或无图自动使用程序化星轨档案卡。 图源：宝可梦官方素材库。"
+ },
+ {
+  "id": "c143577",
+  "name": "尤娜",
+  "from": "最终幻想",
+  "art": "https://cdn.jsdelivr.net/gh/monbed/wife@main/img2/%E6%9C%80%E7%BB%88%E5%B9%BB%E6%83%B3%21%E5%B0%A4%E5%A8%9C.jpg",
+  "src_id": "x00368",
+  "src_name": "尤娜",
+  "src_from": "最终幻想X",
+  "src_src": "主库同角色真实立绘（外链图片，可在「图片」一栏查看地址）。"
+ },
+ {
+  "id": "c143809",
+  "name": "C.C.",
+  "from": "反叛的鲁路修",
+  "art": "https://t.vndb.org/ch/87/210987.jpg",
+  "src_id": "g3537",
+  "src_name": "C.C.",
+  "src_from": "视觉小说",
+  "src_src": "公开图片直链，联网加载；失效或无图自动使用程序化星轨档案卡。 图源：VNDB 视觉小说角色图（t.vndb.org 缩略层）。"
+ },
+ {
+  "id": "c143874",
+  "name": "谜语人",
+  "from": "DC电影宇宙",
+  "art": "art/3312.webp",
+  "src_id": "x00185",
+  "src_name": "谜语人",
+  "src_from": "DC",
+  "src_src": "公开角色资料页 · 萌娘百科《谜语人(DC漫画)》角色页（https://zh.moegirl.org.cn/%E8%B0%9C%E8%AF%AD%E4%BA%BA%28DC%E6%BC%AB%E7%94%BB%29）· 文件 RiddlerDC.jpeg"
+ },
+ {
+  "id": "c143448",
+  "name": "超人",
+  "from": "DC电影宇宙",
+  "art": "art/3311.webp",
+  "src_id": "x00178",
+  "src_name": "超人",
+  "src_from": "DC",
+  "src_src": "公开角色资料页 · 萌娘百科《超人(DC漫画)》角色页（https://zh.moegirl.org.cn/%E8%B6%85%E4%BA%BA%28DC%E6%BC%AB%E7%94%BB%29）· 文件 Superman_For_Tomorrow.jpg"
+ },
+ {
+  "id": "c143948",
+  "name": "九郎",
+  "from": "只狼：影逝二度",
+  "art": "https://s4.anilist.co/file/anilistcdn/character/large/b372964-nXWSOgWNUNDo.png",
+  "src_id": "c27104",
+  "src_name": "九郎",
+  "src_from": "SEKIRO: NO DEFEAT",
+  "src_src": "公开角色资料页 · 萌娘百科《朗姆》角色页（https://zh.moegirl.org.cn/%E6%9C%97%E5%A7%86）· 文件 RUM.jpg"
+ },
+ {
+  "id": "c144091",
+  "name": "大谷翔平",
+  "from": "世界体坛",
+  "art": "https://s4.anilist.co/file/anilistcdn/character/large/b356934-2xCLNSSbi8we.png",
+  "src_id": "c136278",
+  "src_name": "大谷翔平",
+  "src_from": "鬼滅の刃 × MLB Tokyo Series presented by Guggenheim",
+  "src_src": "公开角色资料页 · 萌娘百科《朗姆》角色页（https://zh.moegirl.org.cn/%E6%9C%97%E5%A7%86）· 文件 RUM.jpg"
+ },
+ {
+  "id": "c143325",
+  "name": "小七",
+  "from": "镖人",
+  "art": "https://s4.anilist.co/file/anilistcdn/character/large/b313487-JtgYGZkJswCx.png",
+  "src_id": "c41524",
+  "src_name": "小七",
+  "src_from": "ヒョウ人 -BLADES OF THE GUARDIANS-",
+  "src_src": "公开角色资料页 · 萌娘百科《朗姆》角色页（https://zh.moegirl.org.cn/%E6%9C%97%E5%A7%86）· 文件 RUM.jpg"
+ },
+ {
+  "id": "c143326",
+  "name": "知世郎",
+  "from": "镖人",
+  "art": "https://s4.anilist.co/file/anilistcdn/character/large/b245844-RwRIAExaKb4F.jpg",
+  "src_id": "c23875",
+  "src_name": "知世郎",
+  "src_from": "ヒョウ人 -BLADES OF THE GUARDIANS-",
+  "src_src": "公开角色资料页 · 萌娘百科《朗姆》角色页（https://zh.moegirl.org.cn/%E6%9C%97%E5%A7%86）· 文件 RUM.jpg"
+ },
+ {
+  "id": "c143327",
+  "name": "阿育娅",
+  "from": "镖人",
+  "art": "https://s4.anilist.co/file/anilistcdn/character/large/b245843-Wu99LUdskJ2D.jpg",
+  "src_id": "c24562",
+  "src_name": "阿育娅",
+  "src_from": "ヒョウ人 -BLADES OF THE GUARDIANS-",
+  "src_src": "公开角色资料页 · 萌娘百科《朗姆》角色页（https://zh.moegirl.org.cn/%E6%9C%97%E5%A7%86）· 文件 RUM.jpg"
+ },
+ {
+  "id": "c143328",
+  "name": "裴行俨",
+  "from": "镖人",
+  "art": "https://s4.anilist.co/file/anilistcdn/character/large/b314391-4EOrmGa0s7Ct.png",
+  "src_id": "c52427",
+  "src_name": "裴行俨",
+  "src_from": "ヒョウ人 -BLADES OF THE GUARDIANS-",
+  "src_src": "公开角色资料页 · 萌娘百科《朗姆》角色页（https://zh.moegirl.org.cn/%E6%9C%97%E5%A7%86）· 文件 RUM.jpg"
+ },
+ {
+  "id": "c143761",
+  "name": "洛竹",
+  "from": "罗小黑战记",
+  "art": "https://s4.anilist.co/file/anilistcdn/character/large/b154587-nqOsYb08mMWH.png",
+  "src_id": "c28136",
+  "src_name": "洛竹",
+  "src_from": "羅小黒戦記",
+  "src_src": "公开角色资料页 · 萌娘百科《朗姆》角色页（https://zh.moegirl.org.cn/%E6%9C%97%E5%A7%86）· 文件 RUM.jpg"
+ },
+ {
+  "id": "c144315",
+  "name": "三上健一",
+  "from": "东京爱情故事",
+  "art": "https://s4.anilist.co/file/anilistcdn/character/large/b195600-9sNRvSRomlZW.png",
+  "src_id": "c107306",
+  "src_name": "三上 健一",
+  "src_from": "東京ラブストーリー",
+  "src_src": "公开角色资料页 · 萌娘百科《朗姆》角色页（https://zh.moegirl.org.cn/%E6%9C%97%E5%A7%86）· 文件 RUM.jpg"
+ },
+ {
+  "id": "c146905",
+  "name": "秋月翔太",
+  "from": "言叶之庭",
+  "art": "https://s4.anilist.co/file/anilistcdn/character/large/79585.jpg",
+  "src_id": "c28551",
+  "src_name": "秋月 翔太",
+  "src_from": "言の葉の庭",
+  "src_src": "公开角色资料页 · 萌娘百科《朗姆》角色页（https://zh.moegirl.org.cn/%E6%9C%97%E5%A7%86）· 文件 RUM.jpg"
+ },
+ {
+  "id": "c143392",
+  "name": "雷姆",
+  "from": "Re:从零开始的异世界生活",
+  "art": "https://patchwiki.biligame.com/images/pcr/thumb/b/b5/1avj8w2q017rqj49k90grprw69rj4de.jpg/720px-Chr_109731.jpg",
+  "src_id": "g17264",
+  "src_name": "雷姆",
+  "src_from": "公主连结Re:Dive",
+  "src_src": "公开图片直链，联网加载；失效或无图自动使用程序化星轨档案卡。 图源：BWIKI 图鉴图片。"
+ },
+ {
+  "id": "c143393",
+  "name": "拉姆",
+  "from": "Re:从零开始的异世界生活",
+  "art": "https://patchwiki.biligame.com/images/pcr/thumb/8/8d/iso8nv1n9uxoz05uv4g4kwpd7ld58g8.jpg/720px-Chr_109831.jpg",
+  "src_id": "g17257",
+  "src_name": "拉姆",
+  "src_from": "公主连结Re:Dive",
+  "src_src": "公开图片直链，联网加载；失效或无图自动使用程序化星轨档案卡。 图源：BWIKI 图鉴图片。"
+ }
+]
