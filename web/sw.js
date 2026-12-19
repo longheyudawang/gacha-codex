@@ -6,7 +6,7 @@
    - 跨域图床（kivo / weserv 等外部直链）原样放行，不占本地配额。
 */
 const CACHE = 'gacha-art-v210';
-const KEEP_MAX = 2600;
+const KEEP_MAX = 3200;
 
 self.addEventListener('install', () => {
   self.skipWaiting();
