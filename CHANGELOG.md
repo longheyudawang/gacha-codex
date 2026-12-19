@@ -4,6 +4,7 @@
 - 地域：日本 206（38.0%）/ 欧美 142（26.2%）/ 中国大陆 137（25.2%）三类超 1/4，港澳台 36 / 韩国 22 亦有新增；稀有度 legendary 514 / mythic 13 / epic 16，未改动既有条目。
 - 撞名修正：MANGA 18 / ANIME 约 29 / FILM 5 / TV 多处 / GAME 多处撞名逐一替换或整作弃用（超级大逃杀、半泽直树、老友记、言叶之庭、混沌武士等）；84 条不足 60 字的 bio 逐条补写；`val217` problems 0。
 - **实测（verify_web.py，Chromium + swiftshader，本地 http）**：BOOT 桌面 **24.63 s** / 手机 **23.70 s**；T 各阶段（桌面）：start 4032 → dl 4032 → unzip 5858 → parse 6333 → archive 10420 → loop 11549 → map 11652 → ready 24576 ms；手机：start 3291 → dl 3291 → unzip 5735 → parse 6457 → archive 9593 → loop 10930 → map 11056 → ready 23640 ms；DATA total 208,106 / curated 5,307 / works 22,631 / artTok 2248；LOG_COUNT 0 / FAIL_COUNT 0。同机交替 A/B（各 2 次）：桌面 v216 24.68 / 24.12 s vs v217 24.48 / 23.06 s；手机 v216 21.57 / 21.78 s vs v217 20.24 / 25.40 s —— 噪声带内，未倒退。index.html 12,103,391 B → 12,575,195 B（+0.47 MB，+3.9%）。
+- **线上实测（verify_live.py，2304946 推送后 Pages built — 构建 commit 2304946）**：线上 index sha16 `14107b4106ee7365` 与本地一致；BOOT 桌面 **21.81 s** / 手机 **18.29 s**；DATA total 208,106 / curated 5,307 / resolved 4,446 / miss 0；draw / codex / detail 正常，LOGS 0 / FAILED 0。
 - **浏览器实测（双视口 1440×900 / 390×844 DPR2）**：图鉴搜索「三眼神童」出 3 卡，写乐保介详情正常（暂无立绘 · 程序化档案卡、作品档案卡、source.form=""、无「卍解形态/BLEACH」）；`setGachaMode('classic')` 十连桌面 / 手机均 10/10 新收录；LOGS [] / FAIL []；截图 `work/shots/v217_{desk,mob}_{newwork,classic10}.png`。
 
 # CHANGELOG
