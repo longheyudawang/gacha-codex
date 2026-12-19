@@ -8,6 +8,7 @@
 - **实测（verify_web.py，Chromium + swiftshader，本地 http）**：BOOT 桌面 **15.95 s**（`__T__` start 831 → unzip 1345 → parse 1566 → archive 5633 → loop 6897 → map 7017 → ready 15921）、手机 **13.10 s**（807 → 1283 → 1515 → 4614 → 5822 → 5904 → 13064）；ART_RESOLVED 4446 MISS 0；DATA total 210,699 / curated 7,900 / works 23,132 / artTok 4,072；LOG_COUNT 0 / FAIL_COUNT 0。同机 A/B（bench_v210，desktop）：v224 最优 16.80 s → v225 最优 **16.18 s**，未倒退；手机单次 13.10 s 相对 v224 历史 12.60 s 有约 0.5 s 波动（共享主机负载波动，无新增逻辑）。
 - **浏览器实测（probe_v225.py 双视口 1440×900 / 390×844 DPR2）**：450/450 新条目在册、bioBad 0、badSource 0；`workInfo` 1,430 键，《花牌情缘》《窃听风暴》作品档案正常；绫濑千早详情「暂无立绘 · 程序化档案卡」+ 同作品收录 33 位；v222 709/709 绑定保持，g70784 详情 `art/3375.webp` 531×900 加载成功；经典扭蛋十连双视口 10 张卡、overlay 开；LOGS []。截图 `work/shots/v225_{desk,mob}_{detail_new,classic10}.png`。
 - index.html 15,002,483 → **15,389,262 B**（+0.39 MB，sha16 `ca5562d9cc040c8c`），art/ 3,959 张不变；entries 210,249 → 210,699；curated 7,450 → 7,900；works 23,047 → 23,132；暂无立绘 3,909 → **4,359**。
+- **线上复核（386f023，Pages built 2026-12-20，commit 匹配）**：线上为 v225（DATA total 210,699 / curated 7,900 / resolved 4,446 / miss 0）；`verify_live.py` 双视口：桌面首次 BOOT 38.40 s、单独复测 31.69 s（CDN/网络波动），手机 BOOT 16.53 s；DRAW / CODEX / DETAIL 全部通过（详情初音未来 art/0007.webp 420×588）；手机 LOGS 0，桌面 LOGS 1 为既有根路径 `/favicon.ico` 404（页面已内联 data 图标，不影响功能）；FAILED 0，无 art 请求失败。
 
 ## v224 · six-genre-expand-12 六品类大扩充第十二轮（522 条 / 140 个全新作品与合集档案）（2026-12-20）
 
