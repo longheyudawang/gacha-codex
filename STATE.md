@@ -35,7 +35,7 @@ STATE:JSON -->
 | 立绘缓存 | `web/sw.js`（Service Worker，只缓存 `art/*.webp`，上限 **8100** 条，覆盖 7,865 张立绘；CACHE 仍 `gacha-art-v210`） |
 | 数据规模 | 条目 **211,942** / 星穹珍藏 **9,143** / 作品 **23,315**（v232 新增 300 条六品类条目 + 44 个作品/合集档案；workInfo 1,596→1,640 键） |
 | 暂无立绘 | 页面探针实测（curated 且无本地立绘字段）**2,927** 条；233 张新立绘在浏览器全部 onload、naturalWidth>0（`__V232_ART_BOUND__=233 / __V232_ART_SEEN__=233`） |
-| 线上状态 | v232 已推送 main（见 CHANGELOG v232 与交付回复）；线上地址 https://longheyudawang.github.io/gacha-codex/web/ |
+| 线上状态 | v232 已推送 main（a5ef868，Pages built 2026-12-20T03:36:25Z，commit 匹配）；verify_live 桌面 BOOT 30.62 s / 手机 26.94 s，DATA 211942 / curated 9143 / resolved 4446 / miss 0，DRAW / CODEX / DETAIL 通过；线上地址 https://longheyudawang.github.io/gacha-codex/web/ |
 
 ## 一·五、v210 首屏提速做了什么（实测数据见 CHANGELOG）
 
