@@ -35,7 +35,7 @@ STATE:JSON -->
 | 立绘缓存 | `web/sw.js`（Service Worker，只缓存 `art/*.webp`，上限 **8200** 条，覆盖 7,964 张立绘；CACHE 仍 `gacha-art-v210`） |
 | 数据规模 | 条目 **212,242** / 星穹珍藏 **9,443** / 作品 **23,352**（v233 新增 300 条六品类条目 + 43 个新作品/合集档案；workInfo 1,640→1,683 键） |
 | 暂无立绘 | 页面探针实测（curated 且无本地立绘字段）**3,128** 条（v233 补齐 99 条，新增 300 条待补）；99 张新立绘在浏览器全部 onload、naturalWidth>0（`__V233_ART_BOUND__=99 / __V233_ART_SEEN__=99`） |
-| 线上状态 | v232 线上版 `aa9f156`（代码 `a5ef868`）；v233 待推送后更新 |
+| 线上状态 | **v233 线上版 `30543f3`**（Pages built 2026-12-20T05:36:19Z，commit 匹配；线上 index sha16 `283f035665046d27` / 18,137,028 B 与本地一致；`verify_live.py` 桌面 BOOT 29.66 s / 手机 62.9 s（Pages 边缘瞬时 503 重试，DATA resolved 4,446 / miss 0 / total 212,242 / curated 9,443，DRAW true，CODEX 详情 ok）） |
 
 ## 一·五、v210 首屏提速做了什么（实测数据见 CHANGELOG）
 
