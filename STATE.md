@@ -6,19 +6,19 @@
 <!-- STATE:JSON
 
 {
-  "version": 239,
-  "codename": "mixed-fill-2",
-  "index_sha256_16": "9ca2e0e5a7d9e2af",
-  "art_count": 9181,
-  "entries": 214176,
-  "curated": 11377,
-  "works": 23563,
+  "version": 240,
+  "codename": "baike-fill-3",
+  "index_sha256_16": "e910707824f17d16",
+  "art_count": 9332,
+  "entries": 214586,
+  "curated": 11787,
+  "works": 23602,
   "lock": {
-    "owner": "assistant-v240",
-    "task": "v240 持续优化：补立绘/修bug/20分钟体验/内容增量",
-    "since": "2026-12-21T09:30:00+08:00"
+    "owner": null,
+    "task": null,
+    "since": null
   },
-  "updated": "2026-12-21T01:15:00+08:00"
+  "updated": "2026-12-21T03:00:46+08:00"
 }
 STATE:JSON -->
 
@@ -28,15 +28,15 @@ STATE:JSON -->
 
 | 项 | 值 |
 |---|---|
-| 当前版本 | **v239**（百度百科 182 + 萌娘百科 63 补立绘 245 张 / 六品类 311 条 + 26 个 workInfo 新键 + 20 分钟双端真人体验 / mixed-fill-2） |
-| 源码主体 | `web/index.html`（19,781,233 B / 约 18.86 MB，sha16 `9ca2e0e5a7d9e2af`，全部玩法与 UI） |
-| 立绘 | `web/art/0000.webp` … `web/art/9180.webp`，共 **9,181** 张，编号连续（v239 新增 **245 张** `8936–9180.webp`：百度百科公开词条主图 182 张 + 萌娘百科公开词条主图 63 张；联系表逐张目检 + 1:1 压缩比对，剔除同名异人/错配/群像/拼图/带字卡/UI 截图/低清，零生成、零重绘、零二创；来源明细 `tools/v239/art_map.json`，比对图 `work/v239/art_compare_1..41.jpg`） |
+| 当前版本 | **v240**（百度百科公开词条主图补立绘 151 张 / 六品类 410 条 + 39 个 workInfo 新键 + 20 分钟双端真人体验 / baike-fill-3） |
+| 源码主体 | `web/index.html`（20,127,526 B / 约 19.20 MB，sha16 `e910707824f17d16`，全部玩法与 UI） |
+| 立绘 | `web/art/0000.webp` … `web/art/9331.webp`，共 **9,332** 张，编号连续（v240 新增 **151 张** `9181–9331.webp`，9,587,884 B；全部为百度百科公开词条主图，联系表 `work/v240/sheets/s_01..11.jpg` 逐张目检 + 1:1 压缩比对 `work/v240/art_compare_1..26.jpg`，剔除同名异人/错配/带字/群像/拼图/logo/UI 截图/低清，零生成、零重绘、零二创；来源明细 `tools/v240/art_map.json` 每条含词条 URL 与文件名） |
 | 档案数据 | `web/data/gachaData.gz`（14.06 MB 裸 gzip，首屏用）+ `gachaData.b64.txt`（18.07 MB 老浏览器回退）；`scrapeData.gz` / `.b64.txt` 同理由进厅后才拉 |
-| 立绘缓存 | `web/sw.js`（Service Worker，只缓存 `art/*.webp`，上限 **9600** 条，覆盖 9,181 张立绘；CACHE 仍 `gacha-art-v210`） |
-| 数据规模 | 条目 **214,176** / 星穹珍藏 **11,377** / 作品 **23,563**（v239 新增 311 条六品类条目 + 26 个 workInfo 新键；workInfo 1,898→1,924 键） |
-| 暂无立绘 | v239 立绘补齐 245 条、新增 311 条待补，估算余约 **3,874** 条（3,808 − 245 + 311）。本轮百度百科 + 萌娘百科逐张联系表目检，多头部/带字/logo/群像/错配/UI 截图/低清一律剔除 |
-| 线上状态 | **v239 线上版 `70c4352`**（Pages build `built`，commit `70c4352a55e1f625c2a744cd37dc60d8b772eef7`，updated 2026-12-20T17:04:06Z；线上 index 实测 **19,781,233 B / sha16 `9ca2e0e5a7d9e2af`** 与本地一致；`art/8936.webp` 20,652 B、`art/9180.webp` 28,896 B、`web/sw.js` 1,835 B、`data/gachaData.gz` 14,059,578 B 均 HTTP 200；`verify_live.py`（`/tmp/v239_verify_live2.log`）双端实跑：桌面 BOOT **25.11 s**、手机 **24.86 s**，DATA 双端 resolved 4,446 / miss 0 / total **214,176** / curated **11,377**，DRAW true，LOGS/FAILED 均 0；详情初音未来 420×588 ok。首轮 verify_live（`/tmp/v239_verify_live.log`）桌面主文档/art 0037 各遇一次 GitHub Pages 边缘 503 后自动重试成功，二轮复测干净） |
-| 镜像入口（GitHub Pages 不可达时） | `web/mirror.xhtml`（v239 版，相对路径自动指向同 tag 资源）：`https://testingcf.jsdelivr.net/gh/longheyudawang/gacha-codex@v239/web/mirror.xhtml`（备用 `https://gcore.jsdelivr.net/gh/longheyudawang/gacha-codex@v239/web/mirror.xhtml`）；旧入口 `@v238` / `@v237` 保留可用 |
+| 立绘缓存 | `web/sw.js`（Service Worker，只缓存 `art/*.webp`，上限 **9800** 条，覆盖 9,332 张立绘；CACHE 仍 `gacha-art-v210`） |
+| 数据规模 | 条目 **214,586** / 星穹珍藏 **11,787** / 作品 **23,602**（v240 新增 410 条六品类条目 + 39 个 workInfo 新键；workInfo 1,924→1,963 键） |
+| 暂无立绘 | v240 立绘补齐 151 条、新增 410 条待补，估算余约 **4,133** 条（3,874 − 151 + 410）。全部新增条目如无合规立绘统一显示「暂无立绘 · 程序化档案卡」 |
+| 线上状态 | **v240 推送与线上复核进行中**（见下方 v240 本轮说明与 CHANGELOG） |
+| 镜像入口（GitHub Pages 不可达时） | `web/mirror.xhtml`（v240 版，相对路径自动指向同 tag 资源）：`https://testingcf.jsdelivr.net/gh/longheyudawang/gacha-codex@v240/web/mirror.xhtml`（备用 `https://gcore.jsdelivr.net/gh/longheyudawang/gacha-codex@v240/web/mirror.xhtml`）；旧入口 `@v239` 保留可用 |
 
 ## 一·五、v210 首屏提速做了什么（实测数据见 CHANGELOG）
 
@@ -311,7 +311,20 @@ STATE:JSON -->
 - **测试与性能**：`check_state.py` fails=0 warns=0；`verify_web.py` 最终验收（`/tmp/v239_verify_web_final.log`）双视口 **LOG_COUNT 0 / FAIL_COUNT 0**、ART_RESOLVED 4,446 / MISS 0、DATA total **214,176** / curated **11,377** / works **23,563** / artTok 9,384：桌面 BOOT **26.31 s**（`__T__` start 2905→unzip 4890→parse 5411→archive 10245→loop 13109→map 13236→ready 26255）、手机 **26.70 s**（4662→7757→8199→11464→14748→14960→26643）；CODEX/DETAIL 初音未来 420×588 ok、CLASSIC hasBtnTen true；`ART_REQ` 桌面 19 次/0.59 MB、手机 14 次/0.44 MB；截图 `work/shots/v210_{desk,mob}_{floor,draw,detail,classic}.png` 目检通过。环境降速对照：同机同时段 `bench_v210.py` v239 **24.82 s**（start 4400→unzip 6841→parse 7321→archive 10100→loop 12599→map 12784→ready 24786）vs 同机还原 v238 **25.01 s**（4666→6323→6752→10126→12582→12893→24879），基本持平；本地 art 0 失败。
 - **线上复核**：**v239 线上版 `70c4352`**：GitHub Pages `builds/latest` status=`built`，commit `70c4352a55e1f625c2a744cd37dc60d8b772eef7`（updated 2026-12-20T17:04:06Z）；线上 `web/index.html` 实测 19,781,233 B / sha16 `9ca2e0e5a7d9e2af` 与本地一致；`art/8936.webp` 20,652 B、`art/9180.webp` 28,896 B、`sw.js` 1,835 B、`data/gachaData.gz` 14,059,578 B 均 HTTP 200；`verify_live.py`（`/tmp/v239_verify_live2.log`）桌面 BOOT **25.11 s**、手机 **24.86 s**，双端 DATA resolved 4,446 / miss 0 / total 214,176 / curated 11,377，DRAW true，CODEX 详情初音未来 420×588 ok，LOGS 0 / FAILED 0；首轮 verify_live 桌面遇 Pages 边缘 503 各一次后自动重试，二轮复测干净；截图 `work/shots/live_{desk,mob}_detail.png` 目检通过。tag `v239` 待 docs 提交后打上。
 
+
+## 二·三十、v240 本轮做了什么（百度百科补立绘 151 张 + 六品类 410 条 / 39 个 workInfo 新键 + 20 分钟双端真人体验）
+
+- **立绘（第一优先）**：新增 `web/art/9181.webp` … `9331.webp` 共 **151 张**（art 9,181 → **9,332**，编号 0…9331 连续，本轮 9,587,884 B，全部可解码）。来源全部为**百度百科公开词条主图**（词条缓存 4,706 键 / 2,643 个有图命中 → 310 候选 → 11 张联系表逐张目检 + 26 张 1:1 压缩比对图抽检，剔除同名异人/错配/带字/群像/拼图/logo/UI 截图/低清，候选 18「8号陪审员」因词条实为《十二公民》角色而条目属《十二怒汉》已剔除）；零 AI 生图、零重绘、零二创。明细 `tools/v240/art_map.json` 每条含 id/name/work/num/file/src（含词条链接与文件名）/provider/page/imgurl/orig/saved/bytes；分类：名人 73 / 漫画 38 / 动画 14 / 游戏 13 / 动画·漫画 8 / 电视剧 5。全量探针：151/151 条 `img/portrait/artUrl` 为对应 `art/9181…9331.webp`、`__V240_ART_BOUND__=151 / __V240_ART_SEEN__=151`、151/151 图片 fetch 200 且 >1KB、0 错配、0 console error。
+- **bug 修复清单**：① **v240 立绘绑定块变量错写**：注入时块尾误写成 `window.__V239_ART_BOUND__`，会覆盖 v239 统计且缺失 v240 绑定标识；已修正为 `window.__V240_ART_BOUND__/SEEN__`（index.html 与 `tools/v240/patch_v240_art.py` 同步），探针实测 151/151。② **新增条目事实/文本纠错**：人造人009 004「阿尔贝特·海因里希」由火焰战士改为全身兵器、006「张张湖」由水战战士改为喷火战士、001 改名「伊凡·维斯基」；夜樱二刃改为长女/柔术家、嫌五改为三男/伪装专家并重写对应 bio；《花月杀手》奥塞age→奥塞奇县/族、《寅次郎的故事》车百合→车樱、《恐龙当家》雷霆脚 title 问号修正；《高达SEED》阿斯兰 title 占位符修正、《火影忍者》赤砂之蝎错字修正、《赛马娘》美浦波旁 title 问号修正、丹羽孝希 bio 去英文；名人措辞去「极具争议」；8 条超短 bio 补齐，410 条全部 60–120 字、0 重复、0 撞名。
+- **20 分钟双端真人体验**：`work/v240/exp_v240.py` 桌面 + 手机（触摸 tap）双端并行，桌面 **1,320.0 s / 52 轮**、手机 **1,324.8 s / 42 轮**（日志 `work/v240/exp_{desk,mob}.log`，截图 `work/v240/exp/`）。并行高负载 BOOT1：桌面 32.71 s（start 5665→unzip 9879→parse 10790→archive 13768→loop 16800→map 16921→ready 32639）、手机 52.98 s（8758→14257→15770→22770→29597→29742→52589）；DATA 双端 total 214,586 / curated 11,787 / added 410 / artBound 151 / artSeen 151。HOLOBOX 十连双端 strip 10；经典单抽双端状态机走通（桌面「椎名廉」/ 手机「萨库托莫恩」）；经典十连 10 张；图鉴 10 组新内容/补图搜索详情正常（人造人009、薇薇 -萤石眼之歌-、爱情神话、不良执念清除师、完蛋！我被美女包围了！、欧美当代影坛、皮克·芬格尔、雷姆、福克纳、张博恒），缺图条目正确显示「暂无立绘 · 程序化档案卡」，皮克·芬格尔/雷姆补图 420×588 正常，作品档案、记录、刷新持久化正常；持续随机搜索/详情 52/42 轮。console error 桌面 0 / 手机 6（全为历史外链图 CORS/400），**本地 artLocalFail=0 / artfail=[]**；1s rAF 桌面 1–3 fps / 手机 3–18 fps（软渲染并行，手机均 8.4）。未发现白屏/卡死/误触。
+- **体验与底层优化**：新增 410 条走原型继承 + 紧凑 JSON 注入（`__V240_ITEMS__` / `__V240_CONTENT_NEW__` / `__V240_CONTENT_ADDED__=410`，id `c152442…c152851`），index 19,781,233 → **20,127,526 B**（+346,293 B / +0.33 MB，<1 MB 门槛）；workInfo 1,924→**1,963** 键；`sw.js` 同步 9,332 张 / `KEEP_MAX=9800`；`tools/v240/patch_v240_content.py` 带重名/长度/重复/地域断言可复验；无多余首屏请求，保留 `?r=1` 重试、占位回退、compileAsync、软件渲染降档与立绘 SW 缓存。
+- **内容增量（410 条 / 39 个新 workInfo 键）**：`tools/v240/c_manga.py`、`c_anime.py`、`c_film.py`、`c_tv.py`、`c_game.py`、`c_celeb1.py`、`c_celeb2.py` → `content_v240.py` → `patch_v240_content.py`。六品类：漫画 **69** / 动画 **38** / 电影 **35** / 电视剧 **38** / **游戏 65**（≥60）/ **名人 165**（≥80）。地域：日本 **161** / 欧美 **111** / 中国大陆 **108** / 韩国 **17** / 港澳台 **13**（台湾 10、香港 3）——五类非 0，日本/欧美/中国大陆三类均 ≥102.5。新增 39 个 workInfo 键：漫画 3（人造人009、夜樱家的大作战、蜜蜂与远雷）；动画 7（薇薇 -萤石眼之歌-、别对映像研出手、魔神Z、我的邻居山田君、东之伊甸、革命机Valvrave、铁血的奥尔芬斯）；电影 10（爱情神话、地球最后的夜晚、花月杀手、爱尔兰人、拿破仑、疯狂元素城、恐龙当家、无敌破坏王、幸福的黄手帕、寅次郎的故事）；电视剧 8（不良执念清除师、有生之年、伦敦生活、炊事班的故事、围城、叛逆者、风起洛阳、镇魂）；游戏 7（完蛋！我被美女包围了！、开心消消乐、枪火重生、新月同行、以闪亮之名、战魂铭人、霓虹深渊）；名人合集 4（欧美当代影坛、欧美当代乐坛、欧美当代文学与思想、欧美当代科学先驱）。《Re:从零开始的异世界生活》《机动战士高达SEED》为既有 workInfo 键，新增角色归入既有档案，不计入 39。撞名过滤 2 条（安东尼奥、基拉·大和），最终 0 重名 / 0 bio 重复 / 0 越界；稀有度仅新条目 legendary 340 / epic 70，未改动既有条目。
+- **测试与性能**：`check_state.py` fails=0 warns=0；`verify_web.py` 最终验收（`/tmp/v240_verify_web_final.log`）双视口 **LOG_COUNT 0 / FAIL_COUNT 0**、ART_RESOLVED 4,446 / MISS 0、DATA 214,586 / 11,787 / 23,602 / artTok 9,535：桌面 BOOT **30.26 s**（`__T__` start 5482→unzip 8134→parse 8821→archive 12347→loop 15178→map 15302→ready 30024）、手机 BOOT **28.45 s**（5696→9049→9835→12698→15445→15557→28387）；详情初音未来 420×588 ok。同机同时段 A/B（`/tmp/v240_ab_final.log`，v239 备份 vs v240 各 1 次）：v239 33.08 s vs **v240 31.61 s**（−1.47 s，噪声内且不倒退；本轮同机早期另一组为 29.37 vs 29.86，说明整体波动约 ±1.5 s，v240 无实质退化）。线上复核见下。
+
 ## 三、下一步待办（谁抢到锁谁做）
+- [x] **v240 立绘补齐**：百度百科公开词条主图 151 张（9,181→9,332），逐张联系表目检 + 1:1 比对，零生成/二创；修复 v240 绑定变量覆盖 v239 统计；`check_state.py` fails=0。
+- [x] **v240 单轮 410 条 / 39 个 workInfo 新键达标**：六品类 69/38/35/38/65/165（游戏 65≥60、名人 165≥80）；地域日本 161 / 欧美 111 / 中国大陆 108 三类均 ≥102.5，韩国 17 / 港澳台 13；410 条 bio 60–120 字、0 重复、0 撞名。
+- [ ] **v240 后仍余约 4,133 条 curated 无本地立绘（3,874−151+410）**：下轮继续百度百科/萌娘百科公开资料页主图逐条目检补齐；新增 410 条本轮暂无立绘，统一显示「暂无立绘 · 程序化档案卡」。
 - [x] **v239 立绘补齐**：百度百科 182 + 萌娘百科 63 共 245 张（8,936→9,181），逐张联系表目检 + 1:1 比对，零生成/二创；修复 2 条历史条目来源被 AOT/FORM_META 覆写；`check_state.py` fails=0。
 - [x] **v239 单轮 311 条 / 26 个 workInfo 新键达标**：六品类 80/23/17/20/61/110（游戏 61≥60、名人 110≥80）；地域日本 103 / 中国大陆 104 / 欧美 86 三类均 ≥77.75，韩国 10 / 港澳台 8；bio 60–120 唯一；id c152131…c152441。
 - [ ] **v239 后仍余约 3,874 条 curated 无本地立绘（3,808−245+311）**：下轮继续百度百科/萌娘百科公开资料页主图逐条目检补齐。
