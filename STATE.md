@@ -35,7 +35,7 @@ STATE:JSON -->
 | 立绘缓存 | `web/sw.js`（Service Worker，只缓存 `art/*.webp`，上限 **9800** 条，覆盖 9,332 张立绘；CACHE 仍 `gacha-art-v210`） |
 | 数据规模 | 条目 **214,586** / 星穹珍藏 **11,787** / 作品 **23,602**（v240 新增 410 条六品类条目 + 39 个 workInfo 新键；workInfo 1,924→1,963 键） |
 | 暂无立绘 | v240 立绘补齐 151 条、新增 410 条待补，估算余约 **4,133** 条（3,874 − 151 + 410）。全部新增条目如无合规立绘统一显示「暂无立绘 · 程序化档案卡」 |
-| 线上状态 | **v240 推送与线上复核进行中**（见下方 v240 本轮说明与 CHANGELOG） |
+| 线上状态 | **v240 已上线并复核通过**（commit `7028204`，Pages build `2026-12-20T19:04:37Z` built；线上 `index.html` sha16 `e910707824f17d16` 与本地一致；`verify_live.py` 桌面 BOOT **22.93 s** / 手机 **20.75 s**，双端 LOG 0 / FAILED 0，DATA total 214,586 / curated 11,787 / resolved 4,446 / miss 0，详情初音未来 420×588 ok；线上 `art/9181.webp`、`9250.webp`、`9331.webp` 均 HTTP 200） |
 | 镜像入口（GitHub Pages 不可达时） | `web/mirror.xhtml`（v240 版，相对路径自动指向同 tag 资源）：`https://testingcf.jsdelivr.net/gh/longheyudawang/gacha-codex@v240/web/mirror.xhtml`（备用 `https://gcore.jsdelivr.net/gh/longheyudawang/gacha-codex@v240/web/mirror.xhtml`）；旧入口 `@v239` 保留可用 |
 
 ## 一·五、v210 首屏提速做了什么（实测数据见 CHANGELOG）
