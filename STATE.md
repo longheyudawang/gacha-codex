@@ -14,9 +14,9 @@
   "curated": 8843,
   "works": 23278,
   "lock": {
-    "owner": null,
-    "task": null,
-    "since": null
+    "owner": "assistant-v232",
+    "task": "v232 持续优化任务",
+    "since": "2026-12-20T09:56:25+08:00"
   },
   "updated": "2026-12-20T09:10:43+08:00"
 }
