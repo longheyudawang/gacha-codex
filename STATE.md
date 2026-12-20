@@ -14,9 +14,9 @@
   "curated": 12110,
   "works": 23661,
   "lock": {
-    "owner": null,
-    "task": "",
-    "since": ""
+    "owner": "assistant-v242",
+    "task": "v242 立绘补齐 + 六品类增量 + 30分钟双端体验",
+    "since": "2026-12-21T10:00:00+08:00"
   },
   "updated": "2026-12-21T04:55:00+08:00"
 }
