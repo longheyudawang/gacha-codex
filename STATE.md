@@ -35,7 +35,7 @@ STATE:JSON -->
 | 立绘缓存 | `web/sw.js`（Service Worker，只缓存 `art/*.webp`，上限 **8300** 条，覆盖 8,068 张立绘；CACHE 仍 `gacha-art-v210`） |
 | 数据规模 | 条目 **212,573** / 星穹珍藏 **9,774** / 作品 **23,352**（v234 新增 331 条六品类条目 + 23 个新作品/合集档案；workInfo 1,683→1,706 键） |
 | 暂无立绘 | 开工盘点（v233 基线）无本地立绘 3,128 条；v234 补齐 104 条、新增 331 条待补，估算余约 **3,355** 条（含新增 331 条）；104 张新立绘在浏览器全部绑定（`__V234_ART_BOUND__=104 / SEEN__=104`），详情实测 c150389 杨利伟 art/8012.webp 正常显示 |
-| 线上状态 | **v234 待推送/复核**（推送后更新为对应 commit 与 verify_live 结果） |
+| 线上状态 | **v234 线上版 `96e5909`**（线上 index 实测 sha16 `87a2fdea627ed4b2` / 18,421,876 B 与本地一致；`art/7964/8012/8067.webp` HTTP 200；`verify_live.py` 桌面 BOOT **30.17 s** LOGS 0 / FAILED 0，手机 BOOT **29.08 s** LOGS 3 / FAILED 2 为 GitHub Pages 边缘瞬时 503 重试；双端 DATA resolved 4,446 / miss 0 / total 212,573 / curated 9,774，DRAW true，CODEX 详情初音未来 420×588 ok） |
 
 ## 一·五、v210 首屏提速做了什么（实测数据见 CHANGELOG）
 
