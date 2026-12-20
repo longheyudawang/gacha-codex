@@ -18,7 +18,7 @@
     "task": "",
     "since": ""
   },
-  "updated": "2026-12-20T22:14:00+08:00"
+  "updated": "2026-12-20T22:22:00+08:00"
 }
 STATE:JSON -->
 
@@ -35,8 +35,8 @@ STATE:JSON -->
 | 立绘缓存 | `web/sw.js`（Service Worker，只缓存 `art/*.webp`，上限 **9200** 条，覆盖 8,819 张立绘；CACHE 仍 `gacha-art-v210`） |
 | 数据规模 | 条目 **213,523** / 星穹珍藏 **10,724** / 作品 **23,515**（v237 新增 338 条六品类条目 + 69 个 workInfo 新键；workInfo 1,803→1,872 键；另 6 个作品名沿用既有 CONFIG works） |
 | 暂无立绘 | v237 立绘补齐 562 条、新增 338 条待补，估算余约 **3,583** 条（3,807 − 562 + 338）。本轮百度百科 openapi（3,744 唯一名 → 1,946 词条带图 → 669 候选）逐张目检采用 **562 张**；同名异人/cos/真人错配/低清/带字海报/封面标题/群像/拼图/UI/黑白徽记一律剔除 |
-| 线上状态 | **v236 线上版 `4cae195`**（Pages build `built`，commit `4cae195b9ba559e65dc8b9f87580b1a1c40c3e42`，updated 2026-12-20T11:16:20Z；线上 index 实测 **18,950,037 B / sha16 `8d667c02ec362cf8`** 与本地一致；`art/8068.webp` 273,002 B、`art/8256.webp` 12,250 B、`data/gachaData.gz` 14,059,578 B、`gachaData.b64.txt` 18,945,500 B 均 HTTP 200；`verify_live.py` 双端实测：桌面 BOOT **24.83 s**、手机 **28.91 s**，DATA 双端 resolved 4,446 / miss 0 / total **213,185** / curated **10,386**，DRAW true，CODEX 详情初音未来 420×588 ok；桌面遇 Pages 边缘瞬时 503（gachaData.gz ×2 重试成功 + art/0037.webp ×1）、手机主文档 503 自动重试成功 + art/0025.webp 503 ×1，属 Pages 边缘瞬时抖动） |
-| 镜像入口（GitHub Pages 不可达时） | `web/mirror.xhtml`（v236.1）：`https://testingcf.jsdelivr.net/gh/longheyudawang/gacha-codex@v236.1/web/mirror.xhtml`（备用 `https://gcore.jsdelivr.net/gh/longheyudawang/gacha-codex@v236.1/web/mirror.xhtml`），已在用户 Windows 电脑实测加载并进入游戏 |
+| 线上状态 | **v237 线上版 `c532bda`**（Pages build `built`，commit `c532bda2776b14b707155e2e4266f8282d92be5e`，updated 2026-12-20T14:17:22Z；线上 index 实测 **19,190,816 B / sha16 `0afcfa73bddac0fa`** 与本地一致；`art/8257.webp` 17,934 B、`art/8818.webp` 54,592 B（首次边缘 503，连续 3 次重试 200）、`web/sw.js` 200（KEEP_MAX 9200）、`data/gachaData.gz` 14,059,578 B 均 HTTP 200；`verify_live.py` 双端实跑：桌面 BOOT **20.16 s**、手机 **30.51 s**，DATA 双端 resolved 4,446 / miss 0 / total **213,523** / curated **10,724**，DRAW true，LOGS/FAILED 均 0；桌面详情初音未来 420×588 ok；手机 verify_live 初次取详情过早 w0，补测等待后 420×588 / box 326×456、0 console error（截图 `work/shots/live_mob_detail_check.png`）） |
+| 镜像入口（GitHub Pages 不可达时） | `web/mirror.xhtml`（v237 版，相对路径自动指向同 tag 资源）：`https://testingcf.jsdelivr.net/gh/longheyudawang/gacha-codex@v237/web/mirror.xhtml`（备用 `https://gcore.jsdelivr.net/gh/longheyudawang/gacha-codex@v237/web/mirror.xhtml`），已实测 @v237 mirror.xhtml 与 index.html（19,190,816 B）均 HTTP 200；旧入口 `@v236.1` 保留可用 |
 
 ## 一·五、v210 首屏提速做了什么（实测数据见 CHANGELOG）
 
