@@ -14,9 +14,9 @@
   "curated": 10724,
   "works": 23515,
   "lock": {
-    "owner": null,
-    "task": "",
-    "since": ""
+    "owner": "assistant-v238",
+    "task": "v238 持续优化：补立绘/bug/20分钟体验/优化/六品类内容增量",
+    "since": "2026-12-20T22:25:00+08:00"
   },
   "updated": "2026-12-20T22:22:00+08:00"
 }
