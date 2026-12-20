@@ -1,0 +1,79 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml" lang="zh-CN">
+<head>
+<meta charset="utf-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover, interactive-widget=resizes-content"/>
+<title>🐉🐟の后宫与奴隶 · 星穹扭蛋图鉴 | 镜像加速入口</title>
+<meta name="robots" content="noindex,nofollow"/>
+<style>
+html,body{margin:0;padding:0;width:100%;height:100%;overflow:hidden;background:#070b18;color:#e8eefc;font-family:"Noto Sans SC","PingFang SC","Microsoft YaHei",system-ui,sans-serif}
+#boot{position:fixed;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:18px;padding:24px;box-sizing:border-box;background:radial-gradient(circle at 50% 35%,#1a2547 0%,#070b18 68%);z-index:5;text-align:center}
+#logo{font-size:34px;letter-spacing:4px;font-weight:700;text-shadow:0 0 24px rgba(120,170,255,.45)}
+#sub{font-size:12px;letter-spacing:5px;color:#8fa6d8}
+#barWrap{width:min(440px,84vw);height:8px;border-radius:99px;background:rgba(255,255,255,.12);overflow:hidden}
+#bar{height:100%;width:0%;border-radius:99px;background:linear-gradient(90deg,#69d2ff,#8a7dff,#ff9ad5);transition:width .18s linear}
+#msg{font-size:13px;color:#b9c8ea;line-height:1.8;max-width:520px}
+#pct{font-size:12px;color:#7f93c2;font-variant-numeric:tabular-nums}
+#err{display:none;font-size:13px;color:#ffb4c4;line-height:1.8;max-width:520px}
+#retry{display:none;margin-top:4px;padding:10px 22px;border:1px solid rgba(150,190,255,.55);border-radius:99px;background:rgba(80,120,220,.25);color:#e8eefc;font-size:14px;cursor:pointer}
+#game{position:fixed;inset:0;width:100%;height:100%;border:0;display:none;background:#eef3fb;z-index:9}
+</style>
+</head>
+<body>
+<iframe id="game" title="🐉🐟の后宫与奴隶 游戏主页面" allow="autoplay; fullscreen; gamepad" allowfullscreen="true"></iframe>
+<div id="boot">
+  <div id="logo">🐉🐟の后宫与奴隶</div>
+  <div id="sub">STARGA · MIRROR GATE</div>
+  <div id="barWrap"><div id="bar"></div></div>
+  <div id="pct">准备连接镜像线路…</div>
+  <div id="msg">正在通过 jsDelivr 镜像读取主程序（约 19 MB），你的网络直连 GitHub Pages 时可能停在加载页，这里会自动接管。</div>
+  <div id="err"></div>
+  <button id="retry" type="button">重新加载</button>
+</div>
+<script><![CDATA[
+(function(){
+  var boot=document.getElementById('boot'),game=document.getElementById('game'),bar=document.getElementById('bar'),pct=document.getElementById('pct'),msg=document.getElementById('msg'),err=document.getElementById('err'),retry=document.getElementById('retry');
+  var mb=1048576;
+  function fail(t){
+    err.style.display='block';retry.style.display='inline-block';
+    err.textContent='加载失败：'+t+'。可以再点“重新加载”，或切到流量/Wi-Fi 后重试。';
+    pct.textContent='镜像线路未能完成读取';
+  }
+  async function run(){
+    err.style.display='none';retry.style.display='none';boot.style.display='flex';game.style.display='none';
+    bar.style.width='0%';pct.textContent='0 MB / 约 19 MB';msg.textContent='正在通过 jsDelivr 镜像读取主程序（约 19 MB）…';
+    var total=18950037;
+    try{
+      var res=await fetch('index.html?m='+(Date.now()%1e7),{cache:'no-store'});
+      if(!res.ok) throw new Error('HTTP '+res.status);
+      var cl=parseInt(res.headers.get('content-length')||'0',10); if(cl>1000000) total=cl;
+      var reader=res.body&&res.body.getReader?res.body.getReader():null;
+      var text='';
+      if(reader){
+        var dec=new TextDecoder('utf-8');var got=0;
+        while(true){
+          var r=await reader.read(); if(r.done) break;
+          got+=r.value.byteLength; text+=dec.decode(r.value,{stream:true});
+          var p=Math.min(99.5,got/total*100);
+          bar.style.width=p.toFixed(1)+'%';
+          pct.textContent=(got/mb).toFixed(1)+' MB / '+(total/mb).toFixed(1)+' MB · '+Math.round(p)+'%';
+        }
+        text+=dec.decode();
+      }else{
+        text=await res.text();
+      }
+      if(text.length<1000000) throw new Error('返回内容不完整（'+text.length+' 字符）');
+      bar.style.width='100%';pct.textContent='主程序读取完成，正在点亮街机厅…';
+      var base=location.href.replace(/[^\/]*$/,'');
+      text=text.replace(/<head([^>]*)>/i,'<head$1><base href="'+base+'"/>');
+      game.onload=function(){ boot.style.display='none'; game.style.display='block'; };
+      game.srcdoc=text;
+    }catch(e){ fail(String(e&&e.message||e)); }
+  }
+  retry.addEventListener('click',function(){run();});
+  run();
+})();
+]]></script>
+</body>
+</html>
