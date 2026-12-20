@@ -35,7 +35,7 @@ STATE:JSON -->
 | 立绘缓存 | `web/sw.js`（Service Worker，只缓存 `art/*.webp`，上限 **8500** 条，覆盖 8,257 张立绘；CACHE 仍 `gacha-art-v210`） |
 | 数据规模 | 条目 **213,185** / 星穹珍藏 **10,386** / 作品 **23,458**（v236 新增 306 条六品类条目 + 55 个 workInfo 新键 = 42 部全新作品 + 10 个新名人合集 + 3 部既有作品补档案；workInfo 1,748→1,803 键） |
 | 暂无立绘 | v236 立绘补齐 189 条、新增 306 条待补，估算余约 **3,807** 条（3,690 − 189 + 306）。本轮用萌娘百科 API（12 标题/请求，原图 600px 起，`original.source` 无水印）命中 398 词条 → 378 候选 → 359 过尺寸门槛 → 15 张联系表逐张目检 → 采用 **189 张**；其余同名异人/带字/UI/群像/低清一律剔除 |
-| 线上状态 | 待推送；v235 线上为 `1dc75a1`（index 18,656,862 B / sha16 `e3e6bbcee8e25f93`）。v236 推送后回填实测 |
+| 线上状态 | **v236 线上版 `4cae195`**（Pages build `built`，commit `4cae195b9ba559e65dc8b9f87580b1a1c40c3e42`，updated 2026-12-20T11:16:20Z；线上 index 实测 **18,950,037 B / sha16 `8d667c02ec362cf8`** 与本地一致；`art/8068.webp` 273,002 B、`art/8256.webp` 12,250 B、`data/gachaData.gz` 14,059,578 B、`gachaData.b64.txt` 18,945,500 B 均 HTTP 200；`verify_live.py` 双端实测：桌面 BOOT **24.83 s**、手机 **28.91 s**，DATA 双端 resolved 4,446 / miss 0 / total **213,185** / curated **10,386**，DRAW true，CODEX 详情初音未来 420×588 ok；桌面遇 Pages 边缘瞬时 503（gachaData.gz ×2 重试成功 + art/0037.webp ×1）、手机主文档 503 自动重试成功 + art/0025.webp 503 ×1，属 Pages 边缘瞬时抖动） |
 
 ## 一·五、v210 首屏提速做了什么（实测数据见 CHANGELOG）
 
