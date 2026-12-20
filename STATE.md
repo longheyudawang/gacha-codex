@@ -18,7 +18,7 @@
     "task": null,
     "since": null
   },
-  "updated": "2026-12-21T01:05:00+08:00"
+  "updated": "2026-12-21T01:15:00+08:00"
 }
 STATE:JSON -->
 
@@ -35,7 +35,7 @@ STATE:JSON -->
 | 立绘缓存 | `web/sw.js`（Service Worker，只缓存 `art/*.webp`，上限 **9600** 条，覆盖 9,181 张立绘；CACHE 仍 `gacha-art-v210`） |
 | 数据规模 | 条目 **214,176** / 星穹珍藏 **11,377** / 作品 **23,563**（v239 新增 311 条六品类条目 + 26 个 workInfo 新键；workInfo 1,898→1,924 键） |
 | 暂无立绘 | v239 立绘补齐 245 条、新增 311 条待补，估算余约 **3,874** 条（3,808 − 245 + 311）。本轮百度百科 + 萌娘百科逐张联系表目检，多头部/带字/logo/群像/错配/UI 截图/低清一律剔除 |
-| 线上状态 | **待本轮推送后更新**（见下方 v239 CHANGELOG） |
+| 线上状态 | **v239 线上版 `70c4352`**（Pages build `built`，commit `70c4352a55e1f625c2a744cd37dc60d8b772eef7`，updated 2026-12-20T17:04:06Z；线上 index 实测 **19,781,233 B / sha16 `9ca2e0e5a7d9e2af`** 与本地一致；`art/8936.webp` 20,652 B、`art/9180.webp` 28,896 B、`web/sw.js` 1,835 B、`data/gachaData.gz` 14,059,578 B 均 HTTP 200；`verify_live.py`（`/tmp/v239_verify_live2.log`）双端实跑：桌面 BOOT **25.11 s**、手机 **24.86 s**，DATA 双端 resolved 4,446 / miss 0 / total **214,176** / curated **11,377**，DRAW true，LOGS/FAILED 均 0；详情初音未来 420×588 ok。首轮 verify_live（`/tmp/v239_verify_live.log`）桌面主文档/art 0037 各遇一次 GitHub Pages 边缘 503 后自动重试成功，二轮复测干净） |
 | 镜像入口（GitHub Pages 不可达时） | `web/mirror.xhtml`（v239 版，相对路径自动指向同 tag 资源）：`https://testingcf.jsdelivr.net/gh/longheyudawang/gacha-codex@v239/web/mirror.xhtml`（备用 `https://gcore.jsdelivr.net/gh/longheyudawang/gacha-codex@v239/web/mirror.xhtml`）；旧入口 `@v238` / `@v237` 保留可用 |
 
 ## 一·五、v210 首屏提速做了什么（实测数据见 CHANGELOG）
@@ -309,7 +309,7 @@ STATE:JSON -->
 - **体验与底层优化**：index.html 19,478,889 → **19,781,233 B**（+302,344 B / +0.29 MB，<1 MB 门槛）：+245 张 artIdx 与 `__V239_ART__` 映射、+311 条原型继承注入（`__V239_ITEMS__` / `__V239_CONTENT_NEW__` / `__V239_CONTENT_ADDED__=311`）与 26 个 workInfo 新键（1,898→1,924）；`web/sw.js` 覆盖 9,181 张 / KEEP_MAX 9600；保留 v210 全部首屏优化（裸 gzip+b64 回退、`__GZPRE__`、`__loadScrape__`、`compileAsync`、软渲染降档、sw.js 缓存）、`?r=1` 重试与占位回退；低多边形线框点云代码 0 处；未删既有条目/立绘/图源。
 - **内容增量（311 条 / 26 个新 workInfo 键）**：id `c152131…c152441`（`tools/v239/m1.py` 漫画/动画/电影/电视剧、`m5.py` 游戏、`m6a.py` + `m6b.py` 名人 → `content_v239.py` → `patch_v239_content.py`）。六品类：漫画 **80** / 动画 **23** / 电影 **17** / 电视剧 **20** / **游戏 61**（≥60）/ **名人 110**（≥80）。地域：日本 **103** / 中国大陆 **104** / 欧美 **86** / 韩国 **10** / 港澳台 **8**（中国香港 6、中国台湾 2）——五类非 0，日本/中国大陆/欧美三类均 ≥311/4=77.75。新增 26 个 workInfo 键：漫画 5（热血高校、游戏王ZEXAL、游戏王5Ds、怪盗基德、弥留之国的爱丽丝）；动画 5（蓝猫淘气三千问、九色鹿、云之彼端约定的地方、精灵梦叶罗丽、开心超人）；电影 4（志愿军、粗野派、秘密会议、戏台）；电视剧 5（如懿传、长月烬明、无忧渡、书卷一梦、惜花芷）；游戏 7（星际战甲、少女前线2、云顶之弈、咚奇刚、喵斯快跑、光遇、宝可梦传说阿尔宙斯）。每个新作品绑定 4–5 条新角色；新旧 workInfo 0 撞键，条目 0 重名 / bio 0 重复。稀有度仅新条目：legendary 246 / epic 65；未改动既有条目。
 - **测试与性能**：`check_state.py` fails=0 warns=0；`verify_web.py` 最终验收（`/tmp/v239_verify_web_final.log`）双视口 **LOG_COUNT 0 / FAIL_COUNT 0**、ART_RESOLVED 4,446 / MISS 0、DATA total **214,176** / curated **11,377** / works **23,563** / artTok 9,384：桌面 BOOT **26.31 s**（`__T__` start 2905→unzip 4890→parse 5411→archive 10245→loop 13109→map 13236→ready 26255）、手机 **26.70 s**（4662→7757→8199→11464→14748→14960→26643）；CODEX/DETAIL 初音未来 420×588 ok、CLASSIC hasBtnTen true；`ART_REQ` 桌面 19 次/0.59 MB、手机 14 次/0.44 MB；截图 `work/shots/v210_{desk,mob}_{floor,draw,detail,classic}.png` 目检通过。环境降速对照：同机同时段 `bench_v210.py` v239 **24.82 s**（start 4400→unzip 6841→parse 7321→archive 10100→loop 12599→map 12784→ready 24786）vs 同机还原 v238 **25.01 s**（4666→6323→6752→10126→12582→12893→24879），基本持平；本地 art 0 失败。
-- **线上复核**：待推送后回填。
+- **线上复核**：**v239 线上版 `70c4352`**：GitHub Pages `builds/latest` status=`built`，commit `70c4352a55e1f625c2a744cd37dc60d8b772eef7`（updated 2026-12-20T17:04:06Z）；线上 `web/index.html` 实测 19,781,233 B / sha16 `9ca2e0e5a7d9e2af` 与本地一致；`art/8936.webp` 20,652 B、`art/9180.webp` 28,896 B、`sw.js` 1,835 B、`data/gachaData.gz` 14,059,578 B 均 HTTP 200；`verify_live.py`（`/tmp/v239_verify_live2.log`）桌面 BOOT **25.11 s**、手机 **24.86 s**，双端 DATA resolved 4,446 / miss 0 / total 214,176 / curated 11,377，DRAW true，CODEX 详情初音未来 420×588 ok，LOGS 0 / FAILED 0；首轮 verify_live 桌面遇 Pages 边缘 503 各一次后自动重试，二轮复测干净；截图 `work/shots/live_{desk,mob}_detail.png` 目检通过。tag `v239` 待 docs 提交后打上。
 
 ## 三、下一步待办（谁抢到锁谁做）
 - [x] **v239 立绘补齐**：百度百科 182 + 萌娘百科 63 共 245 张（8,936→9,181），逐张联系表目检 + 1:1 比对，零生成/二创；修复 2 条历史条目来源被 AOT/FORM_META 覆写；`check_state.py` fails=0。
