@@ -14,9 +14,9 @@
   "curated": 11377,
   "works": 23563,
   "lock": {
-    "owner": null,
-    "task": null,
-    "since": null
+    "owner": "assistant-v240",
+    "task": "v240 持续优化：补立绘/修bug/20分钟体验/内容增量",
+    "since": "2026-12-21T09:30:00+08:00"
   },
   "updated": "2026-12-21T01:15:00+08:00"
 }
