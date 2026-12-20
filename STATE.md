@@ -18,7 +18,7 @@
     "task": "",
     "since": ""
   },
-  "updated": "2026-12-20T23:26:00+08:00"
+  "updated": "2026-12-20T23:31:00+08:00"
 }
 STATE:JSON -->
 
@@ -35,8 +35,8 @@ STATE:JSON -->
 | 立绘缓存 | `web/sw.js`（Service Worker，只缓存 `art/*.webp`，上限 **9300** 条，覆盖 8,936 张立绘；CACHE 仍 `gacha-art-v210`） |
 | 数据规模 | 条目 **213,865** / 星穹珍藏 **11,066** / 作品 **23,537**（v238 新增 342 条六品类条目 + 26 个 workInfo 新键；workInfo 1,872→1,898 键） |
 | 暂无立绘 | v238 立绘补齐 117 条、新增 342 条待补，估算余约 **3,808** 条（3,583 − 117 + 342）。本轮百度百科 309 个新名（合并缓存 4,053 键 / 2,069 带图）→ 83 候选 → 采用 74；萌娘百科 60 命中 → 49 下载 → 采用 43；同名异人/错配/群像/拼图/带字卡/UI/低清一律剔除 |
-| 线上状态 | **v238 推送后待复核**（Pages 构建完成后回填 commit / index sha / 验证结果） |
-| 镜像入口（GitHub Pages 不可达时） | `web/mirror.xhtml`（v238 版，相对路径自动指向同 tag 资源）：`https://testingcf.jsdelivr.net/gh/longheyudawang/gacha-codex@v238/web/mirror.xhtml`（备用 `https://gcore.jsdelivr.net/gh/longheyudawang/gacha-codex@v238/web/mirror.xhtml`），tag 建立后复核；旧入口 `@v237` / `@v236.1` 保留可用 |
+| 线上状态 | **v238 线上版 `f767a4c`**（Pages build `built`，commit `f767a4c9ea6016bf12337871557feee384565a15`，updated 2026-12-20T15:27:19Z；线上 index 实测 **19,478,889 B / sha16 `922e9f00aebc4860`** 与本地一致；`art/8819.webp` 55,332 B、`art/8935.webp` 117,836 B、`web/sw.js` 1,835 B（KEEP_MAX 9300）、`data/gachaData.gz` 14,059,578 B 均 HTTP 200；`verify_live.py`（`/tmp/v238_verify_live2.log`）双端实跑：桌面 BOOT **19.30 s**、手机 **16.86 s**，DATA 双端 resolved 4,446 / miss 0 / total **213,865** / curated **11,066**，DRAW true，LOGS/FAILED 均 0；详情初音未来 420×588 ok。注：首轮 verify_live（`/tmp/v238_verify_live.log`）遇 GitHub Pages 边缘 503（gachaData.gz/art 0005）致手机加载超时，临时将域名解析固定到 185.199.109.153 复测通过后已还原 /etc/hosts） |
+| 镜像入口（GitHub Pages 不可达时） | `web/mirror.xhtml`（v238 版，相对路径自动指向同 tag 资源）：`https://testingcf.jsdelivr.net/gh/longheyudawang/gacha-codex@v238/web/mirror.xhtml`（备用 `https://gcore.jsdelivr.net/gh/longheyudawang/gacha-codex@v238/web/mirror.xhtml`），已实测 @v238 mirror.xhtml（5,189 B）HTTP 200；旧入口 `@v237` / `@v236.1` 保留可用 |
 
 ## 一·五、v210 首屏提速做了什么（实测数据见 CHANGELOG）
 
