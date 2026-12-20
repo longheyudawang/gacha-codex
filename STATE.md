@@ -14,9 +14,9 @@
   "curated": 12410,
   "works": 23691,
   "lock": {
-    "owner": null,
-    "task": null,
-    "since": null
+    "owner": "assistant-v243",
+    "task": "v243 持续优化角色图鉴",
+    "since": "2026-12-21T07:50:00+08:00"
   },
   "updated": "2026-12-21T07:12:00+08:00"
 }
