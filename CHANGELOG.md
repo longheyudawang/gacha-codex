@@ -8,7 +8,7 @@
 - **全量审计**：`work/v253/audit_v253.log` → total 218,581 / curated 15,782 / works 24,083 / workInfo 2,500 / artIdx 11,295；artBound 57 / artBound253 57 / artNotInItems 0 / artMismatch 0 / artSourceMissing 0 / artLoad 57/57（min 230×225）；372 条 badBio 0 / dupBio 0 / badWork 0 / badSrc 0 / missingOrig 0；hasPointCloud 0；历史遗留：shortCurated 68、dupBio 30、workMissing 30、badSource 20。
 - **测试与性能**：`check_state.py` fails=0；`verify_web.py` 双端 **LOG_COUNT 0 / FAIL_COUNT 0**（`work/v253/verify_web.log`），DATA 218,581 / 15,782 / 24,083 / artTok 11,498 / ART_RESOLVED 4,446 / MISS 0；桌面 BOOT **19.56 s**（start 1012→unzip 1714→parse 2025→archive 6014→loop 9285→map 9423→ready 19537）、手机 **17.47 s**（1045→1666→1910→5185→9295→9449→17449）；对比 v252 20.32 / 18.83 s，桌面 −0.76 s、手机 −1.36 s。index 24,084,179 → **24,426,561 B**（+342,382 B / +0.33 MB <1 MB）；双端截图已目视自检。
 - **待补资源与原因**：v253 新增 372 条暂无合规立绘（程序化档案卡）；全站 curated 暂无立绘约 6,233 条；历史旧模板短 bio 68 / 旧重复 bio 30 组 / 旧 workMissing 30 / 旧 badSource 20 与旧外链图床偶发失败保留待办；`tools/pack_single.py` 仍待跟随 v210。
-- **线上实测**：待 Pages `built` 后补记。
+- **线上实测**：代码提交 `15ed03d`、tag `v253`、Pages `built`；`work/v253/verify_live_v253.py` 双端（1440×900 / 390×844 DPR2）HTTP 200，DATA 218,581 / 15,782 / 24,083 / resolved 4,446 / miss 0 / added253 372 / artBound253 57 / artSeen253 57 / added252 300；DRAW drawn；详情初音未来 420×588；V253 东日万凛 `art/11238.webp` 693×1149 双端加载成功；V253 UX 游戏 1,677 / 立绘暂无 1,159 / 重置 218,581 / 空态 true；BOOT 桌面 **16.72 s** / 手机 **15.33 s**；双端 LOGS **0** / FAILED **0**；线上截图已目视自检（`work/v253/live/live_{desk,mob}_v253_art.png` 等）。
 
 ## v252 · ux-round-2 体验优化轮 2：立绘状态筛选 + 作品跳转筛选复位 + 190 张公开词条立绘 + 六品类 300 条 / 36 个新增 workInfo 键 + 双端 20 分钟真人体验（2026-12-22）
 
