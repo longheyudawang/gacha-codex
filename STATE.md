@@ -36,7 +36,7 @@ STATE:JSON -->
 | 立绘缓存 | `web/sw.js`（Service Worker，只缓存 `art/*.webp`，上限 **11900** 条，覆盖 11,412 张立绘；CACHE 仍 `gacha-art-v210`） |
 | 数据规模 | 条目 **218,972** / 星穹珍藏 **16,173** / 作品 **24,125**（v254 新增 391 条六品类内容；workInfo 2,500→2,551 键 = 51 个新作品/名人分组档案键；覆盖 57 部/组作品与名人分组） |
 | 暂无立绘 | v254 补立绘 117 条（百度百科 90 + 萌娘百科 27，117/117 绑定/名称/来源/加载通过，min 300×333）；v254 新增 391 条待后续补图（其中 15 条曾选图元数据在剔除后回退程序化档案卡）；全站 curated 暂无立绘约 6,506 条，统一显示「暂无立绘 · 程序化档案卡」 |
-| 线上状态 | **v254 本地已通过，待推送/Pages 验证**；线上地址 `https://longheyudawang.github.io/gacha-codex/web/`（线上当前仍为 v253，推送后复核更新）。 |
+| 线上状态 | **v254 已上线**：代码提交 `e032335`、tag `v254`，Pages `built`；线上 index 24,830,837 B / sha16 `d27b3a274f95b4a8` 与本地一致；`work/v254/verify_live_v254.py` 双端实测 DATA 218,972 / 16,173 / 24,125 / added254 391 / artBound254 117 / artSeen254 117；桌面 BOOT 19.13 s、手机 15.64 s（复测），LOGS 0 / FAILED 0；线上地址 `https://longheyudawang.github.io/gacha-codex/web/`。 |
 | 镜像入口（GitHub Pages 不可达时） | `web/mirror.xhtml`（相对路径自动指向同 tag 资源）：`https://testingcf.jsdelivr.net/gh/longheyudawang/gacha-codex@v254/web/mirror.xhtml` |
 
 ## 一·五、v210 首屏提速做了什么（实测数据见 CHANGELOG）
