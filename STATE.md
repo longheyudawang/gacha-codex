@@ -13,7 +13,7 @@
   "entries": 218209,
   "curated": 15410,
   "works": 24042,
-  "lock": { "owner": null, "task": "", "since": null },
+  "lock": { "owner": "doubao-v253", "task": "v253：补立绘 + bug 修复 + 双端 20 分钟体验 + 体验/底层优化 + 六品类扩充", "since": "2026-12-22T10:30:00+08:00" },
   "updated": "2026-12-22T03:24:00+08:00"
 }
 STATE:JSON -->
