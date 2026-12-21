@@ -14,9 +14,9 @@
   "curated": 16173,
   "works": 24125,
   "lock": {
-    "owner": null,
-    "task": null,
-    "since": null
+    "owner": "doubao-v255",
+    "task": "v255 扩充轮：补立绘+修bug+20分钟体验+六品类内容",
+    "since": "2026-12-22T08:00:00+08:00"
   },
   "updated": "2026-12-22T07:20:00+08:00"
 }
