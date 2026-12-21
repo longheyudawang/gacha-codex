@@ -31,7 +31,7 @@ STATE:JSON -->
 | 立绘缓存 | `web/sw.js`（Service Worker，只缓存 `art/*.webp`，上限 **11500** 条，覆盖 11,048 张立绘；CACHE 仍 `gacha-art-v210`） |
 | 数据规模 | 条目 **217,909** / 星穹珍藏 **15,110** / 作品 **24,013**（v251 新增 300 条六品类内容；workInfo 2,390→2,423 键 = 23 部全新媒体作品 + 10 个名人分组） |
 | 暂无立绘 | v251 补立绘 123 条（萌娘/百度百科公开词条主图，加载与名称/作品核对 123/123）；新增 300 条待后续补图；无合规立绘条目统一显示「暂无立绘 · 程序化档案卡」 |
-| 线上状态 | Push 后更新：见 CHANGELOG v251「线上实测」条目（v250 历史线上：`c294ab8` / tag `v250`，线上 index sha16 `8f1b190f68ff18c7`） |
+| 线上状态 | **v251 已上线**（提交 `47543cc`，tag `v251`，Pages build `built` @ 2026-12-21T16:16:04Z）— 线上 `web/index.html` sha16 `57b3db3e25362f7c` 与本地一致；`work/v251/verify_live_v251.log`：双端 DATA 217,909 / 15,110 / 24,013 / resolved 4,446 / miss 0 / added251 300 / artBound251 123 / artSeen251 123 / artBoundCum 250，DRAW drawn，详情初音未来 420×588 正常；V251 UX 六品类筛选（游戏 1/1、筛选(2)）、重置 217,909、空态正常；BOOT 桌面 **25.07 s** / 手机 **22.84 s**；桌面 LOGS 0 / FAILED 0；手机 2 条 Pages CDN 503（`art/0024.webp`、`art/0037.webp`，走既有 `?r=1` 重试/占位回退，应用功能正常）。伊达键详情双端 naturalWidth 419×635、`art/10925.webp` 加载成功；手机线上截图`live_mob_v251_yidajian.png`正常，桌面线上即时截图因解码合成时机暂空，本地 3 s 复测 `live/probe_yida.png` 正常可见。 |
 | 镜像入口（GitHub Pages 不可达时） | `web/mirror.xhtml`（相对路径自动指向同 tag 资源）：`https://testingcf.jsdelivr.net/gh/longheyudawang/gacha-codex@v251/web/mirror.xhtml` |
 
 ## 一·五、v210 首屏提速做了什么（实测数据见 CHANGELOG）
