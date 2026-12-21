@@ -1,4 +1,4 @@
-/* v238 · Service Worker：只做一件事 —— 把 10798 张立绘（art/NNNN.webp）落到本地缓存。
+/* v238 · Service Worker：只做一件事 —— 把 10925 张立绘（art/NNNN.webp）落到本地缓存。
    为什么只接管立绘：
    - 立绘是「滚动图鉴 / 反复开详情 / 十连开卡」的主要请求量，缓存后基本零网络；
    - index.html 与 14MB 档案数据仍走浏览器原生 HTTP 缓存，套一层 SW 只会多一次内存拷贝，
@@ -6,7 +6,7 @@
    - 跨域图床（kivo / weserv 等外部直链）原样放行，不占本地配额。
 */
 const CACHE = 'gacha-art-v210';
-const KEEP_MAX = 11300; /* v238：覆盖当前全部 10798 张立绘，给后续扩充留余量并避免滚动图鉴时反复淘汰重下 */
+const KEEP_MAX = 11400; /* v238：覆盖当前全部 10925 张立绘，给后续扩充留余量并避免滚动图鉴时反复淘汰重下 */
 
 self.addEventListener('install', () => {
   self.skipWaiting();
