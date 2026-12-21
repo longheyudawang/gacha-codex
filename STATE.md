@@ -14,9 +14,9 @@
   "curated": 13010,
   "works": 23760,
   "lock": {
-    "owner": null,
-    "task": "",
-    "since": ""
+    "owner": "assistant-v245",
+    "task": "v245 持续优化：补立绘/修bug/体验/优化/内容增量",
+    "since": "2026-12-21T12:07:04+08:00"
   },
   "updated": "2026-12-21T10:50:00+08:00"
 }
