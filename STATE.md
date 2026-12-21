@@ -35,7 +35,7 @@ STATE:JSON -->
 | 立绘缓存 | `web/sw.js`（Service Worker，只缓存 `art/*.webp`，上限 **10500** 条，覆盖 10,002 张立绘；CACHE 仍 `gacha-art-v210`） |
 | 数据规模 | 条目 **215,809** / 星穹珍藏 **13,010** / 作品 **23,760**（v244 新增 300 条六品类条目 + 48 个 workInfo 新键，全部为全站全新作品档案；workInfo 2,095→2,143 键） |
 | 暂无立绘 | v244 立绘补齐 272 条、新增 300 条待补；运行时统计 curated 无本地立绘 **4,686** 条（其中 4,668 条显示「暂无立绘 · 程序化档案卡」，18 条为既有外链图占位回退）。全部新增无合规立绘条目统一显示「暂无立绘 · 程序化档案卡」 |
-| 线上状态 | **v244 已上线并复核通过**（commit `777a670`，Pages build `2026-12-21T03:13:12Z` built；线上 `index.html` 21,277,678 B / sha16 `858b01b2c40510c6` 与本地一致，`sw.js` 1,838 B；`verify_live.py` 单端复测均干净：桌面 BOOT **33.84 s**、手机 **28.31 s**，双端 LOG 0 / FAILED 0，DATA total 215,809 / curated 13,010 / resolved 4,446 / miss 0，DRAW 成功，CODEX 详情初音未来 420×588 ok；线上 `art/9730.webp`、`art/9997.webp`、`art/10001.webp` 均 HTTP 200；合并首轮遇 Pages 边缘 503（art/0005.webp、art/0003.webp）与手机主文档超时/173 s 慢载，单端复测通过） |
+| 线上状态 | **v244（含搜索排序热修）已上线并复核**（最新提交 `bc27f37`，Pages build `2026-12-21T03:36:47Z` built；线上 `index.html` 21,277,678 B / sha16 `858b01b2c40510c6` 与本地一致，`sw.js` 1,838 B；`/tmp/v244_verify_live_final.log` 双端 DATA total 215,809 / curated 13,010 / resolved 4,446 / miss 0、DRAW 成功、CODEX 详情初音未来 420×588 ok：桌面 BOOT 33.36 s、手机 36.83 s，期间 Pages 边缘瞬时 503（art/0003/0005/0025、gachaData.gz）已由页面自动重试/回退，核心流程全部通过；热修前上一版单端干净跑为桌面 33.84 s / 手机 28.31 s，双端 LOG 0 / FAILED 0；更早合并轮遇边缘 503 与主文档超时；线上 `art/9730.webp`、`art/9997.webp`、`art/10001.webp` 均 HTTP 200） |
 | 镜像入口（GitHub Pages 不可达时） | `web/mirror.xhtml`（相对路径自动指向同 tag 资源）：`https://testingcf.jsdelivr.net/gh/longheyudawang/gacha-codex@v244/web/mirror.xhtml`（备用 `https://gcore.jsdelivr.net/gh/longheyudawang/gacha-codex@v244/web/mirror.xhtml`）；旧入口 `@v243` 保留可用 |
 
 ## 一·五、v210 首屏提速做了什么（实测数据见 CHANGELOG）
