@@ -35,7 +35,7 @@ STATE:JSON -->
 | 立绘缓存 | `web/sw.js`（Service Worker，只缓存 `art/*.webp`，上限 **10800** 条，覆盖 10,317 张立绘；CACHE 仍 `gacha-art-v210`） |
 | 数据规模 | 条目 **216,409** / 星穹珍藏 **13,610** / 作品 **23,848**（v246 新增 300 条六品类条目 + 48 个 workInfo 新键（47 部全站全新作品 + 1 名人合集）；workInfo 2,191→2,239 键） |
 | 暂无立绘 | v246 补立绘 121 条（均为 v245 新增 300 条中可获百科词条主图者）、新增 300 条待补；运行时统计 curated 无本地立绘 **4,964** 条（verify_ux STATS；v245 记录为 4,774，本轮 +300 新增 −121 补图，余差 11 为两轮统计口径/外链回退差异）。全部新增无合规立绘条目统一显示「暂无立绘 · 程序化档案卡」 |
-| 线上状态 | **v246 待上线**（改动已写入工作区，待提交推送后按 verify_live 实测回填） |
+| 线上状态 | **v246 已上线** — 提交 `c899fdb`（tag `v246`）推送后 Pages 构建 `built`（commit `c899fdb`，2026-12-21T07:22:43Z）；`curl` 实测线上 `web/index.html` HTTP 200 / 21,826,619 B / sha16 `1fe86576298f2cb6` 与本地一致，`data/gachaData.gz` 200（14,059,578 B）、`art/10316.webp` 200（45,794 B）；`verify_live.py`（`/tmp/v246_verify_live.log`）：桌面 DATA total 216,409 / curated 13,610 / resolved 4,446 / miss 0、DRAW ok、CODEX 详情初音未来 420×588 ok、LOGS 0（3 条 FAILED 均为 Pages 线路超时后的主文档重试；首屏 BOOT 131.46 s 为当日 Pages 线路超时重试所致，非应用性能）；手机端本轮 Pages 线路连续超时（主文档 120 s 超时 + 等待 bootReady 300 s 超时）未取得线上数字，`art/10196.webp` 一次 curl 90 s 超时；待下轮或网络恢复复测。本地同版本 `verify_web.py` 双视口已通过（LOG 0 / FAIL 0）。 |
 | 镜像入口（GitHub Pages 不可达时） | `web/mirror.xhtml`（相对路径自动指向同 tag 资源）：`https://testingcf.jsdelivr.net/gh/longheyudawang/gacha-codex@v246/web/mirror.xhtml`（备用 `https://gcore.jsdelivr.net/gh/longheyudawang/gacha-codex@v246/web/mirror.xhtml`）；旧入口 `@v245`、`@v244` 保留可用 |
 
 ## 一·五、v210 首屏提速做了什么（实测数据见 CHANGELOG）
