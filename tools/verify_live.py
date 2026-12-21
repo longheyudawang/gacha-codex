@@ -25,12 +25,18 @@ def run(tag, vp, dsf, mobile=False):
         pg.on("response", lambda r: okreq.append(r.url[:110]) if "/art/" in r.url else None)
 
         # GitHub Pages 偶发 503（upstream connect error），主文档非 200 时重试
+        st = 0
         for _try in range(8):
-            resp = pg.goto(URL, timeout=300000, wait_until="domcontentloaded")
-            st = resp.status if resp else 0
-            if st < 400:
+            try:
+                resp = pg.goto(URL, timeout=120000, wait_until="domcontentloaded")
+                st = resp.status if resp else 0
+            except Exception as e:
+                st = -1
+                print("主文档超时/异常：%s，8s 后重试" % str(e)[:80], flush=True)
+            if st and st < 400:
                 break
-            print("主文档 %s，%ds 后重试" % (st, 8), flush=True)
+            if st >= 400:
+                print("主文档 %s，8s 后重试" % st, flush=True)
             time.sleep(8)
         t0 = time.time()
         # 根目录跳转页 → ./web/
