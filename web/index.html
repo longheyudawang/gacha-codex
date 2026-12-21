@@ -18796,7 +18796,8 @@ const UI = {
         else s = 3;
         const a = String(it.portrait || it.artUrl || '');
         const hasLocal = a.startsWith('data:') || a.startsWith('blob:') || a.startsWith('art/');
-        return s + (hasLocal ? 0 : (s < 3 ? 4 : 1));
+        /* v244：名字命中优先于立绘有无；无本地立绘仅作同档内轻量惩罚，避免新条目精确搜索被带图条目挤出首位 */
+        return s + (hasLocal ? 0 : (s === 0 ? 0.25 : s === 1 ? 0.5 : s === 2 ? 0.25 : 1));
       };
       list = list.map((it, i) => ({ it, i, s: score(it) }))
         .sort((a, b) => a.s - b.s || a.i - b.i).map((x) => x.it);
