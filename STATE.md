@@ -35,8 +35,8 @@ STATE:JSON -->
 | 立绘缓存 | `web/sw.js`（Service Worker，只缓存 `art/*.webp`，上限 **10500** 条，覆盖 10,002 张立绘；CACHE 仍 `gacha-art-v210`） |
 | 数据规模 | 条目 **215,809** / 星穹珍藏 **13,010** / 作品 **23,760**（v244 新增 300 条六品类条目 + 48 个 workInfo 新键，全部为全站全新作品档案；workInfo 2,095→2,143 键） |
 | 暂无立绘 | v244 立绘补齐 272 条、新增 300 条待补；运行时统计 curated 无本地立绘 **4,686** 条（其中 4,668 条显示「暂无立绘 · 程序化档案卡」，18 条为既有外链图占位回退）。全部新增无合规立绘条目统一显示「暂无立绘 · 程序化档案卡」 |
-| 线上状态 | **v244 推送与线上复核进行中**（推送后更新为 Pages build 与 verify_live 实测结果） |
-| 镜像入口（GitHub Pages 不可达时） | `web/mirror.xhtml`（相对路径自动指向同 tag 资源）：`https://testingcf.jsdelivr.net/gh/longheyudawang/gacha-codex@v243/web/mirror.xhtml`（备用 `https://gcore.jsdelivr.net/gh/longheyudawang/gacha-codex@v243/web/mirror.xhtml`）；旧入口 `@v242` 保留可用 |
+| 线上状态 | **v244 已上线并复核通过**（commit `777a670`，Pages build `2026-12-21T03:13:12Z` built；线上 `index.html` 21,277,483 B / sha16 `8dd2cd81feb91226` 与本地一致，`sw.js` 1,838 B；`verify_live.py` 单端复测均干净：桌面 BOOT **33.84 s**、手机 **28.31 s**，双端 LOG 0 / FAILED 0，DATA total 215,809 / curated 13,010 / resolved 4,446 / miss 0，DRAW 成功，CODEX 详情初音未来 420×588 ok；线上 `art/9730.webp`、`art/9997.webp`、`art/10001.webp` 均 HTTP 200；合并首轮遇 Pages 边缘 503（art/0005.webp、art/0003.webp）与手机主文档超时/173 s 慢载，单端复测通过） |
+| 镜像入口（GitHub Pages 不可达时） | `web/mirror.xhtml`（相对路径自动指向同 tag 资源）：`https://testingcf.jsdelivr.net/gh/longheyudawang/gacha-codex@v244/web/mirror.xhtml`（备用 `https://gcore.jsdelivr.net/gh/longheyudawang/gacha-codex@v244/web/mirror.xhtml`）；旧入口 `@v243` 保留可用 |
 
 ## 一·五、v210 首屏提速做了什么（实测数据见 CHANGELOG）
 
@@ -447,3 +447,4 @@ STATE:JSON -->
 | **v237** | 百度百科补立绘 +562 张（8,257→8,819）+ 六品类 338 条 / 69 个 workInfo 新键 + 20 分钟双端体验；HTML 19.19 MB / sha16 `0afcfa73bddac0fa`，BOOT 桌 17.61 / 手机 15.81 s，LOGS 0，新 art 绑定顺序修复 + 死数据清理 -196KB |
 | **v238** | 百度百科 74 + 萌娘百科 43 补立绘 +117 张（8,819→8,936）+ 六品类 342 条 / 26 个 workInfo 新键 + 20 分钟双端体验（82/79 轮）；HTML 19.48 MB / sha16 `922e9f00aebc4860`，BOOT 桌 17.09 / 手机 15.51 s（A/B 手机更快、桌面噪声内），LOGS 0 / FAIL 0，本地 art 失败 0 |
 | **v239** | 百度百科 182 + 萌娘百科 63 补立绘 +245 张（8,936→9,181）+ 六品类 311 条 / 26 个 workInfo 新键 + 20 分钟双端体验（75/70 轮）；HTML 19.78 MB / sha16 `9ca2e0e5a7d9e2af`，verify_web 桌面 26.31 / 手机 26.70 s（同机 v238 25.01 vs v239 24.82 持平），LOGS 0 / FAIL 0，本地 art 失败 0 |
+| **v244** | 百度百科补立绘 272 张（9,730→10,002）+ 六品类 300 条 / 48 部全新作品档案（workInfo 2,143 键）+ 20 分钟双端体验（39/33 轮）；HTML 21.28 MB / sha16 `8dd2cd81feb91226`，verify_web 双视口 LOG 0 / FAIL 0，A/B 无系统性倒退，全量探针 272/272 通过；线上桌面 33.84 / 手机 28.31 s 干净 |
