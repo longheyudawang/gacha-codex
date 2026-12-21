@@ -14,7 +14,7 @@
   "curated": 15410,
   "works": 24042,
   "lock": { "owner": null, "task": "", "since": null },
-  "updated": "2026-12-22T03:12:00+08:00"
+  "updated": "2026-12-22T03:24:00+08:00"
 }
 STATE:JSON -->
 
@@ -31,7 +31,7 @@ STATE:JSON -->
 | 立绘缓存 | `web/sw.js`（Service Worker，只缓存 `art/*.webp`，上限 **11700** 条，覆盖 11,238 张立绘；CACHE 仍 `gacha-art-v210`） |
 | 数据规模 | 条目 **218,209** / 星穹珍藏 **15,410** / 作品 **24,042**（v252 新增 300 条六品类内容；workInfo 2,423→2,459 键 = 28 部全新媒体作品 + 8 个名人分组 + 既有《年会不能停！》补充档案，共 36 个新键） |
 | 暂无立绘 | v252 补立绘 190 条（百度百科 121 + 萌娘百科 69，加载与名称/作品核对 190/190，含 v251 新条目 20 条）；新增 300 条待后续补图；全站暂无立绘 5,918 条，统一显示「暂无立绘 · 程序化档案卡」 |
-| 线上状态 | **v252 待推送**（本地提交完成后 push main 并等待 Pages 构建；线上实测结果将在推送后补记于本节与 CHANGELOG） |
+| 线上状态 | **v252 已上线**（代码提交 `491c1cd`，tag `v252`，Pages build `built` @ 2026-12-21T19:17:48Z，commit `491c1cd`）— `work/v252/verify_live_v252.log` 实测：双端 HTTP 200、DATA 218,209 / 15,410 / 24,042 / resolved 4,446 / miss 0 / added252 300 / artBound252 190 / artSeen252 190 / added251 300；DRAW drawn；CODEX 初音未来 420×588 正常；V252 补图三宅一生 `art/11048.webp` 960×1021 加载成功；V252 UX 双端「游戏」筛选 1,613、叠加「暂无立绘」1,102、重置 218,209、空态正常；BOOT 桌面 **16.24 s** / 手机 **16.48 s**；双端 LOGS 0 / FAILED 0。 |
 | 镜像入口（GitHub Pages 不可达时） | `web/mirror.xhtml`（相对路径自动指向同 tag 资源）：`https://testingcf.jsdelivr.net/gh/longheyudawang/gacha-codex@v252/web/mirror.xhtml` |
 
 ## 一·五、v210 首屏提速做了什么（实测数据见 CHANGELOG）

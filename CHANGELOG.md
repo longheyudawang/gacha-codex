@@ -8,7 +8,7 @@
 - **全量审计**：total 218,209 / curated 15,410 / works 24,042 / workInfo 2,459 / artIdx 11,238；v252 300 条 badBio 0 / dupBio 0 / badWork 0 / badSrc 0 / missingOrig 0；artBound 190、artNotInItems 0、artMismatch 0、artSourceMissing 0；hasPointCloud 0。历史遗留（非 v252 引入）：shortCurated 68、dupBio 30、workMissing 30、badSource 20。
 - **测试与性能**：`check_state.py` fails=0；`verify_web.py` 最终双端 **LOG_COUNT 0 / FAIL_COUNT 0**、DATA 218,209 / 15,410 / 24,042 / artTok 11,441 / ART_RESOLVED 4,446 / MISS 0；桌面 BOOT **20.32 s**（start 1658→unzip 3735→parse 4095→archive 6415→loop 9600→map 9747→ready 20218）、手机 BOOT **18.83 s**（1658→3940→4261→6357→9642→9815→18787）；对比 v251 verify_web 28.72 / 23.60 s 均更快。index 23,691,140 → **24,084,179 B**（+393,039 B / +0.37 MB <1 MB）；保留 v210 首屏优化、`?r=1` 重试与占位回退，未删条目/立绘/图源。
 - **待补资源与原因**：v252 新增 300 条暂无合规立绘（程序化档案卡）；全站暂无立绘 5,918 条；历史旧模板短 bio 68 / 旧重复 bio 30 组 / 旧 workMissing 30 / 旧 badSource 20 与旧外链图床偶发失败保留待办；`tools/pack_single.py` 仍待跟随 v210。
-- **线上实测**：待推送后补记。
+- **线上实测**：代码提交 `491c1cd`、tag `v252`、Pages `built` @ 2026-12-21T19:17:48Z；`work/v252/verify_live_v252.py` 双端（1440×900 / 390×844 DPR2）HTTP 200，DATA 218,209 / 15,410 / 24,042 / resolved 4,446 / miss 0 / added252 300 / artBound252 190 / artSeen252 190；DRAW drawn；详情初音未来 420×588；三宅一生 `art/11048.webp` 960×1021；V252 UX 游戏 1,613 / 游戏+暂无立绘 1,102 / 重置 218,209 / 空态正常；BOOT 桌面 **16.24 s** / 手机 **16.48 s**；双端 LOGS **0** / FAILED **0**。注意：首次线上探针因脚本未清搜索词导致筛选显示 0，修正脚本复位搜索后复测通过（非应用缺陷）。
 
 ## v251 · ux-round-1 体验优化轮：10 项体验/筛选优化 + 萌娘/百度百科补立绘 123 张 + 六品类 300 条 / 33 个新 workInfo 键 + 20 分钟双端真人体验（2026-12-22）
 
