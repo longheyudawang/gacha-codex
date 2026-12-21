@@ -35,8 +35,8 @@ STATE:JSON -->
 | 立绘缓存 | `web/sw.js`（Service Worker，只缓存 `art/*.webp`，上限 **11100** 条，覆盖 10,644 张立绘；CACHE 仍 `gacha-art-v210`） |
 | 数据规模 | 条目 **217,009** / 星穹珍藏 **14,210** / 作品 **23,930**（v248 新增 300 条六品类条目 + 300 条来自 v247 的既有条目已计入；workInfo 2,273→2,328 键） |
 | 暂无立绘 | v248 补立绘 178 条（来源为百度百科公开词条主图，目检通过，优先既有缺图）+ 新增 300 条待补；运行时无本地立绘估算 5,237 条（v247 5,115 + 300 − 178）。全部新增无合规立绘条目统一显示「暂无立绘 · 程序化档案卡」 |
-| 线上状态 | **v247 已上线**（提交 `3fdf764`，tag `v247`；Pages build `built` @ 2026-12-21T09:05:32Z）— 线上 `index.html` 22,097,276 B sha16 `dbe43d12b2bf9e8b` 与本地一致；`art/10317.webp`、`art/10465.webp` 200，线上 `sw.js` 10,466 / `KEEP_MAX = 10900`。`verify_live.py`（强制 IPv4，`/tmp/v247_verify_live*.log`）双端 DATA total 216,709 / curated 13,910 / resolved 4,446 / miss 0、DRAW drawn、详情初音未来 420×588 加载正常；BOOT 桌面 23.72–26.21 s / 手机 **23.36 s**，。GitHub Pages 边缘偶发 503（少量 art 请求，`?r=1` 自动重试后加载成功），非应用错误；本地 `verify_web.py` LOG 0 / FAIL 0。 |
-| 镜像入口（GitHub Pages 不可达时） | `web/mirror.xhtml`（相对路径自动指向同 tag 资源）：`https://testingcf.jsdelivr.net/gh/longheyudawang/gacha-codex@v247/web/mirror.xhtml`（备用 `https://gcore.jsdelivr.net/gh/longheyudawang/gacha-codex@v247/web/mirror.xhtml`）；旧入口 `@v246`、`@v245` 保留可用 |
+| 线上状态 | **v248 已上线**（提交 `3500c1b`，tag `v248`，Pages build `built` @ 2026-12-21，commit `3500c1b`）— 线上 `index.html` 22,534,997 B sha16 `a56cfe33ee1640e3` 与本地一致；`art/10466.webp`、`art/10643.webp` 均 200，线上 `sw.js` 10,644 / `KEEP_MAX = 11100`。`verify_live`（强制 IPv4，`work/v248/verify_live_v248.log`）双端 DATA total 217,009 / curated 14,210 / resolved 4,446 / miss 0、DRAW drawn、详情初音未来 420×588 正常；BOOT 桌面 **25.20 s** / 手机 **21.83 s**，双端 LOGS 0 / FAILED 0。 |
+| 镜像入口（GitHub Pages 不可达时） | `web/mirror.xhtml`（相对路径自动指向同 tag 资源）：`https://testingcf.jsdelivr.net/gh/longheyudawang/gacha-codex@v248/web/mirror.xhtml`（备用 `https://gcore.jsdelivr.net/gh/longheyudawang/gacha-codex@v248/web/mirror.xhtml`）；旧入口 `@v246`、`@v245` 保留可用 |
 
 ## 一·五、v210 首屏提速做了什么（实测数据见 CHANGELOG）
 
