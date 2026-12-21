@@ -14,9 +14,9 @@
   "curated": 13610,
   "works": 23848,
   "lock": {
-    "owner": null,
-    "task": "",
-    "since": null
+    "owner": "assistant-v247",
+    "task": "v247 补立绘+体验+六品类扩充",
+    "since": "2026-12-21T15:46:31+08:00"
   },
   "updated": "2026-12-21T15:30:00+08:00"
 }
