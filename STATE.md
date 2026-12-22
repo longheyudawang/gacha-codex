@@ -34,7 +34,7 @@ STATE:JSON -->
 | 立绘缓存 | `web/sw.js`（Service Worker，只缓存 `art/*.webp`，上限 **12100** 条，覆盖 11,596 张立绘；CACHE 仍 `gacha-art-v210`） |
 | 数据规模 | 条目 **219,907** / 星穹珍藏 **17,108** / 作品 **24,188**（v257 新增 332 条六品类内容：漫画 30 / 动画 30 / 电影 30 / 电视剧 30 / 游戏 60 / 名人 152；workInfo 2,607→2,638 键 = 31 部全新作品档案；地域 日本 101 / 欧美及其他 84 / 中国大陆 84 / 港澳台 40 / 韩国 23） |
 | 暂无立绘 | v257 补立绘 41 条（百度百科 20 + 萌娘百科 21，41/41 绑定/来源/`Image()` 加载通过，min 314×371；7 张问题候选已剔除并回退占位）；v257 新增 332 条待后续补图（统一显示「暂无立绘 · 程序化档案卡」）；全站 curated 暂无立绘约 6,858 条（v257 盘点口径），统一显示「暂无立绘 · 程序化档案卡」 |
-| 线上状态 | **v257 已推送并等待 Pages 构建**：代码提交与 tag 见交付记录；线上地址 `https://longheyudawang.github.io/gacha-codex/web/`；本地双端实测 LOG_COUNT 0 / FAIL_COUNT 0。 |
+| 线上状态 | **v257 已上线**：代码提交 `d2ef174`、tag `v257`，Pages `built`（commit `d2ef174`）；线上 index 25,732,213 B / sha16 `54d1152f5c22aa53` 与本地一致；`work/v257/verify_live_v257.py` 双端 HTTP 200，DATA 219,907 / 17,108 / 24,188 / resolved 4,446 / miss 0 / added257 332 / artBound257 41 / artSeen257 41；双端搜索天喰环加载 `art/11555.webp` 447×594 成功；桌面 BOOT 20.80 s、手机 21.57 s（手机主文档 503 重试 1 次）；线上出现 Pages 瞬时 503（桌面 2 条、手机 7 条；本地双端 0 error）与历史同类；线上地址 `https://longheyudawang.github.io/gacha-codex/web/`。 |
 | 镜像入口（GitHub Pages 不可达时） | `web/mirror.xhtml`（相对路径自动指向同 tag 资源）：`https://testingcf.jsdelivr.net/gh/longheyudawang/gacha-codex@v257/web/mirror.xhtml` |
 
 ## 待办（v257 收工）
