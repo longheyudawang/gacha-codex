@@ -13,7 +13,7 @@
   "curated": 19815,
   "works": 24405,
   "lock": {"owner": null, "task": null, "since": null},
-  "updated": "2026-12-23T03:03:17+08:00"
+  "updated": "2026-12-23T03:36:41+08:00"
 }
 STATE:JSON -->
 
@@ -30,7 +30,7 @@ STATE:JSON -->
 | 立绘缓存 | `web/sw.js`（Service Worker，只缓存 `art/*.webp`，上限 **12600** 条，覆盖 12,046 张立绘；v264） |
 | 数据规模 | 条目 **222,614** / 星穹珍藏 **19,815** / 运行时作品 **24,405**（v264 新增 326 条：漫画 48 / 动画 60 / 电影 32 / 电视剧 32 / 游戏 64 / 名人 90；workInfo 2,862→2,895 键 = 33 个新键；地域 中国大陆 123 / 日本 92 / 欧美及其他 94 / 韩国 12 / 港澳台 5） |
 | 暂无立绘 | v264 绑定 77 条（77/77 绑定 / 来源 / `Image()` 通过，min 300×300）；v264 新增 326 条待后续补图（统一显示「暂无立绘 · 程序化档案卡」）；全站 curated 暂无立绘约 9,461 条（9,135 旧缺图 + 326 新增），统一显示「暂无立绘 · 程序化档案卡」 |
-| 线上状态 | **本地 v264 已通过守卫、双视口回归、专项回归与双端 20 分钟体验，待提交推送；推送后以 GitHub Pages 构建与 `verify_live.py` 复核为准**（线上地址 `https://longheyudawang.github.io/gacha-codex/web/`） |
+| 线上状态 | **已上线 v264（GitHub Pages 构建完成）**：远端同步 commit `b5c712242597063570309171cc75ebfb4c04541f`（tag `v264` 同步更新，tree `9aa462b0cd05136756d248e1d5a8ec42c7a0abe4` 与本地一致，临时 workflow 已自删）；线上 `web/index.html` 28,173,961 B / sha16 `6f1cdef0199e2dbc` 与本地一致；线上 `verify_live.py` 双端 DATA total 222,614 / curated 19,815 / works 24,405 / addedV264 326 / artBoundV264 77 / artSeenV264 77 / workInfoKeys 2,895，CODEX/DETAIL 420×588 ok；线上专项探针 `probe_v264_live.py` added 326 / bound 77 / seen 77 / artOk 77 / artBad [] / badBio [] / missingWork [] / LOGS 0 / FAILS 0。文档与 `tools/verify_live.py` 增强另以单次 GitHub 连接器提交同步，无未推送代码改动。线上地址 `https://longheyudawang.github.io/gacha-codex/web/` |
 
 ## 待办（v264 收工）
 
@@ -38,6 +38,7 @@ STATE:JSON -->
 - [x] 萌娘百科公开词条立绘：写入 11968–12045 共 78 个文件（5,216,038 B），逐张接触表 + 放大筛选表 + 1:1 对比表复核，最终绑定 77 张（4,918,442 B，min 300×300）；12030 保留空槽不绑定；447 条未选/剔除记录。
 - [x] 六品类内容 326 条 + 33 个新作品 workInfo 键注入（0 重名 / 0 重复 bio / bio 62–95 字）。
 - [x] `verify_web.py` 双端 LOG_COUNT 0 / FAIL_COUNT 0；`fixcheck.py` 经典单抽→复位→十连双端通过、经典十连 10 卡可见、新增条目占位正常、零 console error；同机 HTTP A/B v263 均值 27.31 s vs v264 27.27 s（同负载下无倒退）。
+- [x] 已部署上线并复核：远端 main `b5c7122`（tag `v264`）tree 与本地 `9aa462b0` 一致、workflow 自删；线上 index sha16 `6f1cdef0199e2dbc`；`verify_live.py` 双端确认 v264 字段（326 / 77 / 77 / workInfoKeys 2,895）与详情 420×588 ok；`probe_v264_live.py` 77/77 新立绘加载成功、LOGS 0 / FAILS 0。
 - [ ] 继续补 v264 新增 326 条以及 v263/v262/v261/v260/v259 新增条目的合规公开立绘。
 - [ ] 全站仍约 9,461 条 curated 暂无立绘（程序化档案卡），下一轮继续按公开词条主图逐条目检补齐。
 - [ ] `tools/pack_single.py` 仍待跟随 v210；旧外链图床偶发 400/404/503 继续观察（v264 体验均无本地 art 失败）。
@@ -71,7 +72,7 @@ STATE:JSON -->
 - **作品内容增量**：新增 **326 条**：漫画 48 / 动画 60 / 电影 32 / 电视剧 32 / 游戏 64 / 名人 90；地域 中国大陆 123 / 日本 92 / 欧美及其他 94 / 韩国 12 / 港澳台 5（五地均非零，前三类均 ≥81.5）。**新增 33 个 workInfo 键（2,862→2,895）**：漫画 6（诡秘之主、诛仙、九州缥缈录、四大名捕、大唐双龙传、凡人修仙传：仙界篇）｜动画 3（水星的魔女、英雄联盟：双城之战、明日方舟：黎明前奏）｜电影 5（愤怒的公牛、小鞋子、樱桃的滋味、燃情岁月、生死时速）｜电视剧 6（毒枭：墨西哥、迷失、太平洋战争、1923、1883、波巴·费特之书）｜游戏 7（漫威争锋、英雄联盟手游、永劫无间手游、逆水寒手游、射雕、大话西游手游、决战！平安京；另《梦幻西游》沿用既有键）｜名人合集 6（中国影视戏剧名家、华语乐坛与舞台新声、日本声优与舞台名家、韩国影视音乐名家、欧美影视戏剧名家、世界体育与文学名家）。另对海贼王、火影忍者、鬼灭之刃、咒术回战、进击的巨人、葬送的芙莉莲、迷宫饭、让子弹飞、无间道、漫长的季节、重启人生、原神、崩坏：星穹铁道、明日方舟、王者荣耀、黑神话：悟空、英雄联盟、宝可梦等既有作品补角。名人 90 位覆盖中国大陆 32（李雪健、陈宝国、斯琴高娃、刘晓庆、潘虹、唐国强、宋丹丹、何冰、徐帆、秦海璐、袁泉、刘烨、胡歌、王宝强、黄轩、段奕宏、廖凡、咏梅、倪大红、萨日娜、朴树、郑钧、窦唯、那英、田震、韩磊、孙楠、黄绮珊、龚琳娜、谭维维、袁娅维、阿朵）、中国香港 5（王菲、张学友、刘德华、黎明、郑秀文）、日本 15（花泽香菜、钉宫理惠、水濑祈、早见沙织、樱井孝宏、神谷浩史、小野大辅、中村悠一、福山润、宫野真守、杉田智和、泽城美雪、朴璐美、坂本真绫、水树奈奈）、韩国 10（宋慧乔、全智贤、孙艺珍、金秀贤、李敏镐、朴宝剑、裴秀智、李到晛、金惠奫、边佑锡）、欧美 28（梅丽尔·斯特里普、罗伯特·德尼罗、阿尔·帕西诺、摩根·弗里曼、莱昂纳多·迪卡普里奥、凯特·温斯莱特、汤姆·哈迪、基里安·墨菲、艾米莉·布朗特、瑞恩·高斯林、艾玛·斯通、华金·菲尼克斯、玛格特·罗比、佩德罗·帕斯卡、安雅·泰勒-乔伊、齐达内、罗纳尔多、贝克汉姆、亨利、德布劳内、库里、勒布朗·詹姆斯、杜兰特、西蒙·拜尔斯、凯蒂·莱德基、加西亚·马尔克斯、简·奥斯汀、乔治·奥威尔），只写公开职业成就与代表作。稀有度按 v181 规则，未改既有条目。
 - **测试与性能**：`verify_web.py` 双端 LOG_COUNT 0 / FAIL_COUNT 0，DATA total 222,614 / curated 19,815 / works 24,405 / artTok 12,235，ART_RESOLVED 4,446 / MISS 0，CODEX/DETAIL 详情 420×588 ok；该次 **BOOT 桌面 27.72 s**（start 4905→unzip 7555→parse 7971→archive 10854→loop 15558→map 15676→ready 27578）、**手机 27.79 s**（start 4886→unzip 7268→parse 7690→archive 10564→loop 15791→map 15966→ready 27746），宿主 load≈1.9；同机同负载 HTTP A/B（v263 HEAD `_ab_v263.html` vs v264，交替各 3 次）v263 27.50/27.47/26.97 s（均值 27.31 s）vs v264 26.94/27.43/27.43 s（均值 27.27 s），v264 最优 26.94 s，无性能倒退；`probe_v264.py` added 326 / bound 77 / seen 77 / newItems 326 / artOk 77 / artBad [] / badBio [] / LOGS 0 / FAILS 0；index 27,873,135 → **28,173,961 B**（+300,826 B / +0.29 MB < 1 MB，sha16 `6f1cdef0199e2dbc`）。
 - **待补资源与原因**：v264 新增 326 条暂无合规立绘（程序化档案卡）；全站 curated 暂无立绘约 9,461 条；`12030` 保留空槽未绑定（背景含书店 logo 文字），447 条未选/剔除候选已回退占位；历史旧外链图床偶发 400/404/503、`tools/pack_single.py` 未跟随 v210 继续保留待办。
-- **提交与线上状态**：待提交推送与 Pages 复核（本轮本地验证已全部通过）。
+- **提交与线上状态**：本地 commit `46a0d06`（tag v264，tree `9aa462b0cd05136756d248e1d5a8ec42c7a0abe4`），经 GitHub OAuth + 临时 Actions workflow 同步至 main（远端同步 commit `b5c712242597063570309171cc75ebfb4c04541f`，tag `v264` 同步更新，tree 与本地一致，workflow 已自删）；Pages 构建完成，线上 `web/index.html` 28,173,961 B / sha16 `6f1cdef0199e2dbc` 与本地一致。线上 `verify_live.py` 双端确认 DATA total 222,614 / curated 19,815 / works 24,405 / addedV264 326 / artBoundV264 77 / artSeenV264 77 / workInfoKeys 2,895，CODEX/DETAIL 420×588 ok（桌面 BOOT 20.76 s / 手机 19.59 s；多次运行中 GitHub Pages 对部分 art 请求间歇 503，curl 连测 12 次有 3 次 503，站点 `?r=1` 重试兜底）。线上专项探针 `probe_v264_live.py`：added 326 / bound 77 / seen 77 / newItems 326 / artOk 77 / artBad [] / badBio [] / missingWork [] / works 33 个新键全部命中 / LOGS 0 / FAILS 0。`tools/verify_live.py` 增强 v264 字段校验与可选 `LIVE_IP`（默认系统 DNS）、主文档重试成功后清空落地前日志；该脚本与 STATE/CHANGELOG 经 GitHub 连接器 + 临时 workflow 单次提交同步至 main，无未推送代码改动。线上地址 `https://longheyudawang.github.io/gacha-codex/web/`，仓库 `https://github.com/longheyudawang/gacha-codex`。
 
 ## 二·五十、v263 本轮做了什么（expand-round-v263：75 张萌娘百科公开词条立绘 + 453 条六品类内容 / 36 个新 workInfo 键 + 双端 20 分钟真人体验）
 

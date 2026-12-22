@@ -1,9 +1,10 @@
 # -*- coding: utf-8 -*-
 """verify_live.py — 线上站点实测（真实 Chromium，桌面 + 手机两个视口）。"""
-import time, json, sys
+import os, time, json, sys
 from playwright.sync_api import sync_playwright
 
 URL = sys.argv[1] if len(sys.argv) > 1 else "https://longheyudawang.github.io/gacha-codex/web/"
+LIVE_IP = os.environ.get("LIVE_IP", "").strip()  # 可选：固定 Pages 边缘 IP；默认走系统 DNS 轮询
 SHOTS = "/home/user/Doubao/chats/38460879645333506/work/shots/"
 
 
@@ -12,9 +13,11 @@ def run(tag, vp, dsf, mobile=False):
     print("[%s] %dx%d dpr%d  %s" % (tag, vp[0], vp[1], dsf, URL), flush=True)
     logs, failed, okreq, badreq = [], [], [], []
     with sync_playwright() as p:
-        b = p.chromium.launch(executable_path="/usr/local/bin/chromium", headless=True,
-            args=["--host-resolver-rules=MAP longheyudawang.github.io 185.199.108.153", "--no-sandbox", "--use-gl=angle", "--use-angle=swiftshader",
-                  "--enable-unsafe-swiftshader", "--ignore-gpu-blocklist"])
+        args = ["--no-sandbox", "--use-gl=angle", "--use-angle=swiftshader",
+                "--enable-unsafe-swiftshader", "--ignore-gpu-blocklist"]
+        if LIVE_IP:
+            args.insert(0, "--host-resolver-rules=MAP longheyudawang.github.io " + LIVE_IP)
+        b = p.chromium.launch(executable_path="/usr/local/bin/chromium", headless=True, args=args)
         ctx = b.new_context(viewport={"width": vp[0], "height": vp[1]}, device_scale_factor=dsf,
                             locale="zh-CN", is_mobile=mobile, has_touch=mobile)
         pg = ctx.new_page()
@@ -42,6 +45,8 @@ def run(tag, vp, dsf, mobile=False):
         # 根目录跳转页 → ./web/
         time.sleep(0.8)
         print("落地 URL:", pg.url, "HTTP", st, flush=True)
+        # 主文档 503 已由上方重试循环处理；从这里开始只统计落地后的应用请求与控制台错误
+        logs.clear(); failed.clear(); badreq.clear()
         pg.wait_for_function("!!(window.__gacha&&window.__gacha.UI&&window.__gacha.UI.bootReady)", timeout=300000)
         print("BOOT s", round(time.time() - t0, 2), flush=True)
         d = pg.evaluate("""() => ({resolved: window.__ART_RESOLVED__, miss: window.__ART_MISS__,
@@ -49,6 +54,8 @@ def run(tag, vp, dsf, mobile=False):
              curated: window.__gacha.CONFIG.items.filter(x=>x.curated).length,
              works: new Set(window.__gacha.CONFIG.items.map(x=>x&&x.work).filter(Boolean)).size,
              added258: window.__V258_CONTENT_ADDED__, artBound258: window.__V258_ART_BOUND__, artSeen258: window.__V258_ART_SEEN__,
+             addedV264: window.__V264_CONTENT_ADDED__, artBoundV264: window.__V264_ART_BOUND__, artSeenV264: window.__V264_ART_SEEN__,
+             workInfoKeys: Object.keys(JSON.parse(document.getElementById('workInfo').textContent)).length,
              heap: performance.memory? Math.round(performance.memory.usedJSHeapSize/1048576):null})""")
         print("DATA", json.dumps(d), flush=True)
 
