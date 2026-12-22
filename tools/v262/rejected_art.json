@@ -2970,5 +2970,86 @@
     "imgurl": "https://storage.moegirl.org.cn/moegirl/commons/4/4d/Abel.png",
     "img": "https://storage.moegirl.org.cn/moegirl/commons/4/4d/Abel.png",
     "reason": "1:1 放大复核剔除：词条《亚伯》图为《圣魔之血》亚伯·奈特罗德，与地狱男爵亚伯·萨皮恩不符（错配）"
+  },
+  {
+    "id": "c158196",
+    "name": "阿斯莫德·艾利斯",
+    "work": "入间同学入魔了！",
+    "page": "https://zh.moegirl.org.cn/%E9%98%BF%E6%96%AF%E8%8E%AB%E5%BE%B7%C2%B7%E8%89%BE%E5%88%A9%E6%96%AF",
+    "imgurl": "https://storage.moegirl.org.cn/moegirl/commons/0/02/%E9%98%BF%E6%96%AF%E8%8E%AB%E5%BE%B7%C2%B7%E8%89%BE%E5%88%A9%E6%96%AF.png",
+    "img": "https://storage.moegirl.org.cn/moegirl/commons/0/02/%E9%98%BF%E6%96%AF%E8%8E%AB%E5%BE%B7%C2%B7%E8%89%BE%E5%88%A9%E6%96%AF.png",
+    "reason": "放大+清晰度复核剔除：输出短边 200px < 300px 质量基线（低清会明显糊化，回退程序化占位）"
+  },
+  {
+    "id": "c158197",
+    "name": "瓦拉克·克拉拉",
+    "work": "入间同学入魔了！",
+    "page": "https://zh.moegirl.org.cn/%E7%93%A6%E6%8B%89%E5%85%8B%C2%B7%E5%85%8B%E6%8B%89%E6%8B%89",
+    "imgurl": "https://storage.moegirl.org.cn/moegirl/commons/9/9e/%E7%93%A6%E6%8B%89%E5%85%8B%C2%B7%E5%85%8B%E6%8B%89%E6%8B%89.png",
+    "img": "https://storage.moegirl.org.cn/moegirl/commons/9/9e/%E7%93%A6%E6%8B%89%E5%85%8B%C2%B7%E5%85%8B%E6%8B%89%E6%8B%89.png",
+    "reason": "放大+清晰度复核剔除：输出短边 200px < 300px 质量基线（低清会明显糊化，回退程序化占位）"
+  },
+  {
+    "id": "c158373",
+    "name": "岩崎琢",
+    "work": "日本配乐与音乐名家",
+    "page": "https://zh.moegirl.org.cn/%E5%B2%A9%E5%B4%8E%E7%90%A2",
+    "imgurl": "https://storage.moegirl.org.cn/moegirl/commons/7/72/%E5%B2%A9%E5%B4%8E%E7%90%A2.jpg",
+    "img": "https://storage.moegirl.org.cn/moegirl/commons/7/72/%E5%B2%A9%E5%B4%8E%E7%90%A2.jpg",
+    "reason": "放大+清晰度复核剔除：输出短边 245px < 300px 质量基线（低清会明显糊化，回退程序化占位）"
+  },
+  {
+    "id": "c158552",
+    "name": "泉乃纯花",
+    "work": "百合熊风暴",
+    "page": "https://zh.moegirl.org.cn/%E6%B3%89%E4%B9%83%E7%BA%AF%E8%8A%B1",
+    "imgurl": "https://storage.moegirl.org.cn/moegirl/commons/7/7d/%E6%B3%89%E4%B9%83%E7%BA%AF%E8%8A%B1-%E5%A4%A7%E5%A4%B4%E8%B4%B4-1.png",
+    "img": "https://storage.moegirl.org.cn/moegirl/commons/7/7d/%E6%B3%89%E4%B9%83%E7%BA%AF%E8%8A%B1-%E5%A4%A7%E5%A4%B4%E8%B4%B4-1.png",
+    "reason": "放大+清晰度复核剔除：输出短边 255px < 300px 质量基线（低清会明显糊化，回退程序化占位）"
+  },
+  {
+    "id": "c159246",
+    "name": "冯·霍恩海姆",
+    "work": "钢之炼金术师",
+    "page": "https://zh.moegirl.org.cn/%E5%86%AF%C2%B7%E9%9C%8D%E6%81%A9%E6%B5%B7%E5%A7%86",
+    "imgurl": "https://storage.moegirl.org.cn/moegirl/commons/7/7d/810a19d8bc3eb1353e9614a4ad1ea8d3fd1f445f.jpg",
+    "img": "https://storage.moegirl.org.cn/moegirl/commons/7/7d/810a19d8bc3eb1353e9614a4ad1ea8d3fd1f445f.jpg",
+    "reason": "放大+清晰度复核剔除：输出短边 200px < 300px 质量基线（低清会明显糊化，回退程序化占位）"
+  },
+  {
+    "id": "c159319",
+    "name": "鹤见笃四郎 · 黄金神威",
+    "work": "黄金神威",
+    "page": "https://zh.moegirl.org.cn/%E9%B9%A4%E8%A7%81%E7%AC%83%E5%9B%9B%E9%83%8E",
+    "imgurl": "https://storage.moegirl.org.cn/moegirl/commons/f/fc/%E9%B9%A4%E8%A7%81%E7%AC%83%E5%9B%9B%E9%83%8E.jpeg",
+    "img": "https://storage.moegirl.org.cn/moegirl/commons/f/fc/%E9%B9%A4%E8%A7%81%E7%AC%83%E5%9B%9B%E9%83%8E.jpeg",
+    "reason": "放大+清晰度复核剔除：输出短边 225px < 300px 质量基线（低清会明显糊化，回退程序化占位）"
+  },
+  {
+    "id": "c150363",
+    "name": "害羞幽灵",
+    "work": "超级马力欧兄弟 惊奇",
+    "page": "https://zh.moegirl.org.cn/%E5%AE%B3%E7%BE%9E%E5%B9%BD%E7%81%B5",
+    "imgurl": "https://storage.moegirl.org.cn/moegirl/commons/0/08/SMP_Boo_Icon.png",
+    "img": "https://storage.moegirl.org.cn/moegirl/commons/0/08/SMP_Boo_Icon.png",
+    "reason": "放大+清晰度复核剔除：输出短边 256px < 300px 质量基线（低清会明显糊化，回退程序化占位）"
+  },
+  {
+    "id": "c152232",
+    "name": "柚梅",
+    "work": "喵斯快跑",
+    "page": "https://zh.moegirl.org.cn/%E6%9F%9A%E6%A2%85",
+    "imgurl": "https://storage.moegirl.org.cn/moegirl/commons/7/73/Yume_200x200.jpg",
+    "img": "https://storage.moegirl.org.cn/moegirl/commons/7/73/Yume_200x200.jpg",
+    "reason": "放大+清晰度复核剔除：输出短边 200px < 300px 质量基线（低清会明显糊化，回退程序化占位）"
+  },
+  {
+    "id": "c152515",
+    "name": "浅草绿",
+    "work": "别对映像研出手",
+    "page": "https://zh.moegirl.org.cn/%E6%B5%85%E8%8D%89%E7%BB%BF",
+    "imgurl": "https://storage.moegirl.org.cn/moegirl/commons/a/af/%E6%B5%85%E8%8D%89%E7%BB%BF.png",
+    "img": "https://storage.moegirl.org.cn/moegirl/commons/a/af/%E6%B5%85%E8%8D%89%E7%BB%BF.png",
+    "reason": "放大+清晰度复核剔除：输出短边 226px < 300px 质量基线（低清会明显糊化，回退程序化占位）"
   }
 ]
