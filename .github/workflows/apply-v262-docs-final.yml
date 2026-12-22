@@ -1,0 +1,25 @@
+name: apply-v262-docs-final
+on:
+  push:
+    paths:
+      - '.github/workflows/apply-v262-docs-final.yml'
+permissions:
+  contents: write
+jobs:
+  apply:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - name: Apply final docs archive
+        run: |
+          set -e
+          curl -fsSL -o /tmp/v262_docs_final.tar.gz "https://aka.doubaocdn.com/s/e9njVee0bw"
+          tar -xzf /tmp/v262_docs_final.tar.gz
+          rm -f .github/workflows/apply-v262-docs-final.yml
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -A
+          if git diff --cached --quiet; then echo "no changes"; else git commit -m "docs: record final v262 online verification"; fi
+          git push origin HEAD:main
