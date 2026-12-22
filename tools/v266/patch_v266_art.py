@@ -15,7 +15,10 @@ def main():
         print("[skip] index.html 已含 v266-art-fill"); return 0
     pos = html.rfind(ANCHOR); assert pos >= 0, "anchor missing"
     table = {}
+    SKIP = {"c155142"}  # 12095 爱德华·肯维词条与《帕斯卡契约》爱德华错配，保留空槽不绑定
     for m in mapping:
+        if m["id"] in SKIP:
+            continue
         assert os.path.isfile(os.path.join(ROOT, "web", m["file"])), m["file"]
         table[m["id"]] = [m["file"], m["src"], m["channel"], m["name"], m["work"]]
     assert len(table) == len(mapping), len(table)
