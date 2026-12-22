@@ -1,0 +1,149 @@
+[
+ {
+  "provider": "baike",
+  "index": 329,
+  "name": "勘太",
+  "work": "龙猫",
+  "reason": "人物与角色不符（真人乐队照）"
+ },
+ {
+  "provider": "baike",
+  "index": 345,
+  "name": "雪儿",
+  "work": "传送门",
+  "reason": "人物与角色不符"
+ },
+ {
+  "provider": "baike",
+  "index": 384,
+  "name": "高仓健",
+  "work": "胆大党",
+  "reason": "演员本人照片与作品角色不符"
+ },
+ {
+  "provider": "baike",
+  "index": 406,
+  "name": "许宣",
+  "work": "白蛇：缘起",
+  "reason": "画面带标题文字"
+ },
+ {
+  "provider": "baike",
+  "index": 383,
+  "name": "艾迪",
+  "work": "两杆大烟枪",
+  "reason": "动漫形象与真人电影角色不符"
+ },
+ {
+  "provider": "baike",
+  "index": 391,
+  "name": "克莱门汀",
+  "work": "美丽心灵的永恒阳光",
+  "reason": "动漫形象与真人电影角色不符"
+ },
+ {
+  "provider": "baike",
+  "index": 440,
+  "name": "塞勒涅",
+  "work": "哈迪斯2",
+  "reason": "雕像照片非游戏角色官方形象"
+ },
+ {
+  "provider": "moe",
+  "index": 32,
+  "name": "罗谢尔",
+  "work": "求生之路2",
+  "reason": "动漫形象与角色不符"
+ },
+ {
+  "provider": "moe",
+  "index": 88,
+  "name": "阿木木",
+  "work": "英雄联盟",
+  "reason": "图面带水印文字"
+ },
+ {
+  "provider": "moe",
+  "index": 127,
+  "name": "蜘蛛精",
+  "work": "黑神话：悟空",
+  "reason": "水墨画带文字且非游戏官方立绘"
+ },
+ {
+  "provider": "moe",
+  "index": 156,
+  "name": "沃拉",
+  "work": "雾中风景",
+  "reason": "画面内容与角色不符"
+ },
+ {
+  "provider": "moe",
+  "index": 209,
+  "name": "古斯塔夫·克里姆特",
+  "work": "世界艺术大师",
+  "reason": "人物性别与原型不符"
+ },
+ {
+  "provider": "moe",
+  "index": 210,
+  "name": "焰魔堂辘轳",
+  "work": "双星之阴阳师",
+  "reason": "透明底转存后出现棋盘格"
+ },
+ {
+  "provider": "moe",
+  "index": 211,
+  "name": "化野红绪",
+  "work": "双星之阴阳师",
+  "reason": "透明底转存后出现棋盘格"
+ },
+ {
+  "provider": "moe",
+  "index": 212,
+  "name": "音海茧良",
+  "work": "双星之阴阳师",
+  "reason": "透明底转存后出现棋盘格"
+ },
+ {
+  "provider": "moe",
+  "index": 214,
+  "name": "月山习",
+  "work": "东京喰种",
+  "reason": "多人物且透明底转存异常"
+ },
+ {
+  "provider": "moe",
+  "index": 215,
+  "name": "西尾锦",
+  "work": "东京喰种",
+  "reason": "透明底转存后出现白块"
+ },
+ {
+  "provider": "moe",
+  "index": 233,
+  "name": "仓式茜",
+  "work": "奇蛋物语",
+  "reason": "透明底转存后出现白边"
+ },
+ {
+  "provider": "moe",
+  "index": 239,
+  "name": "空门苍",
+  "work": "Summer Pockets",
+  "reason": "画面带字幕文字"
+ },
+ {
+  "provider": "moe",
+  "index": 248,
+  "name": "艾莉",
+  "work": "最后生还者",
+  "reason": "画面构图不适宜且带水印"
+ },
+ {
+  "provider": "moe",
+  "index": 279,
+  "name": "萨姆斯",
+  "work": "银河战士",
+  "reason": "透明底转存后出现棋盘格"
+ }
+]
