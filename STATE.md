@@ -17,7 +17,7 @@
     "task": null,
     "since": null
   },
-  "updated": "2026-12-22T10:40:32+08:00"
+  "updated": "2026-12-22T11:09:52+08:00"
 }
 STATE:JSON -->
 
@@ -34,8 +34,13 @@ STATE:JSON -->
 | 立绘缓存 | `web/sw.js`（Service Worker，只缓存 `art/*.webp`，上限 **12100** 条，覆盖 11,555 张立绘；CACHE 仍 `gacha-art-v210`） |
 | 数据规模 | 条目 **219,575** / 星穹珍藏 **16,776** / 作品 **24,167**（v256 新增 302 条六品类内容：漫画 30 / 动画 30 / 电影 30 / 电视剧 30 / 游戏 60 / 名人 122；workInfo 2,578→2,607 键 = 29 部全新作品档案；覆盖 49 个作品/分组） |
 | 暂无立绘 | v256 补立绘 19 条（百度百科 15 + 萌娘百科 4，19/19 绑定/来源/加载通过；8 张问题候选已剔除回退占位）；v256 新增 302 条待后续补图（统一显示「暂无立绘 · 程序化档案卡」）；全站 curated 暂无立绘约 6,444 条（v256 盘点口径），统一显示「暂无立绘 · 程序化档案卡」 |
-| 线上状态 | **v256 待推送后确认**（本地已构建并通过 check_state/verify_web；推送并 Pages built 后更新线上哈希与实测数字）；线上地址 `https://longheyudawang.github.io/gacha-codex/web/` |
+| 线上状态 | **v256 已上线**：代码提交 `26dab42`、tag `v256`，Pages `built`；线上 index 25,459,362 B / sha16 `9bcd3509eb703ebf` 与本地一致，art/11536.webp HTTP 200（110,378 B）；`work/v256/verify_live_v256.py` Data 219,575 / 16,776 / 24,167 / added256 302 / artBound256 19 / artSeen256 19；手机实测东伯雪鹰 `art/11536.webp` 640×1138 加载成功，桌面因 Pages 上游 503/超时重试后详情图超时（curl 复核 200 正常）；双端因 Pages 瞬时 503/超时日志非 0（历史同类），本地双端 0 error；线上地址 `https://longheyudawang.github.io/gacha-codex/web/`。 |
 | 镜像入口（GitHub Pages 不可达时） | `web/mirror.xhtml`（相对路径自动指向同 tag 资源）：`https://testingcf.jsdelivr.net/gh/longheyudawang/gacha-codex@v256/web/mirror.xhtml` |
+
+## 待办（v256 收工）
+
+- [ ] 补做连续 20 分钟双端真人体验（v256 仅完成双视口定向交互实测）。
+- [ ] 继续补 v256 新增 302 条的合规公开立绘（当前统一程序化档案卡）。
 
 ## 一·五、v210 首屏提速做了什么（实测数据见 CHANGELOG）
 
