@@ -7,6 +7,7 @@
 - **测试与性能**：`check_state.py` fails=0 / warns=0；`verify_web.py` 双端 LOG_COUNT 0 / FAIL_COUNT 0，DATA 221,835 / 19,036 / 24,349 / artTok 12,092 / ART_RESOLVED 4,446 / MISS 0，CODEX/DETAIL 详情 420×588 ok；**BOOT 桌面 29.23 s**（T：start 5659→unzip 9366→parse 9888→archive 12525→loop 16620→map 16726→ready 29020）、**手机 26.35 s**（T：start 5310→unzip 7815→parse 8474→archive 11560→loop 15583→map 15752→ready 26299）；宿主 load≈2.54 下同机交替 A/B：v261 最优 30.17 s / 均值 30.31 s vs v262 最优 29.30 s / 均值 29.84 s，无倒退；`probe_v262.py` BOOT 29.03 s、added 387 / bound 40 / seen 40 / newItems 387 / artOk 40 / artBad [] / badBio [] / LOGS 0 / FAILS 0；index 27,142,829 → **27,479,102 B**（+336,273 B / +0.32 MB < 1 MB，sha16 `1e3e73c626adf0a4`）。
 - **体验与底层**：① 387 条原型继承紧凑注入并覆盖必要字段；② 43 个新 workInfo 键补齐原名/地区/年份/类型/一句话简介/代表角色；③ 40 条立绘单块 `__V262_ART__` 注入 + 逐条来源映射（4 条剔除未绑定）；④ `sw.js` 同步 v262 / 11,893 / KEEP_MAX 12400；⑤ 保留 v210 首屏优化（裸 gzip + 回退 b64、`<head>` 预取 `__GZPRE__`、进厅后 `__loadScrape__`、`compileAsync`、软渲染降档、sw 立绘缓存）、`?r=1` 重试与占位回退；点云 0 处。
 - **待补资源与原因**：v262 新增 387 条暂无合规立绘（程序化档案卡）；全站 curated 暂无立绘约 8,451 条；4 张错配/瑕疵文件保留槽位但不绑定；371 条未选/剔除候选已回退占位；历史旧外链图床偶发 400、`tools/pack_single.py` 未跟随 v210 继续保留待办。
+- **提交与线上状态**：本地 commit `cf4f5d1`（tag v262），经 GitHub OAuth 连接器 + 临时 Actions workflow 推送 main（远端 `37fd726`，tree 完全一致；workflow 文件已在推送提交内删除）；Pages 构建完成，线上 index 27,479,102 B / sha16 `1e3e73c626adf0a4` 已核对与本地一致；线上浏览器复核见下方补充。
 
 ## v261 · expand-round-v261 扩充轮：25 张萌娘百科公开词条立绘 + 399 条六品类内容（20 个新 workInfo 键）+ 双端 20 分钟真人体验（2026-12-22）
 
