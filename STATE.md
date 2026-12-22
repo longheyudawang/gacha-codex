@@ -13,7 +13,7 @@
   "curated": 20493,
   "works": 24456,
   "lock": null,
-  "updated": "2026-12-23T07:08:47+08:00"
+  "updated": "2026-12-23T07:14:50+08:00"
 }
 STATE:JSON -->
 
@@ -30,7 +30,7 @@ STATE:JSON -->
 | 立绘缓存 | `web/sw.js`（Service Worker，只缓存 `art/*.webp`，上限 **12600** 条，覆盖 12,109 张立绘；v266） |
 | 数据规模 | 条目 **223,292** / 星穹珍藏 **20,493** / 运行时作品 **24,456**（v266 新增 329 条：漫画 33 / 动画 36 / 电影 34 / 电视剧 38 / 游戏 84 / 名人 104；workInfo 2,924→2,955 键 = 31 个新键；地域 日本 113 / 中国大陆 100 / 欧美及其他 94 / 港澳台 12 / 韩国 10） |
 | 暂无立绘 | v266 绑定 20 条（20/20 绑定 / 来源 / `Image()` 通过，min 655×1144；12095 空槽）；v266 新增 329 条待后续补图（统一显示「暂无立绘 · 程序化档案卡」）；全站 curated 暂无立绘约 10,079 条（9,771 − 20 + 329），统一显示「暂无立绘 · 程序化档案卡」 |
-| 线上状态 | **修复版待重新部署**：终审解绑 12095 错配后本地 index 28,756,493 B / sha16 `19897c908a6eeeb1`，本地 `verify_web.py` 双端 LOG/FAIL 0（BOOT 桌面 19.62 s / 手机 18.45 s，artTok 12,294），probe artOk 20 / artBad []；待重新推送、Pages 构建与 `verify_live.py` 双端复核后回填。线上地址 `https://longheyudawang.github.io/gacha-codex/web/` |
+| 线上状态 | **已上线（解绑错配修复版）**：远端 main / tag v266 = `1f34940`（tree `a6991671` 与本地一致，临时 workflow 已自删）；Pages 构建完成（线上 index 28,756,493 B、sw.js v266）；`verify_live.py` 双端 LOG/FAIL 0，DATA total 223,292 / curated 20,493 / works 24,456 / addedV266 329 / artBoundV266 20 / artSeenV266 20 / workInfoKeys 2,955，BOOT 桌面 19.52 s / 手机 18.29 s，截图已目检（`work/v266/verify_live_fixed.log`）；docs 回填随 docs sync 提交远端。线上地址 `https://longheyudawang.github.io/gacha-codex/web/` |
 
 ## 待办（v266 收工）
 
@@ -38,7 +38,7 @@ STATE:JSON -->
 - [x] 萌娘百科公开词条立绘：写入 12088–12108 共 21 个文件（3,269,964 B），逐张接触表 + 1:1 对比表复核；终审发现 `12095` 候选词条《爱德华·肯维》与库内《帕斯卡契约》爱德华错配，解绑保留空槽，最终绑定 20 张（min 655×1144）；`rejected_art.json` 518 条未入选/剔除，不绑定。
 - [x] 六品类内容 329 条 + 31 个新作品 workInfo 键注入（0 重名 / 0 重复 bio / bio 60–120 字；游戏 84 / 名人 104；日本 113 / 中国大陆 100 / 欧美及其他 94 / 港澳台 12 / 韩国 10）。
 - [x] 首次部署（解绑前）：本地 `ba541c3` → 远端 `04198f9` → Pages → `verify_live.py` 双端 LOG/FAIL 0（BOOT 桌面 17.58 s / 手机 15.32 s，artBoundV266 21 / artSeenV266 21），截图已目检。
-- [ ] 终审解绑 12095 错配后重新提交、同步、Pages 与 `verify_live.py` 复核（期望 artBoundV266 20 / artSeenV266 20）。
+- [x] 终审解绑 12095 错配后重新提交：本地 `efcfadc` → 远端 `1f34940`（tree `a6991671` 与本地一致、临时 workflow 自删）→ Pages 构建（index 28,756,493 B）→ `verify_live.py` 双端 LOG/FAIL 0（BOOT 桌面 19.52 s / 手机 18.29 s，DATA 223,292 / 20,493 / 24,456 / addedV266 329 / artBoundV266 20 / artSeenV266 20 / workInfoKeys 2,955），截图已目检。
 - [x] `verify_web.py` 双端 LOG_COUNT 0 / FAIL_COUNT 0（解绑后最终 BOOT 桌面 19.62 s / 手机 18.45 s，artTok 12,294）；`probe_v266.py` 20/20 artOk（artOk 20 / artBad []）、newItems 329、missingWork []、badBio []、LOGS 0 / FAILS 0；`fixcheck.py` 双端经典单抽→十连 10 卡、作品精确搜索《塞尔达传说 王国之泪》、徽标不重叠、零 console error；刘雯详情实图 1067×1600、林克占位正常。
 - [ ] 继续补 v266 新增 329 条以及 v265 新增 349 条的合规公开立绘。
 - [ ] 全站仍约 10,079 条 curated 暂无立绘（程序化档案卡），下一轮继续按公开词条主图逐条目检补齐。
@@ -94,7 +94,7 @@ STATE:JSON -->
 - **体验与底层优化**：运行时逻辑与风格保持不变，无应用级代码改动，仅数据注入与 `sw.js` 版本同步；329 条原型继承紧凑注入（`__V266_ITEMS__` / `__V266_CONTENT_NEW__`，id `c161229…c161557`，bio 60–120 字、0 重名、0 重复 bio）；31 个新 workInfo 键（2,924→2,955）；20 条有效立绘单块注入（12095 空槽）；保留 v210 首屏优化、`?r=1` 重试与占位回退；点云 0 处。
 - **测试与性能**：`check_state.py` fails=0 / warns=0（收工）；`verify_web.py` 双端 LOG_COUNT 0 / FAIL_COUNT 0，DATA 223,292 / 20,493 / 24,456 / artTok 12,294，ART_RESOLVED 4,446 / MISS 0，详情 420×588 ok；**BOOT 桌面 19.62 s / 手机 18.45 s**（较 v265 19.70/18.14 s 桌面 −0.08 s、手机 +0.31 s，仍在 v210 基线内）；`probe_v266.py` BOOT 23.31 s、newItems 329 / artOk 20 / artBad [] / missingWork [] / badBio [] / LOGS 0 / FAILS 0；`fixcheck.py` 双端经典单抽→复位→十连 10 卡、作品搜索《塞尔达传说 王国之泪》1/1、徽标 overlap=false、零 console error；index 28,480,233 → **28,756,493 B**（+276,260 B，sha16 `19897c908a6eeeb1`）。
 - **待补资源与原因**：v266 新增 329 条暂无合规立绘（程序化档案卡）；全站 curated 暂无立绘约 10,079 条；518 条候选未入选/剔除（含 12095 错配空槽）回退占位；历史旧外链图床偶发 400/404/503、`tools/pack_single.py` 未跟随 v210 继续保留待办。
-- **提交与线上状态**：解绑修复提交后重新同步远端、Pages 与 `verify_live.py` 复核，数字待回填。
+- **提交与线上状态**：修复提交本地 `efcfadc`（tag `v266`）；远端 main / tag v266 = `1f3494022ad58c8030249b23c8f96577b6fa66d4`（tree `a6991671093fdc7fa6538ee20ba003009d0c31a9` 与本地一致；临时 workflow 已自删）；Pages 构建完成，线上 index 28,756,493 B / sw.js v266；`verify_live.py` 双端 LOG_COUNT 0 / FAIL_COUNT 0、DATA 223,292 / 20,493 / 24,456 / addedV266 329 / artBoundV266 20 / artSeenV266 20 / workInfoKeys 2,955、BOOT 桌面 19.52 s / 手机 18.29 s，截图已目检（`work/v266/verify_live_fixed.log`）。docs 回填随 docs sync 提交远端。
 
 ## 二·五十二、v265 本轮做了什么（expand-round-v265：39 张绑定立绘 + 349 条六品类内容 / 29 个新 workInfo 键 + 双端 20 分钟真人体验）
 
