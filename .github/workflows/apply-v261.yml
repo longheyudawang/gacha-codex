@@ -1,0 +1,35 @@
+name: apply-v261
+
+on:
+  push:
+    paths:
+      - .github/workflows/apply-v261.yml
+
+permissions:
+  contents: write
+
+jobs:
+  apply:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+          token: ${{ secrets.GITHUB_TOKEN }}
+      - name: Apply v261 artifact
+        run: |
+          set -e
+          curl -fL --retry 3 "https://aka.doubaocdn.com/s/17VSLURbqO" -o /tmp/v261.tar.gz
+          tar -xzf /tmp/v261.tar.gz -C .
+          rm -f .github/workflows/apply-v261.yml
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -A
+          if git diff --cached --quiet; then
+            echo "no changes"
+          else
+            git commit -m "v261: 25 art + 399 items + 20 works + dual 20min experience"
+          fi
+          git tag -f v261
+          git push origin HEAD:main
+          git push -f origin refs/tags/v261
