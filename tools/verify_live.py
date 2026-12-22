@@ -3,7 +3,7 @@
 import time, json, sys
 from playwright.sync_api import sync_playwright
 
-URL = sys.argv[1] if len(sys.argv) > 1 else "https://longheyudawang.github.io/gacha-codex/"
+URL = sys.argv[1] if len(sys.argv) > 1 else "https://longheyudawang.github.io/gacha-codex/web/"
 SHOTS = "/home/user/Doubao/chats/38460879645333506/work/shots/"
 
 
@@ -13,7 +13,7 @@ def run(tag, vp, dsf, mobile=False):
     logs, failed, okreq, badreq = [], [], [], []
     with sync_playwright() as p:
         b = p.chromium.launch(executable_path="/usr/local/bin/chromium", headless=True,
-            args=["--no-sandbox", "--use-gl=angle", "--use-angle=swiftshader",
+            args=["--host-resolver-rules=MAP longheyudawang.github.io 185.199.108.153", "--no-sandbox", "--use-gl=angle", "--use-angle=swiftshader",
                   "--enable-unsafe-swiftshader", "--ignore-gpu-blocklist"])
         ctx = b.new_context(viewport={"width": vp[0], "height": vp[1]}, device_scale_factor=dsf,
                             locale="zh-CN", is_mobile=mobile, has_touch=mobile)
@@ -47,6 +47,8 @@ def run(tag, vp, dsf, mobile=False):
         d = pg.evaluate("""() => ({resolved: window.__ART_RESOLVED__, miss: window.__ART_MISS__,
              total: window.__gacha.CONFIG.items.length,
              curated: window.__gacha.CONFIG.items.filter(x=>x.curated).length,
+             works: new Set(window.__gacha.CONFIG.items.map(x=>x&&x.work).filter(Boolean)).size,
+             added258: window.__V258_CONTENT_ADDED__, artBound258: window.__V258_ART_BOUND__, artSeen258: window.__V258_ART_SEEN__,
              heap: performance.memory? Math.round(performance.memory.usedJSHeapSize/1048576):null})""")
         print("DATA", json.dumps(d), flush=True)
 

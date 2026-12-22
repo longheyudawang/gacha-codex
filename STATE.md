@@ -34,7 +34,7 @@ STATE:JSON -->
 | 立绘缓存 | `web/sw.js`（Service Worker，只缓存 `art/*.webp`，上限 **12300** 条，覆盖 11,737 张立绘；v258） |
 | 数据规模 | 条目 **220,277** / 星穹珍藏 **17,478** / 作品 **24,228**（v258 新增 370 条六品类内容：漫画 30 / 动画 30 / 电影 60 / 电视剧 60 / 游戏 60 / 名人 130；workInfo 2,638→2,683 键 = 45 个新键，覆盖 48 部作品/合集；地域 中国大陆 99 / 日本 121 / 欧美及其他 113 / 港澳台 30 / 韩国 7） |
 | 暂无立绘 | v258 补立绘 141 条（140 百度 + 1 萌娘，141/141 绑定/来源/`Image()` 加载通过，min 337×387；34 条问题候选剔除并回退占位）；v258 新增 370 条待后续补图（统一显示「暂无立绘 · 程序化档案卡」）；全站 curated 暂无立绘约 7,087 条（v258 盘点口径），统一显示「暂无立绘 · 程序化档案卡」 |
-| 线上状态 | **v258 已推送并等待 Pages 构建**：代码提交与 tag 见交付记录；线上地址 `https://longheyudawang.github.io/gacha-codex/web/`；本地双端实测 LOG_COUNT 0 / FAIL_COUNT 0、BOOT 20.97 / 19.56 s。 |
+| 线上状态 | **v258 已上线**：代码提交 `8d8a155`、tag `v258`，Pages `built`（commit `8d8a155`）；线上 index 26,168,819 B / sha16 `4711095b8a3e9362` 与本地一致（curl HTTP 200 / content-length 26,168,819）；`tools/verify_live.py` 双端 HTTP 200，DATA 220,277 / 17,478 / 24,228 / resolved 4,446 / miss 0 / added258 370 / artBound258 141 / artSeen258 141，BOOT 桌面 18.78 s / 手机 17.74 s；`work/v258/verify_live_v258.py` 深测：双端 V258 王巍 `art/11736.webp` 1000×1500 加载成功、作品搜寻「英雄」首项为《英雄》、UX 游戏 1,988 / 立绘暂无 1,402 / 重置 220,277 / 空态 true、详情初音未来 420×588 ok；线上 Pages 偶发 503（桌面 2–3 / 手机 1 条，含主文档重试 1 次与个别 art），无应用报错；线上地址 `https://longheyudawang.github.io/gacha-codex/web/`。 |
 | 镜像入口（GitHub Pages 不可达时） | `web/mirror.xhtml`（相对路径自动指向同 tag 资源）：`https://testingcf.jsdelivr.net/gh/longheyudawang/gacha-codex@v258/web/mirror.xhtml` |
 
 ## 待办（v258 收工）
