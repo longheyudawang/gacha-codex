@@ -1,0 +1,28 @@
+name: v265 sync
+on:
+  push:
+    paths:
+      - '.github/workflows/v265-sync.yml'
+permissions:
+  contents: write
+jobs:
+  sync:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          token: ${{ secrets.GITHUB_TOKEN }}
+          fetch-depth: 0
+      - name: Apply v265 bundle
+        run: |
+          set -e
+          curl -L --fail --retry 3 -o /tmp/v265_bundle.tar.gz "https://aka.doubaocdn.com/s/ZA6oChMoIP"
+          tar -xzf /tmp/v265_bundle.tar.gz -C .
+          rm -f .github/workflows/v265-sync.yml
+          git config user.name "gacha-sync"
+          git config user.email "gacha-sync@users.noreply.github.com"
+          git add -A
+          git commit -m "v265: sync 39 bound art + 349 six-category items + 29 new work keys"
+          git tag -f v265
+          git push origin HEAD:main
+          git push -f origin refs/tags/v265
