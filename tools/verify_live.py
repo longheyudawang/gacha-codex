@@ -55,6 +55,7 @@ def run(tag, vp, dsf, mobile=False):
              works: new Set(window.__gacha.CONFIG.items.map(x=>x&&x.work).filter(Boolean)).size,
              added258: window.__V258_CONTENT_ADDED__, artBound258: window.__V258_ART_BOUND__, artSeen258: window.__V258_ART_SEEN__,
              addedV264: window.__V264_CONTENT_ADDED__, artBoundV264: window.__V264_ART_BOUND__, artSeenV264: window.__V264_ART_SEEN__,
+             addedV265: window.__V265_CONTENT_ADDED__, artBoundV265: window.__V265_ART_BOUND__, artSeenV265: window.__V265_ART_SEEN__,
              workInfoKeys: Object.keys(JSON.parse(document.getElementById('workInfo').textContent)).length,
              heap: performance.memory? Math.round(performance.memory.usedJSHeapSize/1048576):null})""")
         print("DATA", json.dumps(d), flush=True)
