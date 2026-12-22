@@ -13,9 +13,9 @@
   "curated": 16776,
   "works": 24167,
   "lock": {
-    "owner": null,
-    "task": null,
-    "since": null
+    "owner": "doubao-v257",
+    "task": "v257 扩充轮",
+    "since": "2026-12-22T12:03:24+08:00"
   },
   "updated": "2026-12-22T11:09:52+08:00"
 }
