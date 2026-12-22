@@ -34,8 +34,8 @@ STATE:JSON -->
 | 立绘缓存 | `web/sw.js`（Service Worker，只缓存 `art/*.webp`，上限 **12100** 条，覆盖 11,536 张立绘；CACHE 仍 `gacha-art-v210`） |
 | 数据规模 | 条目 **219,273** / 星穹珍藏 **16,474** / 作品 **24,147**（v255 新增 301 条六品类内容：漫画 31 / 动画 30 / 电影 30 / 电视剧 30 / 游戏 60 / 名人 120；workInfo 2,551→2,578 键 = 27 部全新作品档案；覆盖 49 个作品/分组） |
 | 暂无立绘 | v255 补立绘 124 条（百度百科 84 + 萌娘百科 40，124/124 绑定/来源/加载通过，源图 min 223×260；21 张问题候选已剔除回退占位）；v255 新增 301 条待后续补图（统一显示「暂无立绘 · 程序化档案卡」）；全站 curated 暂无立绘约 6,439 条（v255 盘点口径），统一显示「暂无立绘 · 程序化档案卡」 |
-| 线上状态 | **v254 已上线**：代码提交 `e032335`、tag `v254`，Pages `built`；线上 index 24,830,837 B / sha16 `d27b3a274f95b4a8` 与本地一致；`work/v254/verify_live_v254.py` 双端实测 DATA 218,972 / 16,173 / 24,125 / added254 391 / artBound254 117 / artSeen254 117；桌面 BOOT 19.13 s、手机 15.64 s（复测），LOGS 0 / FAILED 0；线上地址 `https://longheyudawang.github.io/gacha-codex/web/`。 |
-| 镜像入口（GitHub Pages 不可达时） | `web/mirror.xhtml`（相对路径自动指向同 tag 资源）：`https://testingcf.jsdelivr.net/gh/longheyudawang/gacha-codex@v254/web/mirror.xhtml` |
+| 线上状态 | **v255 已上线**：代码提交 `8e492bf`、tag `v255`，Pages `built`；线上 index 25,191,985 B / sha16 `cff99b685f13e157` 与本地一致；`work/v255/verify_live_v255.py` 双端实测 DATA 219,273 / 16,474 / 24,147 / added255 301 / artBound255 124 / artSeen255 124；桌面 BOOT 22.98 s、手机 21.65 s，LOGS 0 / FAILED 0；线上地址 `https://longheyudawang.github.io/gacha-codex/web/`。 |
+| 镜像入口（GitHub Pages 不可达时） | `web/mirror.xhtml`（相对路径自动指向同 tag 资源）：`https://testingcf.jsdelivr.net/gh/longheyudawang/gacha-codex@v255/web/mirror.xhtml` |
 
 ## 一·五、v210 首屏提速做了什么（实测数据见 CHANGELOG）
 
@@ -496,7 +496,7 @@ STATE:JSON -->
 - **体验与底层优化**：① 详情立绘即时显示（去掉软渲染下 >1s 空白）；② 301 条原型继承紧凑注入（`__V255_ITEMS__` / `__V255_CONTENT_NEW__` / `__V255_CONTENT_ADDED__=301`，id `c157238…c157538`），只写必要字段并补 `orig`；③ 27 部全新作品 workInfo（2,551→2,578，含原名/地区/年份/类型/一句话简介/代表角色 o/r/y/c 元数据）；④ 124 张立绘单块 `__V255_ART__` 注入 + 逐条来源映射；⑤ `sw.js` 同步 11,536 / KEEP_MAX 12100 / v255；⑥ 全量审计 `work/v255/audit_v255.py`、双视口回归 `verify_web.py`、详情探针与经典十连探针；点云 0 处，保留 v210 首屏优化 / `?r=1` 重试 / 占位回退。
 - **内容增量（301 条 / 27 个新 workInfo 键）**：bio 150–260 字、越界 0 / 重复 0 / 缺作品 0 / badSrc 0 / missingOrig 0 / 内部重名 0。六品类：漫画 **31** / 动画 **30** / 电影 **30** / 电视剧 **30** / **游戏 60**（≥60，新游戏 **6 部**：红色警戒2、文明6、帝国时代2、全面战争：三国、侠盗猎车手：罪恶都市、侠盗猎车手：圣安地列斯）/ **名人 120**（≥80）。地域：日本 77 / 欧美及其他 122 / 中国大陆 78 三类均 ≥75.25（301/4），韩国 12、港澳台 12，五地均非 0。27 部新作品：火之丸相扑、终末的女武神、中华小当家、将太的寿司、我家的英雄、八犬传、高达、天元突破、死亡代理人、间谍教室、瓦尼塔斯的手记、铁血战士、星际迷航、波西米亚狂想曲、至暗时刻、剪刀手爱德华、基地、大西洋帝国、斯巴达克斯、都铎王朝、萤火虫、红警2、文明6、帝国时代2、全面战争：三国、GTA：罪恶都市、GTA：圣安地列斯。稀有度按 v181 规则，未改动既有条目。
 - **测试与性能**：`check_state.py` **fails=0 / warns=0**；`verify_web.py` 最终双端 **LOG_COUNT 0 / FAIL_COUNT 0**（`work/v255/verify_web_final2.log`），DATA 219,273 / 16,474 / 24,147 / artTok 11,739 / ART_RESOLVED 4,446 / MISS 0；桌面 BOOT **28.89 s**（start 3316→unzip 5638→parse 6249→archive 10809→loop 15267→map 15541→ready 28808）、手机 **29.66 s**（5202→8190→8807→11429→16359→16488→29562）。同会话 A/B：HEAD v254 基线 31.50 / 31.15 s，v255 29.40 / 28.07 s（v255 反而快约 2–3 s，无倒退）；当前宿主比 v254 记录时（19.02 / 16.73 s）整体慢，属环境负载差异。index 24,830,837 → **25,191,985 B**（+361,148 B / +0.34 MB <1 MB，sha16 `cff99b685f13e157`）。
-- **线上实测**：待推送后填写。
+- **线上实测**：代码提交 `8e492bf`、tag `v255`、Pages `built`（commit `8e492bf`）；线上 index 25,191,985 B / sha16 `cff99b685f13e157` 与本地一致；`work/v255/verify_live_v255.py` 双端（1440×900 / 390×844 DPR2）HTTP 200，DATA 219,273 / 16,474 / 24,147 / resolved 4,446 / miss 0 / added255 301 / artBound255 124 / artSeen255 124；DRAW drawn；详情初音未来 420×588；V255 高远 `art/11432.webp` 1112×1600 桌面加载成功（手机截图目视已正确显示，瞬时 complete 判定 false 属采样竞态）；V255 UX 游戏 1,808 / 立绘暂无 1,256 / 重置 219,273 / 空态 true；桌面 BOOT **22.98 s**、手机 **21.65 s**；双端最终 LOGS **0** / FAILED **0**；线上截图已目视自检（`work/v255/live/live_desk_v255_art.png`、`live_mob_v255_art.png` 等）。
 - **待补资源与原因**：v255 新增 301 条暂无合规立绘（程序化档案卡）；21 张问题候选已剔除回退；全站 curated 暂无立绘约 6,439 条；历史旧模板短 bio 68 / 旧重复 bio 30 组 / 旧 workMissing 30 / 旧 badSource 20 与旧外链图床偶发 400 保留待办；`tools/pack_single.py` 仍待跟随 v210。
 
 ## 三、下一步待办（谁抢到锁谁做）
