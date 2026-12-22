@@ -13,7 +13,7 @@
   "curated": 20493,
   "works": 24456,
   "lock": null,
-  "updated": "2026-12-23T06:51:20+08:00"
+  "updated": "2026-12-23T07:02:52+08:00"
 }
 STATE:JSON -->
 
@@ -30,13 +30,14 @@ STATE:JSON -->
 | 立绘缓存 | `web/sw.js`（Service Worker，只缓存 `art/*.webp`，上限 **12600** 条，覆盖 12,109 张立绘；v266） |
 | 数据规模 | 条目 **223,292** / 星穹珍藏 **20,493** / 运行时作品 **24,456**（v266 新增 329 条：漫画 33 / 动画 36 / 电影 34 / 电视剧 38 / 游戏 84 / 名人 104；workInfo 2,924→2,955 键 = 31 个新键；地域 日本 113 / 中国大陆 100 / 欧美及其他 94 / 港澳台 12 / 韩国 10） |
 | 暂无立绘 | v266 绑定 21 条（21/21 绑定 / 来源 / `Image()` 通过，min 655×1144）；v266 新增 329 条待后续补图（统一显示「暂无立绘 · 程序化档案卡」）；全站 curated 暂无立绘约 10,079 条（9,771 − 21 + 329），统一显示「暂无立绘 · 程序化档案卡」 |
-| 线上状态 | 待同步：v266 本地构建/测试完成，待推送与 Pages 构建、`verify_live.py` 双端复核后回填。线上地址 `https://longheyudawang.github.io/gacha-codex/web/` |
+| 线上状态 | **已上线**：远端 main / tag v266 = `04198f9`（tree `859e05a3` 与本地一致，临时 workflow 已自删）；Pages 构建完成（线上 index 28,756,712 B、sw.js v266）；`verify_live.py` 双端 LOG/FAIL 0，DATA total 223,292 / curated 20,493 / works 24,456 / addedV266 329 / artBoundV266 21 / artSeenV266 21 / workInfoKeys 2,955，BOOT 桌面 17.58 s / 手机 15.32 s，截图已目检（`work/v266/verify_live_final.log`）；docs 回填随 docs sync 提交远端。线上地址 `https://longheyudawang.github.io/gacha-codex/web/` |
 
 ## 待办（v266 收工）
 
 - [x] 双端 20 分钟真人体验（桌面 1210.0 s / 65 轮 / 79 截图；手机 1213.8 s / 57 轮 / 74 截图），本地 artLocalFail=0、artfail=[]；仅历史旧外链图床 400/CORS 走既有占位回退（桌面 console 12 / fail 18；手机 console 8 / fail 10）；新立绘详情（刘雯 1067×1600、蜘蛛侠 1067×1600、刚石 777×1600、也慈 655×1600、阿尔托莉雅 1341×1600）双端加载成功，无图新条目林克/猫猫稳定占位，RELOAD 后记录 12 条保持。
 - [x] 萌娘百科公开词条立绘：写入 12088–12108 共 21 个文件（3,269,964 B），逐张接触表 + 1:1 对比表复核后全部绑定（min 655×1144）；517 条候选未入选/剔除，不绑定。
 - [x] 六品类内容 329 条 + 31 个新作品 workInfo 键注入（0 重名 / 0 重复 bio / bio 60–120 字；游戏 84 / 名人 104；日本 113 / 中国大陆 100 / 欧美及其他 94 / 港澳台 12 / 韩国 10）。
+- [x] 提交与部署：本地 `ba541c3`（tag v266）→ OAuth + 临时 workflow 同步远端 `04198f9`（tree 与本地一致、workflow 自删）→ Pages 构建 → `verify_live.py` 双端 LOG/FAIL 0（BOOT 桌面 17.58 s / 手机 15.32 s，DATA 223,292 / 20,493 / 24,456 / addedV266 329 / artBoundV266 21 / artSeenV266 21 / workInfoKeys 2,955），截图 `work/shots/live_*` 目检通过；docs sync 后无未推送改动。
 - [x] `verify_web.py` 双端 LOG_COUNT 0 / FAIL_COUNT 0（BOOT 桌面 20.78 s / 手机 17.89 s）；`probe_v266.py` 21/21 artOk、newItems 329、missingWork []、badBio []、LOGS 0 / FAILS 0；`fixcheck.py` 双端经典单抽→十连 10 卡、作品精确搜索《塞尔达传说 王国之泪》、徽标不重叠、零 console error；刘雯详情实图 1067×1600、林克占位正常。
 - [ ] 继续补 v266 新增 329 条以及 v265 新增 349 条的合规公开立绘。
 - [ ] 全站仍约 10,079 条 curated 暂无立绘（程序化档案卡），下一轮继续按公开词条主图逐条目检补齐。
@@ -92,7 +93,7 @@ STATE:JSON -->
 - **体验与底层优化**：运行时逻辑与风格保持不变，无应用级代码改动，仅数据注入与 `sw.js` 版本同步；329 条原型继承紧凑注入（`__V266_ITEMS__` / `__V266_CONTENT_NEW__`，id `c161229…c161557`，bio 60–120 字、0 重名、0 重复 bio）；31 个新 workInfo 键（2,924→2,955）；21 条立绘单块注入；保留 v210 首屏优化、`?r=1` 重试与占位回退；点云 0 处。
 - **测试与性能**：`check_state.py` fails=0 / warns=0（收工）；`verify_web.py` 双端 LOG_COUNT 0 / FAIL_COUNT 0，DATA 223,292 / 20,493 / 24,456 / artTok 12,295，ART_RESOLVED 4,446 / MISS 0，详情 420×588 ok；**BOOT 桌面 20.78 s / 手机 17.89 s**（较 v265 19.70/18.14 s 桌面 +1.08 s、手机 −0.25 s，仍在 v210 基线内）；`probe_v266.py` BOOT 22.22 s、newItems 329 / artOk 21 / artBad [] / missingWork [] / badBio [] / LOGS 0 / FAILS 0；`fixcheck.py` 双端经典单抽→复位→十连 10 卡、作品搜索《塞尔达传说 王国之泪》1/1、徽标 overlap=false、零 console error；index 28,480,233 → **28,756,712 B**（+276,479 B，sha16 `b84fdec176924178`）。
 - **待补资源与原因**：v266 新增 329 条暂无合规立绘（程序化档案卡）；全站 curated 暂无立绘约 10,079 条；517 条候选未入选/剔除回退占位；历史旧外链图床偶发 400/404/503、`tools/pack_single.py` 未跟随 v210 继续保留待办。
-- **提交与线上状态**：待推送与线上复核后回填。
+- **提交与线上状态**：本地 commit `ba541c3`（tag `v266`）；远端 main / tag v266 = `04198f9775040e57bb5820f1f6fb65712a3e9871`（tree `859e05a313c2e56f1e760d23827a99b80c9e3a46` 与本地一致；临时 workflow 已自删）；Pages 构建完成，线上 index 28,756,712 B / sw.js v266；`verify_live.py` 双端 LOG_COUNT 0 / FAIL_COUNT 0、DATA 223,292 / 20,493 / 24,456 / addedV266 329 / artBoundV266 21 / artSeenV266 21 / workInfoKeys 2,955、BOOT 桌面 17.58 s / 手机 15.32 s，截图已目检（`work/v266/verify_live_final.log`）。docs 回填随 docs sync 提交远端。
 
 ## 二·五十二、v265 本轮做了什么（expand-round-v265：39 张绑定立绘 + 349 条六品类内容 / 29 个新 workInfo 键 + 双端 20 分钟真人体验）
 
@@ -205,7 +206,7 @@ STATE:JSON -->
 `lock.owner` 为 `null` = 没人占用，可以开工。开工时**先改成自己的名字**再动手：
 
 ```json
-"lock": { "owner": "claude-4.5", "task": "补全咒术回战形态介绍", "since": "2026-12-18T22:00:00+08:00" }
+"lock": null
 ```
 
 看到 owner 不是自己 → **只读，不改文件**；等对方在 STATE 里把 owner 改回 null 再动。
