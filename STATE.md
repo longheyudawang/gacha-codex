@@ -13,9 +13,9 @@
   "curated": 17108,
   "works": 24188,
   "lock": {
-    "owner": null,
-    "task": null,
-    "since": null
+    "owner": "doubao-v258",
+    "task": "v258 扩充轮（补立绘+内容+体验）",
+    "since": "2026-12-22T14:04:24+08:00"
   },
   "updated": "2026-12-22T12:40:00+08:00"
 }
