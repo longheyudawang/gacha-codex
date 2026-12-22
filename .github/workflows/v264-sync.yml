@@ -1,0 +1,28 @@
+name: v264 sync
+on:
+  push:
+    paths:
+      - '.github/workflows/v264-sync.yml'
+permissions:
+  contents: write
+jobs:
+  sync:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          token: ${{ secrets.GITHUB_TOKEN }}
+          fetch-depth: 0
+      - name: Apply v264 bundle
+        run: |
+          set -e
+          curl -L --fail --retry 3 -o /tmp/v264_bundle.tar.gz "https://aka.doubaocdn.com/s/j4NIlhCQkl"
+          tar -xzf /tmp/v264_bundle.tar.gz -C .
+          rm -f .github/workflows/v264-sync.yml
+          git config user.name "gacha-sync"
+          git config user.email "gacha-sync@users.noreply.github.com"
+          git add -A
+          git commit -m "v264: sync 77 bound art + 326 six-category items + 33 new work keys"
+          git tag -f v264
+          git push origin HEAD:main
+          git push -f origin refs/tags/v264
