@@ -17,7 +17,7 @@
     "task": null,
     "since": null
   },
-  "updated": "2026-12-22T23:33:37+08:00"
+  "updated": "2026-12-22T23:42:31+08:00"
 }
 STATE:JSON -->
 
@@ -34,7 +34,7 @@ STATE:JSON -->
 | 立绘缓存 | `web/sw.js`（Service Worker，只缓存 `art/*.webp`，上限 **12400** 条，覆盖 11,893 张立绘；v262） |
 | 数据规模 | 条目 **221,835** / 星穹珍藏 **19,036** / 作品 **24,349**（v262 新增 387 条六品类内容：漫画 59 / 动画 45 / 电影 36 / 电视剧 37 / 游戏 86 / 名人 124；workInfo 2,783→2,826 键 = 43 个新键；地域 日本 122 / 中国大陆 122 / 欧美及其他 98 / 韩国 26 / 港澳台 19，前三类均 ≥96.75，五地均非零） |
 | 暂无立绘 | v262 绑定 31 条（31/31 绑定/来源/`Image()` 通过；13 张不合格已解绑回退占位）；v262 新增 387 条待后续补图（统一显示「暂无立绘 · 程序化档案卡」）；全站 curated 暂无立绘约 8,460 条（8,104 + 387 − 31），统一显示「暂无立绘 · 程序化档案卡」 |
-| 线上状态 | **v262 最终质量过滤版已推送待核对**：本地 commit 后经 GitHub OAuth 连接器 + 临时 Actions workflow 同步至 main；Pages 构建后线上 index 应为 27,476,598 B / sha16 `0a2b8951845f5dd8`（实测结果见 CHANGELOG）；本地 `check_state.py` fails=0 / warns=0，`verify_web.py` 双端 LOG_COUNT 0 / FAIL_COUNT 0，`probe_v262.py` added 387 / bound 31 / seen 31 / artOk 31 / artBad [] / badBio [] / LOGS 0 / FAILS 0；线上地址 `https://longheyudawang.github.io/gacha-codex/web/` |
+| 线上状态 | **v262 已上线（最终 31 绑定版）**：本地 commit `a6bc174`（tag v262）经 GitHub OAuth 连接器 + 临时 Actions workflow 同步至 main（远端 v262=`fdac9f4`，tree 与本地一致，workflow 已删除）；Pages 构建完成（last-modified 2026-12-22 15:36:29 GMT），线上 index 27,476,598 B / sha16 `0a2b8951845f5dd8` 与本地一致；本地 `check_state.py` fails=0 / warns=0，`verify_web.py` 双端 LOG_COUNT 0 / FAIL_COUNT 0（桌面 BOOT 27.59 s / 手机 28.65 s），`probe_v262.py` added 387 / bound 31 / seen 31 / artOk 31 / artBad [] / badBio [] / LOGS 0 / FAILS 0；线上 `verify_live.py` 桌面 BOOT 20.96 s / 手机 19.95 s，双端 DATA 221,835 / 19,036 / 24,349、DRAW/CODEX/DETAIL 正常、LOGS 0 / FAILED 0；线上定向复核 added 387 / bound 31 / seen 31，新增立绘 `art/11852.webp`（1280×720）详情加载成功、`阿斯莫德·艾利斯` 回退占位、LOGS 0 / BAD 0；线上地址 `https://longheyudawang.github.io/gacha-codex/web/` |
 | 镜像入口（GitHub Pages 不可达时） | `web/mirror.xhtml`（相对路径自动指向同 tag 资源）：`https://testingcf.jsdelivr.net/gh/longheyudawang/gacha-codex@v262/web/mirror.xhtml` |
 
 ## 待办（v262 收工）
