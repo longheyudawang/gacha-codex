@@ -5,19 +5,19 @@
 
 <!-- STATE:JSON
 {
-  "version": 255,
-  "codename": "expand-round-v255",
-  "index_sha256_16": "cff99b685f13e157",
-  "art_count": 11536,
-  "entries": 219273,
-  "curated": 16474,
-  "works": 24147,
+  "version": 256,
+  "codename": "expand-round-v256",
+  "index_sha256_16": "9bcd3509eb703ebf",
+  "art_count": 11555,
+  "entries": 219575,
+  "curated": 16776,
+  "works": 24167,
   "lock": {
-    "owner": "doubao-v256",
-    "task": "v256 扩充轮：补立绘+修bug+20分钟体验+六品类内容",
-    "since": "2026-12-22T09:57:19+08:00"
+    "owner": null,
+    "task": null,
+    "since": null
   },
-  "updated": "2026-12-22T08:40:55+08:00"
+  "updated": "2026-12-22T10:40:32+08:00"
 }
 STATE:JSON -->
 
@@ -27,15 +27,15 @@ STATE:JSON -->
 
 | 项 | 值 |
 |---|---|
-| 当前版本 | **v255**（扩充轮：补 124 张公开词条立绘 + 301 条六品类内容 / 27 个新增 workInfo 键 + 详情立绘即显修复 + 双端 20 分钟真人体验 / expand-round-v255） |
-| 源码主体 | `web/index.html`（25,191,985 B / 约 24.02 MB，sha16 `cff99b685f13e157`，全部玩法与 UI；v255 新增 301 条角色内容、124 条立绘绑定、27 个新作品档案键，并修复详情立绘淡入空白与新条目 orig 字段） |
-| 立绘 | `web/art/0000.webp` … `web/art/11535.webp`，共 **11,536** 张，编号连续（v255 新增 **124 张** `11412–11535.webp`；来源：百度百科公开词条主图 84 张 + 萌娘百科公开词条主图 40 张，`tools/v255/art_map.json` 逐条含 id/名称/作品/编号/文件名/词条 URL/图片 URL；初选 135 张经 1:1 对比表目检剔除 21 张问题候选（错配/文字/水印/群像/透明底异常等），`tools/v255/rejected_art.json` 记录原因；零 AI 生图/重绘/二创） |
+| 当前版本 | **v256**（扩充轮：补 19 张公开词条立绘 + 302 条六品类内容 / 29 个新增 workInfo 键 + 双端 20 分钟真人体验 / expand-round-v256） |
+| 源码主体 | `web/index.html`（25,459,362 B / 约 24.28 MB，sha16 `9bcd3509eb703ebf`，全部玩法与 UI；v256 新增 302 条角色内容、19 条立绘绑定、29 个新作品档案键） |
+| 立绘 | `web/art/0000.webp` … `web/art/11554.webp`，共 **11,555** 张，编号连续（v256 新增 **19 张** `11536–11554.webp`；来源：百度百科公开词条主图 15 张 + 萌娘百科公开词条主图 4 张，`tools/v256/art_map.json` 逐条含 id/名称/作品/编号/文件名/词条 URL/图片 URL；初选 27 张经联系表 + 1:1 对比表逐条目检，剔除 8 张带气泡文字/水印/错配/低清候选，`tools/v256/rejected_art.json` 记录原因；零 AI 生图/重绘/二创） |
 | 档案数据 | `web/data/gachaData.gz`（13.41 MB 裸 gzip，首屏用）+ `gachaData.b64.txt`（老浏览器回退）；`scrapeData.gz` / `.b64.txt` 同理由进厅后才拉 |
-| 立绘缓存 | `web/sw.js`（Service Worker，只缓存 `art/*.webp`，上限 **12100** 条，覆盖 11,536 张立绘；CACHE 仍 `gacha-art-v210`） |
-| 数据规模 | 条目 **219,273** / 星穹珍藏 **16,474** / 作品 **24,147**（v255 新增 301 条六品类内容：漫画 31 / 动画 30 / 电影 30 / 电视剧 30 / 游戏 60 / 名人 120；workInfo 2,551→2,578 键 = 27 部全新作品档案；覆盖 49 个作品/分组） |
-| 暂无立绘 | v255 补立绘 124 条（百度百科 84 + 萌娘百科 40，124/124 绑定/来源/加载通过，源图 min 223×260；21 张问题候选已剔除回退占位）；v255 新增 301 条待后续补图（统一显示「暂无立绘 · 程序化档案卡」）；全站 curated 暂无立绘约 6,439 条（v255 盘点口径），统一显示「暂无立绘 · 程序化档案卡」 |
-| 线上状态 | **v255 已上线**：代码提交 `8e492bf`、tag `v255`，Pages `built`；线上 index 25,191,985 B / sha16 `cff99b685f13e157` 与本地一致；`work/v255/verify_live_v255.py` 双端实测 DATA 219,273 / 16,474 / 24,147 / added255 301 / artBound255 124 / artSeen255 124；桌面 BOOT 22.98 s、手机 21.65 s，LOGS 0 / FAILED 0；线上地址 `https://longheyudawang.github.io/gacha-codex/web/`。 |
-| 镜像入口（GitHub Pages 不可达时） | `web/mirror.xhtml`（相对路径自动指向同 tag 资源）：`https://testingcf.jsdelivr.net/gh/longheyudawang/gacha-codex@v255/web/mirror.xhtml` |
+| 立绘缓存 | `web/sw.js`（Service Worker，只缓存 `art/*.webp`，上限 **12100** 条，覆盖 11,555 张立绘；CACHE 仍 `gacha-art-v210`） |
+| 数据规模 | 条目 **219,575** / 星穹珍藏 **16,776** / 作品 **24,167**（v256 新增 302 条六品类内容：漫画 30 / 动画 30 / 电影 30 / 电视剧 30 / 游戏 60 / 名人 122；workInfo 2,578→2,607 键 = 29 部全新作品档案；覆盖 49 个作品/分组） |
+| 暂无立绘 | v256 补立绘 19 条（百度百科 15 + 萌娘百科 4，19/19 绑定/来源/加载通过；8 张问题候选已剔除回退占位）；v256 新增 302 条待后续补图（统一显示「暂无立绘 · 程序化档案卡」）；全站 curated 暂无立绘约 6,444 条（v256 盘点口径），统一显示「暂无立绘 · 程序化档案卡」 |
+| 线上状态 | **v256 待推送后确认**（本地已构建并通过 check_state/verify_web；推送并 Pages built 后更新线上哈希与实测数字）；线上地址 `https://longheyudawang.github.io/gacha-codex/web/` |
+| 镜像入口（GitHub Pages 不可达时） | `web/mirror.xhtml`（相对路径自动指向同 tag 资源）：`https://testingcf.jsdelivr.net/gh/longheyudawang/gacha-codex@v256/web/mirror.xhtml` |
 
 ## 一·五、v210 首屏提速做了什么（实测数据见 CHANGELOG）
 
