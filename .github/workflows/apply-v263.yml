@@ -1,5 +1,5 @@
 name: apply-v263
-on: workflow_dispatch
+on: push
 permissions:
   contents: write
 jobs:
