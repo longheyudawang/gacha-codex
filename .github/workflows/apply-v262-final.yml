@@ -1,0 +1,27 @@
+name: apply-v262-final
+on:
+  push:
+    paths:
+      - '.github/workflows/apply-v262-final.yml'
+permissions:
+  contents: write
+jobs:
+  apply:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - name: Apply final archive
+        run: |
+          set -e
+          curl -fsSL -o /tmp/v262_final.tar.gz "https://aka.doubaocdn.com/s/exs1LC17JZ"
+          tar -xzf /tmp/v262_final.tar.gz
+          rm -f .github/workflows/apply-v262-final.yml
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -A
+          if git diff --cached --quiet; then echo "no changes"; else git commit -m "v262: final 31 bound illustrations after quality filter"; fi
+          git tag -f v262
+          git push origin HEAD:main
+          git push -f origin v262
