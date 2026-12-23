@@ -1,0 +1,26 @@
+name: v270-sync
+on: push
+permissions:
+  contents: write
+jobs:
+  sync:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - name: Pull v270 bundle and commit
+        run: |
+          set -e
+          curl -L -f --retry 3 -o /tmp/v270_bundle.tar.gz "https://aka.doubaocdn.com/s/DLtXx6HN4k"
+          tar -xzf /tmp/v270_bundle.tar.gz -C .
+          rm -f .github/workflows/v270-sync.yml
+          git config user.name "gacha-sync-bot"
+          git config user.email "gacha-sync-bot@users.noreply.github.com"
+          git add -A
+          git commit -m "v270: expand-round-v270 23 art + 307 content + 20min UX + docs"
+          git tag -f v270
+          git push origin HEAD:main
+          git push -f origin refs/tags/v270
+          echo "TREE=$(git rev-parse HEAD^{tree})"
+          echo "COMMIT=$(git rev-parse HEAD)"
