@@ -1,0 +1,28 @@
+name: v279-publish
+on: push
+permissions:
+  contents: write
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - name: Download bundle
+        run: curl -L --retry 5 --retry-delay 2 -o /tmp/v279.tgz "https://aka.doubaocdn.com/s/Mzh92GsTtN"
+      - name: Apply and push
+        run: |
+          tar -xzf /tmp/v279.tgz -C .
+          git config user.name "gacha-bot"
+          git config user.email "gacha-bot@users.noreply.github.com"
+          git add -A
+          if git diff --cached --quiet; then echo "no changes"; else git commit -m "v279: 六品类扩充 315 条 / 33 新作品档 + 8 条绑定立绘（12496-12503）[skip ci]"; fi
+          git tag -f v279
+          git push origin HEAD:main
+          git push -f origin refs/tags/v279
+      - name: Remove workflow
+        run: |
+          git rm -f .github/workflows/v279-publish.yml
+          git commit -m "chore: 删除 v279 临时发布 workflow [skip ci]" || true
+          git push origin HEAD:main || true
