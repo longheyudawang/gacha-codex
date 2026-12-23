@@ -1,5 +1,8 @@
 name: v272-sync
 on:
+  push:
+    paths:
+      - '.github/workflows/v272-sync.yml'
   workflow_dispatch:
 jobs:
   sync:
