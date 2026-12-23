@@ -1,0 +1,42 @@
+[
+ {
+  "num": 12393,
+  "name": "娜薇",
+  "work": "塞尔达传说 时之笛",
+  "page": "https://zh.moegirl.org.cn/%E5%A8%9C%E8%96%87",
+  "imgurl": "https://storage.moegirl.org.cn/moegirl/commons/0/05/Elsword-Laby.png",
+  "reason": "词条《娜薇》主图为《艾尔之光》角色 Laby（Elsword-Laby.png），与条目「娜薇（塞尔达传说 时之笛）」错配，剔除"
+ },
+ {
+  "num": 12394,
+  "name": "令狐冲 · 金庸群侠传",
+  "work": "金庸群侠传",
+  "page": "https://zh.moegirl.org.cn/%E4%BB%A4%E7%8B%90%E5%86%B2",
+  "imgurl": "https://storage.moegirl.org.cn/moegirl/commons/c/c7/Linghuchong.jpg",
+  "reason": "词条《令狐冲》主图为现代手游风格线稿立绘，无法确认属于作品「金庸群侠传」，按存疑剔除"
+ },
+ {
+  "num": 12403,
+  "name": "豪斯先生",
+  "work": "辐射：新维加斯",
+  "page": "https://zh.moegirl.org.cn/%E8%B1%AA%E6%96%AF%E5%85%88%E7%94%9F",
+  "imgurl": "https://storage.moegirl.org.cn/moegirl/commons/0/0c/%E8%B1%AA%E6%96%AF%E5%85%88%E7%94%9F.png",
+  "reason": "《辐射：新维加斯》豪斯先生为低分辨率绿色游戏对话肖像（406×491，10KB），偏游戏 UI 头像且画质偏低，剔除"
+ },
+ {
+  "num": 12407,
+  "name": "来克",
+  "work": "魔方大厦",
+  "page": "https://zh.moegirl.org.cn/%E6%9D%A5%E5%85%8B",
+  "imgurl": "https://storage.moegirl.org.cn/moegirl/commons/b/b7/Mofang_dasha_Laike.jpg",
+  "reason": "《魔方大厦》来克为动画截图，背景可见部分英文字样「ierLi」，按带文字图剔除"
+ },
+ {
+  "num": 12408,
+  "name": "艾芙芭",
+  "work": "魔法坏女巫",
+  "page": "https://zh.moegirl.org.cn/%E8%89%BE%E8%8A%99%E8%8A%AD",
+  "imgurl": "https://storage.moegirl.org.cn/moegirl/commons/9/9a/%E8%89%BE%E8%8A%99%E8%8A%AD.png",
+  "reason": "词条《艾芙芭》主图为红衣剧场框内少女剧照，与《魔法坏女巫》绿肤艾芙芭形象不符，按错配剔除"
+ }
+]
