@@ -1,0 +1,26 @@
+name: v277-sync
+on: push
+permissions:
+  contents: write
+jobs:
+  sync:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - name: Pull v277 bundle and commit
+        run: |
+          set -e
+          curl -L -f --retry 4 --retry-delay 5 -o /tmp/v277_bundle.tar.gz "https://aka.doubaocdn.com/s/Zv7zQF73oS"
+          tar -xzf /tmp/v277_bundle.tar.gz -C .
+          rm -f .github/workflows/v277-sync.yml
+          git config user.name "gacha-sync-bot"
+          git config user.email "gacha-sync-bot@users.noreply.github.com"
+          git add -A
+          git commit -m "v277: 只补立绘 30 张（12457-12486）+ 采集器过滤 + 双端实测"
+          git tag -f v277
+          git push origin HEAD:main
+          git push -f origin refs/tags/v277
+          echo "TREE=$(git rev-parse HEAD^{tree})"
+          echo "COMMIT=$(git rev-parse HEAD)"
