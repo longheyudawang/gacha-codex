@@ -1,0 +1,26 @@
+name: v271-sync
+on: push
+permissions:
+  contents: write
+jobs:
+  sync:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - name: Pull v271 bundle and commit
+        run: |
+          set -e
+          curl -L -f --retry 4 --retry-delay 5 -o /tmp/v271_bundle.tar.gz "https://aka.doubaocdn.com/s/srfSVVos3U"
+          tar -xzf /tmp/v271_bundle.tar.gz -C .
+          rm -f .github/workflows/v271-sync.yml
+          git config user.name "gacha-sync-bot"
+          git config user.email "gacha-sync-bot@users.noreply.github.com"
+          git add -A
+          git commit -m "v271: 19 art bindings + 300 six-category entries + dual 20min UX + docs"
+          git tag -f v271
+          git push origin HEAD:main
+          git push -f origin refs/tags/v271
+          echo "TREE=$(git rev-parse HEAD^{tree})"
+          echo "COMMIT=$(git rev-parse HEAD)"
