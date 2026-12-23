@@ -17,7 +17,7 @@
     "task": "",
     "since": ""
   },
-  "updated": "2026-12-24T06:48:00+08:00"
+  "updated": "2026-12-24T06:58:00+08:00"
 }
 STATE:JSON -->
 
@@ -34,7 +34,7 @@ STATE:JSON -->
 | 立绘缓存 | `web/sw.js`（Service Worker，只缓存 `art/*.webp`，上限 **13100** 条，覆盖 12,504 张立绘；v279；1,838 B / sha16 `a0b0817e84375535`） |
 | 数据规模 | 条目 **227,024**（+315）/ 星穹珍藏 **24,225**（+315）/ 运行时作品 **24,868**（+26）/ workInfo **3,414**（+33） |
 | 暂无立绘 | 全站 curated 暂无立绘约 **13,511 条**（13,519 − 8，统一显示「暂无立绘 · 程序化档案卡」）；v279 新增 315 条中 8 条已配合规公开立绘、307 条暂缺；全量 12,504 张 PIL 解码 0 坏图、编号 0–12503 连续 |
-| 线上状态 | **v279 本地构建/双端测试完成，待推送上线并回填线上复核结果**（推送后更新本行） |
+| 线上状态 | **v279 已上线**：GitHub Pages 已发布（远程提交 `6b81c77`，tag `v279`；临时 workflow 已自删 `2b7ba23`）。线上 `web/index.html` 32,014,413 B / sha16 `24921393016aeaa3`、`sw.js` 1,838 B / sha16 `a0b0817e84375535` 与本地逐字节一致；真网络（无本地路由）`verify_live_v279.py` 桌面 BOOT **19.22 s** / 手机 **16.84 s**，DATA 227,024 / 24,225 / 24,868 / addedV279 315 / artBoundV279=artSeenV279=8 / workInfo 3,414，ART_RESOLVED 4,446 / MISS 0；新立绘 c165279 慢羊羊（12496.webp 700×1023）双端 ok，新条目「德怀特·曼弗雷迪」占位正常；desk/mob LOG_COUNT 0 / FAIL_COUNT 0。线上 8 张新立绘 `live_artcheck.py` 桌面 8/8、手机 8/8 LOGS 0。 |
 
 ## 待办（v279 收工）
 
@@ -44,7 +44,7 @@ STATE:JSON -->
 - [x] 内容增量：新增 **315 条**（≥300，达标）：漫画 25 / 动画 18 / 电影 28 / 电视剧 13 / 游戏 78（≥60）/ 名人 153（≥80）；地域 中国大陆 99（31.43%）/ 日本 79（25.08%）/ 欧美及其他 121（38.41%）/ 韩国 13（4.13%）/ 港澳台 3（0.95%），五类非零且三类 ≥1/4；bio 60–120 字逐条不同、0 重名、0 重复 bio、0 缺作品。新增 33 个 workInfo 键：漫画 5 / 动画 3 / 电影 7 / 电视剧 3 / 游戏 5 / 名人合集 10；代表：炎拳、抓狂一族、课长岛耕作、魁!!男塾、圣斗士星矢 冥王神话、守护甜心、喜羊羊与灰太狼、外星也难民、正午、落水狗、杀死比尔、十二宫、逃离德黑兰、完美的世界、月球、塔尔萨之王、急诊室的故事、法律与秩序、边狱公司、鬼谷八荒、炽焰天穹、封印者、主播女孩重度依赖、6 个世界名人合集、日本科学与设计名家、2 个中国科学合集、中国现当代美术与设计名家。稀有度按 v181 规则，未改既有条目。
 - [x] 专项回归与守卫：`check_state.py` fails=0 / warns=0；`probe_v279.py` total 227,024 / newN 315 / added 315 / artBound=artSeen 8 / curated 24,225 / works 24,868 / workInfo 3,414 / cats 25/18/28/13/78/153 / badbio 0 / dupNames 0 / missingWork [] / pointcloud false / LOGS 0 / FAILS 0；`artcheck_v279.py` 桌面 8/8、手机 8/8 LOGS 0；`quickcheck_v279.py` 双端经典十连 10 卡 + 新条目搜索 1/1 + LOGS 0 / FAILS 0；`verify_web.py` 双端 LOG_COUNT 0 / FAIL_COUNT 0，DATA 227,024 / 24,225 / 24,868 / artTok 12,595，ART_RESOLVED 4,446 / MISS 0，BOOT 桌面 22.34 s（`__T__`: start 1695→unzip 4185→parse 4437→archive 6500→loop 12379→map 12525→ready 22245→scrape 22366）/ 手机 19.96 s（1346→3674→3980→6085→12261→12397→19789）；同机 A/B：v278 旧版 22.30 s / v279 新版 21.53 s（桌面），无性能倒退；全量 12,504 张立绘 PIL 解码 0 坏图。
 - [ ] 待补资源与原因：v279 新增 315 条中 307 条暂无合规立绘（统一程序化档案卡）；全站 curated 暂无立绘约 13,511 条；本轮 81 候选只通过 8 条，其余因 Pixiv 同人/带字/水印/官方宣传卡/群像/杂志页/3D 截图/作品不符或低清剔除；历史旧外链图床偶发 400/404/429/503/CORS 走既有占位回退；`tools/pack_single.py` 仍待跟随 v210。
-- [ ] 提交并推送 v279 上线并完成线上复核（待执行，结果回填本节与「线上状态」）。
+- [x] 提交并推送 v279 上线并完成线上复核：已推送。远程提交 `6b81c77`（内容 + 8 立绘 + 文档，本地 `d52a96c` 同内容）、tag `v279`；临时发布 workflow `2e1bc8c` 完成后自删 `2b7ba23`。Pages 生效后实测线上 `web/index.html` 32,014,413 B / sha16 `24921393016aeaa3`、`web/sw.js` 1,838 B / sha16 `a0b0817e84375535` 与本地逐字节一致；真网络（无本地路由）`work/v279/verify_live_v279.py` 双端：桌面 BOOT 19.22 s / 手机 BOOT 16.84 s，DATA total 227,024 / curated 24,225 / works 24,868 / addedV279 315 / artBoundV279=artSeenV279=8 / workInfo 3,414，ART_RESOLVED 4,446 / MISS 0，CODEX 初音未来 420×588 ok，新立绘 c165279 慢羊羊 `12496.webp` 700×1023 ok、新条目「德怀特·曼弗雷迪」搜索占位正常，desk/mob LOG_COUNT 0 / FAIL_COUNT 0；线上 8 张新立绘 `live_artcheck.py` 桌面 8/8、手机 8/8 LOGS 0（首跑手机出现一次 `art/0005.webp` 边缘 503，重跑后 0 失败，SW 缓存与 `?r=1` 重试正常）；线上地址 https://longheyudawang.github.io/gacha-codex/web/ ，仓库 https://github.com/longheyudawang/gacha-codex ，无未推送业务改动。
 
 ## 待办（v278 收工）
 
