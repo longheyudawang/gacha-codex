@@ -1,0 +1,26 @@
+name: v276-sync
+on: push
+permissions:
+  contents: write
+jobs:
+  sync:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - name: Pull v276 bundle and commit
+        run: |
+          set -e
+          curl -L -f --retry 4 --retry-delay 5 -o /tmp/v276_bundle.tar.gz "https://aka.doubaocdn.com/s/VUdDCPohEt"
+          tar -xzf /tmp/v276_bundle.tar.gz -C .
+          rm -f .github/workflows/v276-sync.yml
+          git config user.name "gacha-sync-bot"
+          git config user.email "gacha-sync-bot@users.noreply.github.com"
+          git add -A
+          git commit -m "v276: 15 art bindings (12442-12456) + 366 six-category entries (30 new workInfo keys) + dual-device 20min UX"
+          git tag -f v276
+          git push origin HEAD:main
+          git push -f origin refs/tags/v276
+          echo "TREE=$(git rev-parse HEAD^{tree})"
+          echo "COMMIT=$(git rev-parse HEAD)"
