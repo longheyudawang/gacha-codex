@@ -13,7 +13,7 @@
   "curated": 21803,
   "works": 24598,
   "lock": null,
-  "updated": "2026-12-23T14:52:00+08:00"
+  "updated": "2026-12-23T15:33:00+08:00"
 }
 STATE:JSON -->
 
@@ -30,7 +30,7 @@ STATE:JSON -->
 | 立绘缓存 | `web/sw.js`（Service Worker，只缓存 `art/*.webp`，上限 **12900** 条，覆盖 12,354 张立绘；v270） |
 | 数据规模 | 条目 **224,602** / 星穹珍藏 **21,803** / 运行时作品 **24,598**（v270 新增 307 条：漫画 36 / 动画 36 / 电影 40 / 电视剧 36 / 游戏 65 / 名人 94；workInfo 3,050→3,114 键 = 64 个新键；地域 日本 96 / 中国大陆 81 / 港澳台 43 / 欧美及其他 86 / 韩国 1） |
 | 暂无立绘 | v270 绑定 23 条（23/23 绑定 / 来源 / 1:1 对比 / `Image()` 通过，min 353；1 空槽）；v270 新增 307 条待后续补图（统一显示「暂无立绘 · 程序化档案卡」）；全站 curated 暂无立绘约 11,351 条，统一显示「暂无立绘 · 程序化档案卡」 |
-| 线上状态 | 待推送后回填（本地 HEAD v269；v270 改动尚未提交） |
+| 线上状态 | 已上线 v270。本地 commit `48681ec`（tag `v270`）；经临时 `.github/workflows/v270-sync.yml` 同步，远端部署提交 `b2a2b35226ba3becb5964e4af9fc9b0039322cfb`（main / tag `v270`，tree `917d86dc7d1622726cb47bad30197ebdc690f48f` 与本地一致，临时 workflow 已自删）；Pages 已生效，线上 `web/index.html` 29,906,669 B / sha16 `0d883652ca835354`、`web/sw.js` 1,838 B / sha16 `a204bd70f83015b8`、`gachaData.gz` 14,059,578 B / sha16 `56e0653eb2ae2645`、`scrapeData.gz` 1,869,910 B / sha16 `18d17b93c9e3b2fe` 与 24 张新立绘 sha256 全量对账 0 mismatch；`work/v270/verify_live_fast.py` 真实 Chromium 线上 URL 双端实测：DATA 224,602 / 21,803 / 24,598 / addedV270 307 / artBoundV270 23 / artSeenV270 23 / workInfoKeys 3,114 / resolved 4,446 / miss 0，DRAW true，CODEX 初音未来 420×588 ok，BOOT 桌面 22.66 s / 手机 21.66 s，截图已目检（`work/shots/live_*`）；直连 verify_live 因 Pages 边缘 20–45 KB/s + 间歇 503 单连接 180s 超时，改用 24 线程 Range 从线上拉取同字节（28 文件，354.8 s，0 mismatch）后由真实 Chromium 在原线上 URL 经 route 加载，双端各遇 1 次 Pages 503（旧立绘 0005 / 0037，既有重试占位兜底） |
 
 ## 待办（v270 收工）
 
@@ -40,7 +40,7 @@ STATE:JSON -->
 - [x] 双端 20 分钟真人体验：桌面 1210.0 s / 46 轮 / 73 张截图、手机 1214.4 s / 36 轮 / 66 张截图（`work/v270/exp_desk.log`、`exp_mob.log`、`exp/` 138 张）；`artLocalFail=0`、`artfail=[]`，仅历史旧外链图床 400/429 走占位回退（桌面 console 8 / fail 52，手机 console 17 / fail 45）；HOLO 单抽 18.6/16.6 s、十连 24.7/21.6 s（strip=10）；六品类筛选 66–617 ms；新立绘详情早坂爱 1126×1600、银灰 1440×1010、我爱罗 600×900、种岛白杨 990×1400、大友克洋 1067×1600、涂山红红 854×1600、三千院凪 563×768、坂木 1013×1280 双端加载成功；无图新条目李安/张艺谋/刀马/奉俊昊/陈道明/巩俐稳定占位；RELOAD DATA 224602 / 21803 / added 307 / artBound270 23 / artSeen270 23，抽卡记录 12 条保持；作品档案与回顶（1800→1800→0）正常。
 - [x] 专项回归与守卫：`check_state.py` fails=0 / warns=0；`probe_v270.py` newItems 307 / missed [] / badbios 0 / bound=seen=23 / artOk 23 / artBad [] / artMin 353 / pointcloud false / workInfo 3114 / missWork [] / LOGS 0 / FAILS 0；`fixcheck.py all` 双端 newN 307 / cat 36/36/40/36/65/94 / badbio 0 / misswork 0 / pc 0，搜索「镖人：风起大漠」4 条首位刀马、早坂爱实图 1126×1600、经典单抽→复位→十连 10 卡、LOGS 0 / FAILS 0；`verify_web.py` 双端 LOG_COUNT 0 / FAIL_COUNT 0，DATA 224,602 / 21,803 / 24,598 / artTok 12,449，ART_RESOLVED 4,446 / MISS 0，BOOT 桌面 29.42 s / 手机 28.06 s（v269 本地 30.88 / 27.75 s，桌面 −1.46 s、手机 +0.31 s 属噪声且仍在基线内）；截图已目检。
 - [x] 本地站内全量立绘文件校验：12,354 张 WebP 全量 PIL 解码通过（0 坏图），artIdx 12,354 与文件一致；点云仅剩 1 处「已移除」说明注释。
-- [ ] 已提交并推送上线后回填（Pages 构建 + verify_live 线上双端实测）。
+- [x] 已提交并推送上线后回填（本地 `48681ec`，远端 `b2a2b352`，tree `917d86dc` 一致；Pages 构建完成；线上 index/sw/gz/scrape/24 新立绘逐项哈希对账 0 mismatch；真实 Chromium 线上 URL 双端实测 BOOT 22.66 / 21.66 s，DATA/CODEX/截图通过）；状态改为已上线。
 - [ ] 继续补 v270 新增 307 条及历史缺图条目的合规公开立绘（全站 curated 暂无立绘约 11,351 条）。
 - [ ] `tools/pack_single.py` 仍待跟随 v210；旧外链图床偶发 400/429 继续观察。
 
