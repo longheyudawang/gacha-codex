@@ -59,6 +59,7 @@ def run(tag, vp, dsf, mobile=False):
              addedV266: window.__V266_CONTENT_ADDED__, artBoundV266: window.__V266_ART_BOUND__, artSeenV266: window.__V266_ART_SEEN__,
              addedV267: window.__V267_CONTENT_ADDED__, artBoundV267: window.__V267_ART_BOUND__, artSeenV267: window.__V267_ART_SEEN__,
              addedV268: window.__V268_CONTENT_ADDED__, artBoundV268: window.__V268_ART_BOUND__, artSeenV268: window.__V268_ART_SEEN__,
+             addedV269: window.__V269_CONTENT_ADDED__, artBoundV269: window.__V269_ART_BOUND__, artSeenV269: window.__V269_ART_SEEN__,
              workInfoKeys: Object.keys(JSON.parse(document.getElementById('workInfo').textContent)).length,
              heap: performance.memory? Math.round(performance.memory.usedJSHeapSize/1048576):null})""")
         print("DATA", json.dumps(d), flush=True)
