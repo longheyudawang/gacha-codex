@@ -1,0 +1,27 @@
+name: v277-fix
+on:
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  sync:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+          fetch-depth: 0
+      - name: Pull corrected v277 bundle
+        run: |
+          curl -fL --retry 5 -o /tmp/b.tar.gz "https://aka.doubaocdn.com/s/kmFHQB7GCw"
+          tar -xzf /tmp/b.tar.gz -C .
+      - name: Commit, tag, push
+        run: |
+          git config user.name "gacha-sync-bot"
+          git config user.email "gacha-sync-bot@users.noreply.github.com"
+          git rm -q .github/workflows/v277-fix.yml
+          git add -A
+          git commit -m "fix(v277): replace 2 invalid art bindings (12461 Kafka official, 12479 Frieren) + docs"
+          git tag -f v277
+          git push origin HEAD:main
+          git push -f origin refs/tags/v277
