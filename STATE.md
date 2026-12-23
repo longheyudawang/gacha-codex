@@ -17,7 +17,7 @@
     "task": null,
     "since": null
   },
-  "updated": "2026-12-24T04:39:00+08:00"
+  "updated": "2026-12-24T05:04:00+08:00"
 }
 STATE:JSON -->
 
@@ -34,15 +34,15 @@ STATE:JSON -->
 | 立绘缓存 | `web/sw.js`（Service Worker，只缓存 `art/*.webp`，上限 **13000** 条，覆盖 12,487 张立绘；v277；1,838 B / sha16 `32d216be71305c09`） |
 | 数据规模 | 条目 **226,709** / 星穹珍藏 **23,910** / 运行时作品 **24,842** / workInfo **3,381**（v277 无内容新增；沿用 v276 数据：新增 366 条、30 个新 workInfo 键，id `c164609–c164974`） |
 | 暂无立绘 | v277 绑定 30 条存量缺图条目（狸克 · 动物森友会Ⅱ、西施惠 · 动物森友会Ⅱ、埃癸斯、结城理、卡夫卡 · 崩坏：星穹铁道〔绑定卡芙卡官方立绘〕、安昂 · 降世神通：最后的气宗、泰蕾莎·泰丝塔罗莎、张杰 · 中国大陆音乐名人、杰洛、希雅、泷本日富美、藤田琴音、伊莉丝、伊莎贝尔（影之诗）、艾莉卡（影之诗）、亚里莎（影之诗）、莉莉（间谍教室）、希耶尔（月姬）、莫妮卡（心跳文学部）、西瓜（石纪元）、马克（灵笼）、国王（死亡细胞）、菲伦（葬送的芙莉莲）、亚修、Clearlove、蕾姆（最终幻想零式）、爱姆露、黎恩、超级小溪、酷霸王Jr.；30/30 绑定与来源、双端真实浏览器详情与实图加载通过，artOk 30 / artMin 310；原“露娜（极恶老大）”已退回缺图）；全站 curated 暂无立绘约 **13,213 条**（13,243 − 30）；v276 新增 366 条中 7 条已补图、359 条仍暂无合规立绘（统一显示「暂无立绘 · 程序化档案卡」）；全量 12,487 张 PIL 解码 0 坏图、编号 0–12486 连续 |
-| 线上状态 | **v277 修正版待推送**：远端 main / tag `v277` 仍为初版 `fd67d4cc9fdebc5e7b341104687cbf6656654bfe`（含 12461 错配与 12479 动画截图）；本地修正版测试通过，推送并经 Pages 逐字节与双端复核后回填。线上地址 `https://longheyudawang.github.io/gacha-codex/web/` |
+| 线上状态 | **v277 修正版已上线并复核通过**：远端发布提交 / tag `v277` = `535d1f25c2a5857fec5e4ce2e6c9891e095f8be2`（tree 与本地修正提交 `c17c8f8` 一致；tag 已由初版 `fd67d4c` 强制更新；临时 workflow 已自删；文档回填提交见下）。Pages 生效后线上 34 文件（index/sw/2 数据包/30 张新立绘）逐字节核对 **mismatch 0**；`verify_live_v277.py` 桌面 BOOT **17.87 s** / 手机 **16.11 s**，DATA 226,709 / 23,910 / 24,842 / artBoundV277 30 / artSeenV277 30 / resolved 4,446 / miss 0，NEWART 菲伦 750×683（`art/12479.webp`）双端通过，两侧 LOGS 0 / FAILED 0；`live_artcheck.py` 真实线上桌面 **30/30**、手机 **30/30**（瞬时节流重试后通过），12461 卡芙卡、12479 菲伦双端详情截图已目检。线上地址 `https://longheyudawang.github.io/gacha-codex/web/` |
 
 ## 待办（v277 收工）
 
 - [x] 立绘（本轮唯一任务）：盘点 current missing 13,243 / total 226,709 / curated 23,910 / workInfo 3,381 / allWorks 25,449（`work/v277/inventory_v277.py`，真实 Chromium，BOOT 15.22 s）。`tools/artfill/collect_moe.py` 新增 `--tried`、`--keep-order`、`--ids`、`--id-from` 过滤参数。① v276 新增 366 条：`--id-from c164609 --tried --tag v277new`（97 s）→ pool 366 / 59 候选 / 307 剔除；② 其余未尝试缺图池：`--pool all --limit 5200 --tried --tag v277old`（842 s）→ tried_skip 4,675 / pool 5,200 / 585 候选 / 4,615 剔除。审查：`work/v277/newrev/` 5 张、`oldrev/clean_01..09.jpg`、`vonly_01..07.jpg`（4×4 网格）逐条目检，再对 33 条候选做 `finalrev/fit_*.jpg` 与 1:1 `crop_*.jpg` 复核；剔除错配、带字/封面/角色设定卡、动画截图、游戏 UI、群像、多视角 sheet、非官方图与身份存疑候选。终审 **30 张**写入 `web/art/12457.webp … 12486.webp`（1,757,306 B / min 短边 310）：狸克 · 动物森友会Ⅱ、西施惠 · 动物森友会Ⅱ、埃癸斯、结城理、卡夫卡 · 崩坏：星穹铁道〔卡芙卡官方立绘〕、安昂 · 降世神通：最后的气宗、泰蕾莎·泰丝塔罗莎、张杰 · 中国大陆音乐名人、杰洛、希雅、泷本日富美、藤田琴音、伊莉丝、伊莎贝尔（影之诗）、艾莉卡（影之诗）、亚里莎（影之诗）、莉莉（间谍教室）、希耶尔（月姬）、莫妮卡（心跳文学部）、西瓜（石纪元）、马克（灵笼）、国王（死亡细胞）、菲伦（葬送的芙莉莲）、亚修、Clearlove、蕾姆（最终幻想零式）、爱姆露、黎恩、超级小溪、酷霸王Jr.；来源均为萌娘百科公开词条主图并含逐条词条页 URL/原图 URL/文件名/尺寸/字节，12461/12479 含 `fix_note`；零 AI 生图/重绘/二创；`patch_v277_art.py` 注入，`fix_12461.py` / `fix_12479.py` 完成替换与改绑并重算全部 `artIdx`，`__V277_ART_BOUND__=30` / `__V277_ART_SEEN__=30`，`artIdx 12457→12487`，`sw.js` 同步 v277 / 12,487 / KEEP_MAX 13000；全量 12,487 张 PIL 解码 0 坏图、编号 0–12486 连续。
 - [x] bug 修复清单：**线上试看发现并修正 2 处不合格立绘**：① 12461“卡夫卡 · 崩坏：星穹铁道”误取“卡夫卡式”词条图（错配）→换为“卡芙卡”官方角色立绘（萌娘百科词条“卡芙卡”，1080×1095，109,420 B）；② 12479“露娜（极恶老大）”实为带速度线的四足动画动感截图/非立绘 →删除 c155327 露娜（回到缺图池）、改绑 c155916“菲伦（葬送的芙莉莲）”官方动画角色立绘（750×683，32,488 B）。其余疑似项经核实保留：12472 亚里莎为影之诗金发精灵、12465 杰洛为洛克人X Zero、12482 蕾姆为《最终幻想零式》蕾姆·时宫、12473 莉莉、12478 国王（死亡细胞）像素立绘、12466 希雅官方动画立绘。本轮无应用级 bug；`probe_v277` LOGS 0 / FAILS 0、`artcheck_v277` 双端 30/30 LOGS 0、`verify_web.py` 双端 LOG_COUNT 0 / FAIL_COUNT 0。
 - [x] 专项回归与守卫：修后 `probe_v277.py` total 226,709 / bound=seen 30 / boundItems 30 / artOk 30 / artBad [] / artMin 310 / curated 23,910 / works 24,842 / workInfo 3,381 / pointcloud false / LOGS 0 / FAILS 0（24.93 s）；`artcheck_v277.py` 桌面 30/30、手机 30/30、双端 LOGS 0，详情图 `art/12457–12486.webp` 逐条对应（7 张双端截图 12457/12461/12464/12470/12479/12481/12486，`work/v277/artcheck/` 已目检，含卡芙卡与菲伦）；修后 `verify_web.py` 双端 LOG_COUNT 0 / FAIL_COUNT 0，DATA 226,709 / 23,910 / 24,842 / artTok 12,578，ART_RESOLVED 4,446 / MISS 0，CODEX 初音未来 420×588；BOOT 桌面 **21.83 s**（`__T__`: start 1653→unzip 1654→parse 2812→archive 5725→loop 11119→map 11376→ready 21700）/ 手机 **20.04 s**（1484→1484→4024→5921→11650→11820→20019），无性能倒退；全量 12,487 张立绘 PIL 解码 0 坏图、编号 0–12486 连续。
-- [x] 文档与本地提交：STATE.md（version 277、codename `art-fill-v277`、index sha16 `75a7ec41b7c19d0f`、art_count 12487、lock.owner null、updated 2026-12-24T04:39:00+08:00）与 CHANGELOG.md 已更新为修正版数字/名单；`check_state.py` fails=0 / warns=0；本地修正版提交见下条。
-- [ ] 提交并推送 v277 至 GitHub main / tag `v277`，等待 Pages 生效后做线上逐字节对账与 `verify_live_v277.py` 双端实测，回填线上状态。
+- [x] 文档与本地提交：STATE.md（version 277、codename `art-fill-v277`、index sha16 `75a7ec41b7c19d0f`、art_count 12487、lock.owner null、updated 2026-12-24T05:04:00+08:00）与 CHANGELOG.md 已更新为修正版数字/名单；`check_state.py` fails=0 / warns=0；本地修正提交 `c17c8f8`（tree `5de83114f1f93ebe6ebb80e48f4050d82f2e993d`）。
+- [x] 提交并推送 v277 修正版至 GitHub main / tag `v277`：发布提交 `535d1f25c2a5857fec5e4ce2e6c9891e095f8be2`（tag `v277` 已指向它，tree 与本地 `c17c8f8` 一致；临时 workflow 已自删）；Pages 生效后 `pull_live.py` 34 文件逐字节 **mismatch 0**；`verify_live_v277.py` 桌面 BOOT 17.87 s / 手机 16.11 s、DATA 226,709 / 23,910 / 24,842 / artBoundV277 30 / artSeenV277 30 / miss 0、NEWART 菲伦 750×683、双端 LOGS 0 / FAILED 0；`live_artcheck.py` 真实线上桌面 30/30、手机 30/30，12461 卡芙卡与 12479 菲伦双端详情截图已目检；无未推送业务改动（回填文档另提交）。
 - [ ] 持续待办：继续补其余 13,213 条 curated 缺图（本轮 5,566 条被扫描后仅 30 条通过终审，主要因无词条/无主图、错配、带字、截图、群像、非官方）；`tools/pack_single.py` 仍待跟随 v210；历史旧外链图床偶发 400/404/429/503/CORS 走既有占位回退。
 
 ## 待办（v276 收工）
