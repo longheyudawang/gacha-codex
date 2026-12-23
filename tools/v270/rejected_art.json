@@ -1,0 +1,27 @@
+[
+ {
+  "id": "c160714",
+  "name": "波巴·费特 · 波巴·费特之书",
+  "work": "波巴·费特之书",
+  "num": 12332,
+  "file": "art/12332.webp",
+  "src": "萌娘百科公开词条主图 · 词条《波巴·费特》（https://zh.moegirl.org.cn/%E6%B3%A2%E5%B7%B4%C2%B7%E8%B4%B9%E7%89%B9）· 文件 12332.webp",
+  "channel": "六品类图鉴 · 萌娘百科公开词条主图",
+  "provider": "moegirl.org.cn",
+  "page": "https://zh.moegirl.org.cn/%E6%B3%A2%E5%B7%B4%C2%B7%E8%B4%B9%E7%89%B9",
+  "imgurl": "https://storage.moegirl.org.cn/moegirl/commons/7/7d/Boba_Fett.jpeg",
+  "orig": [
+   1080,
+   1491
+  ],
+  "saved": [
+   1080,
+   1491
+  ],
+  "bytes": 53518,
+  "title": "波巴·费特",
+  "cls": "电视剧",
+  "moe_idx": 87,
+  "reject_reason": "1:1目检剔除（左下角带 BATTLEFRONT 游戏 logo 文字）"
+ }
+]
