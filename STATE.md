@@ -13,7 +13,7 @@
   "curated": 21496,
   "works": 24537,
   "lock": null,
-  "updated": "2026-12-23T12:53:00+08:00"
+  "updated": "2026-12-23T13:55:00+08:00"
 }
 STATE:JSON -->
 
@@ -30,7 +30,7 @@ STATE:JSON -->
 | 立绘缓存 | `web/sw.js`（Service Worker，只缓存 `art/*.webp`，上限 **12900** 条，覆盖 12,330 张立绘；v269） |
 | 数据规模 | 条目 **224,295** / 星穹珍藏 **21,496** / 运行时作品 **24,537**（v269 新增 340 条：漫画 33 / 动画 32 / 电影 48 / 电视剧 40 / 游戏 65 / 名人 122；workInfo 3,014→3,050 键 = 36 个新键；地域 日本 96 / 中国大陆 118 / 欧美及其他 87 / 韩国 22 / 港澳台 17） |
 | 暂无立绘 | v269 绑定 52 条（52/52 绑定 / 来源 / 1:1 对比 / `Image()` 通过，min 300；57 空槽）；v269 新增 340 条待后续补图（统一显示「暂无立绘 · 程序化档案卡」）；全站 curated 暂无立绘约 10,951 条（10,663 − 52 + 340），统一显示「暂无立绘 · 程序化档案卡」 |
-| 线上状态 | 待推送（v269 本地校验通过后同步 main / tag v269，Pages 构建完成再复核） |
+| 线上状态 | 已上线（远端 main / tag `v269` = `9610a7f35c54`，tree `7228eab3a4cc` 与本地一致；线上 sw.js `v269 · 12330`、index sha16 `11b15900a05a55a3`、gachaData.gz sha16 `56e0653eb2ae2645` 均与本地一致；线上 Chromium 实测因 Pages 边缘限速/间歇 503 未在窗口内完成 BOOT，详见 CHANGELOG） |
 
 ## 待办（v269 收工）
 
@@ -39,7 +39,7 @@ STATE:JSON -->
 - [x] 修复构建/内容问题：`patch_v269_art.py` 格式串参数、12303 缺号断言（改整体前移）、57 个不合格候选解绑留空槽、角色名「炼狱杏寿郎之弟」→「炼狱千寿郎」并刷新 STATE 哈希；未发现应用级 bug。
 - [x] 双端 20 分钟真人体验：桌面 1210.0 s / 47 轮 / 74 截图、手机 1213.6 s / 41 轮 / 70 截图（`work/v269/exp_desk.log`、`exp_mob.log`、`exp/` 144 张）；`artLocalFail=0`、`artfail=[]`，仅历史旧外链图床 400/ERR_EMPTY_RESPONSE 走占位回退（桌面 console 9 / fail 22，手机 console 0 / fail 10）；HOLO 单抽 17.6/14.8 s、十连 18.2/16.4 s（strip=10）；六品类筛选 95–495 ms；新立绘详情苏普/月岛萤/丹尼·罗哈斯/杰洛特/大卫·鲍伊/东方月初/早濑优香/红豆杉博士双端加载成功，无图新条目安达桃/新堂功太郎/列奥尼达/华炼/赵小云稳定占位；RELOAD DATA 224295 / 21496 / added 340 / artBound269 52 / artSeen269 52，抽卡记录 12 条保持；作品档案与回顶（1800→1800→0）正常。
 - [x] 专项回归与守卫：`check_state.py` fails=0 / warns=0；`probe_v269.py` newItems 340 / badbios 0 / missed [] / bound=seen=52 / artOk 52 / artBad [] / artMin 300 / pointcloud false / workInfo 3050 / missWork [] / LOGS 0 / FAILS 0；`fixcheck.py all` 双端 newN 340 / cat 33/32/48/40/65/122 / badbio 0 / misswork 0 / pc 0，搜索「蜜桃女孩」4 条首位安达桃、杰洛特实图 818×1090、经典单抽→复位→十连 10 卡、LOGS 0 / FAILS 0；`verify_web.py` 双端 LOG_COUNT 0 / FAIL_COUNT 0，DATA 224,295 / 21,496 / 24,537 / artTok 12,426，ART_RESOLVED 4,446 / MISS 0，BOOT 桌面 30.88 s / 手机 27.75 s（v268 本地 31.16 / 29.26 s，无倒退）；截图已目检。
-- [ ] 待推送并线上复核：经 GitHub OAuth + 临时 `.github/workflows/v269-sync.yml` 同步 main / tag v269，Pages 构建完成后跑 `verify_live.py` 并回填线上状态。
+- [x] 已推送上线并核对：经 GitHub OAuth + 临时 `.github/workflows/v269-sync.yml` 同步 main / tag `v269`，远端提交 `9610a7f35c54`（tree `7228eab3a4cc` 与本地一致）；Pages 已生效（sw.js v269 / 12,330），并行分块下载线上 index sha16 `11b15900a05a55a3`、gachaData.gz sha16 `56e0653eb2ae2645` 与本地一致；`verify_live.py` 线上浏览器实测因 Pages 边缘限速（20–30 KB/s）与间歇 503 未在窗口内完成 BOOT，`tools/verify_live.py` 已补 `LIVE_GOTO_MS` / `LIVE_BOOT_MS` 以便后续慢网重试。
 - [ ] 继续补 v269 新增 340 条及历史缺图条目的合规公开立绘（全站 curated 暂无立绘约 10,951 条）。
 - [ ] `tools/pack_single.py` 仍待跟随 v210；旧外链图床偶发 400/ERR_EMPTY_RESPONSE 继续观察。
 

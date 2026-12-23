@@ -5,6 +5,8 @@ from playwright.sync_api import sync_playwright
 
 URL = sys.argv[1] if len(sys.argv) > 1 else "https://longheyudawang.github.io/gacha-codex/web/"
 LIVE_IP = os.environ.get("LIVE_IP", "").strip()  # 可选：固定 Pages 边缘 IP；默认走系统 DNS 轮询
+GOTO_MS = int(os.environ.get("LIVE_GOTO_MS", "120000"))
+BOOT_MS = int(os.environ.get("LIVE_BOOT_MS", "300000"))
 SHOTS = "/home/user/Doubao/chats/38460879645333506/work/shots/"
 
 
@@ -31,7 +33,7 @@ def run(tag, vp, dsf, mobile=False):
         st = 0
         for _try in range(8):
             try:
-                resp = pg.goto(URL, timeout=120000, wait_until="domcontentloaded")
+                resp = pg.goto(URL, timeout=GOTO_MS, wait_until="domcontentloaded")
                 st = resp.status if resp else 0
             except Exception as e:
                 st = -1
@@ -47,7 +49,7 @@ def run(tag, vp, dsf, mobile=False):
         print("落地 URL:", pg.url, "HTTP", st, flush=True)
         # 主文档 503 已由上方重试循环处理；从这里开始只统计落地后的应用请求与控制台错误
         logs.clear(); failed.clear(); badreq.clear()
-        pg.wait_for_function("!!(window.__gacha&&window.__gacha.UI&&window.__gacha.UI.bootReady)", timeout=300000)
+        pg.wait_for_function("!!(window.__gacha&&window.__gacha.UI&&window.__gacha.UI.bootReady)", timeout=BOOT_MS)
         print("BOOT s", round(time.time() - t0, 2), flush=True)
         d = pg.evaluate("""() => ({resolved: window.__ART_RESOLVED__, miss: window.__ART_MISS__,
              total: window.__gacha.CONFIG.items.length,
