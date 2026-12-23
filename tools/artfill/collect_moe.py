@@ -204,6 +204,10 @@ def main():
     ap.add_argument('--threads', type=int, default=8)
     ap.add_argument('--tag', default='v274')
     ap.add_argument('--inv', default=INV)
+    ap.add_argument('--tried', action='store_true', help='跳过 work/artfill 其他 tag 已尝试过的 id')
+    ap.add_argument('--keep-order', action='store_true', help='保持 inventory 中 missing 的顺序')
+    ap.add_argument('--ids', default='', help='只处理逗号分隔的 id 列表')
+    ap.add_argument('--id-from', default='', help='只处理 id >= 该值的条目')
     a = ap.parse_args()
     outdir = '/home/user/Doubao/chats/38460879645333506/work/artfill/%s/' % a.tag
     os.makedirs(outdir + 'staging', exist_ok=True); os.makedirs(outdir + 'sheets', exist_ok=True)
@@ -217,9 +221,28 @@ def main():
         except Exception:
             pass
     pool = [x for x in inv if x['id'] not in bound_ids]
+    if a.tried:
+        tried_ids = set()
+        base_dir = '/home/user/Doubao/chats/38460879645333506/work/artfill/'
+        for pth in glob.glob(base_dir + '*/cands.jsonl') + glob.glob(base_dir + '*/reject.jsonl'):
+            if pth.startswith(outdir):
+                continue
+            try:
+                for line in open(pth, encoding='utf-8'):
+                    try: tried_ids.add(json.loads(line)['id'])
+                    except Exception: pass
+            except Exception: pass
+        pool = [x for x in pool if x['id'] not in tried_ids]
+        print('tried_skip', len(tried_ids), flush=True)
+    if a.id_from:
+        pool = [x for x in pool if x['id'] >= a.id_from]
+    if a.ids:
+        want = set(a.ids.split(','))
+        pool = [x for x in pool if x['id'] in want]
     if a.pool == 'new':
         pool = [x for x in pool if x['id'] >= 'c160000']
-    pool.sort(key=lambda x: x['id'], reverse=True)
+    if not a.keep_order:
+        pool.sort(key=lambda x: x['id'], reverse=True)
     pool = pool[:a.limit]
     print('pool', len(pool), flush=True)
     hs = build_hash_cache('/home/user/Doubao/chats/38460879645333506/work/artfill_kit/state/art_hash.json')

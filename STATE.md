@@ -5,10 +5,10 @@
 
 <!-- STATE:JSON
 {
-  "version": 276,
-  "codename": "expand-round-v276",
-  "index_sha256_16": "18f407c9aa45ca4b",
-  "art_count": 12457,
+  "version": 277,
+  "codename": "art-fill-v277",
+  "index_sha256_16": "3c8396572257deae",
+  "art_count": 12487,
   "entries": 226709,
   "curated": 23910,
   "works": 24842,
@@ -17,7 +17,7 @@
     "task": null,
     "since": null
   },
-  "updated": "2026-12-24T03:00:00+08:00"
+  "updated": "2026-12-24T04:10:00+08:00"
 }
 STATE:JSON -->
 
@@ -27,14 +27,23 @@ STATE:JSON -->
 
 | 项 | 值 |
 |---|---|
-| 当前版本 | **v276**（扩充轮：15 条绑定立绘（12442–12456）/ 366 条六品类内容 / 30 个新 workInfo 键 + 双端 20 分钟真人体验 + 专项回归 + 双端验证；本地构建与测试完成） |
-| 源码主体 | `web/index.html`（31,747,959 B，sha16 `18f407c9aa45ca4b`，全部玩法与 UI；v276 新增 366 条角色内容、15 条立绘绑定、110 个作品/合集档案键（其中 30 个新 workInfo 键）） |
-| 立绘 | `web/art/0000.webp` … `web/art/12456.webp`，共 **12,457** 张，编号连续（v276 采集池 2,400 → 422 候选 / 1,978 剔除；clean 138、verified 153、verified+strict 61，生成 `work/v276/review/rv_01..16.jpg`、`work/v276/revv/vv_01..10.jpg`、`work/v276/revv2/vc_01..04.jpg` 与 `sel15.jpg` 5×3 逐条目检，剔除带字/水印宣传卡、动画截图、游戏 UI、封面对白、群像、logo、物品/错配后终审 15 张写入 12442–12456，共 2,523,534 B / min 短边 900 / artOk 15/15；来源均为萌娘百科公开词条主图，`tools/v276/art_map.json` 逐条记录词条页 URL、原图 URL、文件名与尺寸；`artIdx 12442→12457`、`__V276_ART_BOUND__=15` / `__V276_ART_SEEN__=15`） |
+| 当前版本 | **v277**（只补立绘轮：30 条绑定立绘（12457–12486，1,814,168 B / min 短边 310）/ 无内容新增 / 采集器新增 tried/order/ids 过滤 + 双端真实浏览器实测 + `verify_web.py` 回归；本地构建与测试完成） |
+| 源码主体 | `web/index.html`（31,754,976 B，sha16 `3c8396572257deae`，全部玩法与 UI；v277 仅新增 30 条立绘绑定与来源字段，未改条目内容、未改 UI 逻辑） |
+| 立绘 | `web/art/0000.webp` … `web/art/12486.webp`，共 **12,487** 张，编号连续（v277 基线 missing 13,243：先扫 v276 新增 366 条 → 59 候选；再扫 `--pool all --tried` 5,200 条未尝试缺图池 → 585 候选；无 OCR clean 132 / verified 112；4×4 网格逐条目检 + 1:1 裁切复核，剔除错配、带字、封面/对白、截图、群像、logo、低清与非官方候选；终审 30 张写入 `12457–12486`，共 **1,814,168 B / min 短边 310 / artOk 30/30**；来源均为萌娘百科公开词条主图，`tools/v277/art_map.json` 逐条记录词条页 URL、原图 URL、文件名与尺寸；`artIdx 12457→12487`、`__V277_ART_BOUND__=30` / `__V277_ART_SEEN__=30`） |
 | 档案数据 | `web/data/gachaData.gz`（14,059,578 B / sha16 `56e0653eb2ae2645`，首屏用）+ `gachaData.b64.txt`（回退）；`scrapeData.gz`（1,869,910 B / sha16 `18d17b93c9e3b2fe`）/ `.b64.txt` 进厅后加载（本轮未改） |
-| 立绘缓存 | `web/sw.js`（Service Worker，只缓存 `art/*.webp`，上限 **13000** 条，覆盖 12,457 张立绘；v276；1,838 B / sha16 `b27026066a50e6b8`） |
-| 数据规模 | 条目 **226,709** / 星穹珍藏 **23,910** / 运行时作品 **24,842** / workInfo **3,381**（v276 新增 366 条：漫画 36 / 动画 33 / 电影 32 / 电视剧 29 / 游戏 111 / 名人 125；新增 30 个 workInfo 键，另有 80 个 WORKS 键沿用旧档案补角；新增 id `c164609–c164974`；bio 60–93 字、均 66.1、366 条逐条不同、0 缺作品；地域 中国大陆 119（32.51%）/ 日本 100（27.32%）/ 欧美及其他 94（25.68%）/ 韩国 32（8.74%）/ 港澳台 21（5.74%）） |
-| 暂无立绘 | v276 绑定 15 条存量缺图老条目（襄铃、艾莲·绝区零、阮·梅、波提欧、灵砂、云璃、桂乃芬、镜流、驭空、停云、青雀、素裳、桑博、杰帕德、彦卿；15/15 绑定与来源、双端真实浏览器详情与实图加载通过，artOk 15 / artMin 900）；v276 新增 366 条均暂无合规立绘（统一显示「暂无立绘 · 程序化档案卡」），全站 curated 暂无立绘约 12,379 条；全量 12,457 张 PIL 解码 0 坏图、编号 0–12456 连续 |
-| 线上状态 | **v276 已上线并复核通过**：远端 main / tag `v276` = `c9e7c89e9f152912401b1010a0b6d060194d491e`（本地 commit `241a010`，tree 同源文件逐字节一致）；Pages 线上 `sw.js` v276 / 12,457、`index.html` 31,747,959 B / sha16 `18f407c9aa45ca4b`、data 两包（`gachaData.gz` 14,059,578 B / `56e0653eb2ae2645`、`scrapeData.gz` 1,869,910 B / `18d17b93c9e3b2fe`）与 15 张新立绘 12442–12456 全部逐字节一致（`work/v276/pull_live.py`，19 文件 97.8 s，mismatch 0）；`verify_live_v276.py`（LIVE_FAST=1，真实 Chromium 双端）桌面 BOOT 29.63 s / 手机 27.93 s，DATA total 226,709 / curated 23,910 / works 24,842 / addedV276 366 / artBoundV276 15 / artSeenV276 15 / workInfoKeys 3,381，新绑定「襄铃」实图 900×1024（`art/12442.webp`）、无图新条目「水无灯里 · ARIA」显示程序化占位卡（`placeholder=true`），双端 LOGS 1 / FAILED 1 均为 Pages art 503 触发既有 `?r=1` 重试（v272 同现象，无应用 JS 异常）；上一版 v275 此前已上线（远端 main `4a9b6544e7bc1cc4f92059b7bbd0115848ee378e` / tag `v275`）；线上地址 `https://longheyudawang.github.io/gacha-codex/web/` |
+| 立绘缓存 | `web/sw.js`（Service Worker，只缓存 `art/*.webp`，上限 **13000** 条，覆盖 12,487 张立绘；v277；1,838 B / sha16 `32d216be71305c09`） |
+| 数据规模 | 条目 **226,709** / 星穹珍藏 **23,910** / 运行时作品 **24,842** / workInfo **3,381**（v277 无内容新增；沿用 v276 数据：新增 366 条、30 个新 workInfo 键，id `c164609–c164974`） |
+| 暂无立绘 | v277 绑定 30 条存量缺图条目（狸克 · 动物森友会Ⅱ、西施惠 · 动物森友会Ⅱ、埃癸斯、结城理、卡夫卡 · 崩坏：星穹铁道、安昂 · 降世神通：最后的气宗、泰蕾莎·泰丝塔罗莎、张杰 · 中国大陆音乐名人、杰洛、希雅、泷本日富美、藤田琴音、伊莉丝、伊莎贝尔（影之诗）、艾莉卡（影之诗）、亚里莎、莉莉（间谍教室）、希耶尔（月姬）、莫妮卡（心跳文学部）、西瓜（石纪元）、马克（灵笼）、国王（死亡细胞）、露娜（极恶老大）、亚修、Clearlove、蕾姆、爱姆露、黎恩、超级小溪、酷霸王Jr.；30/30 绑定与来源、双端真实浏览器详情与实图加载通过，artOk 30 / artMin 310）；全站 curated 暂无立绘约 **13,213 条**（13,243 − 30）；v276 新增 366 条中 7 条已补图、359 条仍暂无合规立绘（统一显示「暂无立绘 · 程序化档案卡」）；全量 12,487 张 PIL 解码 0 坏图（119.3 s）、编号 0–12486 连续 |
+| 线上状态 | **v276 已上线并复核通过**：远端 main / tag `v276` = `c9e7c89e9f152912401b1010a0b6d060194d491e`（文档回填 `ef05cc84`）；voluntary v277 待同步上线后回填。线上地址 `https://longheyudawang.github.io/gacha-codex/web/` |
+
+## 待办（v277 收工）
+
+- [x] 立绘（本轮唯一任务）：盘点 current missing 13,243 / total 226,709 / curated 23,910 / workInfo 3,381 / allWorks 25,449（`work/v277/inventory_v277.py`，真实 Chromium，BOOT 15.22 s）。`tools/artfill/collect_moe.py` 新增 `--tried`、`--keep-order`、`--ids`、`--id-from` 过滤参数。① v276 新增 366 条：`--id-from c164609 --tried --tag v277new`（97 s）→ 59 候选；② 其余未尝试缺图池：`--pool all --limit 5200 --tried --tag v277old`（842 s）→ 585 候选 / 剔除 4,615。审查：`work/v277/newrev/` 10 张 2×3 原表 + `work/v277/oldrev/clean_01..09.jpg`、`vonly_01..07.jpg`（4×4 网格）逐条目检，再对 33 条候选做 `work/v277/finalrev/fit_*.jpg` 与 1:1 `crop_*.jpg` 复核；剔除错配（蒂法娜、莫提斯、希饭、露西鸣潮联动、张凯、鸦羽、达利鲁·杨等）、带字/封面/角色设定卡、动画截图、游戏 UI、群像、多视角 sheet、非官方图与身份存疑候选（如派蒙带字框、缇亚忒左侧日文、圣女贞德/胡桃/太阁三人组等）。终审 **30 张**写入 `web/art/12457.webp … 12486.webp`（1,814,168 B / min 短边 310）：狸克 · 动物森友会Ⅱ、西施惠 · 动物森友会Ⅱ、埃癸斯、结城理、卡夫卡 · 崩坏：星穹铁道、安昂 · 降世神通：最后的气宗、泰蕾莎·泰丝塔罗莎、张杰 · 中国大陆音乐名人、杰洛、希雅、泷本日富美、藤田琴音、伊莉丝、伊莎贝尔（影之诗）、艾莉卡（影之诗）、亚里莎、莉莉（间谍教室）、希耶尔（月姬）、莫妮卡（心跳文学部）、西瓜（石纪元）、马克（灵笼）、国王（死亡细胞）、露娜（极恶老大）、亚修、Clearlove、蕾姆、爱姆露、黎恩、超级小溪、酷霸王Jr.；来源均为萌娘百科公开词条主图并含逐条词条页 URL/原图 URL/文件名/尺寸/字节；零 AI 生图/重绘/二创；`patch_v277_art.py` 注入 `__V277_ART__` / `__V277_ART_BOUND__=30` / `__V277_ART_SEEN__=30`，`artIdx 12457→12487`，`sw.js` 同步 v277 / 12,487 / KEEP_MAX 13000；全量 12,487 张 PIL 解码 0 坏图（119.3 s）、编号 0–12486 连续。
+- [x] bug 修复清单：本轮无应用级 bug；仅在采集与终审阶段剔除错配/文字/截图/非官方候选（详见上条），在注入前核对 30 个 id 均在 inventory missing 中、无重号、无已绑定重复；`probe_v277` LOGS 0 / FAILS 0、`artcheck_v277` 双端 30/30 LOGS 0、`verify_web.py` 双端 LOG_COUNT 0 / FAIL_COUNT 0。
+- [x] 专项回归与守卫：`probe_v277.py` total 226,709 / bound=seen 30 / boundItems 30 / artOk 30 / artBad [] / artMin 310 / curated 23,910 / works 24,842 / workInfo 3,381 / pointcloud false / LOGS 0 / FAILS 0（23.37 s）；`artcheck_v277.py` 桌面 30/30、手机 30/30、双端 LOGS 0，详情图 `art/12457–12486.webp` 逐条对应（6 张双端截图 `work/v277/artcheck/` 已目检）；`verify_web.py` 双端 LOG_COUNT 0 / FAIL_COUNT 0，DATA 226,709 / 23,910 / 24,842 / artTok 12,578，ART_RESOLVED 4,446 / MISS 0，CODEX 初音未来 420×588；BOOT 桌面 **20.06 s**（`__T__`: start 1462→unzip 3485→parse 3792→archive 5620→loop 10420→map 10497→ready 20030）/ 手机 **17.65 s**（1256→3324→3550→5138→10138→10271→17627），无性能倒退；全量 12,487 张立绘 PIL 解码 0 坏图、编号 0–12486 连续。
+- [x] 文档与本地提交：STATE.md（version 277、codename `art-fill-v277`、index sha16 `3c8396572257deae`、art_count 12487、lock.owner null、updated 2026-12-24T04:10:00+08:00）与 CHANGELOG.md 已更新；`check_state.py` fails=0 / warns=0；本地提交见下条。
+- [ ] 提交并推送 v277 至 GitHub main / tag `v277`，等待 Pages 生效后做线上逐字节对账与 `verify_live_v277.py` 双端实测，回填线上状态。
+- [ ] 持续待办：继续补其余 13,213 条 curated 缺图（本轮 5,566 条被扫描后仅 30 条通过终审，主要因无词条/无主图、错配、带字、截图、群像、非官方）；`tools/pack_single.py` 仍待跟随 v210；历史旧外链图床偶发 400/404/429/503/CORS 走既有占位回退。
 
 ## 待办（v276 收工）
 
