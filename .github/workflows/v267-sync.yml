@@ -1,0 +1,28 @@
+name: v267 sync
+on:
+  push:
+    paths:
+      - '.github/workflows/v267-sync.yml'
+permissions:
+  contents: write
+jobs:
+  sync:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          token: ${{ secrets.GITHUB_TOKEN }}
+          fetch-depth: 0
+      - name: Apply v267 bundle
+        run: |
+          set -e
+          curl -L --fail --retry 3 -o /tmp/v267_bundle.tar.gz "https://aka.doubaocdn.com/s/qh5dIPgYjh"
+          tar -xzf /tmp/v267_bundle.tar.gz -C .
+          rm -f .github/workflows/v267-sync.yml
+          git config user.name "gacha-sync"
+          git config user.email "gacha-sync@users.noreply.github.com"
+          git add -A
+          git commit -m "v267: sync 24 bound art + 316 six-category items + 27 new work keys"
+          git tag -f v267
+          git push origin HEAD:main
+          git push -f origin refs/tags/v267
