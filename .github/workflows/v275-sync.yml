@@ -1,0 +1,26 @@
+name: v275-sync
+on: push
+permissions:
+  contents: write
+jobs:
+  sync:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - name: Pull v275 bundle and commit
+        run: |
+          set -e
+          curl -L -f --retry 4 --retry-delay 5 -o /tmp/v275_bundle.tar.gz "https://aka.doubaocdn.com/s/zGMZ3klaH5"
+          tar -xzf /tmp/v275_bundle.tar.gz -C .
+          rm -f .github/workflows/v275-sync.yml
+          git config user.name "gacha-sync-bot"
+          git config user.email "gacha-sync-bot@users.noreply.github.com"
+          git add -A
+          git commit -m "v275: 20 art bindings (12422-12441) + 452 six-category entries (25 new workInfo keys) + cls/bio fixes + dual-device 20min UX"
+          git tag -f v275
+          git push origin HEAD:main
+          git push -f origin refs/tags/v275
+          echo "TREE=$(git rev-parse HEAD^{tree})"
+          echo "COMMIT=$(git rev-parse HEAD)"
