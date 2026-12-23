@@ -1,0 +1,52 @@
+[
+ {
+  "id": "c160785",
+  "name": "天命人（悟空）",
+  "work": "黑神话：悟空",
+  "num": 12376,
+  "file": "art/12376.webp",
+  "src": "萌娘百科公开词条主图 · 词条《天命人》（https://zh.moegirl.org.cn/%E5%A4%A9%E5%91%BD%E4%BA%BA）· 文件 12376.webp",
+  "channel": "六品类图鉴 · 萌娘百科公开词条主图",
+  "provider": "moegirl.org.cn",
+  "page": "https://zh.moegirl.org.cn/%E5%A4%A9%E5%91%BD%E4%BA%BA",
+  "imgurl": "https://storage.moegirl.org.cn/moegirl/commons/5/58/%E5%A4%A9%E5%91%BD%E4%BA%BA%E5%8D%8A%E8%BA%AB.webp",
+  "orig": [
+   3000,
+   5192
+  ],
+  "saved": [
+   924,
+   1600
+  ],
+  "bytes": 177372,
+  "title": "天命人",
+  "cls": "游戏",
+  "moe_idx": 96,
+  "reason": "原图底部带「悟空」标题字样，按不带文字图规则剔除，保留空槽不绑定"
+ },
+ {
+  "id": "c156386",
+  "name": "夏磊",
+  "work": "华语配音与舞台名家",
+  "num": 12392,
+  "file": "art/12392.webp",
+  "src": "萌娘百科公开词条主图 · 词条《夏磊》（https://zh.moegirl.org.cn/%E5%A4%8F%E7%A3%8A）· 文件 12392.webp",
+  "channel": "六品类图鉴 · 萌娘百科公开词条主图",
+  "provider": "moegirl.org.cn",
+  "page": "https://zh.moegirl.org.cn/%E5%A4%8F%E7%A3%8A",
+  "imgurl": "https://storage.moegirl.org.cn/moegirl/commons/4/47/Xialei01.jpg",
+  "orig": [
+   800,
+   1200
+  ],
+  "saved": [
+   800,
+   1200
+  ],
+  "bytes": 84334,
+  "title": "夏磊",
+  "cls": "名人",
+  "moe_idx": 447,
+  "reason": "原图底部带版权水印文字，按不带水印/文字图规则剔除，保留空槽不绑定"
+ }
+]
