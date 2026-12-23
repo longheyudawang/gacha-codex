@@ -13,7 +13,7 @@
   "curated": 22762,
   "works": 24772,
   "lock": {"owner": null, "task": null, "since": null},
-  "updated": "2026-12-23T21:02:00+08:00"
+  "updated": "2026-12-23T21:18:00+08:00"
 }
 STATE:JSON -->
 
@@ -23,14 +23,14 @@ STATE:JSON -->
 
 | 项 | 值 |
 |---|---|
-| 当前版本 | **v273**（扩充轮：11 条绑定立绘（12393–12403 共 11 文件，终审剔除 5 张）/ 352 条六品类内容 / 67 个新 workInfo 键 + 双端 20 分钟真人体验 + 专项回归；本地完成，待推送上线） |
+| 当前版本 | **v273**（扩充轮：11 条绑定立绘（12393–12403 共 11 文件，终审剔除 5 张）/ 352 条六品类内容 / 67 个新 workInfo 键 + 双端 20 分钟真人体验 + 专项回归；已推送上线） |
 | 源码主体 | `web/index.html`（30,758,775 B，sha16 `870c459e2d6f0f52`，全部玩法与 UI；v273 新增 352 条角色内容、11 条立绘绑定、67 个新作品/合集档案键） |
 | 立绘 | `web/art/0000.webp` … `web/art/12403.webp`，共 **12,404** 张，编号连续（v273 从 16 张候选终审剔除 5 张、保留 **11 张**并重排为 `12393–12403.webp`，共 589,348 B / min 360；`tools/v273/art_map.json` 11 条逐条含 id/名称/作品/编号/文件名/词条页 URL/原图 URL/原始尺寸/字节数；`tools/v273/rejected_art.json` 5 条剔除记录；全量 12,404 张 PIL 解码 0 坏图） |
 | 档案数据 | `web/data/gachaData.gz`（14,059,578 B / sha16 `56e0653eb2ae2645`，首屏用）+ `gachaData.b64.txt`（回退）；`scrapeData.gz`（1,869,910 B / sha16 `18d17b93c9e3b2fe`）/ `.b64.txt` 进厅后加载（本轮未改） |
 | 立绘缓存 | `web/sw.js`（Service Worker，只缓存 `art/*.webp`，上限 **13000** 条，覆盖 12,404 张立绘；v273；1,838 B / sha16 `341d2c5b7f0c83f3`） |
 | 数据规模 | 条目 **225,561** / 星穹珍藏 **22,762** / 运行时作品 **24,772** / workInfo **3,293**（v273 新增 352 条：漫画 44 / 动画 44 / 电影 40 / 电视剧 56 / 游戏 88 / 名人 80；新增 67 个 workInfo 键；地域 中国大陆 93 / 日本 94 / 欧美及其他 105 / 韩国 46 / 港澳台 14） |
 | 暂无立绘 | v273 绑定 11 条（11/11 绑定 / 来源 / 1:1 对比 / 双端真实浏览器详情通过，min 360）；5 张候选因错配/画质/带字/身份不符剔除；v273 新增 352 条待后续补图（统一显示「暂无立绘 · 程序化档案卡」）；全站 curated 暂无立绘约 11,796 条，统一显示「暂无立绘 · 程序化档案卡」 |
-| 线上状态 | 待推送：本地 index/sw/11 立绘/STATE/CHANGELOG 待 commit 与 push；线上仍为 v272（`https://longheyudawang.github.io/gacha-codex/web/`） |
+| 线上状态 | 已上线：本地 commit `d0b8712`（tree `d7d2f6ea70bbcb4cfdc6af8dbd34ce324450db90`）经 GitHub OAuth + 临时 `.github/workflows/v273-sync.yml` 同步，远端 main / tag `v273` = `b16ea60a7dac7141f759e7b811bf84f4c922562a`（tree 与本地一致，临时 workflow 已自删）；Pages 已生效：线上 `sw.js` v273 / 12,404 / KEEP_MAX 13000，线上 `index.html` 30,758,775 B / sha16 `870c459e2d6f0f52`、`gachaData.gz` `56e0653eb2ae2645`、`scrapeData.gz` `18d17b93c9e3b2fe` 与 11 个新立绘（12393–12403）逐文件哈希与本地一致（`work/v273/live/pull.log`，15 文件 0 mismatch）；`verify_live_fast.py` 线上双端实测 BOOT 24.78 / 23.42 s、DATA 225,561 / 22,762 / 24,772 / resolved 4,446 / miss 0 / addedV273 352 / artBoundV273 11 / artSeenV273 11 / workInfoKeys 3,293，桌面新立绘 祈本里香 875×549（art/12393.webp）、无图新条目 立花投马 占位正常；手机端快测 12393 在 1.6 s 窗口内 w=0（同文件本地双端 artcheck 通过、线上桌面通过、线上文件 sha256 与本地一致），线上 LOG 桌面 1 / 手机 2 均为 Pages 旧立绘 0025 503 触发 `?r=1` 重试，无应用 JS 异常；GitHub API `pages/builds/latest` 未取，改以线上 sw/index/art 哈希与浏览器实测确认；线上地址 `https://longheyudawang.github.io/gacha-codex/web/` |
 
 ## 待办（v273 收工）
 
@@ -40,7 +40,7 @@ STATE:JSON -->
 - [x] 双端 20 分钟真人体验：桌面 1213.0 s / 43 轮 / 78 张截图、手机 1212.6 s / 36 轮 / 73 张截图（`work/v273/exp_desk.log`、`exp_mob.log`、`exp/` 151 张）；`artLocalFail=0`、`artfail=[]`；仅历史旧外链图床 CORS/400/ERR_FAILED 走既有占位回退（桌面 console 10 / fail 37，手机 console 8 / fail 36，无应用 JS 异常）；HOLO 单抽/十连桌面 18.7/19.8 s、手机 15.0/21.9 s（strip=10）；六品类筛选 66–607 ms；新条目 NEWINFO 44/44/40/56/88/80、works 67；筛选/清空/空态/重置/详情/滚动回顶/作品档案/RELOAD（DATA 225561 / 22762 / added 352 / artBound273 11 / artSeen273 11、抽卡记录 12 条保持）正常；无图新条目 立花投马 显示「暂无立绘 · 程序化档案卡」；`artcheck_v273.py` 双端 11/11 实图通过（祈本里香 875×549、伊泽塔 1036×1600、菲涅 494×700、柯尔涅莉雅 400×400、罗伊德 580×828、艾莉 600×846、缇欧 360×766、库罗德 1283×1600、鹈鹕 1280×877、拓跋玉儿 837×1200、佐薙圣 1000×1301）。
 - [x] 专项回归与守卫：`probe_v273.py` total 225561 / added 352 / bound=seen 11 / badbios 0 / curated 22762 / works 24772 / artOk 11 / artBad [] / artMin 360 / pointcloud false / workInfo 3293 / missWork [] / LOGS 0 / FAILS 0；`fixcheck_v273.py all` 双端 newN 352 / cat 44/44/40/56/88/80 / badbio 0 / misswork 0 / pc 0，搜索「重版出来」9 条首位黑泽心 · 重版出来、详情打开、祈本里香 875×549（art/12393.webp）、经典单抽→复位→十连 10 卡；桌面 LOGS 1 / FAILS 1（历史外链 104301101.webp 超时），手机 LOGS 0 / FAILS 3（历史 AniList 外链）；`verify_web.py` 双端 LOG_COUNT 0 / FAIL_COUNT 0；全量 12,404 张 WebP 编号连续、PIL 解码 0 坏图。
 - [ ] 继续补 v273 新增 352 条及历史缺图条目的合规公开立绘（全站 curated 暂无立绘约 11,796 条）。
-- [ ] 待 commit / push / 线上复核后回填线上状态。
+- [x] 已提交并推送上线并完成线上复核：本地 commit `d0b8712`；远端 main / tag `v273` = `b16ea60a7dac7141f759e7b811bf84f4c922562a`（tree 与本地一致，临时 workflow 自删）；线上 15 文件哈希一致（`work/v273/live/pull.log`）；`verify_live_fast.py` 双端 BOOT 24.78 / 23.42 s，DATA 225,561 / 22,762 / 24,772 / addedV273 352 / artBoundV273 11 / artSeenV273 11 / workInfoKeys 3,293，桌面 12393 实图 875×549、立花投马占位正常；文档回填随后同步。
 - [ ] `tools/pack_single.py` 仍待跟随 v210；旧外链图床偶发 400/CORS/503 继续观察。
 
 ## 待办（v272 收工）
