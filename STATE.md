@@ -17,7 +17,7 @@
     "task": "",
     "since": ""
   },
-  "updated": "2026-12-24T05:42:00+08:00"
+  "updated": "2026-12-24T05:56:00+08:00"
 }
 STATE:JSON -->
 
@@ -34,15 +34,15 @@ STATE:JSON -->
 | 立绘缓存 | `web/sw.js`（Service Worker，只缓存 `art/*.webp`，上限 **13000** 条，覆盖 12,496 张立绘；v278；1,838 B / sha16 `3f8b715bcb25d8bb`） |
 | 数据规模 | 条目 **226,709** / 星穹珍藏 **23,910** / 运行时作品 **24,842** / workInfo **3,381**（v278 只补立绘，无内容新增；沿用 v277 数据，未改 `gachaData.gz` / `scrapeData.gz`） |
 | 暂无立绘 | v278 绑定 9 条存量缺图条目（斯图威、夜眼、岩泽麻美、贝尔加德、比利、弗雷迪·莱利、玛琉·拉米亚、芬妮、拉姆蕾萨尔）；9/9 绑定与来源、双端真实浏览器详情与实图加载通过，artOk 9 / artMin 421；全站 curated 暂无立绘约 **13,204 条**（13,213 − 9，统一显示「暂无立绘 · 程序化档案卡」）；全量 12,496 张 PIL 解码 0 坏图、编号 0–12495 连续 |
-| 线上状态 | **v278 构建与本地实测完成，待推送并线上复核**（远端 main 当前仍为 v277 文档回填版 `4edf7d9`） |
+| 线上状态 | **v278 已上线并复核通过**：远端发布提交 / tag `v278` = `13d8c4b0226e126ca402875c84753b5c32cab5c4`，main 最新 = `6295af1019bcaa67798bd4e946943ea6ec6a7ea8`（临时 workflow 已自删）。Pages 生效后 `pull_live.py` 下载线上 index/sw/2 数据包/9 张新立绘共 **13 文件逐字节核对 mismatch 0**（index 31,757,902 B / sw 1,838 B v278 / 9 art 655,428 B）；`verify_live_v278.py`（LIVE_FAST=1，真实 Chromium 双端）桌面 BOOT **19.17 s** / 手机 **17.23 s**，DATA 226,709 / 23,910 / 24,842 / artBoundV278 9 / artSeenV278 9 / resolved 4,446 / miss 0，NEWART 比利 1360×1600（`art/12491.webp`）双端通过、水无灯里 · ARIA 占位正常，两侧 LOGS 0 / FAILED 0；`live_artcheck.py` 真实线上逐条复核桌面 **9/9**、手机 **9/9**（手机首轮 12489 遇 Pages 瞬时 503，重跑 9/9；控制台仅单次 503/404 噪声，无应用 JS 异常），9 张线上截图（`work/v278/liveart/`）已目检。线上地址 `https://longheyudawang.github.io/gacha-codex/web/` |
 
 ## 待办（v278 收工）
 
 - [x] 立绘（本轮唯一任务）：按用户「现在这轮只补立绘」执行；`tools/artfill/collect_moe.py --pool all --limit 5200 --tried --threads 24 --tag v278old --inv ../work/v277/inventory.json`（595 s）→ tried_skip 9,875 / pool 3,421 / 476 候选（verified 66 / with_flags 421）；生成 `work/v278/sheets/rev_01..13.jpg` 与 ver/nocjk/cjk/rem 等 30 余张 4×3 接触表逐条目检，再对 9 条终选做 1:1 放大复核；剔除大量同名错配（词条页作品不符）、动画截图、游戏 UI/人物设定卡、封面/漫画对白、带文字宣传卡（含毛公鼎背景书法、恩雅水印、切尔诺 logo）、群像、低清与非官方同人；终审 **9 张**写入 `web/art/12487.webp … 12495.webp`（655,428 B / min 短边 421）：斯图威（恶搞之家）、夜眼（我的英雄学院）、岩泽麻美（Angel Beats!）、贝尔加德（黎之轨迹）、比利（绝区零）、弗雷迪·莱利（第五人格）、玛琉·拉米亚（机动战士高达SEED）、芬妮（尘白禁区）、拉姆蕾萨尔（罪恶装备：奋战）；全部为萌娘百科公开词条主图，`tools/v278/art_map.json` 含逐条词条页 URL、原图 URL、文件名、尺寸与字节；`artIdx 12487→12496`、`__V278_ART_BOUND__=9` / `__V278_ART_SEEN__=9`，`sw.js` 同步 v278 / 12,496 / KEEP_MAX 13000；零 AI 生图/重绘/二创；全量 12,496 张 PIL 解码 0 坏图、编号 0–12495 连续。
 - [x] bug 修复清单：本轮无应用级 bug；`probe_v278.py` LOGS 0 / FAILS 0；`artcheck_v278.py` 真实 Chromium 桌面 9/9、手机 9/9、双端 LOGS 0，9 张新立绘详情均加载对应 `art/12487–12495.webp` 且截图目检；`verify_web.py` 双端 LOG_COUNT 0 / FAIL_COUNT 0。
 - [x] 专项回归与守卫：`probe_v278.py` total 226,709 / bound=seen 9 / boundItems 9 / artOk 9 / artBad [] / artMin 421 / curated 23,910 / works 24,842 / workInfo 3,381 / pointcloud false / LOGS 0 / FAILS 0；`artcheck_v278.py` 桌面 9/9、手机 9/9 LOGS 0，截图 desk_12487/12488/12491/12494/12495 与 mob_12487/12488/12494 已目检；`check_state.py` fails=0 / warns=0。
-- [ ] 文档与本地提交：STATE.md / CHANGELOG.md 更新为 v278 数字与名单。
-- [ ] 提交并推送 v278 至 GitHub main / tag `v278`，等 Pages 构建后 `pull_live.py` 逐字节核对 + `verify_live` 双端复核。
+- [x] 文档与本地提交：STATE.md / CHANGELOG.md 更新为 v278 数字与名单；本地业务提交 `c5fcf13`（tree 与远端发布提交一致）。
+- [x] 提交并推送 v278 至 GitHub main / tag `v278`：远端发布提交 `13d8c4b0226e126ca402875c84753b5c32cab5c4`（tag `v278`），临时 workflow 自删提交 `6295af1019bcaa67798bd4e946943ea6ec6a7ea8`；Pages 生效后 13 文件逐字节 mismatch 0；`verify_live_v278.py` 双端 BOOT 19.17 / 17.23 s、artBoundV278 9 / artSeenV278 9、NEWART 比利 1360×1600、双端 LOGS 0 / FAILED 0；`live_artcheck.py` 桌面 9/9、手机 9/9（首轮 12489 即时 503 后重跑通过）；无未推送业务改动。
 - [ ] 持续待办：继续补其余 13,204 条 curated 缺图（本轮扫描 3,421 条未尝试池仅 9 条通过终审，主要因大量同名错配、带字/截图/UI/封面/群像/非官方）；`tools/pack_single.py` 仍待跟随 v210；历史旧外链图床偶发 400/404/429/503/CORS 走既有占位回退。
 
 ## 待办（v277 收工）
