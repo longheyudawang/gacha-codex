@@ -203,10 +203,11 @@ def main():
     ap.add_argument('--pool', default='new', choices=['new', 'all'])
     ap.add_argument('--threads', type=int, default=8)
     ap.add_argument('--tag', default='v274')
+    ap.add_argument('--inv', default=INV)
     a = ap.parse_args()
     outdir = '/home/user/Doubao/chats/38460879645333506/work/artfill/%s/' % a.tag
     os.makedirs(outdir + 'staging', exist_ok=True); os.makedirs(outdir + 'sheets', exist_ok=True)
-    inv = json.load(open(INV, encoding='utf-8'))['missing']
+    inv = json.load(open(a.inv, encoding='utf-8'))['missing']
     bound_ids, bound_imgs = set(), set()
     for mp in glob.glob(ROOT + 'tools/*/art_map.json') + glob.glob(ROOT + 'tools/artfill/*/art_map.json'):
         try:
