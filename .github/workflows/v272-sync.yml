@@ -1,0 +1,22 @@
+name: v272-sync
+on:
+  workflow_dispatch:
+jobs:
+  sync:
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - name: Download and apply v272 bundle
+        run: |
+          curl -fsSL -o /tmp/v272.tar.gz 'https://aka.doubaocdn.com/s/IHUY2Mhzgg'
+          tar -xzf /tmp/v272.tar.gz
+          rm -f .github/workflows/v272-sync.yml
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add -A
+          git commit -m 'v272: 16 art bindings + 307 six-category entries (56 new workInfo keys) + dual-device 20min UX'
+          git push origin HEAD:main
