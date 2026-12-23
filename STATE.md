@@ -30,7 +30,7 @@ STATE:JSON -->
 | 立绘缓存 | `web/sw.js`（Service Worker，只缓存 `art/*.webp`，上限 **12700** 条，覆盖 12,135 张立绘；v267） |
 | 数据规模 | 条目 **223,608** / 星穹珍藏 **20,809** / 运行时作品 **24,478**（v267 新增 316 条：漫画 32 / 动画 32 / 电影 38 / 电视剧 36 / 游戏 68 / 名人 110；workInfo 2,955→2,982 键 = 27 个新键；地域 日本 101 / 中国大陆 88 / 欧美及其他 97 / 韩国 20 / 港澳台 10） |
 | 暂无立绘 | v267 绑定 24 条（24/24 绑定 / 来源 / `Image()` 通过，min 660×563；12123/12134 空槽）；v267 新增 316 条待后续补图（统一显示「暂无立绘 · 程序化档案卡」）；全站 curated 暂无立绘约 10,372 条（10,080 − 24 + 316），统一显示「暂无立绘 · 程序化档案卡」 |
-| 线上状态 | **待部署**：本地 main 尚未同步远端，GitHub Pages 仍为 v266；本地双端 `verify_web.py` LOG/FAIL 0，BOOT 桌面 20.16 s / 手机 17.47 s；`probe_v267.py` 24/24 artOk、badBio []、missingWork []；线上地址 `https://longheyudawang.github.io/gacha-codex/web/` |
+| 线上状态 | **已上线**：远端 main / tag v267 = `23202c16d0cd`（tree `d32599788573c202e2c17c38ac176654292edcf0` 与本地一致，临时 workflow `v267-sync.yml` 已自删、raw 404）；Pages 构建完成（线上 `web/sw.js` v267 / 12,135）；`verify_live.py` 双端 LOG_COUNT 0 / FAIL_COUNT 0、DATA total 223,608 / curated 20,809 / works 24,478 / addedV267 316 / artBoundV267 24 / artSeenV267 24 / workInfoKeys 2,982 / resolved 4,446 / miss 0，BOOT 桌面 18.21 s / 手机 17.39 s（Pages 偶发 503 已重跑取得干净结果），CODEX/DETAIL 420×588 初音未来 ok，截图已目检（`work/v267/verify_live_final.log`、`verify_live_mob.log`、`work/shots/live_*`）；线上地址 `https://longheyudawang.github.io/gacha-codex/web/` |
 
 ## 待办（v267 收工）
 
@@ -39,6 +39,7 @@ STATE:JSON -->
 - [x] 六品类内容 316 条 + 27 个新作品 workInfo 键注入（0 重名 / 0 重复 bio / bio 60–80 字；游戏 68 / 名人 110；日本 101 / 中国大陆 88 / 欧美及其他 97 / 韩国 20 / 港澳台 10）。
 - [x] 修复注入块变量重复声明：v267 art 块误用 `__V266_ART__` 导致页面 `Identifier '__V266_ART__' has already been declared` 无法启动，已改为 `__V267_ART__` / `__V267_ART_BOUND__` / `__V267_ART_SEEN__`，BOOT 恢复 20.16 s，双端回归 0 console error。
 - [x] `probe_v267.py` 24/24 artOk（artOk 24 / artBad []）、newItems 316、missingWork []、badBio []、LOGS 0 / FAILS 1（历史 raw.githubusercontent 外链）；`fixcheck.py` 双端经典单抽→复位→十连 10 卡、作品精确搜索《四叶妹妹！》1/1、徽标不重叠、详情导航在视口内、零 console error；`verify_web.py` 双端 LOG_COUNT 0 / FAIL_COUNT 0（BOOT 桌面 20.16 s / 手机 17.47 s）。
+- [x] 已推送上线并复核：远端 main/tag v267 = `23202c16d0cd`，Pages 生效（sw.js v267），线上双端 LOG/FAIL 0，BOOT 桌面 18.21 s / 手机 17.39 s；docs 回填同步后完成。
 - [ ] 继续补 v267 新增 316 条以及 v266 新增 329 条的合规公开立绘。
 - [ ] 全站仍约 10,372 条 curated 暂无立绘（程序化档案卡），下一轮继续按公开词条主图逐条目检补齐。
 - [ ] `tools/pack_single.py` 仍待跟随 v210；旧外链图床偶发 400/404/503 继续观察。
@@ -106,7 +107,7 @@ STATE:JSON -->
 - **作品内容增量**：新增 **316 条**：漫画 32 / 动画 32 / 电影 38 / 电视剧 36 / 游戏 68 / 名人 110；地域 日本 101（31.96%）/ 中国大陆 88（27.85%）/ 欧美及其他 97（30.70%）/ 韩国 20 / 港澳台 10，五地均非零，三类均 ≥79（316/4）。**新增 27 个 workInfo 键（2,955→2,982）**：漫画 6（四叶妹妹！、白熊咖啡厅、高分少女、粗点心战争、NANA、擅长捉弄的高木同学）｜动画 4（少女☆歌剧 Revue Starlight、Princess Principal、SK8 the Infinity、大都会）｜电影 3（阿拉伯的劳伦斯、切腹、怪谈）｜电视剧 1（暗黑）｜游戏 6（火焰纹章 Engage、塞尔达传说 缩小帽、宝可梦 黑/白、超时空之轮、龙腾世纪：起源、上古卷轴5）｜名人合集 7（中国现当代文学名家、中国影视舞台名家、中国音乐体育名家、港台文艺名家、日本电影与舞台名家、韩国电视剧戏骨、欧美戏剧与银幕名家）。另对镖人、蝙蝠侠、鬼灭之刃、进击的巨人、咒术回战、哪吒之魔童降世、蜘蛛侠：平行宇宙、七武士、罗生门、让子弹飞、霸王别姬、教父、肖申克的救赎、星际穿越、半泽直树、请回答1988、琅琊榜、甄嬛传、权力的游戏、绝命毒师、老友记、鸣潮、原神、崩坏：星穹铁道、明日方舟、黑神话：悟空、最终幻想7、蔚蓝档案、死亡搁浅、赛博朋克2077、荒野大镖客：救赎2等既有作品补角。名人 110 位只写公开职业成就、代表作与风格；稀有度按 v181 规则，未改既有条目。
 - **测试与性能**：`verify_web.py` 双端 LOG_COUNT 0 / FAIL_COUNT 0，DATA 223,608 / 20,809 / 24,478 / artTok 12,318，ART_RESOLVED 4,446 / MISS 0，CODEX/DETAIL 420×588 ok；**BOOT 桌面 20.16 s**（1594→4025→4250→6185→10478→10559→20130）、**手机 17.47 s**（1461→2930→3185→4958→9438→9597→17438）；`probe_v267.py` BOOT 21.36 s、newItems 316 / artOk 24 / artBad [] / missingWork [] / badBio [] / LOGS 0；`fixcheck.py` 双端单抽→复位→十连 10 卡、作品搜索《四叶妹妹！》1/1、徽标 overlap=false、详情导航在视口内、errCount 0；index 28,756,493 → **29,021,335 B**（+264,842 B / +0.25 MB < 1 MB，sha16 `f55e60411f735962`）。
 - **待补资源与原因**：v267 新增 316 条暂无合规立绘（程序化档案卡）；全站 curated 暂无立绘约 10,372 条；12123/12134 空槽未绑定（棋盘格 / 气泡文字），538 条候选未入选/剔除；历史旧外链图床偶发 400/CORS、`tools/pack_single.py` 未跟随 v210 继续保留待办。
-- **提交与线上状态**：待提交/部署后回填。
+- **提交与线上状态**：本地 commit `345560e`（tag `v267`）；经 GitHub OAuth + 临时 `.github/workflows/v267-sync.yml` 同步，远端 main / tag v267 = `23202c16d0cd`（tree `d32599788573c202e2c17c38ac176654292edcf0` 与本地一致，临时 workflow 已自删，raw 404）；Pages 构建完成（线上 `web/sw.js` v267、DATA total 223,608 / curated 20,809 / works 24,478 / addedV267 316 / artBoundV267 24 / artSeenV267 24 / workInfoKeys 2,982）；`verify_live.py` 双端 LOG_COUNT 0 / FAIL_COUNT 0（BOOT 桌面 18.21 s / 手机 17.39 s，截图已目检）。docs 回填随后经 docs sync 提交远端。
 
 ## 二·五十三、v266 本轮做了什么（expand-round-v266：20 张绑定立绘（12088–12108，12095 空槽） + 329 条六品类内容 / 31 个新 workInfo 键 + 双端 20 分钟真人体验）
 
