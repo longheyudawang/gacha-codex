@@ -13,9 +13,9 @@
   "curated": 26529,
   "works": 25110,
   "lock": {
-    "owner": null,
-    "task": null,
-    "since": null
+    "owner": "codex-v287",
+    "task": "v287 六品类扩充 + 补立绘 + 双端回归/体验",
+    "since": "2026-12-24T22:01:17+08:00"
   },
   "updated": "2026-12-24T20:53:00+08:00"
 }
