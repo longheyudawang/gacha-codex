@@ -13,9 +13,9 @@
   "curated": 26836,
   "works": 25153,
   "lock": {
-    "owner": null,
-    "task": null,
-    "since": null
+    "owner": "codex-v288",
+    "task": "v288 六品类扩充、双端体验与合规立绘回归",
+    "since": "2026-12-25T00:05:00+08:00"
   },
   "updated": "2026-12-24T22:46:00+08:00"
 }
