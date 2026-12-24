@@ -34,7 +34,7 @@ STATE:JSON -->
 | 立绘缓存 | `web/sw.js`（Service Worker，只缓存 `art/*.webp`，上限 **13100** 条，覆盖 12,526 张立绘；v281；1,838 B / sha16 `18426abf9b8ea66f`） |
 | 数据规模 | 条目 **227,784**（+445）/ 星穹珍藏 **24,985**（+445）/ 运行时作品 **24,915**（+20）/ workInfo **3,472**（+24） |
 | 暂无立绘 | 全站 curated 暂无立绘约 **14,249 条**（14,262 − 13，统一显示「暂无立绘 · 程序化档案卡」）；v281 新增 445 条中 13 条已配合规公开立绘、432 条暂缺；全量 12,526 张 PIL 解码 0 坏图、编号 0–12525 连续 |
-| 线上状态 | **v281 本地构建与全部本地验证已完成，推送与线上复核进行中**；上一版 v280 仍在线上（远程提交 `51384e2`，tag `v280`） |
+| 线上状态 | **v281 已上线**：GitHub Pages 已发布（业务提交 `f93a9fa`，tag `v281`；临时 workflow 提交 `a2251c6` 已随 force push 移除；文档回填提交为远端 main 最终 HEAD）。线上 `web/index.html` 32,643,065 B / sha16 `edbdd85cd61c80cd`、`sw.js` 1,838 B / sha16 `18426abf9b8ea66f` 及 13 张新立绘 `art/12513–12525.webp` 均与本地逐字节一致；真网络 `verify_live_v281.py` 桌面 BOOT **22.24 s** / 手机 **22.20 s**，DATA 227,784 / 24,985 / 24,915 / addedV281 445 / artBoundV281=artSeenV281 13 / workInfo 3,472，ART_RESOLVED 4,446 / MISS 0；「飞霄 · 崩坏：星穹铁道」`12516.webp` 1600×1600 双端 ok，「奥斯卡 · 铁皮鼓」占位正常，desk/mob LOG_COUNT 0 / FAIL_COUNT 0；`live_artcheck.py` 线上桌面 13/13（1 次边缘 503 瞬态）、手机 13/13 LOGS 0 |
 
 ## 待办（v281 收工）
 
@@ -45,7 +45,7 @@ STATE:JSON -->
 - [x] 内容增量：新增 **445 条**（≥300，达标）：漫画 42 / 动画 36 / 电影 44 / 电视剧 28 / 游戏 110（≥60）/ 名人 185（≥80）；地域 日本 143（32.13%）/ 中国大陆 131（29.44%）/ 欧美及其他 122（27.42%）/ 港澳台 27（6.07%）/ 韩国 22（4.94%），五类非零且三类 ≥1/4；bio 60–120 字、445 条逐条不同、0 重名、0 缺 workInfo。新增 24 个 workInfo 键（3,448→3,472）：9 名人合集 + 15 作品/合集；条目 227,339→227,784、星穹珍藏 24,540→24,985、运行时作品 24,895→24,915。
 - [x] 专项回归与守卫：`probe_v281.py` total 227,784 / newN 445 / added 445 / artBound=artSeen 13 / curated 24,985 / works 24,915 / workInfo 3,472 / newWorks 96 / cats 42/36/44/28/110/185 / badbio 0 / dupNames 0 / missingWork [] / pointcloud false / LOGS 0 / FAILS 0；`artcheck_v281.py` 桌面 13/13、手机 13/13 LOGS 0；`quickcheck_v281.py` 双端经典十连 10 卡 + 搜索「仙道彰」2 卡 + LOGS 0 / FAILS 0；`verify_web.py` 双端 LOG_COUNT 0 / FAIL_COUNT 0，DATA 227,784 / 24,985 / 24,915 / artTok 12,617，ART_RESOLVED 4,446 / MISS 0，BOOT 桌面 22.86 s（`__T__`: start 1596→dl 1596→b64 1596→unzip 3857→jsonLen 31797822→parse 4116→archive 6416→loop 12127→map 12281→ready 22721）/ 手机 20.80 s（1536→1536→1536→3843→31797822→4029→6239→12235→12325→20768）；A/B v280 最优 23.82 s vs v281 最优 22.72 s，无倒退；全量 12,526 张 PIL 解码 bad 0。
 - [ ] 待补资源与原因：v281 新增 445 条中 432 条暂无合规立绘（统一程序化档案卡）；全站 curated 暂无立绘约 14,249 条；本轮 76 候选仅 13 条通过终审，其余因同名错配、同人、带字/宣传卡/logo、漫画封面/对白、群像、真人截图或非官方剔除；历史旧外链图床偶发 400/404/403/503/CORS 走既有占位回退；`tools/pack_single.py` 仍待跟随 v210。
-- [ ] 提交并推送 v281 上线并完成线上复核：进行中（推送后回填提交号、tag、线上 sha、verify_live 与 live_artcheck 结果）。
+- [x] 提交并推送 v281 上线并完成线上复核：业务提交 `f93a9fa` 已推送为远端 main / tag `v281`（临时同步 workflow `a2251c6` 已随 force push 移除），文档回填提交为远端 main 最终 HEAD。Pages 生效后线上 index/sw/13 张新立绘逐字节与本地一致（sha16 `edbdd85cd61c80cd` / `18426abf9b8ea66f`）；真网络 `verify_live_v281.py` 桌面 BOOT 22.24 s / 手机 22.20 s，addedV281 445 / artBound=artSeen 13，ART_RESOLVED 4,446 / MISS 0，飞霄 12516 1600×1600 双端 ok、铁皮鼓占位正常、双端 LOG_COUNT 0 / FAIL_COUNT 0；线上 `live_artcheck.py` 桌面 13/13（LOGS 1 边缘 503 瞬态）、手机 13/13 LOGS 0。线上地址 https://longheyudawang.github.io/gacha-codex/web/ ，仓库 https://github.com/longheyudawang/gacha-codex ，无未推送改动。
 
 ## 待办（v280 收工）
 
