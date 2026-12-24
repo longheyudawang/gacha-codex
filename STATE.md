@@ -13,9 +13,9 @@
   "curated": 27143,
   "works": 25204,
   "lock": {
-    "owner": null,
-    "task": null,
-    "since": null
+    "owner": "codex-v289",
+    "task": "v289 扩充与体验轮",
+    "since": "2026-12-25T01:20:00+08:00"
   },
   "updated": "2026-12-25T01:10:00+08:00"
 }
