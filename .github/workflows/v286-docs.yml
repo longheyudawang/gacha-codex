@@ -1,0 +1,31 @@
+name: v286-docs
+on:
+  push:
+    branches: [main]
+    paths:
+      - '.github/workflows/v286-docs.yml'
+permissions:
+  contents: write
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - name: Apply v286 docs
+        run: |
+          set -euo pipefail
+          curl -L --fail --retry 5 --retry-delay 3 -o /tmp/v286docs.tgz "https://aka.doubaocdn.com/s/tlXfBQV0nu"
+          tar -xzf /tmp/v286docs.tgz -C .
+          git config user.name "gacha-bot"
+          git config user.email "gacha-bot@users.noreply.github.com"
+          git add STATE.md CHANGELOG.md
+          git commit -m "docs(v286): 回填线上实测、6张新立绘核对与体验结果 [skip ci]"
+          git push origin HEAD:main
+      - name: Remove temp workflow
+        run: |
+          set -euo pipefail
+          git rm .github/workflows/v286-docs.yml
+          git commit -m "chore: 删除 v286 临时文档 workflow [skip ci]"
+          git push origin HEAD:main
