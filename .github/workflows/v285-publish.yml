@@ -1,0 +1,28 @@
+name: v285-publish
+on: push
+permissions:
+  contents: write
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - name: Download bundle
+        run: curl -L --retry 5 --retry-delay 2 -o /tmp/v285.tgz "https://aka.doubaocdn.com/s/m1bTWHSLrC"
+      - name: Apply and push
+        run: |
+          tar -xzf /tmp/v285.tgz -C .
+          git config user.name "gacha-bot"
+          git config user.email "gacha-bot@users.noreply.github.com"
+          git add -A
+          if git diff --cached --quiet; then echo "no changes"; else git commit -m "v285: 六品类扩充307条 / 54新作品合集档 + 11条绑定立绘（12571-12581）[skip ci]"; fi
+          git tag -f v285
+          git push origin HEAD:main
+          git push -f origin refs/tags/v285
+      - name: Remove workflow
+        run: |
+          git rm -f .github/workflows/v285-publish.yml
+          git commit -m "chore: 删除 v285 临时发布 workflow [skip ci]" || true
+          git push origin HEAD:main || true
