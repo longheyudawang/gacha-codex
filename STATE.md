@@ -13,9 +13,9 @@
   "curated": 27450,
   "works": 25265,
   "lock": {
-    "owner": null,
-    "task": null,
-    "since": null
+    "owner": "doubao-v290",
+    "task": "v290 六品类扩充+立绘补齐+回归",
+    "since": "2026-12-25T04:00:00+08:00"
   },
   "updated": "2026-12-25T03:15:00+08:00"
 }
