@@ -34,7 +34,7 @@ STATE:JSON -->
 | 立绘缓存 | `web/sw.js`（Service Worker，只缓存 `art/*.webp`，上限 **13200** 条，覆盖 12,603 张立绘；v288；1,838 B / sha16 `acf838c0055eda6b`） |
 | 数据规模 | 条目 **229,942**（+307）/ 星穹珍藏 **27,143**（+307）/ 运行时作品 **25,204**（+51）/ workInfo **3,814**（+61） |
 | 暂无立绘 | 全站 curated 暂无立绘约 **16,330 条**（注入后盘点 16,340 − 10 配图）；v288 新增 307 条中 10 条已配立绘、297 条暂缺（统一显示「暂无立绘 · 程序化档案卡」）；10 张新图 PIL 解码 0 坏图、编号 0–12602 连续 |
-| 线上状态 | **待推送 / 待线上复核**（本地最终状态：index 34,549,461 B / sha16 `9d7340cef08ebc9a`、sw 1,838 B / sha16 `acf838c0055eda6b`；推送并 Pages 构建完成后回填） |
+| 线上状态 | **已上线并复核**（main `1fcbe2f` / tag `v288`；线上 index 34,549,461 B / sha16 `9d7340cef08ebc9a`、sw 1,838 B / sha16 `acf838c0055eda6b`、gachaData.gz `56e0653eb2ae2645`、scrapeData.gz `18d17b93c9e3b2fe`；线上 10/10 新立绘双端命中，桌面/手机 `verify_live` 数据 total 229,942 / curated 27,143 / works 25,204 / addedV288 307 / artBound=artSeen=10 / workInfoKeys 3,814；BOOT 桌面 52.03s（叠加 Pages 边缘 503 重试）、手机 24.32s；`live_artcheck` 桌面 10/10 LOGS 0、手机 10/10（首次落地 503 重试 + 外部噪音 2 条）） |
 
 ## 待办（v288 收工）
 
