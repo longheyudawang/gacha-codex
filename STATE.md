@@ -13,9 +13,9 @@
   "curated": 28121,
   "works": 25431,
   "lock": {
-    "owner": null,
-    "task": null,
-    "since": null
+    "owner": "doubao-v292",
+    "task": "v292 六品类扩充+立绘补齐+20分钟双端体验+回归",
+    "since": "2026-12-25T07:20:00+08:00"
   },
   "updated": "2026-12-25T07:05:00+08:00"
 }
