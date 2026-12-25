@@ -13,8 +13,8 @@
   "curated": 32309,
   "works": 26169,
   "lock": {
-    "owner": null,
-    "at": null
+    "owner": "main-v304",
+    "at": "2026-12-26T07:45:48+08:00"
   },
   "updated": "2026-12-26T07:00:00+08:00"
 }
