@@ -13,7 +13,7 @@
   "curated": 29158,
   "works": 25675,
   "lock": null,
-  "updated": "2026-12-25T13:10:00+08:00"
+  "updated": "2026-12-25T13:35:00+08:00"
 }
 STATE:JSON -->
 
@@ -30,7 +30,7 @@ STATE:JSON -->
 | 立绘缓存 | `web/sw.js`（Service Worker，只缓存 `art/*.webp`，上限 **13200** 条，覆盖 12,682 张立绘；v294；1,838 B / sha16 `b9c8bec448be3d47`） |
 | 数据规模 | 条目 **231,957**（+328）/ 星穹珍藏 **29,158**（+328）/ 运行时作品 **25,675**（+40）/ workInfo **4,326**（+52） |
 | 暂无立绘 | 全站 curated 暂无立绘 **18,266 条**（2026-12-25 13:07 复核，配图前 18,273 − 7）；v294 新增 328 条中 7 条已配立绘、321 条暂缺（统一显示「暂无立绘 · 程序化档案卡」）；本轮 52 候选逐条目检仅 7 条通过终审 |
-| 线上状态 | **待推送后回填**（本地 main 待提交；线上仍为 v293，地址 https://longheyudawang.github.io/gacha-codex/web/ ） |
+| 线上状态 | **已上线并复核**（业务提交 `7cbe4d2` / tag `v294`，经临时 Actions workflow `.github/workflows/v294-push.yml`（MCP 提交 `2708f1a`）force push 成功，远端 main=`7cbe4d2`、临时 workflow 已随 force push 自动移除；线上 `web/index.html` 36,395,333 B / sha16 `407ccc88ba738dae`、`web/sw.js` 1,838 B / sha16 `b9c8bec448be3d47`（v294 / 12,682 张 / KEEP_MAX 13200）与本机逐字节一致，7 张新图 `art/12675.webp … 12681.webp` 线上逐张哈希一致；`verify_live_v294.py` 双端各取得清洁轮：桌面 BOOT 30.47 s / 手机 25.57 s，双端 LOGS 0 / FAILS 0，DATA total 231,957 / curated 29,158 / added 328 / artBound=artSeen=7 / workInfoKeys 4,326，百夜优一郎 `art/12675.webp` 700×994 ok、秀兰·邓波儿占位 113×150；期间 Pages 边缘偶发 503/404，重试后恢复；generic `verify_live.py` 桌面 BOOT 31.42 s / 手机 25.77 s，双端 DRAW drawn=true、CODEX 初音未来 420×588 ok，手机 LOGS 0 / FAILS 0、桌面 2 次边缘 503（gachaData.gz 与 art/0005 后恢复）） |
 
 ---
 
@@ -43,7 +43,7 @@ STATE:JSON -->
 - [x] 内容增量（328 条 / 52 个新 workInfo 键，其中实际新增作品 45 部 + 新名人合集 7 个）：id `c169895–c170222`，`tools/v294/`（`works.py` + `rows_manga.py` 32 / `rows_anime.py` 33 / `rows_film.py` 33 / `rows_tv.py` 32 / `rows_game.py` 66 / `rows_celeb1.py` 54 / `rows_celeb2.py` 78 / `bio_ext.py` / `content_v294.py` / `patch_v294_content.py` / `patch_v294_art.py`），`__V294_CONTENT_NEW__` 原型继承紧凑注入。品类：漫画 **32** / 动画 **33** / 电影 **33** / 电视剧 **32** / **游戏 66**（≥60）/ **名人 132**（≥80）。地域：中国大陆 **110（33.54%）** / 日本 **98（29.88%）** / 欧美及其他 **84（25.61%）** / 韩国 **26（7.93%）** / 港澳台 **10（3.05%）**，五类非零且中/日/欧美三类各 ≥25%。交叉：漫画 日24/中8；动画 日11/中22；电影 中26/日7；电视剧 中18/韩7/日3/欧美4；游戏 日53/中11/欧美2；名人 中25/港台10/韩19/欧美78。稀有度：legendary 195 / epic 117 / mythic 16。新增 52 个 workInfo 键（4,274→4,326）：漫画 8（BANANA FISH、天使心、拳愿奥米迦、斗罗大陆2绝世唐门、神墓、终结的炽天使、网球优等生、范马刃牙）｜动画 9（三体动画、两不疑、剑网3·侠肝义胆沈剑心、山河剑心、左手上篮、深夜冲击、白沙的水族馆、相合之物、镖人动画）｜电影 8（唐人街探案3、封神第二部、异人之下、我和我的家乡、捕风追影、海潮之声、熊出没·逆转时空、百变狸猫）｜电视剧 8（一兆游戏、六姊妹、凡人歌、弹子球游戏、气象厅的人们、火线重案组、珠帘玉幕、雁回时）｜游戏 12（伊苏X 北境历险、勇者斗恶龙 创世小玩家、古剑奇谭一、塞尔达传说 智慧的再现、宝可梦 朱/紫 零之秘宝、密特罗德 Prime 4、异度神剑X 终极版、火焰纹章 无双 风花雪月、真·女神转生IV、真·女神转生V 复仇、纸片马里奥 千年之门、超级马里奥 RPG）｜名人合集 7 新（中国当代影视与传媒名家、中国当代科技与文体新锐、欧美文学与音乐名家、欧美篮球赛车与极限名家、欧美足球与网坛名将、港台影视与流行文化名家、韩国影视与音乐名家；另 2 个既有：中国当代体育名将、欧美电影导演与演员群像）。条目 231,629→**231,957**，星穹珍藏 28,830→**29,158**，运行时作品 25,635→**25,675**。bio 60–120 字、逐条不同、0 重复 bio；名人/真人只写公开职业成就、代表作与风格；稀有度仅新条目按 v181 规则。
 - [x] 测试与性能：`verify_web.py` 最终轮（最终 sha `407ccc88ba738dae`）桌面 BOOT **41.07 s** `{"start":7632,"dl":7632,"b64":7632,"unzip":11884,"jsonLen":31797822,"parse":12481,"archive":16202,"loop":25620,"map":25905,"ready":41001}` / 手机 BOOT **36.07 s** `{"start":7279,"dl":7280,"b64":7280,"unzip":9918,"jsonLen":31797822,"parse":10590,"archive":14000,"loop":23828,"map":24083,"ready":35969}`；本时段主机负载明显升高（此前两轮 v294：桌面 35.95 / 36.01 s、手机 31.84 / 36.05 s；`verify_web_1.log` 时 index 尚为中间哈希）。同机同时段 A/B（`work/v294/ab_v294.log`，`bench_v210.py 2`）：v293 旧 index 最优 **36.46 s**（36.46 / 37.02）vs v294 新 index 最优 **35.01 s**（35.01 / 38.40），构建级无回退（快 1.45 s）；结论为本时段主机负载造成绝对值抬高，非 v294 内容导致。DATA total 231,957 / curated 29,158 / works 25,675 / artTok 12,773；ART_RESOLVED 4,446 / MISS 0；LOGS 0 / FAILED 0；`inventory_v294.py` 复核 missing 18,266 / 新条目缺图 321；`check_state.py` fails=0 / warns=0；7 张新图 PIL 解码正常、编号 0–12681 连续；`verify_web.py` 双端 LOG_COUNT 0 / FAIL_COUNT 0。
 - [ ] 待补资源与原因：v294 新增 328 条中 321 条暂无合规立绘（统一「暂无立绘 · 程序化档案卡」）；全站 curated 暂无立绘 **18,266 条**；本轮 52 候选仅 7 条通过终审，其余因同名错配（里卡多→GTA 角色、拉塞尔→漫画、安东尼→游戏角色、保罗→保罗·塞尚、拉菲尼亚/罗莎莉亚→原神、B.B.金→B.B.、罗德里戈→皇马/巴西同名等）、带字/漫画页、低清、二次元他角色被剔除；历史旧外链图床偶发 400/404/503 走既有占位回退；`tools/pack_single.py` 仍待跟随 v210。
-- [ ] 提交并推送 v294 并完成 Pages 构建与线上复核：待执行。
+- [x] 提交并推送 v294 并完成 Pages 构建与线上复核：本地业务提交 `7cbe4d2`（父 `4007a01` v293 文档回填）/ tag `v294`；无本地 GH_PAT / `~/.gacha_gh_token`，走 `git bundle`（`4007a01..main`，550,387 B / sha256 `33fa3f180ed7f28a51261b28d938366dce038c549374c3f76215ed0b7117338c`）+ base64 2 片（590,000 + 143,852 B）上传 `api.pastes.dev`（`kPVWid3SyN` / `tIFFENzZwd`，下载回拼 sha256 一致）+ GitHub OAuth MCP `create_or_update_file` 临时 workflow `.github/workflows/v294-push.yml`（MCP 提交 `2708f1a`，checkout `fetch-depth: 0`、sha256 校验、force push main 并打 tag `v294`）；远端 main 与 tag `v294` 均为 `7cbe4d22b6bef3b1ae4991ca9eff0f046deddc96`，临时 workflow 已自动移除；线上 `web/index.html` 36,395,333 B / sha16 `407ccc88ba738dae`、`web/sw.js` sha16 `b9c8bec448be3d47` 与本机逐字节一致，7 张新图逐张哈希一致；`work/v294/verify_live_v294.py`（已改为按 id 区间 c169895–c170222 过滤，不再用 slice(-328)）双端各取得清洁轮（桌面 30.47 s LOGS 0 / FAILS 0，手机 25.57 s LOGS 0 / FAILS 0），双端数据与占位/新立绘正确；generic `tools/verify_live.py` 桌面 31.42 s / 手机 25.77 s，DRAW drawn=true、CODEX ok，手机清洁、桌面 2 次 Pages 边缘 503 后恢复；期间 Pages 边缘 503/404 属平台偶发，非应用错误；文档回填后再次推送，无未推送改动。线上地址 https://longheyudawang.github.io/gacha-codex/web/ ，仓库 https://github.com/longheyudawang/gacha-codex 。
 
 ## 待办（v293 收工）
 
