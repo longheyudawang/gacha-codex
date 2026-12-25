@@ -5,15 +5,15 @@
 
 <!-- STATE:JSON
 {
-  "version": 300,
-  "codename": "expand-round-v300",
+  "version": 301,
+  "codename": "expand-round-v301",
   "index_sha256_16": "7207bb3c009a48ea",
   "art_count": 12828,
   "entries": 234117,
   "curated": 31318,
   "works": 26013,
   "lock": {"owner": null, "at": "2026-12-26T08:00:00+08:00"},
-  "updated": "2026-12-26T09:12:00+08:00"
+  "updated": "2026-12-26T17:10:00+08:00"
 }
 STATE:JSON -->
 
