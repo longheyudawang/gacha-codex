@@ -12,7 +12,7 @@
   "entries": 232708,
   "curated": 29909,
   "works": 25786,
-  "lock": {"owner": null, "task": null, "at": "2026-12-25T17:05:00+08:00"},
+  "lock": {"owner": "main-v297", "task": "v297 六品类扩充 + 立绘 + 体验复核", "at": "2026-12-25T17:25:00+08:00"},
   "updated": "2026-12-25T17:05:00+08:00"
 }
 STATE:JSON -->
