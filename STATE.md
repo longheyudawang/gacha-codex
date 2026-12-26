@@ -12,7 +12,10 @@
   "entries": 236627,
   "curated": 33828,
   "works": 26466,
-  "lock": null,
+  "lock": {
+    "owner": "main-v308",
+    "task": "v308 立绘优先+查修bug+双端体验+六品类扩充"
+  },
   "updated": "2026-12-26T15:02:00+08:00"
 }
 STATE:JSON -->
