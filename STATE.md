@@ -12,7 +12,11 @@
   "entries": 237702,
   "curated": 34903,
   "works": 26646,
-  "lock": null,
+  "lock": {
+    "owner": "main-v311",
+    "task": "v311",
+    "since": "2026-12-26T21:00:00+08:00"
+  },
   "updated": "2026-12-26T20:47:00+08:00"
 }
 STATE:JSON -->
