@@ -13,9 +13,9 @@
   "curated": 39490,
   "works": 27485,
   "lock": {
-    "owner": null,
-    "task": null,
-    "since": null
+    "owner": "main-v323",
+    "task": "v323 立绘优先 + 修bug + 双端体验 + 六品类扩充",
+    "since": "2026-12-27T21:00:00+08:00"
   },
   "updated": "2026-12-27T20:50:00+08:00"
 }
