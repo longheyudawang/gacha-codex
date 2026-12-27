@@ -12,7 +12,11 @@
   "entries": 241864,
   "curated": 39065,
   "works": 27413,
-  "lock": null,
+  "lock": {
+    "owner": "main-v322",
+    "task": "v322：立绘优先 + 修bug + 双端20分钟体验 + 六品类扩充",
+    "since": "2026-12-27"
+  },
   "updated": "2026-12-27T18:56:00+08:00"
 }
 STATE:JSON -->
