@@ -5,14 +5,14 @@
 
 <!-- STATE:JSON
 {
-  "version": 320,
-  "codename": "expand-round-v320",
+  "version": 321,
+  "codename": "expand-round-v321",
   "index_sha256_16": "d73e41d36d8d485e",
   "art_count": 13079,
   "entries": 241436,
   "curated": 38637,
   "works": 27353,
-  "lock": null,
+  "lock": {"owner": "main-v321", "task": "立绘优先 + 修bug + 双端20分钟体验 + 六品类扩充", "since": "2026-12-27"},
   "updated": "2026-12-27T16:50:00+08:00"
 }
 STATE:JSON -->
