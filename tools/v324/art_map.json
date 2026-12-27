@@ -1,0 +1,30 @@
+[
+ {
+  "id": "c181253",
+  "name": "YOSHIKI",
+  "work": "日本流行音乐人群像",
+  "num": 13106,
+  "file": "art/13106.webp",
+  "src": "https://zh.moegirl.org.cn/YOSHIKI",
+  "imgurl": "https://storage.moegirl.org.cn/moegirl/commons/e/e9/YOSHIKI.jpg",
+  "page": "https://zh.moegirl.org.cn/YOSHIKI",
+  "w": 640,
+  "h": 520,
+  "bytes": 25578,
+  "channel": "萌娘百科公开词条主图（YOSHIKI）"
+ },
+ {
+  "id": "c180960",
+  "name": "爱蜜莉雅",
+  "work": "从零开始的异世界生活",
+  "num": 13107,
+  "file": "art/13107.webp",
+  "src": "https://zh.moegirl.org.cn/%E7%88%B1%E8%9C%9C%E8%8E%89%E9%9B%85",
+  "imgurl": "https://storage.moegirl.org.cn/moegirl/commons/4/40/Bg_illust01.png",
+  "page": "https://zh.moegirl.org.cn/%E7%88%B1%E8%9C%9C%E8%8E%89%E9%9B%85",
+  "w": 848,
+  "h": 1600,
+  "bytes": 146562,
+  "channel": "萌娘百科公开词条主图（爱蜜莉雅）"
+ }
+]
