@@ -1,0 +1,157 @@
+[
+ {
+  "id": "c182469",
+  "name": "哈哈",
+  "work": "韩国综艺名主持群像",
+  "page": "https://zh.moegirl.org.cn/%E5%93%88%E5%93%88%E9%95%9C%E8%8A%B1%E7%BC%98",
+  "size": "1080×812",
+  "result": "剔除",
+  "reason": "错配+纯 logo/带字：词条「哈哈镜花缘」，图片为作品标题书法字，非韩国综艺主持人哈哈"
+ },
+ {
+  "id": "c182370",
+  "name": "樱庭玉藻",
+  "work": "大图书馆的牧羊人",
+  "page": "https://zh.moegirl.org.cn/%E6%A8%B1%E5%BA%AD%E7%8E%89%E8%97%BB",
+  "size": "1259×714",
+  "result": "剔除",
+  "reason": "CG 场景/双人亲密图：非单人角色立绘，不适合作为角色卡"
+ },
+ {
+  "id": "c182369",
+  "name": "白崎绪美",
+  "work": "大图书馆的牧羊人",
+  "page": "https://zh.moegirl.org.cn/%E7%99%BD%E5%B4%8E%E7%BB%AA%E7%BE%8E",
+  "size": "400×800",
+  "result": "剔除",
+  "reason": "低清+带 logo：400×800 全身图左下角带粉色站点标识，且分辨率偏低"
+ },
+ {
+  "id": "c182344",
+  "name": "亚瑟王",
+  "work": "重返帝国",
+  "page": "https://zh.moegirl.org.cn/%E4%BA%9A%E7%91%9F%E7%8E%8B",
+  "size": "1000×1500",
+  "result": "剔除",
+  "reason": "错配：图片为电影海报（CUORE），非《重返帝国》亚瑟王"
+ },
+ {
+  "id": "c182342",
+  "name": "源义经",
+  "work": "万国觉醒",
+  "page": "https://zh.moegirl.org.cn/%E6%BA%90%E4%B9%89%E7%BB%8F",
+  "size": "600×387",
+  "result": "剔除",
+  "reason": "错配+带字：图片为日文台词面板与动漫人物，非《万国觉醒》源义经"
+ },
+ {
+  "id": "c182318",
+  "name": "阿加莎",
+  "work": "万能管家",
+  "page": "https://zh.moegirl.org.cn/%E9%98%BF%E5%8A%A0%E8%8E%8E%C2%B7%E8%B4%9D%E5%85%8B",
+  "size": "950×950",
+  "result": "剔除",
+  "reason": "错配：真人女性照片（阿加莎·克里斯蒂），非《万能管家》角色阿加莎"
+ },
+ {
+  "id": "c182295",
+  "name": "乌尔里希",
+  "work": "黑暗",
+  "page": "https://zh.moegirl.org.cn/%E4%B9%8C%E5%B0%94%E9%87%8C%E5%B8%8C",
+  "size": "2048×1800",
+  "result": "剔除",
+  "reason": "错配/抽象图：无人物正脸的抽象场景，非《黑暗》乌尔里希角色立绘"
+ },
+ {
+  "id": "c182254",
+  "name": "格瑞丝",
+  "work": "天才枪手",
+  "page": "https://zh.moegirl.org.cn/%E6%A0%BC%E7%91%9E",
+  "size": "1080×1920",
+  "result": "剔除",
+  "reason": "错配+游戏 UI 截图：带属性数值面板与文字，非《天才枪手》角色"
+ },
+ {
+  "id": "c182242",
+  "name": "孝",
+  "work": "女人步上楼梯时",
+  "page": "https://zh.moegirl.org.cn/%E5%AD%9D%E8%A1%8C%E6%9C%88",
+  "size": "566×418",
+  "result": "剔除",
+  "reason": "错配+带字：黄色文字卡片，非《女人步上楼梯时》角色"
+ },
+ {
+  "id": "c182239",
+  "name": "三上",
+  "work": "彼岸花",
+  "page": "https://zh.moegirl.org.cn/%E4%B8%89%E4%B8%8A%E9%81%A5%E9%A6%99",
+  "size": "1000×1344",
+  "result": "剔除",
+  "reason": "错配：真人写真照片（三上遥香），非《彼岸花》角色三上"
+ },
+ {
+  "id": "c182210",
+  "name": "班森",
+  "work": "日常工作",
+  "page": "https://zh.moegirl.org.cn/%E7%8F%AD%E6%A3%AE",
+  "size": "397×595",
+  "result": "剔除",
+  "reason": "错配：带翅膀的精灵少年，非《日常工作》班森"
+ },
+ {
+  "id": "c182209",
+  "name": "瑞比",
+  "work": "日常工作",
+  "page": "https://zh.moegirl.org.cn/%E7%91%9E%E6%AF%94%E5%A8%85",
+  "size": "2894×3541",
+  "result": "剔除",
+  "reason": "错配：白发动漫少女，非《日常工作》瑞比"
+ },
+ {
+  "id": "c182199",
+  "name": "马戏团团长",
+  "work": "猫汤",
+  "page": "https://zh.moegirl.org.cn/%E9%A9%AC%E6%88%8F%E5%9B%A2%E5%9B%A2%E9%95%BF",
+  "size": "720×582",
+  "result": "剔除",
+  "reason": "错配/存疑：3D 眼镜男性角色，与《猫汤》马戏团团长形象不符"
+ },
+ {
+  "id": "c182173",
+  "name": "鲁西西",
+  "work": "皮皮鲁和鲁西西",
+  "page": "https://zh.moegirl.org.cn/%E9%B2%81%E8%A5%BF%E8%A5%BF",
+  "size": "1080×1080",
+  "result": "入库",
+  "num": 13112,
+  "reason": "通过：萌娘百科公开词条主图，非 AI 非二创，单人、无文字无水印，1:1 目检清晰、人物与条目相符"
+ },
+ {
+  "id": "c182169",
+  "name": "钢铁巨人",
+  "work": "钢铁巨人",
+  "page": "https://zh.moegirl.org.cn/%E9%92%A2%E9%93%81%E5%B7%A8%E4%BA%BA",
+  "size": "1561×2287",
+  "result": "剔除",
+  "reason": "带字+封面海报：英文电影海报（THE IRON GIANT），含演职员文字，非干净角色立绘"
+ },
+ {
+  "id": "c182164",
+  "name": "Spirit",
+  "work": "小马王",
+  "page": "https://zh.moegirl.org.cn/Spirits",
+  "size": "800×800",
+  "result": "剔除",
+  "reason": "群像+带字+封面：原声带专辑封面，多名角色与标题文字，非《小马王》Spirit 单人立绘"
+ },
+ {
+  "id": "c182126",
+  "name": "小芳",
+  "work": "龙珠GT",
+  "page": "https://zh.moegirl.org.cn/%E5%B0%8F%E8%8A%B3",
+  "size": "538×594",
+  "result": "入库",
+  "num": 13113,
+  "reason": "通过：萌娘百科公开词条主图，非 AI 非二创，单人、无文字无水印，1:1 目检清晰、人物与条目相符"
+ }
+]
