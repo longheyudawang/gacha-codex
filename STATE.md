@@ -13,7 +13,7 @@
   "entries": 247827,
   "curated": 45028,
   "works": 28548,
-  "lock": null,
+  "lock": {"owner":"main-v338","task":"v338 推进轮","at":"2026-12-29T04:20:00+08:00"},
   "updated": "2026-12-29T02:53:00+08:00"
 }
 STATE:JSON -->
