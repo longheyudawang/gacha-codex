@@ -1,0 +1,42 @@
+[
+ {
+  "id": "c183504",
+  "name": "凉宫茜",
+  "work": "你所期望的永远",
+  "num": 13119,
+  "file": "art/13119.webp",
+  "src": "https://zh.moegirl.org.cn/%E5%87%89%E5%AE%AB%E8%8C%9C",
+  "imgurl": "https://storage.moegirl.org.cn/moegirl/commons/6/6f/Suzumiya.Akane.full.1643519_W%E5%90%9B%E7%9C%9F%E6%98%AF%E4%B8%A5%E5%8E%89%E5%95%8A.jpg",
+  "page": "https://zh.moegirl.org.cn/%E5%87%89%E5%AE%AB%E8%8C%9C",
+  "title": "凉宫茜",
+  "w": 1600,
+  "h": 1598,
+  "bytes": 205552,
+  "channel": "萌娘百科公开词条主图",
+  "note": "官方游戏CG立绘（非AI、非二创），3204×3200；高清单人，无文字/水印/UI，人物与《你所期望的永远》凉宫茜一致",
+  "filename": "Suzumiya.Akane.full.1643519_W君真是严厉啊.jpg",
+  "sha16": "167b28dcc44b525c",
+  "source_w": 3204,
+  "source_h": 3200
+ },
+ {
+  "id": "c183502",
+  "name": "凉宫遥",
+  "work": "你所期望的永远",
+  "num": 13120,
+  "file": "art/13120.webp",
+  "src": "https://zh.moegirl.org.cn/%E5%87%89%E5%AE%AB%E9%81%A5",
+  "imgurl": "https://storage.moegirl.org.cn/moegirl/commons/b/b2/Suzumiya_Haruka.jpg",
+  "page": "https://zh.moegirl.org.cn/%E5%87%89%E5%AE%AB%E9%81%A5",
+  "title": "凉宫遥",
+  "w": 414,
+  "h": 687,
+  "bytes": 20058,
+  "channel": "萌娘百科公开词条主图",
+  "note": "官方游戏CG立绘（非AI、非二创），414×687；单人清晰，无文字/水印/UI，人物与《你所期望的永远》凉宫遥一致；短边 414≥300，属可用但分辨率一般，已如实标注",
+  "filename": "Suzumiya_Haruka.jpg",
+  "sha16": "f2b3f6b27b856326",
+  "source_w": 414,
+  "source_h": 687
+ }
+]
