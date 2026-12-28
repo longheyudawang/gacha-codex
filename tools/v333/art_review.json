@@ -1,0 +1,167 @@
+[
+ {
+  "id": "c184724",
+  "name": "玛丽安（Nikke）",
+  "work": "Nikke",
+  "page": "https://zh.moegirl.org.cn/%E7%8E%9B%E4%B8%BD%E5%AE%89%28NIKKE%29",
+  "imgurl": "https://storage.moegirl.org.cn/moegirl/commons/3/31/NIKKE-%E7%8E%9B%E4%B8%BD%E5%AE%89%E5%A9%9A%E7%BA%B1%E5%A3%81%E7%BA%B8.jpg",
+  "w": 1080,
+  "h": 1920,
+  "verdict": "reject",
+  "reason": "NIKKE 英文 logo 与双人婚礼场景，含品牌字样，非单人立绘"
+ },
+ {
+  "id": "c184722",
+  "name": "阿妮斯（Nikke）",
+  "work": "Nikke",
+  "page": "https://zh.moegirl.org.cn/%E9%98%BF%E5%A6%AE%E6%96%AF%28NIKKE%29",
+  "imgurl": "https://storage.moegirl.org.cn/moegirl/commons/a/a4/%E9%98%BF%E5%A6%AE%E6%96%AF-%E5%B7%AE%E5%88%86.jpg",
+  "w": 1080,
+  "h": 1799,
+  "verdict": "reject",
+  "reason": "角色卡 UI 截图，含技能文字与多个小头像，非干净立绘"
+ },
+ {
+  "id": "c184713",
+  "name": "金玉叶",
+  "work": "部落与弯刀",
+  "page": "https://zh.moegirl.org.cn/%E9%87%91%E7%8E%89",
+  "imgurl": "https://storage.moegirl.org.cn/moegirl/commons/c/cc/%E5%8D%83%E9%87%91%E9%93%B8%E8%BF%90%C2%B7%E9%87%91%E7%8E%89.png",
+  "w": 3018,
+  "h": 3018,
+  "verdict": "reject",
+  "reason": "带室内场景与家具的角色图，非独立人物立绘"
+ },
+ {
+  "id": "c184708",
+  "name": "天星",
+  "work": "部落与弯刀",
+  "page": "https://zh.moegirl.org.cn/%E5%A4%A9%E6%98%9F",
+  "imgurl": "https://storage.moegirl.org.cn/moegirl/commons/3/34/%E5%A4%A9%E6%98%9F.JPG",
+  "w": 641,
+  "h": 676,
+  "verdict": "reject",
+  "reason": "Q 版画风且含「充VIP」文字，同人嫌疑，不可用"
+ },
+ {
+  "id": "c184701",
+  "name": "梅尔文",
+  "work": "勇者斗恶龙7",
+  "page": "https://zh.moegirl.org.cn/%E6%A2%85%E5%B0%94%E6%96%87%C2%B7%E9%87%8C%E5%85%8B%E7%89%B9",
+  "imgurl": "https://storage.moegirl.org.cn/moegirl/commons/8/89/%E6%A2%85%E5%B0%94%E6%96%87%C2%B7%E9%87%8C%E5%85%8B%E7%89%B9%E5%8E%9F%E7%94%BB.jpg",
+  "w": 1400,
+  "h": 1388,
+  "verdict": "reject",
+  "reason": "骑兽少年，与《勇者斗恶龙7》梅尔文（老贤者）严重错配"
+ },
+ {
+  "id": "c184662",
+  "name": "明成皇后",
+  "work": "明成皇后",
+  "page": "https://zh.moegirl.org.cn/%E9%97%B5%E5%85%B9%E6%9A%8E",
+  "imgurl": "https://storage.moegirl.org.cn/moegirl/commons/a/a3/%E6%98%8E%E6%88%90%E7%9A%87%E5%90%8E.png",
+  "w": 300,
+  "h": 340,
+  "verdict": "reject",
+  "reason": "300×340 小图、疑似演员剧照画像，清晰度与身份均不足"
+ },
+ {
+  "id": "c184649",
+  "name": "花满楼",
+  "work": "陆小凤",
+  "page": "https://zh.moegirl.org.cn/%E8%8A%B1%E6%BB%A1",
+  "imgurl": "https://storage.moegirl.org.cn/moegirl/commons/b/b7/%E8%8A%B1%E6%BB%A12%E4%BB%A3%E5%85%A8%E8%BA%AB%E7%85%A7.jpg",
+  "w": 1600,
+  "h": 2263,
+  "verdict": "reject",
+  "reason": "女仆装少女，与《陆小凤》花满楼（男性）严重错配"
+ },
+ {
+  "id": "c184634",
+  "name": "伊扎克·斯腾",
+  "work": "辛德勒名单",
+  "page": "https://zh.moegirl.org.cn/%E4%BC%8A%E6%89%8E%E5%85%8B%E6%96%AF",
+  "imgurl": "https://storage.moegirl.org.cn/moegirl/commons/9/96/55303426_p0.jpg",
+  "w": 3507,
+  "h": 5196,
+  "verdict": "reject",
+  "reason": "动作游戏肌肉男，与《辛德勒名单》伊扎克·斯腾严重错配"
+ },
+ {
+  "id": "c184587",
+  "name": "大龙",
+  "work": "小虎还乡",
+  "page": "https://zh.moegirl.org.cn/%E5%A4%A7%E9%BE%99%E5%8D%B7",
+  "imgurl": "https://storage.moegirl.org.cn/moegirl/commons/1/12/Tornado.jpg",
+  "w": 544,
+  "h": 544,
+  "verdict": "reject",
+  "reason": "漫画分镜风暴画面，非《镖人》大龙角色立绘"
+ },
+ {
+  "id": "c184585",
+  "name": "同桌",
+  "work": "小糊涂神",
+  "page": "https://zh.moegirl.org.cn/%E5%90%8C%E6%A1%8C",
+  "imgurl": "https://storage.moegirl.org.cn/moegirl/commons/d/da/5f31abd3fd1f4134af9f4e4f261f95cad1c85e02.jpg",
+  "w": 580,
+  "h": 435,
+  "verdict": "reject",
+  "reason": "教室双人场景，非单人角色图"
+ },
+ {
+  "id": "c184582",
+  "name": "小糊涂神",
+  "work": "小糊涂神",
+  "page": "https://zh.moegirl.org.cn/%E5%B0%8F%E7%B3%8A%E6%B6%82%E7%A5%9E",
+  "imgurl": "https://storage.moegirl.org.cn/moegirl/commons/c/cd/Smallht.jpg",
+  "w": 666,
+  "h": 958,
+  "verdict": "reject",
+  "reason": "含「百集动画片 小糊涂神」标题文字的群像海报"
+ },
+ {
+  "id": "c184578",
+  "name": "蓝猫（蓝猫）",
+  "work": "蓝猫淘气3000问",
+  "page": "https://zh.moegirl.org.cn/%E8%93%9D%E7%8C%AB%28%E8%93%9D%E7%8C%AB%E7%B3%BB%E5%88%97%29",
+  "imgurl": "https://storage.moegirl.org.cn/moegirl/commons/3/3b/Bluecat.png",
+  "w": 1024,
+  "h": 853,
+  "verdict": "accept",
+  "reason": "萌娘百科《蓝猫(蓝猫系列)》公开词条主图 Bluecat.png；官方卡通角色、纯白底单人滑板造型、无文字水印；1024×853，无缩放转 WebP q92"
+ },
+ {
+  "id": "c184541",
+  "name": "豌豆",
+  "work": "豌豆笑传",
+  "page": "https://zh.moegirl.org.cn/%E8%B1%8C%E8%B1%86%E7%AC%91%E4%BC%A0",
+  "imgurl": "https://storage.moegirl.org.cn/moegirl/commons/6/65/%E7%BF%94%E8%B1%86%E5%8D%95%E8%A1%8C%E6%9C%AC.png",
+  "w": 800,
+  "h": 800,
+  "verdict": "reject",
+  "reason": "《豌豆笑传》书籍封面带标题文字，不可用"
+ },
+ {
+  "id": "c184537",
+  "name": "蕾芙丽·梅扎兰斯",
+  "work": "武器种族传说",
+  "page": "https://zh.moegirl.org.cn/%E8%95%BE%E8%8A%99%E4%B8%BD%C2%B7%E6%A2%85%E6%89%8E%E5%85%B0%E6%96%AF",
+  "imgurl": "https://storage.moegirl.org.cn/moegirl/commons/8/84/%E3%83%AC%E3%83%B3.jpg",
+  "w": 600,
+  "h": 558,
+  "verdict": "accept",
+  "reason": "萌娘百科《蕾芙丽·梅扎兰斯》公开词条主图 レン.jpg；动画角色单人立绘、浅色背景、无文字水印；600×558，无缩放转 WebP q92"
+ },
+ {
+  "id": "c184535",
+  "name": "课长",
+  "work": "单身宿舍连环泡",
+  "page": "https://zh.moegirl.org.cn/%E8%AF%BE%E9%95%BF%E5%8D%83%E9%87%91",
+  "imgurl": "https://storage.moegirl.org.cn/moegirl/commons/f/f8/Kachou_reijou01_cover.jpg",
+  "w": 512,
+  "h": 768,
+  "verdict": "reject",
+  "reason": "漫画封面带标题文字，不可用"
+ }
+]
