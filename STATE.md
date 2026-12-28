@@ -13,7 +13,7 @@
   "entries": 247160,
   "curated": 44361,
   "works": 28448,
-  "lock": null,
+  "lock": "main-v336",
   "updated": "2026-12-29T00:25:00+08:00"
 }
 STATE:JSON -->
