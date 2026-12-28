@@ -1,0 +1,66 @@
+[
+ {
+  "id": "c183916",
+  "name": "柯尔",
+  "work": "塞尔达传说：大地的汽笛",
+  "page": "https://zh.moegirl.org.cn/%E6%9F%AF%E5%B0%94%E9%9C%8D%E5%BE%B7",
+  "imgurl": "https://storage.moegirl.org.cn/moegirl/commons/6/6e/%E6%9F%AF%E5%B0%94%E9%9C%8D%E5%BE%B7%E5%B0%81%E9%9D%A2.jpg",
+  "verdict": "reject"
+ },
+ {
+  "id": "c183915",
+  "name": "伯恩",
+  "work": "塞尔达传说：大地的汽笛",
+  "page": "https://zh.moegirl.org.cn/%E4%BC%AF%E6%81%A9",
+  "imgurl": "https://storage.moegirl.org.cn/moegirl/commons/0/01/Boon.png",
+  "verdict": "reject"
+ },
+ {
+  "id": "c183880",
+  "name": "神童",
+  "work": "大逃脱",
+  "page": "https://zh.moegirl.org.cn/%E5%A4%A9%E6%89%8D%28%E8%90%8C%E5%B1%9E%E6%80%A7%29",
+  "imgurl": "https://storage.moegirl.org.cn/moegirl/commons/b/b3/60721677_p0.png",
+  "verdict": "reject"
+ },
+ {
+  "id": "c183804",
+  "name": "格格",
+  "work": "希瑞",
+  "page": "https://zh.moegirl.org.cn/%E6%A0%BC%E6%A0%BC%E6%96%AF",
+  "imgurl": "https://storage.moegirl.org.cn/moegirl/commons/f/f3/%E6%98%9F%E6%B8%B8%E8%AE%B0_%E6%A0%BC%E6%A0%BC%E6%96%AF.jpg",
+  "verdict": "reject"
+ },
+ {
+  "id": "c183801",
+  "name": "希瑞",
+  "work": "希瑞",
+  "page": "https://zh.moegirl.org.cn/%E5%B8%8C%E7%91%9E",
+  "imgurl": "https://storage.moegirl.org.cn/moegirl/commons/3/3d/%E9%9D%9E%E5%87%A1%E7%9A%84%E5%85%AC%E4%B8%BB%E5%B8%8C%E7%91%9E.jpg",
+  "verdict": "reject"
+ },
+ {
+  "id": "c183800",
+  "name": "飞飞",
+  "work": "花园宝宝",
+  "page": "https://zh.moegirl.org.cn/%E5%AE%89%E5%85%B9%C2%B7%E4%B9%8C%E5%B0%94%C2%B7%E6%81%AD",
+  "imgurl": "https://storage.moegirl.org.cn/moegirl/commons/5/53/%E5%AE%89%E5%85%B9%E4%B9%8C%E5%B0%94%E6%81%AD.png",
+  "verdict": "reject"
+ },
+ {
+  "id": "c183778",
+  "name": "玛吉娜",
+  "work": "机界战队全开者",
+  "page": "https://zh.moegirl.org.cn/%E7%8E%9B%E5%90%89%E5%A8%9C",
+  "imgurl": "https://storage.moegirl.org.cn/moegirl/commons/6/60/%E6%86%A7%E6%86%AC%E6%88%90%E4%B8%BA%E9%AD%94%E6%B3%95%E5%B0%91%E5%A5%B3_%E6%9C%BA%E5%99%A8%E5%AD%901.jpg",
+  "verdict": "reject"
+ },
+ {
+  "id": "c183776",
+  "name": "五色田介人",
+  "work": "机界战队全开者",
+  "page": "https://zh.moegirl.org.cn/%E4%BA%94%E8%89%B2%E7%94%B0%E4%BB%8B%E4%BA%BA",
+  "imgurl": "https://storage.moegirl.org.cn/moegirl/commons/a/a5/%E4%BA%94%E8%89%B2%E7%94%B0%E4%BB%8B%E4%BA%BA.jpg",
+  "verdict": "reject"
+ }
+]
