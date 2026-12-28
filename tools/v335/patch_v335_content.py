@@ -1,0 +1,111 @@
+# -*- coding: utf-8 -*-
+"""v335 内容注入：六品类新条目与新增作品/合集档案（300 条 / 55 新作品键）。防重复执行。"""
+import re, json, os, sys, hashlib
+from collections import Counter
+D = os.path.dirname(os.path.abspath(__file__)); ROOT = os.path.abspath(os.path.join(D, '..', '..'))
+sys.path.insert(0, D)
+import content_v335 as content
+HTML = os.path.join(ROOT, 'web', 'index.html')
+s = open(HTML, encoding='utf-8').read()
+assert '__V335_CONTENT_NEW__' not in s, 'V335 内容已注入'
+anchor = 'window.__V334_CONTENT_ADDED__ = __V334_CONTENT_NEW__.length;'
+assert s.count(anchor) == 1, s.count(anchor)
+OLD = content.OLD_NAMES
+m0 = re.search(r'(<script id="workInfo" type="application/json">)(.*?)(</script>)', s, re.S); assert m0
+wi = json.loads(m0.group(2)); OLDW = set(wi.keys())
+seen = set(); rows = []; skipped = []
+for r in content.ROWS:
+    r = list(r); cat, work, name = r[0], r[1], r[2]
+    if name in OLD or name in seen:
+        skipped.append((cat, work, name)); continue
+    seen.add(name); rows.append(tuple(r))
+print('skipped dups', len(skipped), skipped[:20]); assert not skipped, '撞名需同步 SHORT 或改名'
+assert len(rows) >= 300, len(rows)
+assert len(set(x[2] for x in rows)) == len(rows) and len(set(x[7] for x in rows)) == len(rows)
+bad = [(x[2], len(x[7])) for x in rows if not 60 <= len(x[7]) <= 120]; assert not bad, bad[:10]
+ALLWORKS = content.ALL_W_OLD
+for x in rows: assert x[1] in content.WORKS or x[1] in ALLWORKS or x[1] in OLDW, x[1]
+cc = Counter(x[0] for x in rows)
+assert cc['manga'] > 0 and cc['anime'] > 0 and cc['film'] > 0 and cc['tv'] > 0 and cc['game'] >= 60 and cc['celebrity'] >= 80, cc
+def _grp(r):
+    if r in ('中国香港', '中国澳门', '中国台湾', '中国港澳台', '中国港台'): return '港澳台'
+    if r in ('中国大陆', '日本', '韩国'): return r
+    return '欧美及其他'
+grc = Counter(_grp(x[8]) for x in rows)
+assert all(grc[k] > 0 for k in ('中国大陆', '港澳台', '日本', '韩国', '欧美及其他')), grc
+assert sum(1 for k, v in grc.items() if v >= len(rows)/4.0) >= 3, grc
+new_work_keys = [k for k in content.WORKS if k not in wi]
+assert len(new_work_keys) >= 20, len(new_work_keys)
+assert not [k for k in content.WORKS if k in ALLWORKS or k in OLDW], [k for k in content.WORKS if k in ALLWORKS or k in OLDW]
+assert set(r[1] for r in rows) == set(content.WORKS), (set(content.WORKS)-set(r[1] for r in rows), set(r[1] for r in rows)-set(content.WORKS))
+print('total', len(rows), 'new_work_keys', len(new_work_keys), 'cat', dict(cc), 'region', dict(grc))
+print('cat x region', dict(Counter((x[0], _grp(x[8])) for x in rows)))
+STYLE = {'manga': ('#c8553d', '◈', '漫画'), 'anime': ('#7a5ac9', '◆', '动画'), 'film': ('#2f6fb0', '❖', '电影'),
+    'tv': ('#3f8f7a', '✦', '电视剧'), 'game': ('#d08a2c', '⚔', '游戏'), 'celebrity': ('#b8860b', '☆', '名人')}
+STARS = {'mythic': 5, 'legendary': 4, 'epic': 3}
+ids = [int(x) for x in re.findall(r'"id":"c(\d+)"', s)]; start = max(ids) + 1; max_id_num = max(ids)
+print('start id', start, 'existing max', max_id_num)
+items = []
+for k, r in enumerate(rows):
+    cat, work, name, title, role, rarity, tagline, bio, region, raw, orig = r
+    color, icon, cls_name = STYLE[cat]; n = start + k
+    st = [72, 72, 72, 72, 72, 72]
+    if rarity == 'legendary': st = [78, 78, 78, 78, 78, 78]
+    if rarity == 'mythic': st = [84, 84, 84, 84, 84, 84]
+    if role in ('主角', '主要角色', '主要人物', '核心角色', '代表'): st = [82, 80, 82, 80, 82, 82]
+    items.append({'id': 'c%d' % n, 'name': name, 'zh': name, 'from': work, 'fromZh': work,
+        'rarity': rarity, 'stars': STARS.get(rarity, 3), 'title': title, 'role': role,
+        'tagline': tagline, 'bio': re.sub(r'。{2,}', '。', bio), 'cls': cat, 'clsName': cls_name,
+        'channel': cls_name, 'color': color, 'icon': icon, 'img': '', 'al': '',
+        'src': '暂无立绘 · 程序化档案卡（待补官方公开立绘）；文字资料由本项目按公开资料整理',
+        'faction': work, 'stats': st, 'cat': cat, 'orig': orig, 'region': region})
+proto_id = 'c%d' % max_id_num
+block = '''
+/* v335-content：v335 六品类扩充（%d 条原创条目，%d 个新增作品/名人合集档案，六品类与多地域覆盖，零重复、零生成） */
+const __V335_ITEMS__ = %s;
+const __V335_CONTENT_NEW__ = [];
+(function () {
+  const t = CONFIG.items.find((x) => x && x.id === '%s') || CONFIG.items.find((x) => x && x.source);
+  if (!t) return;
+  const proto = Object.getPrototypeOf(t);
+  const set = (o, k, v) => Object.defineProperty(o, k, { value: v, writable: true, configurable: true, enumerable: true });
+  for (const o of __V335_ITEMS__) {
+    const it = Object.create(proto);
+    Object.assign(it, t);
+    set(it, 'id', o.id); set(it, 'cardKey', o.id); set(it, 'name', o.name); set(it, 'zh', o.zh);
+    set(it, 'from', o.from); set(it, 'work', o.fromZh); set(it, 'zhFrom', o.fromZh);
+    set(it, 'fav', 0); set(it, 'al', o.al); set(it, 'artUrl', ''); set(it, 'portrait', ''); set(it, 'img', ''); set(it, 'portraitFile', '');
+    set(it, 'rarity', o.rarity); set(it, 'stars', o.stars); set(it, 'base', ''); set(it, 'form', ''); set(it, 'kind', ''); set(it, 'grade', ''); set(it, '__formAlias', 1);
+    set(it, 'cls', o.cls); set(it, 'clsName', o.clsName); set(it, 'curated', true); set(it, 'cat', 'curated');
+    set(it, 'title', o.title); set(it, 'role', o.role); set(it, 'bio', o.bio); set(it, 'description', o.bio); set(it, 'quote', ''); set(it, 'tagline', o.tagline);
+    set(it, 'orig', o.orig); set(it, 'jp', o.orig); set(it, 'region', o.region); set(it, 'cv', ''); set(it, 'stand', '—'); set(it, 'page', '');
+    set(it, 'meme', ''); set(it, 'weight', 1); set(it, 'color', o.color); set(it, 'icon', o.icon);
+    set(it, 'nameSub', ''); set(it, 'zhSub', ''); set(it, 'faction', o.faction); set(it, 'stats', o.stats); set(it, 'skills', []);
+    set(it, 'source', Object.assign({}, t.source, { channel: o.channel, art: o.src, image: o.src,
+      rights: '角色与作品版权归原作者及版权方所有；本条目暂无立绘，使用程序化星轨档案卡展示。',
+      text: '条目介绍为本项目按公开资料整理演绎，非官方设定。' }));
+    set(it.source, 'form', ''); set(it.source, 'kind', ''); set(it.source, 'work', o.fromZh);
+    __V335_CONTENT_NEW__.push(it);
+  }
+})();
+CONFIG.items = CONFIG.items.concat(__V335_CONTENT_NEW__).filter((it) => !__PRUNE_IDS__.has(it.id));
+window.__V335_CONTENT_ADDED__ = __V335_CONTENT_NEW__.length;
+''' % (len(items), len(new_work_keys), json.dumps(items, ensure_ascii=False, separators=(',', ':')), proto_id)
+s = s.replace(anchor, anchor + block, 1)
+added_works = []
+for k, v in content.WORKS.items():
+    if k in wi: continue
+    wi[k] = v; added_works.append(k)
+s = s[:m0.start(2)] + json.dumps(wi, ensure_ascii=False, separators=(',', ':')) + s[m0.end(2):]
+open(HTML, 'w', encoding='utf-8').write(s)
+print('injected', len(items), 'items; works added', len(added_works), '; workInfo total', len(wi))
+print('ids', items[0]['id'], '->', items[-1]['id'])
+print('sha16', hashlib.sha256(s.encode()).hexdigest()[:16], len(s.encode()))
+# 写 inventory 供立绘采集
+inv = {'missing': [], 'names': [x['name'] for x in items]}
+for x in items:
+    inv['missing'].append({'id': x['id'], 'zh': x['name'], 'name': x['name'], 'from': x['from'], 'fromZh': x['fromZh'],
+        'fromRaw': x['fromZh'], 'orig': x['orig'], 'role': x['role'], 'title': x['title'], 'rarity': x['rarity'],
+        'cls': x['cls'], 'clsName': x['clsName'], 'cat': 'curated', 'bio': x['bio'], 'chi': 0, 'src': False})
+json.dump(inv, open(os.path.join(ROOT, '..', 'work', 'v335', 'inventory_v335.json'), 'w', encoding='utf-8'), ensure_ascii=False)
+print('inventory written', len(inv['missing']))
