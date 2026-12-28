@@ -13,7 +13,11 @@
   "entries": 246260,
   "curated": 43461,
   "works": 28282,
-  "lock": "main-v333",
+  "lock": {
+    "owner": "main-v333",
+    "task": "v333 立绘优先 + 修bug + 双端体验 + 六品类扩充",
+    "now": "2026-12-28T18:05:00+08:00"
+  },
   "updated": "2026-12-28T16:58:00+08:00"
 }
 STATE:JSON -->
