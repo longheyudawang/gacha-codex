@@ -1,0 +1,15 @@
+{
+ "tag": "v337",
+ "accepted": [
+  {
+   "id": "c185770",
+   "name": "见崎鸣",
+   "work": "Another"
+  }
+ ],
+ "rejected": [],
+ "candidates": 17,
+ "auto_rejected": 339,
+ "entered": 1,
+ "dropped": 16
+}
