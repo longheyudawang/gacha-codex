@@ -1,0 +1,15 @@
+[
+ {"id":"c185004","name":"尤利·罗威尔","work":"宵星传奇","verdict":"accept","reason":"官方公开词条主图，单人白底无文字水印，1080×1727 原尺寸转 WebP q92"},
+ {"id":"c185043","name":"堂吉诃德（边狱）","work":"边狱巴士","verdict":"reject","reason":"角色卡带 NO.03 文字与红线"},
+ {"id":"c185042","name":"浮士德（边狱）","work":"边狱巴士","verdict":"reject","reason":"角色卡带 NO.02 文字与红线"},
+ {"id":"c185034","name":"莫莉","work":"神魔之塔","verdict":"reject","reason":"书籍封面带标题文字"},
+ {"id":"c185027","name":"提尔皮茨","work":"战舰少女","verdict":"reject","reason":"右侧带英文舰名文字"},
+ {"id":"c185020","name":"龙王","work":"武士零","verdict":"reject","reason":"日文漫画封面且人物不符"},
+ {"id":"c185017","name":"十五","work":"武士零","verdict":"reject","reason":"双人宣传图带标题文字且人物不符"},
+ {"id":"c185015","name":"雇佣兵","work":"雨中冒险2","verdict":"reject","reason":"真人持枪照片非游戏图"},
+ {"id":"c184967","name":"青青","work":"青青河边草","verdict":"reject","reason":"卡通蛇插画严重错配"},
+ {"id":"c184938","name":"加布里埃尔","work":"荒蛮故事","verdict":"reject","reason":"电竞选手照片带队服标识"},
+ {"id":"c184917","name":"天才","work":"笼民","verdict":"reject","reason":"3D动画截图错配且低清"},
+ {"id":"c184915","name":"祖","work":"笼民","verdict":"reject","reason":"漫画封面带文字且人物不符"},
+ {"id":"c184861","name":"鲁","work":"萩萩公主","verdict":"reject","reason":"词条指向其他游戏角色，严重错配"}
+]
