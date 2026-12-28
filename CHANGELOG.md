@@ -6,7 +6,7 @@
 - **④ 体验与底层优化**：不改 UI 与古风/星轨风格；307 条原型继承紧凑注入（index 51,216,197 → **51,515,421 B**，+299,224 B / +0.58%）、50 个 workInfo 新键、7 条立绘单块映射（BOUND 7 / SEEN 7）；`web/sw.js` 升级「v339 · 13138 张立绘」（1,838 B，KEEP_MAX 13700，sha16 `0dab45aae9afa040`）；`gachaData.gz`、`scrapeData.gz` 未改；保留 v210 首屏优化链与 `?r=1` 重试；低多边形线框点云代码 0 处。
 - **⑤ 内容增量**：新增 **307 条**（`c186393–c186699`；漫画 25 / 动画 41 / 电影 42 / 电视剧 45 / 游戏 69 / 名人 85；中国大陆 77 / 日本 92 / 欧美及其他 79 / 韩国 32 / 港澳台 27），新增 **50 个 workInfo 键**（漫画 5 / 动画 8 / 电影 8 / 电视剧 9 / 游戏 13 / 名人合集 7，详见 STATE.md）；名人/真人只写公开职业成就。
 - **⑥ 测试与性能数字**：`check_state.py` fails=0；`verify_web.py`（`work/v339/verify_web.log`）FAIL_COUNT 0 / LOG_COUNT 0、ART_RESOLVED 4446 / MISS 0、DATA total 248,434 / curated 45,635 / works 28,644；净环境 BOOT 桌面 **47.96 s** `{"start":13479,"dl":13479,"b64":13479,"unzip":18305,"jsonLen":31797822,"parse":19066,"archive":21751,"loop":34061,"map":34288,"ready":47702}` / 手机 **45.90 s** `{"start":13198,"dl":13200,"b64":13200,"unzip":17292,"jsonLen":31797822,"parse":17990,"archive":21325,"loop":34039,"map":34248,"ready":45851}`（本时段主机降速，v338 同环境亦 47–50 s）；A/B v338 均 48.27 s vs v339 均 49.57 s；`final_probe.py` 双端通过；`probe_art.py` 双端 7/7 通过。
-- **⑦ 线上状态**：推送与线上实测结果见下方追加行。
+- **⑦ 线上状态**：GitHub OAuth MCP 临时工作流 `v339-publish.yml` 应用增量 bundle（557,392 B，sha256 见 work/v339）→ 远端 main **`03a4a4f`**、tag `v339`→`03a4a4f`，临时工作流随 force-push 自动清除；Pages 重建后线上 index 51,515,421 B（与本地一致）、sw.js「v339 · 13138 张立绘」；`verify_live.py`（`work/v339/verify_live.log`）双端 BOOT 桌面 35.38 s / 手机 31.80 s、DATA total 248,434 / curated 45,635 / works 28,644 / workInfo 7,423；线上 CDN 偶发随机单张 art 503（三轮中两次各 1 次、不同文件，重试后 200），非代码缺陷。
 
 ## v338 · expand-round-v338 六品类扩充 + 萌娘百科候选逐条目检 + 双端 20 分钟体验：300 条新条目 / 50 个新 workInfo 键 / 0 条新立绘（art 13,131）/ 双端回归（2026-12-29）
 
