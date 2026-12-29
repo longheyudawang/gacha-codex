@@ -14,9 +14,9 @@
   "curated": 46899,
   "works": 28829,
   "lock": {
-    "owner": null,
-    "task": null,
-    "now": null
+    "owner": "Doubao-v344",
+    "task": "expand-round-v344",
+    "now": "2026-12-29T15:56:00+08:00"
   },
   "updated": "2026-12-29T15:25:00+08:00"
 }
