@@ -18,7 +18,7 @@
     "task": null,
     "now": null
   },
-  "updated": "2026-12-29T15:20:00+08:00"
+  "updated": "2026-12-29T15:25:00+08:00"
 }
 STATE:JSON -->
 
@@ -35,7 +35,7 @@ STATE:JSON -->
 | 立绘缓存 | `web/sw.js`（Service Worker，只缓存 `art/*.webp`，上限 **13700** 条，覆盖 13,167 张立绘；升级为「v343 · 13167 张立绘」，1,838 B，sha16 `2f403e387cb3c4d1`） |
 | 数据规模 | 条目 **249,698**（+318）/ 星穹珍藏 **46,899**（+318）/ 运行时作品 **28,829**（+42）/ workInfo **7,620**（+46） |
 | 暂无立绘 | curated 暂无立绘约 **35,508 条**（有立绘 11,391；v342 约 35,196，本轮 318 条中 6 条入库、312 条保持「暂无立绘 · 程序化档案卡」占位） |
-| 线上状态 | **待推送**（本轮推送完成后回填） |
+| 线上状态 | **已上线 v343**：远端 main = `aafc0bfdcab693dd0aa65f50690d2312bad1ae53`、tag `v343`→同；线上 index **52,788,496 B**（sha16 `7ac1f65c944b8bc8`，与本地一致）、`sw.js`「v343 · 13167 张立绘」；`verify_live.py`（`work/v343/verify_live.log`）桌面 BOOT **36.93 s** / 手机 **46.64 s**，双端 DATA total 249,698 / curated 46,899 / works 28,829 / workInfoKeys 7,620 / resolved 4446 / miss 0，双端 LOGS [] / COUNT 0、FAILED [] / COUNT 0、DRAW `drawn:true`、CODEX 详情 `ok:true`（初音未来 420×588），无 503；线上地址 https://longheyudawang.github.io/gacha-codex/web/ |
 
 ## 待办（v343 收工）
 
@@ -46,7 +46,15 @@ STATE:JSON -->
 - [x] 内容增量：新增 **318 条**（`c187646–c187963`；漫画 35 / 动画 36 / 电影 30 / 电视剧 32 / 游戏 85 / 名人 100；日本 139（43.7%）/ 中国大陆 81（25.5%）/ 欧美及其他 81（25.5%）/ 韩国 10（3.1%）/ 港澳台 7（2.2%），五地域非零、三类 ≥25%），新增 **46 个 workInfo 键**（39 部作品 + 7 个名人合集；另 4 部作品 + 3 个名人合集键复用既有档案）：漫画 7（家庭教师HITMAN REBORN、凉宫春日、反叛的鲁鲁修、蒙面超人、钻石皇牌、骨王、超胆侠[美漫]）、动画 5 新 +1 复用（86、机动战士高达 水星魔女、请问您今天要来点兔子吗、歌剧少女、双斩少女；机动战士高达UC 复用）、电影 6（真实的谎言、独立日、环太平洋、源代码、水门桥、射雕英雄传之侠之大者）、电视剧 7（黑吃黑、末日孤舰、天皇的御厨、深夜食堂2、三生三世枕上书、锦心似玉、对不起我爱你[韩]）、游戏 14 新 +3 复用（英雄传说 创之轨迹、英雄传说 闪之轨迹4、伊苏 起源、超级马里奥 惊奇、星际火狐64、真女神转生3、龙之信条 黑暗觉者、东方永夜抄、偶像大师闪耀色彩、Fate/Samurai Remnant、GTA 圣安地列斯、不良人3、斗罗大陆：魂师对决、剑网3无界；百英雄传、控制、心灵杀手2 复用）、名人合集 7 新 +3 复用（中国体育新生代群像 12、中国影视中坚演员群像 12、中国企业家与科技创业者群像 11、中国作家与学者群像 11、欧美流行音乐人新声群像 11、日本声优名人堂 10、港台唱作音乐人群像 7；欧美体育传奇群像、欧美电影导演群像、韩国偶像团体群像 复用）。
 - [x] 测试与性能数字：`check_state.py` **fails=0**（CHECK_RESULT）；`verify_web.py`（`work/v343/verify_web.log`）FAIL_COUNT 0 / LOG_COUNT 0、FAILED [] / LOGS []、ART_RESOLVED 4446 / MISS 0、DATA total 249,698 / curated 46,899 / works 28,829 / artTok 13,258、EXIT=0；BOOT 桌面 **50.82 s** `{"start":9396,"dl":9396,"b64":9396,"unzip":13058,"jsonLen":31797822,"parse":13749,"archive":17520,"loop":35137,"map":35329,"ready":50752}` / 手机 **48.3 s** `{"start":10727,"dl":10727,"b64":10727,"unzip":15477,"jsonLen":31797822,"parse":16200,"archive":19295,"loop":35030,"map":35365,"ready":48231}`（本机环境整体偏慢，A/B 同口径复测：`ab_v343.py` v342 1=50.25 / 2=47.63，v343 1=44.26 / 2=49.21，**均值 v342 48.94 vs v343 46.73**，v343 不慢于 v342）；`final_probe.py`（`work/v343/final_probe.log`）EXIT=0：桌面/手机 BASE added 318 / n 318 / art 6 / cats 同口径、首条 `c187646 泽田纲吉（家教）`、末条 `c187963 权志龙（韩国偶像）`、WORKS total 7620 miss [] empty []、ARTBOUND/ARTSEEN 6、经典十连 10 卡 6.2 / 6.4 s、errs 0 / 404 0；截图 `work/v343/shots/` 14 图已目检（desk_detail_0 泽田纲吉占位卡 + 作品档案 + 同作品 chips 正常、mob_classic_ten 10 卡正常）。
 - [x] 优化前基线对照：v342 基线 BOOT 桌面 36.66 s / 手机 32.80 s（v342 本地 `verify_web_final.log`）；本机 v343 绝对值为环境噪声偏高，但同环境 A/B 均值 48.94 → 46.73 s 不退化；体积 +0.61%（+318,583 B）与 318 条注入匹配，无大对象复制。
-- [ ] 推送与线上复核：（推送后回填）
+- [x] 推送与线上复核：本地提交 `aafc0bf`（含 `6bbe61c` lock 提交），`git tag -f v343 HEAD` → bundle `work/v343/v343.bundle`（699,833 B，sha256 `8576f497…d982677e89`；base64 `v343.b64` 933,112 B，sha256 `e6b71ace…6f6a38ed`）经 paste.c-net.org 托管（`https://paste.c-net.org/TraciDented`），`pub/publish-url.txt` 更新（`f331342`，sha `30b5ca34…`），GitHub OAuth MCP 在 main 新建临时 workflow `v343-publish.yml`（`cf12e88`）应用 → 远端 main **`aafc0bf`**、tag `v343`→`aafc0bf`，临时 workflow 随 force-push 清除；Pages 重建完成（约 2 分钟后线上 `sw.js` 切到 v343、index Content-Length 52,788,496）→ `verify_live.py` 双端实测通过（见上），EXIT=0；随后回填本段文档（`v343d` 文档提交经 `v343d-publish.yml` 同步）。
+
+### v343 推送记录
+
+- 本地：`aafc0bf` v343 内容提交（前置 `6bbe61c` lock 提交），`git tag -f v343 HEAD`。
+- 远端：main = `aafc0bfdcab693dd0aa65f50690d2312bad1ae53`，tag `v343` → `aafc0bf`；`.github/workflows/` 已空（临时工作流被 force-push 清除）。
+- 发布通道：`work/v343/v343.bundle`（`ee1fdb5..main`，699,833 B）→ `v343.b64`（933,112 B）→ `https://paste.c-net.org/TraciDented` → `pub/publish-url.txt`（`f331342`）→ 临时 workflow `v343-publish.yml`（`cf12e88`）。
+- 线上：index 52,788,496 B（sha16 `7ac1f65c944b8bc8`）、`sw.js`「v343 · 13167 张立绘」。
+- `verify_live.py`：桌面 BOOT 36.93 s / 手机 46.64 s；DATA total 249,698 / curated 46,899 / works 28,829 / workInfoKeys 7,620 / resolved 4446 / miss 0；双端 LOGS [] / FAILED []（无 503）；DRAW / CODEX 双端通过。
 - [ ] 待补资源：本轮 318 条中 312 条暂无合规立绘（24 候选逐条目检仅 6 条合规，18 条剔除）；全站 curated 缺图约 35,508 条，萌娘百科老缺图主图已基本采完，需新数据源；`tools/pack_single.py` 仍待跟随 v210；旧外链图床（wsrv.nl / images.weserv.nl / i1/i2.wp.com / raw.githubusercontent.com）部分旧条目加载失败属历史遗留，建议后续逐条本地化到 `art/`。
 
 ## 待办（v342 收工）
