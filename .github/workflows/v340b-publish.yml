@@ -1,0 +1,27 @@
+name: v340b-publish
+on:
+  push:
+    branches: [main]
+permissions:
+  contents: write
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - name: Apply v340 bundle
+        run: |
+          set -ex
+          URL=$(curl -sS --fail -m 60 https://raw.githubusercontent.com/longheyudawang/gacha-codex/pub/publish-url.txt | tr -d '\r\n')
+          echo "URL=$URL"
+          curl -sS --fail -m 180 -o /tmp/v340.b64 "$URL"
+          base64 -d /tmp/v340.b64 > /tmp/v340.bundle
+          ls -la /tmp/v340.b64 /tmp/v340.bundle
+          git bundle verify /tmp/v340.bundle
+          git fetch /tmp/v340.bundle HEAD:refs/remotes/bundle/main
+          git log --oneline -2 refs/remotes/bundle/main
+          git push --force origin refs/remotes/bundle/main:refs/heads/main
+          git tag -f v340 refs/remotes/bundle/main
+          git push --force origin refs/tags/v340
