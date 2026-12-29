@@ -50,6 +50,14 @@ STATE:JSON -->
 - [ ] 待补资源：本轮 402 条中 392 条暂无合规立绘（20 候选逐条目检仅 10 条合规，10 条剔除；379 条萌娘百科无词条或无主图）；全站 curated 缺图约 12,089 条（artfilter none 12,089），萌娘百科主图已基本采完，需新数据源；`tools/pack_single.py` 仍待跟随 v210；旧外链图床（redive.estertion.win / raw.githubusercontent.com / i0/i1.wp.com）部分旧条目加载失败属历史遗留，建议后续逐条本地化到 `art/`。
 - [x] 本次未发现新增页面功能性 bug；HOLO 经典十连脚本时序 vis=False 与 v322–v344 同因（非页面 bug，`final_probe.py` 复核 10 卡正常）。
 
+### v345 推送记录
+
+- 本地：`5441cbf` v345 内容提交（前置 `1968290` lock 提交），`git tag -f v345 HEAD`。
+- 远端：main = `5441cbf562c1572b2b33b91a0b3d09435aa1fec0`，tag `v345` → `5441cbf`；临时工作流随 force-push 清除。
+- 发布通道：`work/v345/v345.bundle`（`19306e9..main`，870,386 B）→ `v345.b64`（1,160,516 B）→ `https://paste.c-net.org/EffectsDickson` → `pub/publish-url.txt`（`ab611f7`，sha `17904309…`）→ 临时 workflow `v345-publish.yml`（`69f0fdd`）→ 远端 main `5441cbf`、tag `v345`→`5441cbf`。
+- 线上：index **53,499,408 B**（sha16 `8a47ecbe046f3d9e`，与本地一致）、`sw.js`「v345 · 13235 张立绘」（sha16 `b7388e02daa4a86f`）。
+- `verify_live.py`（`work/v345/verify_live.log`）EXIT=0：桌面 BOOT **26.79 s** / 手机 **24.13 s**；双端 DATA total **250,436** / curated 47,637 / works 28,912 / workInfoKeys 7,711 / resolved 4446 / miss 0；DRAW `drawn:true`；CODEX 详情 `ok:true`（初音未来 420×588）；桌面 LOGS 1 / FAILED 1、手机 LOGS 2 / FAILED 2，均为 Pages CDN 偶发 503 单张立绘（art/0003、0005，非版本问题，重试机制保留）。
+
 ## 待办（v343 收工）
 
 - [x] 立绘（第一优先）：用 `work/v343/inventory_v343.json`（318 条新条目）跑 `python3 tools/artfill/collect_moe.py --inv ../work/v343/inventory_v343.json --limit 318 --pool all --threads 10 --tag v343 --id-from 187646`（94 s）→ **24 候选 / 294 自动拒绝**；4 张接触表 `work/artfill/v343/sheets/cmp_01..04.jpg` 逐条目检 → **入库 6 / 剔除 18**：六道骸→`art/13161.webp`、五代雄介→`13162`、安杰洛·梭裴→`13163`、由井正雪→`13164`、多罗蒂娅·科耶特→`13165`、唐三→`13166`，均为萌娘百科公开词条主图（非 AI 非二创），来源逐条见 `tools/v343/ART_REVIEW.md` 与 `art_map.json`；剔除 18 条原因：带游戏 logo（朱竹清、小舞）、宣传 banner 带字（戴沐白）、标题插画（女帝）、错配（斯莫克、门先生、新田、冰川、小暮、条河麻耶）、带签名水印（田中摩美美）、拟人草稿场景、错配带字（乔布）、低清 420×570（针目缝）、低清带字 310×482（可蕾娜）、多视角设定图带日文（夏提雅）、四图拼图（南光太郎）、低清 510×324（风见志郎）。
