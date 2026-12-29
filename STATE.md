@@ -35,7 +35,7 @@ STATE:JSON -->
 | 立绘缓存 | `web/sw.js`（Service Worker，只缓存 `art/*.webp`，上限 **13800** 条，覆盖 13,264 张立绘；升级为「v347 · 13264 张立绘」，1,838 B，sha16 `da44267944aad65a`） |
 | 数据规模 | 条目 **251,166**（+348）/ 星穹珍藏 **48,367**（+348）/ 运行时作品 **29,047**（+64）/ workInfo **7,851**（+67） |
 | 暂无立绘 | curated 筛选无立绘 **12,415 条**（有立绘 2,593；本轮 348 条中 11 条入库、337 条保持「暂无立绘 · 程序化档案卡」占位） |
-| 线上状态 | 待推送 v347（见下方「### v347 推送记录」） |
+| 线上状态 | 已上线 v347（见下方「### v347 推送记录」） |
 
 ## 待办（v347 收工）
 
@@ -49,6 +49,15 @@ STATE:JSON -->
 - [x] 推送与线上复核：见下「### v347 推送记录」。
 - [ ] 待补资源：本轮 348 条中 337 条暂无合规立绘（22 候选逐条目检仅 11 条合规，11 条剔除；326 条萌娘百科无词条或无主图/自动拒收）；全站 curated 缺图约 12,415 条（artfilter none 12,415），萌娘百科主图已基本采完，需新数据源；旧外链图床（wsrv.nl / images.weserv.nl / raw.githubusercontent.com / jsdelivr 的 400/429/503）部分旧条目加载失败属历史遗留，后续逐条本地化到 `art/`；`tools/pack_single.py` 仍待跟随 v210；上轮承诺的发布 workflow curl 重试已在本轮发布脚本落地。
 - [x] 本次未发现新增页面功能性 bug。
+
+### v347 推送记录
+
+- 本地：`5185db6` v347 内容提交（`5185db6244751dda7235ffde613d90d0115b9dc7`，前置 `a0da7df` lock 提交、`e4dbc13` v346 文档提交），`git tag -f v347 HEAD`。
+- 远端：main = `5185db6244751dda7235ffde613d90d0115b9dc7`，tag `v347` → `5185db6`；临时工作流 `v347-publish.yml` 随 force-push 自动消失（`.github/workflows/` 已空）。
+- 发布通道：`work/v347/v347.bundle`（`e4dbc13..main`，1,133,955 B，sha256 `2aec5dc0c18ad48d039f5725670be367f429a60574012f80c8c34fb3f8608e75`）→ `v347.b64`（1,511,940 B，sha256 `0a55a7c9bda4293eac0ab10ba3f064f9069c6914a1f4ac1fb43a4502f742783b`）→ 先传 paste.c-net.org（`https://paste.c-net.org/BoothSuzanne`），runner 下载失败 2 次（run 1/2 均 exit 1）→ 改传 `https://envs.sh/R02Ckjjt.b64`（回读 sha256 与本地一致）→ `pub/publish-url.txt`（`e962823`，sha `6558319a206cc0fefb551d0aaf30684a621db92b`）→ 临时 workflow `v347-publish.yml`（`d01d6ab` → `772c7de` → `f967f02`，run 3 成功）→ 远端 main `5185db6`、tag `v347`→`5185db6`。
+- 线上：index **54,234,702 B**（解压 sha16 `4c8019a0116d5d0d`，与本地一致）、`sw.js`「v347 · 13264 张立绘」（sha16 `da44267944aad65a`）、`gachaData.gz` sha16 `56e0653eb2ae2645`、`scrapeData.gz` sha16 `18d17b93c9e3b2fe`（`work/v347/prefetch_live.log`）。
+- `verify_live.py`（`work/v347/verify_live.log`，分段预取缓存 + 固定边缘 IP，EXIT=0）：桌面 BOOT **26.15 s** / 手机 **24.28 s**；双端 DATA total **251,166** / curated 48,367 / works 29,047 / workInfoKeys 7,851 / resolved 4446 / miss 0；DRAW `drawn:true`；CODEX 详情 `ok:true`（初音未来 420×588）；桌面 LOGS 3 / FAILED 3、手机 LOGS 2 / FAILED 2，均为 Pages CDN 瞬时 503 单张立绘（art/0003、0005、0024，`?r=1` 重试兜底，非版本缺陷）。
+- 发布脚本教训：paste.c-net.org 在 GitHub runner 侧下载不稳定（v347 run1/run2 各约 8 分钟 curl 重试后 exit 1），改用 envs.sh 后一次成功；workflow 已内含 5 次循环 + `--retry-all-errors` 重试。
 
 ## 待办（v346 收工）
 

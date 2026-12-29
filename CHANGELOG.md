@@ -6,7 +6,7 @@
 - **④ 体验与底层优化**：不改 UI 与古风/星轨风格；348 条原型继承紧凑注入（index 53,878,633 → **54,234,702 B**，+356,069 B / +0.66%）；`gachaData.gz` / `scrapeData.gz` 未改（jsonLen 31,797,822）；v210 首屏优化链全保留；「低多边形线框点云」0 处；发布 workflow 的 curl 加入 5 次重试（--retry-all-errors）避免再发失败邮件。
 - **⑤ 内容增量**：新增 **348 条**（`c189084–c189431`；漫画 7 / 动画 12 / 电影 24 / 电视剧 33 / 游戏 85 / 名人 187；日本 87（25.0%）/ 中国大陆 111（31.9%）/ 欧美及其他 99（28.4%）/ 港澳台 32（9.2%）/ 韩国 19（5.5%），五地域非零、三类 ≥25%），新增 **67 个 workInfo 键**（workInfo 7,851）：漫画 2、动画 3、电影 8、电视剧 12、游戏 7 + 既有键（原神/星铁/明日方舟/王者荣耀/英雄联盟/宝可梦/鸣潮/绝区零/FGO）、名人合集 35；dup bio 0、dup names 0、bio 长度全过。
 - **⑥ 测试与性能数字**：`check_state.py` fails=0 warns=0；`verify_web.py`（`work/v347/verify_web.log`）FAIL_COUNT 0 / LOG_COUNT 0、ART_RESOLVED 4446 / MISS 0、DATA total 251,166 / curated 48,367 / works 29,047 / artTok 13,355；BOOT 桌面 **32.06 s** / 手机 **28.79 s**（对比 v346 33.89 / 31.09 s 不退化反更快）；`final_probe.py`（`work/v347/final_probe.log`）EXIT=0：added 348 / n 348 / art 11 / WORKS 7851 miss [] empty [] / ARTBOUND 11 / ARTSEEN 11 / CLASSIC_TEN 10 卡 6.1 · 6.1 s / artfail 0 / errs 0 / 404 0。
-- **⑦ 线上状态**：待推送 v347 —— 见 STATE.md「### v347 推送记录」；线上地址 https://longheyudawang.github.io/gacha-codex/web/ 。
+- **⑦ 线上状态**：已上线 v347 —— 远端 main `5185db6`、tag `v347`；线上 index 54,234,702 B（sha16 `4c8019a0116d5d0d`）、`sw.js`「v347 · 13264 张立绘」；`verify_live.py` EXIT=0（桌面 BOOT 26.15 s / 手机 24.28 s，双端 DATA total 251,166 / curated 48,367 / works 29,047 / workInfoKeys 7,851，DRAW/CODEX 通过；少数 art 单张 CDN 503 由 `?r=1` 重试兜底）。发布通道：paste.c-net 在 runner 下载失败后改用 envs.sh，workflow 内置 curl 5 次重试。详见 STATE.md「### v347 推送记录」；线上地址 https://longheyudawang.github.io/gacha-codex/web/ 。
 
 ## v346 · expand-round-v346 六品类扩充 + 立绘补齐 18 张 + 双端体验：382 条新条目 / 73 个新 workInfo 键 / 18 条新立绘（art 13,253）/ 双端回归（2026-12-29）
 
