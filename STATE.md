@@ -6,19 +6,19 @@
 
 <!-- STATE:JSON
 {
-  "version": 343,
-  "codename": "expand-round-v343",
-  "index_sha256_16": "7ac1f65c944b8bc8",
-  "art_count": 13167,
-  "entries": 249698,
-  "curated": 46899,
-  "works": 28829,
+  "version": 344,
+  "codename": "expand-round-v344",
+  "index_sha256_16": "22b95aeb1dd6080a",
+  "art_count": 13225,
+  "entries": 250034,
+  "curated": 47235,
+  "works": 28867,
   "lock": {
-    "owner": "Doubao-v344",
+    "owner": null,
     "task": "expand-round-v344",
-    "now": "2026-12-29T15:56:00+08:00"
+    "now": null
   },
-  "updated": "2026-12-29T15:25:00+08:00"
+  "updated": "2026-12-29T17:25:00+08:00"
 }
 STATE:JSON -->
 
