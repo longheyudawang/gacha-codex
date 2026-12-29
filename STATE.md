@@ -35,7 +35,7 @@ STATE:JSON -->
 | 立绘缓存 | `web/sw.js`（Service Worker，只缓存 `art/*.webp`，上限 **13900** 条，覆盖 13,282 张立绘；升级为「v349 · 13282 张立绘」，1,838 B，sha16 `60232a2bc3612b67`） |
 | 数据规模 | 条目 **251,885**（+359）/ 星穹珍藏 **49,086**（+359）/ 运行时作品 **29,140**（+58）/ workInfo **7,949**（+61） |
 | 暂无立绘 | curated 筛选无立绘 **12,666 条**（有立绘 2,595；本轮 359 条中 4 条入库、355 条保持「暂无立绘 · 程序化档案卡」占位） |
-| 线上状态 | 待推送（见下方「### v349 推送记录」） |
+| 线上状态 | 已上线 v349（见下方「### v349 推送记录」） |
 
 
 ## 待办（v349 收工）
@@ -51,8 +51,11 @@ STATE:JSON -->
 
 ### v349 推送记录
 
-- 本地：待提交；`git tag -f v349 HEAD`。
-- 发布通道：同 v348（git bundle → envs.sh 分段 → GitHub OAuth MCP 临时 workflow force-push，详见 CHANGELOG）。
+- 本地：`76afb09` v349 内容提交（`76afb090db8e191f240061e7906f19bc79d77d76`，前置 `98c523e` lock 提交、`f37b6aa` v348 文档），`git tag -f v349 HEAD`。
+- 远端：main = `76afb090db8e191f240061e7906f19bc79d77d76`，tag `v349` → `76afb09`；通过 GitHub OAuth MCP 临时 workflow `v349-publish-d.yml` force-push（bundle 仅含 HEAD 引用，前两次 `git fetch bundle refs/heads/main` 失败已改为 `HEAD:refs/remotes/bundle/main`）；force-push 后 workflow 文件与 diag 分支已清理。
+- 发布通道：`work/v349/v349.bundle`（`f37b6aa..HEAD`，616,259 B，sha256 `9e1248b427fce234fad1dc2295755ecee95c132d7fd1699e504807e51f25d918`）→ `v349.b64`（821,680 B，sha256 `2ee33c3f630cf75e906da3dcf22c1664f0a6a75f07f70e1353a5b71609a030cf`）→ envs.sh 单文件上传（< 2 MiB）。
+- 线上：index **54,954,837 B**（解压 sha16 `6e494f54eb5ff32e`，与本地一致）、`sw.js`「v349 · 13282 张立绘」（sha16 `60232a2bc3612b67`）、`gachaData.gz` sha16 `56e0653eb2ae2645`、`scrapeData.gz` sha16 `18d17b93c9e3b2fe`、`art/13278–13281` 与本地一致（`work/v349/prefetch_live.log`）。
+- `verify_live.py`（`work/v349/verify_live.log`，EXIT=0）：桌面 BOOT **31.63 s** / 手机 **29.72 s**；双端 DATA total **251,885** / curated 49,086 / works 29,140 / workInfoKeys **7,949** / resolved 4446 / miss 0；DRAW `drawn:true`；CODEX 详情 `ok:true`（初音未来 420×588）；双端 LOGS 0 / FAILED 0（首跑 1 次 scrapeData requestfailed 瞬态已复跑清零，`verify_live_run1.log` 留档）。
 
 
 ## 待办（v348 收工）
