@@ -14,11 +14,11 @@
   "curated": 46581,
   "works": 28787,
   "lock": {
-    "owner": null,
-    "task": null,
-    "now": null
+    "owner": "Doubao-v343",
+    "task": "expand-round-v343",
+    "now": "2026-12-29T14:10:00+08:00"
   },
-  "updated": "2026-12-29T13:25:00+08:00"
+  "updated": "2026-12-29T14:10:00+08:00"
 }
 STATE:JSON -->
 
