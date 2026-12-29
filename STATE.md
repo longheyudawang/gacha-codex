@@ -14,9 +14,9 @@
   "curated": 49086,
   "works": 29140,
   "lock": {
-    "owner": null,
-    "task": "v350 art fix round (立绘专项：补缺+纠错) 已完成",
-    "now": "2026-12-30T04:45:00+08:00"
+    "owner": "codex-v351",
+    "task": "v351 art fix round (立绘专项：补缺+纠错，GitHub/原著来源)",
+    "now": "2026-12-30T13:10:00+08:00"
   },
   "updated": "2026-12-30T04:45:00+08:00"
 }
