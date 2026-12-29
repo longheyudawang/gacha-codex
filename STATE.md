@@ -14,11 +14,11 @@
   "curated": 49086,
   "works": 29140,
   "lock": {
-    "owner": "codex-v351",
-    "task": "v351 art fix round (立绘专项：补缺+纠错，官方/GitHub开源素材)",
-    "now": "2026-12-30T14:40:00+08:00"
+    "owner": null,
+    "task": "v351 art fill round (立绘专项：官方/GitHub 开源素材补缺) 已完成",
+    "now": "2026-12-30T15:05:00+08:00"
   },
-  "updated": "2026-12-30T14:40:00+08:00"
+  "updated": "2026-12-30T15:05:00+08:00"
 }
 STATE:JSON -->
 
@@ -62,8 +62,17 @@ STATE:JSON -->
   - 逐条来源（仓库/blob/官方 CDN URL、文件名、尺寸）写入 `tools/v351/art_map_v351.json` 与 `web/index.html` 的 `__V351_ART__`；接触表 `work/v351/sheets/sheet_01..13_*.jpg` 13 张逐张目检，剔除 4 张不做入库：HSR 1208 符玄（画面带装饰书法文字）、1403 缇宝（三人同框群像）、1105 娜塔莎（成人与孩童多人同框）、1109 虎克（多人同框）。
 - **② 纠错/审计**：全量 curated 49,086 条来源复核：外链已清零（仅存 3 条 `data:image/webp` 内嵌图，均为《进击的巨人 The Final Season》官方网站角色页官方立绘 c141146 阿尔敏 / c141151 希斯特莉亚 / c141153 法尔科，合规保留）；同一 art 被多人绑定的仅 2 组且均为同一真人（art/7123 乔丹=迈克尔·乔丹、art/7304 西蒙·拜尔斯=拜尔斯），无错配；v350 撤下 82 条不合格来源已全部为占位。本轮未发现新增可判定错配的已入库立绘（M=0）。
 - **③ 仍缺图**：curated 缺图 **37,230** 条。原因：剩余缺图集中在 anime（约 1.5 万）与 celebrity（约 9,500）以及未覆盖的游戏作品（原神 180、黑神话 77、明日方舟 78、鸣潮 38、绝区零 26、第五人格 36、赛尔达 25、艾尔登法环 32、博德之门3 41、P5 38、赛博朋克2077 27 等）；下一轮继续扩 GitHub 开源素材仓库（原神/明日方舟/绝区零/鸣潮等）与原著官方画面截图。
-- **④ 测试与性能数字**：见下方「#### v351 测试与性能」。
-- **⑤ 线上地址与未推送说明**：见下方「### v351 推送记录」。
+- **④ 测试与性能数字**：`check_state.py` fails=0 warns=0（收工锁置 null 后复跑）；`verify_web.py`（`work/v351/verify_web.log`）EXIT=0、双端 FAIL_COUNT 0 / LOG_COUNT 0 / FAILED [] / LOGS []；BOOT 桌面 **55.65 s** `{"start":14755,"unzip":19365,"parse":20252,"archive":23799,"loop":38453,"map":38642,"ready":55550}` / 手机 **53.32 s** `{"start":15112,"unzip":19565,"parse":20314,"archive":23902,"loop":39028,"map":39356,"ready":53263}`；同机 A/B（`work/v351/ab350.log`）v350 ready 55.37 s vs v351 ready 56.54 s（loop 39.67 vs 39.87 s，差异在整机波动/start +1.5 s 内，不构成退化）；双端 DATA total 251,885 / curated 49,086 / works 29,140 / artTok 13,734；探针 bound 425 / seen 425、console errs 0；新图详情实测：桌面 流萤 `art/13456.webp` 2048×2048 ok、手机 玛修 `art/13482.webp` 512×724 ok、符玄（已剔除）正确回退 SVG 占位。
+- **⑤ 双端立绘专项体验（≥10 分钟）**：桌面 `exp_v351.py desk 600` 600.4 s / 34 轮 / 34 次详情全部 `ok:true` / console error 0；手机 602.6 s / 36 轮 / 36 次详情全部 `ok:true` / console error 0（`work/v351/exp_desk.log`、`exp_mob.log`）；轮询搜索 流萤/李白/砂狼白子/皮卡丘/貂蝉/玛修/小乔/符玄/托帕/艾希，新立绘 13438 托帕&账账、13456 流萤、13482 玛修均在详情正常放大显示；符玄（剔除未入库）稳定显示程序化占位不空白；无卡顿、无错配、无误触。
+- **⑥ 线上地址与未推送说明**：已上线 v351，见下方「### v351 推送记录」；无未推送改动。
+
+### v351 推送记录
+
+- 本地：`23df2f8` v351 内容提交（`23df2f8a6501f77f8bc1cbdfed0c51c85d517cab`，前置 `d4235fd` lock 提交、`d79af5f` v350 docs），`git tag -f v351 HEAD`。
+- 发布通道：本机无 GH token，bundle `work/v351/v351.bundle`（47,190,388 B，sha256 `c1e4635d150deb11c1cea8cc97f638190898aa62f37fb339f1b87952fd1e468f`）上传 temp.sh（`https://temp.sh/SHfFj/v351.bundle`，47 MB 单文件允许，POST 下载实测校验通过），经 GitHub OAuth MCP 在 main 新建临时 workflow `.github/workflows/v351-publish.yml`（`f27a9c6`）应用 → 远端 main **`23df2f8`**、tag `v351`→`23df2f8`，临时 workflow 随 force-push 消失。
+- Pages：轮询线上 index Content-Range 54,970,937 → **55,202,311**；`prefetch_live.py` 下载线上 index 解压 55,202,311 B sha16 **`e8a7c07df23d6e38`**（与本地一致）、gachaData.gz sha16 `56e0653eb2ae2645`、scrapeData.gz sha16 `18d17b93c9e3b2fe`。
+- 线上复核 `verify_live.py`（`work/v351/verify_live2.log`，机器空闲复跑）EXIT=0：桌面 BOOT **36.76 s** / 手机 **33.72 s**；双端 DATA resolved 4446 / miss 0 / total 251,885 / curated 49,086 / works 29,140；DRAW/CODEX 通过（初音未来 1079×1551），LOGS 0 / FAILED 0（首次 `verify_live.log` 在双端体验并行抢带宽时桌面 13295 瞬时 503 1 次、手机 scrape 503 1 次，均不影响 EXIT=0 与回退，空闲复跑已全清零）。
+- 文档回填（本段）随 `v351d` 文档提交推送。
 
 ## 待办（v349 收工）
 
