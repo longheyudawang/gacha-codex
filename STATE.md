@@ -35,7 +35,7 @@ STATE:JSON -->
 | 立绘缓存 | `web/sw.js`（Service Worker，只缓存 `art/*.webp`，上限 **13700** 条，覆盖 13,161 张立绘；升级为「v342 · 13161 张立绘」，1,838 B，sha16 `dc719f54854a7f41`） |
 | 数据规模 | 条目 **249,380**（+322）/ 星穹珍藏 **46,581**（+322）/ 运行时作品 **28,787**（+48）/ workInfo **7,574**（+52） |
 | 暂无立绘 | curated 暂无立绘约 **35,196 条**（有立绘 11,385；v341 约 34,884，本轮 322 条中 10 条入库、312 条保持「暂无立绘 · 程序化档案卡」占位） |
-| 线上状态 | **本轮推送与线上复核记录见下方「待办（v342 收工）」**（线上地址 https://longheyudawang.github.io/gacha-codex/web/ ） |
+| 线上状态 | **已上线 v342**：远端 main = `0609329bd6030278e86ce435dbed6f8c0a03b4c6`、tag `v342`→同；线上 index **52,469,913 B**（sha16 `597fa473d9e02172`）、`sw.js`「v342 · 13161 张立绘」；`verify_live.py`（`work/v342/verify_live.log`）桌面 BOOT **30.74 s** / 手机 **24.41 s**，DATA total 249,380 / curated 46,581 / works 28,787 / resolved 4446 / miss 0，桌面 1 次 `gachaData.gz` 503（回退成功，LOGS 1 / FAILED 1）、手机 0 / 0；复跑（`verify_live_run1.log` 保留首轮，`verify_live.log` 为复跑）桌面 **26.71 s** / 手机 **24.14 s**，双端各 1 次单张立绘 CDN 503（`?r=1` 重试兜底，DATA/DRAW/CODEX 全通过）。线上地址 https://longheyudawang.github.io/gacha-codex/web/ |
 
 ## 待办（v342 收工）
 
@@ -45,8 +45,17 @@ STATE:JSON -->
 - [x] 体验与底层优化：不改 UI 与古风/星轨风格；322 条原型继承紧凑注入（index 52,144,638 → **52,469,913 B**，+325,275 B / +0.62%）、52 个新 workInfo 键、10 条立绘单块映射（`__V342_ART__`，`__V342_ART_BOUND__` 10 / `__V342_ART_SEEN__` 10）；`web/sw.js` 升级「v342 · 13161 张立绘」（1,838 B，`KEEP_MAX 13700`，sha16 `dc719f54854a7f41`）；`gachaData.gz` / `scrapeData.gz` 未改（jsonLen 31,797,822 不变）；保留 v210 首屏优化链（裸 gzip + b64 回退、`__GZPRE__`、`__loadScrape__`、compileAsync、软件渲染降档、`?r=1` 重试）；「低多边形线框点云」代码 0 处（仅 three.js 库内部 wireframe 字段与「v200 已移除」注释）。
 - [x] 内容增量：新增 **322 条**（`c187324–c187645`；漫画 30 / 动画 36 / 电影 39 / 电视剧 30 / 游戏 64 / 名人 123；日本 127（39.4%）/ 中国大陆 82（25.5%）/ 欧美及其他 94（29.2%）/ 港澳台 11（3.4%）/ 韩国 8（2.5%），三类 ≥25% 达标），新增 **52 个 workInfo 键**：漫画 6（天上天下、GANTZ、World Trigger、黄昏少女×失忆、武装炼金、魔术士欧菲）、动画 8（鸦-KARAS-、春宵苦短、可曾记得爱、吹响吧上低音号 第三季、魔法少女伊莉雅、Fate/Grand Order 绝对魔兽战线、天空之艾斯嘉科尼、幻灵镇魂曲）、电影 8（八美图、罪恶之城2、穷街陋巷、不羁夜、木兰花、机器战警、全面回忆、异形：契约）、电视剧 7（空战群英、企鹅人、德国八三年、从海底出击、纸钞屋：柏林、皆大欢喜、大宋宫词）、游戏 12（露娜银河之星、永恒的阿卡迪亚、梦幻之星4、圣恩传说F、无限传说2、妖精战士2、荒野兵器2、银河之星2、天外魔境、诛仙3、笑傲江湖OL、天龙八部手游）、名人合集 11（中国青年配音演员群像、华语音乐剧演员群像、中国动画导演新锐群像、日本动画配乐作曲家群像、韩国独立音乐人群像、港台电影配乐与词曲名家群像、欧美现代舞与芭蕾名家群像、中国科技与实业创新者群像、中国当代文学与学术新锐群像、欧美当代科幻与类型文学名家群像、欧美影视与音乐新锐群像）；名人新增 123 条含久石让、菅野洋子、泽野弘之、黄霑、顾嘉辉、林夕、罗大佑、李宗盛、托尔金、J.K.罗琳、阿西莫夫、菲利普·迪克、提莫西·查拉梅、赞达亚、比莉·艾利什、皮娜·鲍什、巴兰钦、任正非、雷军、莫言、余华、刘慈欣、罗翔、阿杰、边江、郑云龙、张基河、柳熙烈等（只写公开职业成就，无私人生活/负面/传闻）。
 - [x] 测试与性能数字：`check_state.py` **fails=0 warns=0**；`verify_web.py`（最终版 `work/v342/verify_web_final.log`）FAIL_COUNT 0 / LOG_COUNT 0、ART_RESOLVED 4446 / MISS 0、DATA total 249,380 / curated 46,581 / works 28,787 / artTok 13,252、BOOT 桌面 **36.66 s** `{"start":7151,"dl":7151,"b64":7151,"unzip":9377,"jsonLen":31797822,"parse":9729,"archive":12525,"loop":24298,"map":24452,"ready":35750}` / 手机 **32.80 s** `{"start":6853,"dl":6854,"b64":6854,"unzip":9108,"jsonLen":31797822,"parse":9585,"archive":11929,"loop":23362,"map":23514,"ready":32731}`；初版 `verify_web.log` BOOT 桌面 **37.05 s** `{"start":7544,"dl":7551,"b64":7551,"unzip":10652,"jsonLen":31797822,"parse":11066,"archive":13832,"loop":26020,"map":26212,"ready":36928}` / 手机 **32.63 s** `{"start":6546,"dl":6546,"b64":6546,"unzip":8667,"jsonLen":31797822,"parse":9162,"archive":11798,"loop":23419,"map":23629,"ready":32571}`（v341 本机基线 52.71 / 44.83 s）；A/B（`work/v342/ab_v342_run1.log` / `ab_v342_run2.log`）v341 35.09 / 34.95 s vs v342 35.27 / 35.24 s（+0.18~+0.29 s，+0.5~0.8%，来源为 +322 条数据使 parse/loop 各增约 0.2 s，链路结构未变）；final_probe 双端新增 322 条注入正确、ARTBOUND 10 / ARTSEEN 10、经典十连 10 卡 6.0 s、artfail 0 / errs 0 / 404 0；probe_art 双端 10/10 新立绘加载 ok；extra_v342 52/52 新作品有简介；works_check 5/5 作品搜索命中、ERRS 0。
-- [ ] 推送与线上复核：见本文件下方「v342 推送记录」（提交后回填）。
+- [x] 推送与线上复核：本地提交 `0609329`（含 `e4cd1c8` lock 提交）→ bundle `work/v342/v342.bundle`（652,613 B，sha256 `022979d62cc9e9a6703336d4d2abd211676766d98ed4b5624e8c51dd4c4079b3`；base64 `v342.b64` 870,152 B，sha256 `0f7cc333022a620d1e126f42b7ffa855da741d777db3ebff039b06669004f32f`）经 paste.c-net.org 托管（`https://paste.c-net.org/BravaCoaches`），`pub/publish-url.txt` 指向该地址（`dc45f13`）；GitHub OAuth MCP 在 main 新建临时工作流 `.github/workflows/v342-publish.yml`（`330b8e7`）应用 bundle → 远端 main **`0609329`**、tag `v342`→`0609329`，临时工作流随 force-push 清除；轮询 Pages 约 2 分钟生效（线上 `sw.js` v342 · 13161 张立绘、index content-length 52,469,913）；`tools/verify_live.py` 双端实测通过（桌面 BOOT 30.74 s / 手机 24.41 s；桌面 1 次 `gachaData.gz` 503，回退成功，最终 DATA 正常；复跑桌面 26.71 s / 手机 24.14 s，各 1 次单张立绘 CDN 503 由 `?r=1` 重试兜底），日志 `work/v342/verify_live.log`。
 - [ ] 待补资源：本轮 322 条中 312 条暂无合规立绘（22 候选逐条目检仅 10 条合规，12 条剔除：错配/带字/水印/卡牌 UI/非官方；海外名人多为本地无萌娘词条，未用海外媒体照片避免版权不明）；全站 curated 缺图约 35,196 条，萌娘百科老缺图主图已基本采完，海外名人/冷门游戏配角需新的公开合规数据源（如各作品官网角色页），待后续轮次评估。
+
+### v342 推送记录
+
+- 本地：`0609329` v342 内容提交（前置 `e4cd1c8` lock 提交），`git tag -f v342 HEAD`。
+- 远端：main = `0609329bd6030278e86ce435dbed6f8c0a03b4c6`，tag `v342` → `0609329`；`.github/workflows/` 已空（临时工作流被 force-push 清除）。
+- 发布通道：`work/v342/v342.bundle`（`6464856..main`，652,613 B）→ `v342.b64`（870,152 B）→ `https://paste.c-net.org/BravaCoaches` → `pub/publish-url.txt`（`dc45f13`）→ 临时 workflow `v342-publish.yml`（`330b8e7`）。
+- 线上：index 52,469,913 B（sha16 `597fa473d9e02172`）、`sw.js`「v342 · 13161 张立绘」。
+- `verify_live.py` 首轮：桌面 BOOT 30.74 s / 手机 24.41 s；DATA total 249,380 / curated 46,581 / works 28,787 / resolved 4446 / miss 0；桌面 1 次 `gachaData.gz` 503（b64 回退成功；LOGS 1 / FAILED 1），手机 0 / 0；DRAW/CODEX 双端通过。
+- `verify_live.py` 复跑：桌面 BOOT 26.71 s / 手机 24.14 s；桌面 `art/0025.webp` 1 次 503、手机 `art/0024.webp` 1 次 503（`?r=1` 重试兜底，ART 请求数桌面 19），DATA/DRAW/CODEX 双端通过。两次均为 GitHub Pages CDN 瞬时 503，非站点缺陷。
 
 ## 待办（v341 收工）
 
