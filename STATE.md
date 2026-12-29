@@ -14,11 +14,11 @@
   "curated": 45944,
   "works": 28698,
   "lock": {
-    "owner": null,
-    "task": null,
-    "now": null
+    "owner": "main-v341",
+    "task": "expand-round-v341",
+    "now": "2026-12-29T09:57:00+08:00"
   },
-  "updated": "2026-12-29T08:35:16+08:00"
+  "updated": "2026-12-29T09:57:00+08:00"
 }
 STATE:JSON -->
 
