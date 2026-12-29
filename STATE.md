@@ -14,9 +14,9 @@
   "curated": 48727,
   "works": 29082,
   "lock": {
-    "owner": null,
-    "task": null,
-    "now": null
+    "owner": "codex-v349",
+    "task": "v349 expand round",
+    "now": "2026-12-30T02:40:00+08:00"
   },
   "updated": "2026-12-30T00:25:00+08:00"
 }
