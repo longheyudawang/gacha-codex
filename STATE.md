@@ -14,8 +14,8 @@
   "curated": 49086,
   "works": 29140,
   "lock": {
-    "owner": null,
-    "task": "v349 expand round",
+    "owner": "codex-v350",
+    "task": "v350 art fix round (立绘专项：补缺+纠错)",
     "now": "2026-12-30T03:20:00+08:00"
   },
   "updated": "2026-12-30T03:20:00+08:00"
