@@ -1,0 +1,16 @@
+++ curl -sS --fail -m 60 https://raw.githubusercontent.com/longheyudawang/gacha-codex/pub/publish-url.txt
+++ tr -d '\r\n'
++ URL=https://paste.c-net.org/SelectMitzvah
++ curl -sS --fail -m 180 -o /tmp/v340.b64 https://paste.c-net.org/SelectMitzvah
++ ls -la /tmp/v340.b64
+-rw-r--r-- 1 runner runner 986512 Dec 29 00:47 /tmp/v340.b64
++ base64 -d /tmp/v340.b64
++ git bundle verify /tmp/v340.bundle
+/tmp/v340.bundle is okay
+The bundle contains this ref:
+d4ac96b2969ff7271821cbd8d3fdc9c4c2adc2b4 refs/heads/main
+The bundle requires this ref:
+9dc06c04ca22b4a475c019e317c0b45c1ab81abf 
+The bundle uses this hash algorithm: sha1
++ git fetch /tmp/v340.bundle HEAD:refs/remotes/bundle/main
+fatal: couldn't find remote ref HEAD
