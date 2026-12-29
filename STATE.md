@@ -14,9 +14,9 @@
   "curated": 49086,
   "works": 29140,
   "lock": {
-    "owner": null,
-    "task": "v351 art fill round (立绘专项：官方/GitHub 开源素材补缺) 已完成",
-    "now": "2026-12-30T15:05:00+08:00"
+    "owner": "codex-v352",
+    "task": "v352 art fill/fix round (立绘专项：扩 GitHub 素材仓库与官网素材补缺 + 审计纠错)",
+    "now": "2026-12-30T07:46:22+08:00"
   },
   "updated": "2026-12-30T15:05:00+08:00"
 }
