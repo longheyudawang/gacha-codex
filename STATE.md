@@ -6,19 +6,17 @@
 
 <!-- STATE:JSON
 {
-  "version": 357,
-  "codename": "artfix-round-v357",
-  "index_sha256_16": "90a18aafff007709",
-  "art_count": 13765,
+  "version": 358,
+  "codename": "artfix-round-v358",
+  "index_sha256_16": "e55ca7ff1a575b49",
+  "art_count": 13777,
   "entries": 251885,
   "curated": 49086,
   "works": 29140,
   "lock": {
-    "owner": "codex-v358",
-    "task": "v358 立绘专项（补缺+纠错）",
-    "now": "2026-12-30T19:45:21+08:00"
+    "owner": null
   },
-  "updated": "2026-12-30T19:45:21+08:00"
+  "updated": "2026-12-30T20:29:06+08:00"
 }
 STATE:JSON -->
 
@@ -28,13 +26,29 @@ STATE:JSON -->
 
 | 项 | 值 |
 |---|---|
-| 当前版本 | **v357**（artfix-round-v357 立绘专项第八轮：冻结新增，专做纠错；**纠错 42 条** = 第五人格 26 + 明日方舟 9 + 原神 3 + 鸣潮 2 + 明日方舟旧外链 404 2；低清裁切/压缩图替换为 31 张官方/公开新立绘；补缺 0；条目与作品零新增） |
-| 源码主体 | `web/index.html`（**56,052,363 B**，sha16 `90a18aafff007709`；注入 `__V357_ART__`（42 条纠错绑定），插在所有 `__V*_ART__` 历史块之后、`boot()` 之前） |
-| 立绘 | `web/art/0000.webp` … `web/art/13764.webp`，共 **13,765** 张，编号连续；v357 新增 31 张：art 13,734–13,764（第五人格 BWIKI 官方海报立绘 21 张覆盖 26 条、明日方舟 PRTS 官方原图 7 张覆盖 9 条、原神派蒙 BWIKI 官方图 1 张覆盖 3 条、鸣潮 BWIKI 透明立绘 2 张覆盖 2 条；1:1 对比图 `work/v357/compare/` 与总览接触表 `all_new_sheet.jpg` 已目检） |
-| 立绘缓存 | `web/sw.js`（Service Worker，只缓存 `art/*.webp`，上限 **14400** 条，覆盖 13,765 张立绘；「v357 · 13765 张立绘」，1838 B，sha16 `1cc178e21cb3d8a7`） |
-| 数据规模 | 条目 **251,885** / 星穹珍藏 **49,086** / 运行时作品 **29,140** / workInfo **7,949**（v357 冻结新增，与 v356 一致） |
-| 暂无立绘 | curated 有本地立绘 **13,411** 条，缺图 **35,672** 条（v357 纠错 42 条、补缺 0 条，缺图数与 v356 一致） |
-| 线上状态 | **v357 已上线**（main `c2e0271`，tag `v357`；Pages 已重建，线上 `sw.js` = v357 · 13765 张；`verify_live.py` 双端 LOGS 0 / FAILED 0，详见「### v357 推送记录」） |
+| 当前版本 | **v358**（artfix-round-v358 立绘专项第九轮：冻结新增，专做纠错；**纠错 41 条** = 黑神话：悟空 11 + 艾尔登法环 7 + 三角洲行动 6 + 巫师3 10 + 只狼：影逝二度 7；低清/横幅裁切/压缩图替换为 12 张官方/公开新立绘；补缺 0；条目与作品零新增） |
+| 源码主体 | `web/index.html`（**56,075,465 B**，sha16 `e55ca7ff1a575b49`；注入 `__V358_ART__`（41 条纠错绑定），插在所有 `__V*_ART__` 历史块之后、`boot()` 之前） |
+| 立绘 | `web/art/0000.webp` … `web/art/13776.webp`，共 **13,777** 张，编号连续；v358 新增 12 张：art 13,765–13,776（黑神话 2、艾尔登法环 1、三角洲行动 3、巫师3 3、只狼 3；1:1 对比图 `work/v358/compare/` 与接触表 `compare_sheet_1.jpg`/`compare_sheet_2.jpg` 已目检） |
+| 立绘缓存 | `web/sw.js`（Service Worker，只缓存 `art/*.webp`，上限 **14400** 条，覆盖 13,777 张立绘；「v358 · 13777 张立绘」，1838 B，sha16 `b74aff82487b18e2`） |
+| 数据规模 | 条目 **251,885** / 星穹珍藏 **49,086** / 运行时作品 **29,140** / workInfo **7,949**（v358 冻结新增，与 v357 一致） |
+| 暂无立绘 | curated 有本地立绘 **13,411** 条，缺图 **35,672** 条（v358 纠错 41 条、补缺 0 条，缺图数与 v357 一致） |
+| 线上状态 | **v358 待推送**（本地 main 已含 v358 内容提交；推送后回填线上复核结果） |
+
+### v358 立绘专项记录（2026-12-30 第九轮 · 冻结新增，专做纠错；🔒 锁已释放）
+
+- **① 纠错 41 条 + 补缺 0 条 = 41 条**（新增 **12 张**官方/公开高清立绘 art 13,765–13,776，1,319,692 B；非 AI 非二创，原尺寸未缩放转 WebP q88；旧图 13 个文件复制归档 `work/artfill/retired/v358/` 含 `MANIFEST.txt`，`web/art` 原文件未删、编号不复用；1:1 对比图 `work/v358/compare/cmp_*.jpg` 与接触表 `compare_sheet_1.jpg`/`compare_sheet_2.jpg` 逐张目检；逐条清单 `tools/v358/ART_REVIEW.md`、`tools/v358/art_map_v358.json`）：
+  - **《黑神话：悟空》纠错 11 条 → 2 张官方原画**（Creative Uncut 公开画廊）：孙悟空 5 条共用 **13765**（`https://www.creativeuncut.com/gallery-47/bmw-sun-wukong-key-art.html` → `art/bmw-sun-wukong-key-art.jpg`，1000×1400，官方 Key Art；旧图 900×509 横幅裁切）；黄眉 6 条共用 **13766**（`https://www.creativeuncut.com/gallery-47/bmw-yellowbrow-concept.html` → `art/bmw-yellowbrow-concept.jpg`，1300×1150，官方概念原画；旧图 800×537）。
+  - **《艾尔登法环》纠错 7 条 → 1 张官方原画**：菈妮 7 条共用 **13767**（`https://www.creativeuncut.com/gallery-43/er-ranni-the-witch.html` → `art/er-ranni-the-witch.jpg`，950×1290，官方概念原画；旧图 800×450 横幅裁切）。
+  - **《三角洲行动》纠错 6 条 → 3 张官网干员资料图**（官方 CDN）：蜂医 2 条 **13768**（`https://playerhub.df.qq.com/playerhub/60004/object/88000000027.png`）、牧羊人 2 条 **13769**（`.../88000000029.png`）、乌鲁鲁 2 条 **13770**（`.../88000000035.png`），均 1000×562，页面 `https://df.qq.com/main.shtml`；旧图 450×900 萌娘百科压缩竖图。
+  - **《巫师3：狂猎》纠错 10 条 → 3 张官方角色原画**（Creative Uncut 公开画廊）：希里 4 条 **13771**（`https://www.creativeuncut.com/gallery-25/tw3wh-ciri.html`，900×1480）、叶奈法 4 条 **13772**（`.../tw3wh-yennefer.html`，1000×1470）、特莉丝 2 条 **13773**（`.../tw3wh-triss.html`，900×1600）；旧图 800×450 / 540×735 / 538×707 低清。
+  - **《只狼：影逝二度》纠错 7 条 → 3 张官方原画/宣传图**（Creative Uncut 公开画廊）：狼 4 条 **13774**（`https://www.creativeuncut.com/gallery-37/ssdt-shinobi-promo.html`，900×1120）、永真 2 条 **13775**（`.../ssdt-emma.html`，800×1340，替换旧图 507×983 且旧图左侧带文字条）、苇名一心 1 条 **13776**（`.../ssdt-isshin-ashina.html`，950×1540）；旧图 658×787 / 507×983 / 800×473 低清。
+  - **本轮纠错 41 / 补缺 0 / 仍缺 35,672 条**。
+- **② 仍缺图数量与原因**：curated 有本地立绘 **13,411** 条，缺图 **35,672** 条（与 v357 一致）；剩余集中在 anime 约 1.4 万、celebrity 约 9,500 及未覆盖游戏，部分条目无合规单人官方立绘，继续按第九节从 GitHub 官方素材镜像 / 百科官方主图 / 官方原著画面补齐。
+- **③ 发现并修复的 bug**：`__V358_ART__` 绑定 **41 条**，双端探针 `bound 41 / seen 41`、`bind_bad 0`；修正 41 条低清/横幅裁切/百科压缩立绘（并清除永真旧图左侧文字条）；探针双端各 8 例详情全部 `ok:true`（尺寸与 art_map 一致）、console errs 0 / failed 0；`verify_web` 双端 `LOG_COUNT 0 / FAIL_COUNT 0`。
+- **④ 体验与底层优化**：冻结新增，条目 251,885 / curated 49,086 / works 29,140 / workInfo 7,949 与 `gachaData.gz`、`scrapeData.gz` 零改动；`web/index.html` 56,052,363 → **56,075,465 B**（+23,102 B，仅 artIdx 12 占位 + 41 条绑定表与来源说明）；`web/sw.js` 升「v358 · 13777 张立绘」（1838 B，KEEP_MAX 14400，sha16 `b74aff82487b18e2`）；v210 优化链（裸 gzip + b64 回退、`__GZPRE__` 预取、scrape 延后、compileAsync、软件渲染降档、sw 立绘缓存、`?r=1` 重试）与「低多边形线框点云」0 处保留。
+- **⑤ 测试与性能数字**：`check_state.py` 收工复跑 fails=0 / warns=0（见收工记录）；`verify_web.py`（`work/v358/verify_web.log`）EXIT=0、双端 FAIL_COUNT 0 / LOG_COUNT 0 / FAILED [] / LOGS []；BOOT 桌面 **37.46 s** `{"start":7577,"dl":7577,"b64":7577,"unzip":10073,"jsonLen":31797822,"parse":10357,"archive":13613,"loop":26123,"map":26227,"ready":37414}` / 手机 **35.87 s** `{"start":6958,"dl":7008,"b64":7008,"unzip":10215,"jsonLen":31797822,"parse":10652,"archive":12709,"loop":25585,"map":25828,"ready":35823}`；同机 A/B `work/v358/ab358.log`（2 轮）：v357 最优 37.37 s vs v358 最优 **36.44 s**（jsonLen 31,797,822 不变、首屏 3 请求 68.6→68.7MB，无结构性退化）；DATA total 251,885 / curated 49,086 / works 29,140 / artTok 15,294。
+- **⑥ 双端立绘专项体验（≥10 分钟）**：桌面 **605.1 s** / 82 轮 / 82 次详情全部 `ok:true` / 放大层 82/82 / 平均 60.7 ms（最大 1218 ms）/ art 失败 0 / console error 0；手机 **600.9 s** / 80 轮 / 80 次详情全部 `ok:true` / 放大层 80/80 / 平均 62.7 ms（最大 380 ms）/ art 失败 0 / console error 0（`work/v358/exp358_desk.log`、`exp358_mob.log`；双端 `bound 41 / seen 41`；截图目检 `shots/desk_v358_孙悟空_13765.png`、`desk_v358_黄眉_13766.png`、`mob_v358_特莉丝_13773.png`、`mob_v358_永真_13775.png`、`mob_v358_乌鲁鲁_13770.png` 与放大层 `exp_desk_1_zoom.png` 正常）。
+- **⑦ 线上地址与未推送说明**：本地已提交，推送与线上复核结果待回填；线上地址 https://longheyudawang.github.io/gacha-codex/web/ ；仓库 https://github.com/longheyudawang/gacha-codex 。
 
 ### v357 立绘专项记录（2026-12-30 第八轮 · 冻结新增，专做纠错；🔒 锁已释放）
 
