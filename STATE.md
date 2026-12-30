@@ -14,9 +14,9 @@
   "curated": 49086,
   "works": 29140,
   "lock": {
-    "owner": null,
-    "task": null,
-    "now": null
+    "owner": "codex-v354",
+    "task": "v354 立绘专项（补缺+纠错）",
+    "now": "2026-12-30T12:00:00+08:00"
   },
   "updated": "2026-12-30T11:10:00+08:00"
 }
