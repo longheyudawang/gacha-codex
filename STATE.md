@@ -14,8 +14,8 @@
   "curated": 49086,
   "works": 29140,
   "lock": {
-    "owner": null,
-    "task": null,
+    "owner": "codex-v353",
+    "task": "v353 立绘专项：补缺+纠错",
     "now": null
   },
   "updated": "2026-12-30T16:20:00+08:00"
