@@ -1,3 +1,8 @@
+## v361 · 立绘专项（2026-12-31）
+- 纠错 **47 条**（火影忍者 40 + 名侦探柯南 7，460×500 级低清/缩略图 → 33 张萌娘百科官方公开主图，art 13,835–13,867），补缺 0，仍缺 35,672；旧图 47 个归档 `work/artfill/retired/v361/`。
+- 首屏数据零改动（条目 251,885 / curated 49,086 / works 29,140）；index.html 56,108,982 B sha16 `41a7383e87b2b82f`；sw.js 升级 v361 · 13,868 张。
+- verify_web 双端 LOG_COUNT 0 / FAIL_COUNT 0；desk BOOT 51.7s（ready 51547）、mob BOOT 51.12s（ready 51044）——本机同期采集进程占满 CPU，非代码回退（数据体积未变），已记待复测。
+
 ## v360 · 立绘专项（2026-12-31）
 - 纠错 **48 条**（火影忍者 38 + 名侦探柯南 10 低清/缩略图 → 32 张萌娘百科官方公开主图，art 13,803–13,834），补缺 0，仍缺 35,672；旧图 48 个归档 work/artfill/retired/v360/。
 - verify_web 双端 LOG_COUNT 0 / FAIL_COUNT 0；desk BOOT 44.81s（T ready 43594）、mob BOOT 41.96s（ready 41920）。

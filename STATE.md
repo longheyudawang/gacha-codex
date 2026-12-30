@@ -6,19 +6,19 @@
 
 <!-- STATE:JSON
 {
-  "version": 360,
-  "codename": "artfix-round-v360",
-  "index_sha256_16": "02b4f3bc4df6e941",
-  "art_count": 13835,
+  "version": 361,
+  "codename": "artfix-round-v361",
+  "index_sha256_16": "41a7383e87b2b82f",
+  "art_count": 13868,
   "entries": 251885,
   "curated": 49086,
   "works": 29140,
   "lock": {
-    "owner": null,
-    "task": null,
-    "since": null
+    "owner": "codex-v361",
+    "task": "artfix-round-v361 立绘专项：纠错优先，补缺次之",
+    "since": "2026-12-31T02:40:00+08:00"
   },
-  "updated": "2026-12-31T01:40:00+08:00"
+  "updated": "2026-12-31T03:10:00+08:00"
 }
 STATE:JSON -->
 
