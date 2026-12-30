@@ -6,19 +6,19 @@
 
 <!-- STATE:JSON
 {
-  "version": 355,
-  "codename": "artfix-round-v355",
-  "index_sha256_16": "990b1d4c6577e4ab",
-  "art_count": 13731,
+  "version": 356,
+  "codename": "artfix-round-v356",
+  "index_sha256_16": "fc2cb5de874c4f02",
+  "art_count": 13734,
   "entries": 251885,
   "curated": 49086,
   "works": 29140,
   "lock": {
-    "owner": "codex-v356",
-    "task": "v356 立绘专项（补缺+纠错）",
-    "now": "2026-12-30T15:30:00+08:00"
+    "owner": null,
+    "task": null,
+    "now": null
   },
-  "updated": "2026-12-30T14:57:44+08:00"
+  "updated": "2026-12-30T16:35:41+08:00"
 }
 STATE:JSON -->
 
@@ -28,13 +28,28 @@ STATE:JSON -->
 
 | 项 | 值 |
 |---|---|
-| 当前版本 | **v355**（artfix-round-v355 立绘专项第六轮：冻结新增，专做纠错；**纠错 43 条** = 崩坏：星穹铁道 28 + 明日方舟 9 + 女神异闻录5 5 + 绝区零 1，旧错配/群像/黑底低清/光锥插画替换为官方角色立绘；新增 14 张 art 13,717–13,730 + 复用既有官方立绘 29 条；补缺 0；条目与作品零新增） |
-| 源码主体 | `web/index.html`（**56,004,385 B**，sha16 `990b1d4c6577e4ab`；注入 `__V355_ART__`（43 条纠错绑定），插在所有 `__V*_ART__` 历史块之后、`boot()` 之前） |
-| 立绘 | `web/art/0000.webp` … `web/art/13730.webp`，共 **13,731** 张，编号连续；v355 新增 14 张：art 13,717–13,730（星铁官方角色立绘 12 张 = GitHub `Mar-7th/StarRailRes` 镜像、明日方舟 W 精二 1 张 = GitHub `Aceship/Arknight-Images`、P5R 官网新岛真怪盗立绘 1 张；另 29 条复用既有官方立绘，1:1 对比图 `work/v355/compare/cmp_13717..13730.jpg` 与接触表 `new_sheet.jpg` 已目检） |
-| 立绘缓存 | `web/sw.js`（Service Worker，只缓存 `art/*.webp`，上限 **14300** 条，覆盖 13,731 张立绘；「v355 · 13731 张立绘」，1838 B，sha16 `e66c2051699f4822`） |
-| 数据规模 | 条目 **251,885** / 星穹珍藏 **49,086** / 运行时作品 **29,140** / workInfo **7,949**（v354 冻结新增，与 v353 一致） |
-| 暂无立绘 | curated 有本地立绘 **13,411** 条，缺图 **35,672** 条（v355 纠错 43 条、补缺 0 条，缺图数与 v354 一致） |
-| 线上状态 | 已上线 **v355**（远端 main 内容提交 `a690975`、tag `v355`；线上 index 56,004,385 B sha16 `990b1d4c6577e4ab`、`sw.js`「v355 · 13731 张立绘」、线上 art/13717/13729/13730/13447/8242 均 200；`verify_live.py` 复测 EXIT=0 桌面 27.38 s / 手机 25.14 s，双端 LOGS 0 / FAILED 0；详见下方「### v355 推送记录」） |
+| 当前版本 | **v356**（artfix-round-v356 立绘专项第七轮：冻结新增，专做纠错；**纠错 52 条** = 女神异闻录5 33 + 明日方舟 9 + 鸣潮 9 + 崩坏：星穹铁道 1；旧 800×900 低清压缩/错配/百科压缩/半身低清图替换为 3 张 P5R 官网与方舟官方新立绘 + 49 条复用既有官方/公开立绘；补缺 0；条目与作品零新增） |
+| 源码主体 | `web/index.html`（**56,027,268 B**，sha16 `fc2cb5de874c4f02`；注入 `__V356_ART__`（52 条纠错绑定），插在所有 `__V*_ART__` 历史块之后、`boot()` 之前） |
+| 立绘 | `web/art/0000.webp` … `web/art/13733.webp`，共 **13,734** 张，编号连续；v356 新增 3 张：art 13,731–13,733（P5R 官网奥村春 13731、摩尔加纳 13733；GitHub `Aceship/Arknight-Images` 方舟棘刺精二 13732；另 49 条复用既有官方/公开立绘，1:1 对比图 `work/v356/compare/cmp_13731..13733.jpg` 与总览接触表 `all_targets_sheet.jpg` 已目检） |
+| 立绘缓存 | `web/sw.js`（Service Worker，只缓存 `art/*.webp`，上限 **14300** 条，覆盖 13,734 张立绘；「v356 · 13734 张立绘」，1838 B，sha16 `0857c9e51bd05ee0`） |
+| 数据规模 | 条目 **251,885** / 星穹珍藏 **49,086** / 运行时作品 **29,140** / workInfo **7,949**（v356 冻结新增，与 v355 一致） |
+| 暂无立绘 | curated 有本地立绘 **13,411** 条，缺图 **35,672** 条（v356 纠错 52 条、补缺 0 条，缺图数与 v355 一致） |
+| 线上状态 | **待推送 v356**（本地提交后经临时 Actions workflow 发布并回填线上实测） |
+
+### v356 立绘专项记录（2026-12-30 第七轮 · 冻结新增，专做纠错；🔒 锁已释放）
+
+- **① 纠错 52 条 + 补缺 0 条 = 52 条**（新增 **3 张**官方公开立绘 art 13,731–13,733，**复用既有官方/公开立绘 49 条**；非 AI 非二创，原尺寸未缩放转 WebP q88；1:1 对比图 `work/v356/compare/cmp_13731..13733.jpg`、接触表 `all_targets_sheet.jpg` 逐张目检；逐条清单 `tools/v356/ART_REVIEW.md`、`tools/v356/art_map_v356.json`）：
+  - **《女神异闻录5》纠错 33 条**：旧图 2632–2636/2679 为 800×900 低清压缩版，8238 仅 336×461，12513 为 700×1145 百科压缩版；且 **新岛真 c159491/c164366/c165791 三条旧图 2635 实际仍是雨宫莲/Joker，属错配**（v355 只修了另 2 条 13730 相关）→ 3 条全部改绑 P5R 官网新岛真官方立绘 `art/13730.webp`（同 c143593）；奥村春 c165793 换 P5R 官网透明官方立绘 **13731**（`https://p5r.jp/character/haru/` → `costume2_a9d760d4aeeab57ab5ded13789e7a0b9.png`，868×1022，87,684 B）；摩尔加纳 c150999 换 P5R 官网透明官方立绘 **13733**（`https://p5r.jp/character/morgana/` → `costume1_eae37499d983d1091be7cdc1bf2fb4b4.png`，517×634，50,304 B）；其余 30 条复用既有白底官方立绘（雨宫莲 8242、坂本龙司 8239、高卷杏 8240、明智吾郎 8875、佐仓双叶 11881），来源为萌娘百科公开词条主图（非 AI 非二创）。
+  - **《明日方舟》纠错 9 条**：8 条复用 v352 官方精二立绘（银灰 13515、伊内丝 13500、缪尔赛思 13510、维什戴尔 13509、黍 13519、左乐 13504、艾雅法拉 13513、塞雷娅 13503，GitHub `Aceship/Arknight-Images`）；棘刺 c160774 旧 707×1000 半身低清 → 新下载官方精二 **13732**（`characters/char_293_thorns_2.png`，2048×2048，582,594 B；char ID 经 `Kengxxiao/ArknightsGameData` zh_CN `character_table.json` 核对）。
+  - **《鸣潮》纠错 9 条**：全部复用既有 BWIKI 官方立绘（长离 13535、忌炎 13526、吟霖 13522、守岸人 13524、相里要 13531、秧秧 13615、安可 13525、凌阳 13616、椿 13528），旧图均为百科压缩版。
+  - **《崩坏：星穹铁道》纠错 1 条**：c189627 缇宝（星铁）旧 1600×1600 百科压缩版 → 复用 GitHub `Mar-7th/StarRailRes` 2048×2048 官方立绘 `art/13728.webp`（同 c165419）。
+  - 27 个旧图文件复制归档 `work/artfill/retired/v356/`（含 `MANIFEST.txt`；`web/art` 原文件未删、编号不复用）；来源逐条写入 `__V356_ART__` 与 `art_map_v356.json`。**本轮纠错 52 / 补缺 0 / 仍缺 35,672 条**。
+- **② 仍缺图数量与原因**：curated 有本地立绘 **13,411** 条，缺图 **35,672** 条（与 v355 一致）；剩余集中在 anime 约 1.4 万、celebrity 约 9,500 及未覆盖游戏，部分条目无合规单人官方立绘（星铁符玄/娜塔莎/虎克官方组合图带文字或多人同框、鸣潮漂泊者双人同框、原神部分皮肤无官方抽卡立绘）。
+- **③ 发现并修复的 bug**：新发现并修正 P5 新岛真 **3 条旧图实为雨宫莲/Joker 的错配**（c159491/c164366/c165791，2635→13730），连同 v355 修正的 2 条，新岛真错配全部 5 条已清零；修正 P5 其余 30 条 800×900/336×461 低清压缩立绘、方舟 9 条百科压缩/半身低清、鸣潮 9 条百科压缩版、星铁缇宝 1 条 1600×1600；本轮未发现新增页面功能性 bug；`verify_web` 双端 `LOG_COUNT 0 / FAIL_COUNT 0`，双端探针 bound 52 / seen 52、详情 16/16 `ok:true`、console errs 0 / failed 0。
+- **④ 体验与底层优化**：冻结新增，条目 251,885 / curated 49,086 / works 29,140 / workInfo 7,949 与 `gachaData.gz`、`scrapeData.gz` 零改动；`web/index.html` 56,004,385 → **56,027,268 B**（+22,883 B，仅 artIdx 3 占位 + 52 条绑定表与来源说明）；`web/sw.js` 升「v356 · 13734 张立绘」（KEEP_MAX 14300，sha16 `0857c9e51bd05ee0`）；v210 优化链、`?r=1` 重试、点云 0 处保留。
+- **⑤ 测试与性能数字**：`check_state.py` 收工复跑（fails=0 / warns=0）；`verify_web.py`（`work/v356/verify_web.log`）EXIT=0、双端 FAIL_COUNT 0 / LOG_COUNT 0 / FAILED [] / LOGS []；BOOT 桌面 **35.79 s** `{"start":4108,"dl":4108,"b64":4108,"unzip":6101,"jsonLen":31797822,"parse":6404,"archive":8815,"loop":24459,"map":24624,"ready":35698}` / 手机 **36.32 s** `{"start":4265,"dl":4366,"b64":4366,"unzip":6200,"jsonLen":31797822,"parse":6508,"archive":9338,"loop":26614,"map":26752,"ready":36273}`；同机 A/B `work/v356/ab356.log`、`ab356b.log`、`ab356c.log`、`ab356d.log`：主机 start 在 3.7–7.7 s 间抖动，反向隔离单对 v355 37.60 s vs v356 **37.22 s**（首屏 3 请求 68.6MB、jsonLen 31,797,822 不变，无结构性退化）；DATA total 251,885 / curated 49,086 / works 29,140 / artTok 15,292；探针 `work/v356/probe_desk.log` / `probe_mob.log` 双端 16 例详情 `ok:true`、bound 52 / seen 52、console errs 0 / failed 0；截图目检 `shots/desk_v356_奥村春_13731.png`、`desk_v356_棘刺_13732.png`、`mob_v356_新岛真_13730.png`、`mob_v356_摩尔加纳_13733.png` 图文相符。
+- **⑥ 双端立绘专项体验（≥10 分钟）**：桌面 600.2 s / 63 轮 / 63 次详情全部 `ok:true` / 放大层图片 63/63 加载 / 平均 92.0 ms（最大 1679 ms）/ art 失败 0 / console error 0 / nofind 0；手机 608.4 s / 63 轮 / 63 次详情全部 `ok:true` / 放大层 63/63 / 平均 101.7 ms（最大 1569 ms）/ art 失败 0 / console error 0 / nofind 0（`work/v356/exp356_desk.log`、`exp356_mob.log`；双端 `bound 52 / seen 52`；放大层截图 `shots/exp_desk_1_zoom.png`（雨宫莲 824×1220）、`exp_mob_1_zoom.png`（雨宫莲）目检正常）。
+- **⑦ 线上地址与未推送说明**：待推送后回填（线上地址 https://longheyudawang.github.io/gacha-codex/web/ ；仓库 https://github.com/longheyudawang/gacha-codex ）。
 
 ### v355 立绘专项记录（2026-12-30 第六轮 · 冻结新增，专做纠错；🔒 锁已释放）
 
