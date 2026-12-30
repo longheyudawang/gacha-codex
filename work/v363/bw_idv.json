@@ -1,0 +1,421 @@
+[
+ {
+  "name": "杰克",
+  "cands": []
+ },
+ {
+  "name": "医生",
+  "cands": [
+   {
+    "file": "idv_医生海报立绘.png",
+    "name": "医生海报立绘.png",
+    "url": "https://patchwiki.biligame.com/images/dwrg/e/e5/axt765jd7wtywdr316xc4ta3xfri3op.png",
+    "desc": "https://wiki.biligame.com/dwrg/%E6%96%87%E4%BB%B6:%E5%8C%BB%E7%94%9F%E6%B5%B7%E6%8A%A5%E7%AB%8B%E7%BB%98.png",
+    "w": 810,
+    "h": 1080
+   },
+   {
+    "file": "idv_医生立绘.png",
+    "name": "医生立绘.png",
+    "url": "https://patchwiki.biligame.com/images/dwrg/b/b0/6hwhaoi7ewpxlff7wyixlilu5uxh4cv.png",
+    "desc": "https://wiki.biligame.com/dwrg/%E6%96%87%E4%BB%B6:%E5%8C%BB%E7%94%9F%E7%AB%8B%E7%BB%98.png",
+    "w": 4500,
+    "h": 9157
+   }
+  ]
+ },
+ {
+  "name": "佣兵",
+  "cands": [
+   {
+    "file": "idv_佣兵海报立绘.png",
+    "name": "佣兵海报立绘.png",
+    "url": "https://patchwiki.biligame.com/images/dwrg/1/1c/sg7fqtvlp8jza3ryyabwrcqcbkmxorw.png",
+    "desc": "https://wiki.biligame.com/dwrg/%E6%96%87%E4%BB%B6:%E4%BD%A3%E5%85%B5%E6%B5%B7%E6%8A%A5%E7%AB%8B%E7%BB%98.png",
+    "w": 810,
+    "h": 1080
+   },
+   {
+    "file": "idv_佣兵立绘.png",
+    "name": "佣兵立绘.png",
+    "url": "https://patchwiki.biligame.com/images/dwrg/8/8c/i5w6586dipgt6hedxrlrhgkqrdd0w88.png",
+    "desc": "https://wiki.biligame.com/dwrg/%E6%96%87%E4%BB%B6:%E4%BD%A3%E5%85%B5%E7%AB%8B%E7%BB%98.png",
+    "w": 4519,
+    "h": 9357
+   }
+  ]
+ },
+ {
+  "name": "奥尔菲斯",
+  "cands": []
+ },
+ {
+  "name": "桑格莉娅",
+  "cands": []
+ },
+ {
+  "name": "红蝶",
+  "cands": [
+   {
+    "file": "idv_红蝶海报立绘.png",
+    "name": "红蝶海报立绘.png",
+    "url": "https://patchwiki.biligame.com/images/dwrg/4/45/7r49607kikj290byzd5ltbah9rw64jw.png",
+    "desc": "https://wiki.biligame.com/dwrg/%E6%96%87%E4%BB%B6:%E7%BA%A2%E8%9D%B6%E6%B5%B7%E6%8A%A5%E7%AB%8B%E7%BB%98.png",
+    "w": 810,
+    "h": 1080
+   },
+   {
+    "file": "idv_红蝶立绘.png",
+    "name": "红蝶立绘.png",
+    "url": "https://patchwiki.biligame.com/images/dwrg/e/e7/k77s3fm8pqbwp1st4oyem9wt4atdyzx.png",
+    "desc": "https://wiki.biligame.com/dwrg/%E6%96%87%E4%BB%B6:%E7%BA%A2%E8%9D%B6%E7%AB%8B%E7%BB%98.png",
+    "w": 6393,
+    "h": 8100
+   }
+  ]
+ },
+ {
+  "name": "祭司",
+  "cands": [
+   {
+    "file": "idv_祭司海报立绘.png",
+    "name": "祭司海报立绘.png",
+    "url": "https://patchwiki.biligame.com/images/dwrg/f/fe/718is6rkn9keywnh6n0nml58pv3c7xf.png",
+    "desc": "https://wiki.biligame.com/dwrg/%E6%96%87%E4%BB%B6:%E7%A5%AD%E5%8F%B8%E6%B5%B7%E6%8A%A5%E7%AB%8B%E7%BB%98.png",
+    "w": 810,
+    "h": 1080
+   },
+   {
+    "file": "idv_祭司立绘.png",
+    "name": "祭司立绘.png",
+    "url": "https://patchwiki.biligame.com/images/dwrg/d/d9/niyou5az6zmufydxatg6ohu8t5umlvk.png",
+    "desc": "https://wiki.biligame.com/dwrg/%E6%96%87%E4%BB%B6:%E7%A5%AD%E5%8F%B8%E7%AB%8B%E7%BB%98.png",
+    "w": 4500,
+    "h": 9159
+   }
+  ]
+ },
+ {
+  "name": "囚徒",
+  "cands": [
+   {
+    "file": "idv_囚徒立绘.png",
+    "name": "囚徒立绘.png",
+    "url": "https://patchwiki.biligame.com/images/dwrg/6/6a/57sncd53odsjognjtj9xmloa4zd493k.png",
+    "desc": "https://wiki.biligame.com/dwrg/%E6%96%87%E4%BB%B6:%E5%9B%9A%E5%BE%92%E7%AB%8B%E7%BB%98.png",
+    "w": 4000,
+    "h": 6900
+   }
+  ]
+ },
+ {
+  "name": "守墓人",
+  "cands": [
+   {
+    "file": "idv_守墓人海报立绘.png",
+    "name": "守墓人海报立绘.png",
+    "url": "https://patchwiki.biligame.com/images/dwrg/0/09/ta4sx6146hiumyu4cqepvzuvd4qenoo.png",
+    "desc": "https://wiki.biligame.com/dwrg/%E6%96%87%E4%BB%B6:%E5%AE%88%E5%A2%93%E4%BA%BA%E6%B5%B7%E6%8A%A5%E7%AB%8B%E7%BB%98.png",
+    "w": 810,
+    "h": 1080
+   },
+   {
+    "file": "idv_守墓人立绘.png",
+    "name": "守墓人立绘.png",
+    "url": "https://patchwiki.biligame.com/images/dwrg/4/48/5nvfzcobug8mmx6s2ehvwn5ecqkhrw6.png",
+    "desc": "https://wiki.biligame.com/dwrg/%E6%96%87%E4%BB%B6:%E5%AE%88%E5%A2%93%E4%BA%BA%E7%AB%8B%E7%BB%98.png",
+    "w": 4000,
+    "h": 6900
+   }
+  ]
+ },
+ {
+  "name": "慈善家",
+  "cands": []
+ },
+ {
+  "name": "冒险家",
+  "cands": [
+   {
+    "file": "idv_冒险家海报立绘.png",
+    "name": "冒险家海报立绘.png",
+    "url": "https://patchwiki.biligame.com/images/dwrg/f/fd/1plqqonwmtwl21szaok0e57rqsncere.png",
+    "desc": "https://wiki.biligame.com/dwrg/%E6%96%87%E4%BB%B6:%E5%86%92%E9%99%A9%E5%AE%B6%E6%B5%B7%E6%8A%A5%E7%AB%8B%E7%BB%98.png",
+    "w": 810,
+    "h": 1080
+   },
+   {
+    "file": "idv_冒险家立绘.png",
+    "name": "冒险家立绘.png",
+    "url": "https://patchwiki.biligame.com/images/dwrg/8/81/r47c77qzsjxzk1fdgqmsjarcp0819yp.png",
+    "desc": "https://wiki.biligame.com/dwrg/%E6%96%87%E4%BB%B6:%E5%86%92%E9%99%A9%E5%AE%B6%E7%AB%8B%E7%BB%98.png",
+    "w": 4636,
+    "h": 9449
+   }
+  ]
+ },
+ {
+  "name": "空军",
+  "cands": [
+   {
+    "file": "idv_空军海报立绘.png",
+    "name": "空军海报立绘.png",
+    "url": "https://patchwiki.biligame.com/images/dwrg/6/67/m0zp1wbxgj65mvd57y966m1uc2v829e.png",
+    "desc": "https://wiki.biligame.com/dwrg/%E6%96%87%E4%BB%B6:%E7%A9%BA%E5%86%9B%E6%B5%B7%E6%8A%A5%E7%AB%8B%E7%BB%98.png",
+    "w": 810,
+    "h": 1080
+   },
+   {
+    "file": "idv_空军立绘.png",
+    "name": "空军立绘.png",
+    "url": "https://patchwiki.biligame.com/images/dwrg/4/4d/gp5ctni62k1iwzv9hk1hu4jhyetc7nx.png",
+    "desc": "https://wiki.biligame.com/dwrg/%E6%96%87%E4%BB%B6:%E7%A9%BA%E5%86%9B%E7%AB%8B%E7%BB%98.png",
+    "w": 4500,
+    "h": 9159
+   }
+  ]
+ },
+ {
+  "name": "舞女",
+  "cands": [
+   {
+    "file": "idv_舞女海报立绘.png",
+    "name": "舞女海报立绘.png",
+    "url": "https://patchwiki.biligame.com/images/dwrg/e/e0/b86u5blf6w5ujwvsqdyqfovkku5fcsq.png",
+    "desc": "https://wiki.biligame.com/dwrg/%E6%96%87%E4%BB%B6:%E8%88%9E%E5%A5%B3%E6%B5%B7%E6%8A%A5%E7%AB%8B%E7%BB%98.png",
+    "w": 810,
+    "h": 1080
+   },
+   {
+    "file": "idv_舞女立绘.png",
+    "name": "舞女立绘.png",
+    "url": "https://patchwiki.biligame.com/images/dwrg/a/af/a9ud9lr9fhwxprha3jamof60oo24u53.png",
+    "desc": "https://wiki.biligame.com/dwrg/%E6%96%87%E4%BB%B6:%E8%88%9E%E5%A5%B3%E7%AB%8B%E7%BB%98.png",
+    "w": 4500,
+    "h": 9159
+   }
+  ]
+ },
+ {
+  "name": "大副",
+  "cands": [
+   {
+    "file": "idv_大副海报立绘.png",
+    "name": "大副海报立绘.png",
+    "url": "https://patchwiki.biligame.com/images/dwrg/d/d4/f1lb14xovzpkbif8ueuhufyeglp0bj9.png",
+    "desc": "https://wiki.biligame.com/dwrg/%E6%96%87%E4%BB%B6:%E5%A4%A7%E5%89%AF%E6%B5%B7%E6%8A%A5%E7%AB%8B%E7%BB%98.png",
+    "w": 810,
+    "h": 1080
+   },
+   {
+    "file": "idv_大副立绘.png",
+    "name": "大副立绘.png",
+    "url": "https://patchwiki.biligame.com/images/dwrg/f/fb/5l7e8qn5z02m3ulg65cp7qnryy6urnp.png",
+    "desc": "https://wiki.biligame.com/dwrg/%E6%96%87%E4%BB%B6:%E5%A4%A7%E5%89%AF%E7%AB%8B%E7%BB%98.png",
+    "w": 4000,
+    "h": 6900
+   }
+  ]
+ },
+ {
+  "name": "邮差",
+  "cands": [
+   {
+    "file": "idv_邮差海报立绘.png",
+    "name": "邮差海报立绘.png",
+    "url": "https://patchwiki.biligame.com/images/dwrg/6/68/cjab6hwztf7p3njsq68smlvmqztv70x.png",
+    "desc": "https://wiki.biligame.com/dwrg/%E6%96%87%E4%BB%B6:%E9%82%AE%E5%B7%AE%E6%B5%B7%E6%8A%A5%E7%AB%8B%E7%BB%98.png",
+    "w": 810,
+    "h": 1080
+   },
+   {
+    "file": "idv_邮差立绘.png",
+    "name": "邮差立绘.png",
+    "url": "https://patchwiki.biligame.com/images/dwrg/0/02/khwyks9v370url48g6v3e9wo5wmyj21.png",
+    "desc": "https://wiki.biligame.com/dwrg/%E6%96%87%E4%BB%B6:%E9%82%AE%E5%B7%AE%E7%AB%8B%E7%BB%98.png",
+    "w": 4000,
+    "h": 6900
+   }
+  ]
+ },
+ {
+  "name": "玩具商",
+  "cands": [
+   {
+    "file": "idv_玩具商海报立绘.png",
+    "name": "玩具商海报立绘.png",
+    "url": "https://patchwiki.biligame.com/images/dwrg/4/46/lqnvihxmb5k4cymyh56pn5zyeuzdh9k.png",
+    "desc": "https://wiki.biligame.com/dwrg/%E6%96%87%E4%BB%B6:%E7%8E%A9%E5%85%B7%E5%95%86%E6%B5%B7%E6%8A%A5%E7%AB%8B%E7%BB%98.png",
+    "w": 810,
+    "h": 1080
+   },
+   {
+    "file": "idv_玩具商立绘.jpg",
+    "name": "玩具商立绘.jpg",
+    "url": "https://patchwiki.biligame.com/images/dwrg/3/34/moe7qbbjtc2afkobb6anx4frosb0wdp.jpg",
+    "desc": "https://wiki.biligame.com/dwrg/%E6%96%87%E4%BB%B6:%E7%8E%A9%E5%85%B7%E5%95%86%E7%AB%8B%E7%BB%98.jpg",
+    "w": 5682,
+    "h": 9700
+   }
+  ]
+ },
+ {
+  "name": "心理医生",
+  "cands": []
+ },
+ {
+  "name": "小说家",
+  "cands": [
+   {
+    "file": "idv_小说家海报立绘.png",
+    "name": "小说家海报立绘.png",
+    "url": "https://patchwiki.biligame.com/images/dwrg/9/92/92ezh6djcg03mfrfvgkgfy9w90vi6fg.png",
+    "desc": "https://wiki.biligame.com/dwrg/%E6%96%87%E4%BB%B6:%E5%B0%8F%E8%AF%B4%E5%AE%B6%E6%B5%B7%E6%8A%A5%E7%AB%8B%E7%BB%98.png",
+    "w": 810,
+    "h": 1080
+   },
+   {
+    "file": "idv_小说家立绘.png",
+    "name": "小说家立绘.png",
+    "url": "https://patchwiki.biligame.com/images/dwrg/0/08/lyu04ix4zyxhck1xq711l2sr5b76r4l.png",
+    "desc": "https://wiki.biligame.com/dwrg/%E6%96%87%E4%BB%B6:%E5%B0%8F%E8%AF%B4%E5%AE%B6%E7%AB%8B%E7%BB%98.png",
+    "w": 1080,
+    "h": 2080
+   }
+  ]
+ },
+ {
+  "name": "哭泣小丑",
+  "cands": [
+   {
+    "file": "idv_哭泣小丑海报立绘.png",
+    "name": "哭泣小丑海报立绘.png",
+    "url": "https://patchwiki.biligame.com/images/dwrg/7/70/19s9c9qv6qeme2uf08orw7m2wwve6uf.png",
+    "desc": "https://wiki.biligame.com/dwrg/%E6%96%87%E4%BB%B6:%E5%93%AD%E6%B3%A3%E5%B0%8F%E4%B8%91%E6%B5%B7%E6%8A%A5%E7%AB%8B%E7%BB%98.png",
+    "w": 810,
+    "h": 1080
+   },
+   {
+    "file": "idv_哭泣小丑立绘.png",
+    "name": "哭泣小丑立绘.png",
+    "url": "https://patchwiki.biligame.com/images/dwrg/3/35/ql0mte0oadpzh3s6rrhwn7nsvwjhzdj.png",
+    "desc": "https://wiki.biligame.com/dwrg/%E6%96%87%E4%BB%B6:%E5%93%AD%E6%B3%A3%E5%B0%8F%E4%B8%91%E7%AB%8B%E7%BB%98.png",
+    "w": 1080,
+    "h": 1592
+   }
+  ]
+ },
+ {
+  "name": "古董商",
+  "cands": [
+   {
+    "file": "idv_古董商海报立绘.png",
+    "name": "古董商海报立绘.png",
+    "url": "https://patchwiki.biligame.com/images/dwrg/f/f3/si9um8evyf4fvjge76jpyxu06rrv954.png",
+    "desc": "https://wiki.biligame.com/dwrg/%E6%96%87%E4%BB%B6:%E5%8F%A4%E8%91%A3%E5%95%86%E6%B5%B7%E6%8A%A5%E7%AB%8B%E7%BB%98.png",
+    "w": 810,
+    "h": 1080
+   },
+   {
+    "file": "idv_古董商立绘.png",
+    "name": "古董商立绘.png",
+    "url": "https://patchwiki.biligame.com/images/dwrg/3/34/i8sao96t45o33d3g5wabj4ne3ld43vk.png",
+    "desc": "https://wiki.biligame.com/dwrg/%E6%96%87%E4%BB%B6:%E5%8F%A4%E8%91%A3%E5%95%86%E7%AB%8B%E7%BB%98.png",
+    "w": 1080,
+    "h": 1440
+   }
+  ]
+ },
+ {
+  "name": "作曲家",
+  "cands": [
+   {
+    "file": "idv_作曲家海报立绘.png",
+    "name": "作曲家海报立绘.png",
+    "url": "https://patchwiki.biligame.com/images/dwrg/6/67/d329r3if67je2zhp676w2mwngpr2q20.png",
+    "desc": "https://wiki.biligame.com/dwrg/%E6%96%87%E4%BB%B6:%E4%BD%9C%E6%9B%B2%E5%AE%B6%E6%B5%B7%E6%8A%A5%E7%AB%8B%E7%BB%98.png",
+    "w": 810,
+    "h": 1080
+   },
+   {
+    "file": "idv_作曲家立绘.png",
+    "name": "作曲家立绘.png",
+    "url": "https://patchwiki.biligame.com/images/dwrg/3/37/dwqv8oegmand3wxqcq0t3rba6iawcbn.png",
+    "desc": "https://wiki.biligame.com/dwrg/%E6%96%87%E4%BB%B6:%E4%BD%9C%E6%9B%B2%E5%AE%B6%E7%AB%8B%E7%BB%98.png",
+    "w": 667,
+    "h": 1080
+   }
+  ]
+ },
+ {
+  "name": "啦啦队员",
+  "cands": []
+ },
+ {
+  "name": "使徒",
+  "cands": []
+ },
+ {
+  "name": "守夜人",
+  "cands": [
+   {
+    "file": "idv_守夜人海报立绘.png",
+    "name": "守夜人海报立绘.png",
+    "url": "https://patchwiki.biligame.com/images/dwrg/7/78/c6sfq02pii530g8aammy68zhvph2jtp.png",
+    "desc": "https://wiki.biligame.com/dwrg/%E6%96%87%E4%BB%B6:%E5%AE%88%E5%A4%9C%E4%BA%BA%E6%B5%B7%E6%8A%A5%E7%AB%8B%E7%BB%98.png",
+    "w": 810,
+    "h": 1080
+   },
+   {
+    "file": "idv_守夜人立绘.png",
+    "name": "守夜人立绘.png",
+    "url": "https://patchwiki.biligame.com/images/dwrg/f/fb/kiyob6ixnyvs0crs553xo5l0pu88he6.png",
+    "desc": "https://wiki.biligame.com/dwrg/%E6%96%87%E4%BB%B6:%E5%AE%88%E5%A4%9C%E4%BA%BA%E7%AB%8B%E7%BB%98.png",
+    "w": 1696,
+    "h": 2500
+   }
+  ]
+ },
+ {
+  "name": "歌剧演员",
+  "cands": [
+   {
+    "file": "idv_歌剧演员海报立绘.png",
+    "name": "歌剧演员海报立绘.png",
+    "url": "https://patchwiki.biligame.com/images/dwrg/6/6c/ehunieqzo2kmxkxxrjbyauihjbpu7nc.png",
+    "desc": "https://wiki.biligame.com/dwrg/%E6%96%87%E4%BB%B6:%E6%AD%8C%E5%89%A7%E6%BC%94%E5%91%98%E6%B5%B7%E6%8A%A5%E7%AB%8B%E7%BB%98.png",
+    "w": 810,
+    "h": 1080
+   },
+   {
+    "file": "idv_歌剧演员立绘.png",
+    "name": "歌剧演员立绘.png",
+    "url": "https://patchwiki.biligame.com/images/dwrg/a/a3/pndbdxrunn4d4lglbj5laxhta92878p.png",
+    "desc": "https://wiki.biligame.com/dwrg/%E6%96%87%E4%BB%B6:%E6%AD%8C%E5%89%A7%E6%BC%94%E5%91%98%E7%AB%8B%E7%BB%98.png",
+    "w": 1080,
+    "h": 1440
+   }
+  ]
+ },
+ {
+  "name": "红夫人",
+  "cands": [
+   {
+    "file": "idv_红夫人海报立绘.png",
+    "name": "红夫人海报立绘.png",
+    "url": "https://patchwiki.biligame.com/images/dwrg/1/1e/ds3ymrxf3tmbbebcwk13k8hy01w7v0g.png",
+    "desc": "https://wiki.biligame.com/dwrg/%E6%96%87%E4%BB%B6:%E7%BA%A2%E5%A4%AB%E4%BA%BA%E6%B5%B7%E6%8A%A5%E7%AB%8B%E7%BB%98.png",
+    "w": 810,
+    "h": 1080
+   },
+   {
+    "file": "idv_红夫人立绘.png",
+    "name": "红夫人立绘.png",
+    "url": "https://patchwiki.biligame.com/images/dwrg/a/a8/tr1llcmy2cm3mocq7akblcj22kuvvkl.png",
+    "desc": "https://wiki.biligame.com/dwrg/%E6%96%87%E4%BB%B6:%E7%BA%A2%E5%A4%AB%E4%BA%BA%E7%AB%8B%E7%BB%98.png",
+    "w": 4382,
+    "h": 6978
+   }
+  ]
+ }
+]

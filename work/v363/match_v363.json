@@ -1,0 +1,3487 @@
+[
+ {
+  "id": "c141166",
+  "name": "角都 · 晓（地怨虞）",
+  "old": "art/0103.webp",
+  "old_w": 427,
+  "old_h": 470,
+  "cands": [
+   {
+    "type": "ninja",
+    "nid": "90045",
+    "url": "https://ninja.hyrz.qq.com/hyrz/prod/ninja/90045/bd1.png",
+    "file": "c141166_ninja_90045.png",
+    "w": 461,
+    "h": 500,
+    "mode": "RGBA",
+    "phash_d": 31,
+    "rzfmc": "地怨虞",
+    "rzzmc": "角都",
+    "zx": "A"
+   }
+  ]
+ },
+ {
+  "id": "c141168",
+  "name": "大蛇丸 · 晓",
+  "old": "art/0105.webp",
+  "old_w": 358,
+  "old_h": 468,
+  "cands": [
+   {
+    "type": "ninja",
+    "nid": "90191",
+    "url": "https://ninja.hyrz.qq.com/hyrz/prod/ninja/90191/bd1.png",
+    "file": "c141168_ninja_90191.png",
+    "w": 461,
+    "h": 500,
+    "mode": "RGBA",
+    "phash_d": 15,
+    "rzfmc": "晓",
+    "rzzmc": "大蛇丸",
+    "zx": "A"
+   }
+  ]
+ },
+ {
+  "id": "c141173",
+  "name": "鬼灯水月 · 鹰小队",
+  "old": "art/0110.webp",
+  "old_w": 284,
+  "old_h": 457,
+  "cands": [
+   {
+    "type": "ninja",
+    "nid": "90217",
+    "url": "https://ninja.hyrz.qq.com/hyrz/prod/ninja/90217/bd1.png",
+    "file": "c141173_ninja_90217.png",
+    "w": 461,
+    "h": 500,
+    "mode": "RGBA",
+    "phash_d": 21,
+    "rzfmc": "鹰",
+    "rzzmc": "鬼灯水月",
+    "zx": "B"
+   }
+  ]
+ },
+ {
+  "id": "c141179",
+  "name": "长十郎 · 六代目水影",
+  "old": "art/0116.webp",
+  "old_w": 413,
+  "old_h": 447,
+  "cands": [
+   {
+    "type": "ninja",
+    "nid": "99079",
+    "url": "https://ninja.hyrz.qq.com/hyrz/prod/ninja/99079/bd1.png",
+    "file": "c141179_ninja_99079.png",
+    "w": 460,
+    "h": 500,
+    "mode": "RGBA",
+    "phash_d": 28,
+    "rzfmc": "六代目水影",
+    "rzzmc": "长十郎",
+    "zx": "A"
+   }
+  ]
+ },
+ {
+  "id": "c141182",
+  "name": "犬塚牙 · 忍界大战",
+  "old": "art/0119.webp",
+  "old_w": 440,
+  "old_h": 477,
+  "cands": [
+   {
+    "type": "ninja",
+    "nid": "90235",
+    "url": "https://ninja.hyrz.qq.com/hyrz/prod/ninja/90235/bd1.png",
+    "file": "c141182_ninja_90235.png",
+    "w": 461,
+    "h": 500,
+    "mode": "RGBA",
+    "phash_d": 11,
+    "rzfmc": "忍界大战",
+    "rzzmc": "犬塚牙",
+    "zx": "B"
+   }
+  ]
+ },
+ {
+  "id": "c141193",
+  "name": "半藏 · 秽土转生",
+  "old": "art/0130.webp",
+  "old_w": 460,
+  "old_h": 447,
+  "cands": [
+   {
+    "type": "ninja",
+    "nid": "90193",
+    "url": "https://ninja.hyrz.qq.com/hyrz/prod/ninja/90193/bd1.png",
+    "file": "c141193_ninja_90193.png",
+    "w": 460,
+    "h": 500,
+    "mode": "RGBA",
+    "phash_d": 8,
+    "rzfmc": "秽土转生",
+    "rzzmc": "半藏",
+    "zx": "S"
+   }
+  ]
+ },
+ {
+  "id": "c141194",
+  "name": "罗砂 · 四代目风影",
+  "old": "art/0131.webp",
+  "old_w": 399,
+  "old_h": 486,
+  "cands": [
+   {
+    "type": "ninja",
+    "nid": "90256",
+    "url": "https://ninja.hyrz.qq.com/hyrz/prod/ninja/90256/bd1.png",
+    "file": "c141194_ninja_90256.png",
+    "w": 460,
+    "h": 500,
+    "mode": "RGBA",
+    "phash_d": 22,
+    "rzfmc": "四代目风影",
+    "rzzmc": "罗砂",
+    "zx": "S"
+   }
+  ]
+ },
+ {
+  "id": "c141195",
+  "name": "佩恩·天道 · 超·天道",
+  "old": "art/0132.webp",
+  "old_w": 389,
+  "old_h": 477,
+  "cands": [
+   {
+    "type": "ninja",
+    "nid": "90055",
+    "url": "https://ninja.hyrz.qq.com/hyrz/prod/ninja/90055/bd1.png",
+    "file": "c141195_ninja_90055.png",
+    "w": 461,
+    "h": 500,
+    "mode": "RGBA",
+    "phash_d": 34,
+    "rzfmc": "天道",
+    "rzzmc": "佩恩",
+    "zx": "S"
+   }
+  ]
+ },
+ {
+  "id": "c141198",
+  "name": "大筒木舍人 · 最终章（转生眼）",
+  "old": "art/0135.webp",
+  "old_w": 400,
+  "old_h": 491,
+  "cands": [
+   {
+    "type": "ninja",
+    "nid": "90443",
+    "url": "https://ninja.hyrz.qq.com/hyrz/prod/ninja/90443/bd1.png",
+    "file": "c141198_ninja_90443.png",
+    "w": 460,
+    "h": 500,
+    "mode": "RGBA",
+    "phash_d": 18,
+    "rzfmc": "最终章",
+    "rzzmc": "大筒木舍人",
+    "zx": "S"
+   }
+  ]
+ },
+ {
+  "id": "c141201",
+  "name": "大筒木浦式 · 异星钓者",
+  "old": "art/0138.webp",
+  "old_w": 315,
+  "old_h": 497,
+  "cands": [
+   {
+    "type": "ninja",
+    "nid": "99052",
+    "url": "https://ninja.hyrz.qq.com/hyrz/prod/ninja/99052/bd1.png",
+    "file": "c141201_ninja_99052.png",
+    "w": 460,
+    "h": 500,
+    "mode": "RGBA",
+    "phash_d": 22,
+    "rzfmc": "异星钓者",
+    "rzzmc": "大筒木浦式",
+    "zx": "S"
+   }
+  ]
+ },
+ {
+  "id": "c141204",
+  "name": "漩涡博人 · 桃式显现",
+  "old": "art/0141.webp",
+  "old_w": 460,
+  "old_h": 500,
+  "cands": [
+   {
+    "type": "ninja",
+    "nid": "99101",
+    "url": "https://ninja.hyrz.qq.com/hyrz/prod/ninja/99101/bd1.png",
+    "file": "c141204_ninja_99101.png",
+    "w": 460,
+    "h": 500,
+    "mode": "RGBA",
+    "phash_d": 1,
+    "rzfmc": "桃式显现",
+    "rzzmc": "漩涡博人",
+    "zx": "A"
+   }
+  ]
+ },
+ {
+  "id": "c141206",
+  "name": "自来也 · 传说中的三忍",
+  "old": "art/0143.webp",
+  "old_w": 413,
+  "old_h": 492,
+  "cands": [
+   {
+    "type": "ninja",
+    "nid": "90454",
+    "url": "https://ninja.hyrz.qq.com/hyrz/prod/ninja/90454/bd1.png",
+    "file": "c141206_ninja_90454.png",
+    "w": 460,
+    "h": 500,
+    "mode": "RGBA",
+    "phash_d": 9,
+    "rzfmc": "传说中的三忍",
+    "rzzmc": "自来也",
+    "zx": "S"
+   }
+  ]
+ },
+ {
+  "id": "c141207",
+  "name": "纲手 · 传说中的三忍",
+  "old": "art/0144.webp",
+  "old_w": 316,
+  "old_h": 453,
+  "cands": [
+   {
+    "type": "ninja",
+    "nid": "90523",
+    "url": "https://ninja.hyrz.qq.com/hyrz/prod/ninja/90523/bd1.png",
+    "file": "c141207_ninja_90523.png",
+    "w": 460,
+    "h": 500,
+    "mode": "RGBA",
+    "phash_d": 12,
+    "rzfmc": "传说中的三忍",
+    "rzzmc": "纲手",
+    "zx": "S"
+   }
+  ]
+ },
+ {
+  "id": "c141208",
+  "name": "大蛇丸 · 传说中的三忍",
+  "old": "art/0145.webp",
+  "old_w": 429,
+  "old_h": 500,
+  "cands": [
+   {
+    "type": "ninja",
+    "nid": "90524",
+    "url": "https://ninja.hyrz.qq.com/hyrz/prod/ninja/90524/bd1.png",
+    "file": "c141208_ninja_90524.png",
+    "w": 460,
+    "h": 500,
+    "mode": "RGBA",
+    "phash_d": 10,
+    "rzfmc": "传说中的三忍",
+    "rzzmc": "大蛇丸",
+    "zx": "S"
+   }
+  ]
+ },
+ {
+  "id": "c141296",
+  "name": "角都 · 地怨虞",
+  "old": "art/0233.webp",
+  "old_w": 461,
+  "old_h": 500,
+  "cands": [
+   {
+    "type": "ninja",
+    "nid": "90045",
+    "url": "https://ninja.hyrz.qq.com/hyrz/prod/ninja/90045/bd1.png",
+    "file": "c141296_ninja_90045.png",
+    "w": 461,
+    "h": 500,
+    "mode": "RGBA",
+    "phash_d": 19,
+    "rzfmc": "地怨虞",
+    "rzzmc": "角都",
+    "zx": "A"
+   }
+  ]
+ },
+ {
+  "id": "c141297",
+  "name": "大蛇丸 · 少年",
+  "old": "art/0234.webp",
+  "old_w": 460,
+  "old_h": 500,
+  "cands": [
+   {
+    "type": "ninja",
+    "nid": "90302",
+    "url": "https://ninja.hyrz.qq.com/hyrz/prod/ninja/90302/bd1.png",
+    "file": "c141297_ninja_90302.png",
+    "w": 460,
+    "h": 500,
+    "mode": "RGBA",
+    "phash_d": 20,
+    "rzfmc": "少年",
+    "rzzmc": "大蛇丸",
+    "zx": "C"
+   }
+  ]
+ },
+ {
+  "id": "c141298",
+  "name": "自来也 · 少年",
+  "old": "art/0235.webp",
+  "old_w": 461,
+  "old_h": 500,
+  "cands": [
+   {
+    "type": "ninja",
+    "nid": "90267",
+    "url": "https://ninja.hyrz.qq.com/hyrz/prod/ninja/90267/bd1.png",
+    "file": "c141298_ninja_90267.png",
+    "w": 461,
+    "h": 500,
+    "mode": "RGBA",
+    "phash_d": 27,
+    "rzfmc": "少年",
+    "rzzmc": "自来也",
+    "zx": "C"
+   }
+  ]
+ },
+ {
+  "id": "c141300",
+  "name": "弥彦 · 少年",
+  "old": "art/0237.webp",
+  "old_w": 460,
+  "old_h": 500,
+  "cands": [
+   {
+    "type": "ninja",
+    "nid": "90299",
+    "url": "https://ninja.hyrz.qq.com/hyrz/prod/ninja/90299/bd1.png",
+    "file": "c141300_ninja_90299.png",
+    "w": 460,
+    "h": 500,
+    "mode": "RGBA",
+    "phash_d": 0,
+    "rzfmc": "少年",
+    "rzzmc": "弥彦",
+    "zx": "C"
+   }
+  ]
+ },
+ {
+  "id": "c141302",
+  "name": "角都 · 秽土转生",
+  "old": "art/0239.webp",
+  "old_w": 460,
+  "old_h": 500,
+  "cands": [
+   {
+    "type": "ninja",
+    "nid": "90250",
+    "url": "https://ninja.hyrz.qq.com/hyrz/prod/ninja/90250/bd1.png",
+    "file": "c141302_ninja_90250.png",
+    "w": 460,
+    "h": 500,
+    "mode": "RGBA",
+    "phash_d": 0,
+    "rzfmc": "秽土转生",
+    "rzzmc": "角都",
+    "zx": "A"
+   }
+  ]
+ },
+ {
+  "id": "c141304",
+  "name": "鬼灯水月 · 鹰",
+  "old": "art/0241.webp",
+  "old_w": 461,
+  "old_h": 500,
+  "cands": [
+   {
+    "type": "ninja",
+    "nid": "90217",
+    "url": "https://ninja.hyrz.qq.com/hyrz/prod/ninja/90217/bd1.png",
+    "file": "c141304_ninja_90217.png",
+    "w": 461,
+    "h": 500,
+    "mode": "RGBA",
+    "phash_d": 16,
+    "rzfmc": "鹰",
+    "rzzmc": "鬼灯水月",
+    "zx": "B"
+   }
+  ]
+ },
+ {
+  "id": "c141310",
+  "name": "佐井 · 忍界大战",
+  "old": "art/0247.webp",
+  "old_w": 461,
+  "old_h": 500,
+  "cands": [
+   {
+    "type": "ninja",
+    "nid": "90229",
+    "url": "https://ninja.hyrz.qq.com/hyrz/prod/ninja/90229/bd1.png",
+    "file": "c141310_ninja_90229.png",
+    "w": 461,
+    "h": 500,
+    "mode": "RGBA",
+    "phash_d": 12,
+    "rzfmc": "忍界大战",
+    "rzzmc": "佐井",
+    "zx": "B"
+   }
+  ]
+ },
+ {
+  "id": "c141323",
+  "name": "千手柱间 · 少年",
+  "old": "art/0260.webp",
+  "old_w": 460,
+  "old_h": 500,
+  "cands": [
+   {
+    "type": "ninja",
+    "nid": "90305",
+    "url": "https://ninja.hyrz.qq.com/hyrz/prod/ninja/90305/bd1.png",
+    "file": "c141323_ninja_90305.png",
+    "w": 460,
+    "h": 500,
+    "mode": "RGBA",
+    "phash_d": 19,
+    "rzfmc": "少年",
+    "rzzmc": "千手柱间",
+    "zx": "C"
+   }
+  ]
+ },
+ {
+  "id": "c141324",
+  "name": "千手扉间 · 少年",
+  "old": "art/0261.webp",
+  "old_w": 460,
+  "old_h": 500,
+  "cands": [
+   {
+    "type": "ninja",
+    "nid": "90420",
+    "url": "https://ninja.hyrz.qq.com/hyrz/prod/ninja/90420/bd1.png",
+    "file": "c141324_ninja_90420.png",
+    "w": 460,
+    "h": 500,
+    "mode": "RGBA",
+    "phash_d": 24,
+    "rzfmc": "少年",
+    "rzzmc": "千手扉间",
+    "zx": "C"
+   }
+  ]
+ },
+ {
+  "id": "c141325",
+  "name": "宇智波斑 · 少年",
+  "old": "art/0262.webp",
+  "old_w": 460,
+  "old_h": 500,
+  "cands": [
+   {
+    "type": "ninja",
+    "nid": "90306",
+    "url": "https://ninja.hyrz.qq.com/hyrz/prod/ninja/90306/bd1.png",
+    "file": "c141325_ninja_90306.png",
+    "w": 460,
+    "h": 500,
+    "mode": "RGBA",
+    "phash_d": 0,
+    "rzfmc": "少年",
+    "rzzmc": "宇智波斑",
+    "zx": "C"
+   }
+  ]
+ },
+ {
+  "id": "c141326",
+  "name": "千手扉间 · 漂泊武士",
+  "old": "art/0263.webp",
+  "old_w": 460,
+  "old_h": 500,
+  "cands": [
+   {
+    "type": "ninja",
+    "nid": "90334",
+    "url": "https://ninja.hyrz.qq.com/hyrz/prod/ninja/90334/bd1.png",
+    "file": "c141326_ninja_90334.png",
+    "w": 460,
+    "h": 500,
+    "mode": "RGBA",
+    "phash_d": 0,
+    "rzfmc": "漂泊武士",
+    "rzzmc": "千手扉间",
+    "zx": "A"
+   }
+  ]
+ },
+ {
+  "id": "c141327",
+  "name": "宇智波带土 · 漂泊浪客",
+  "old": "art/0264.webp",
+  "old_w": 460,
+  "old_h": 500,
+  "cands": [
+   {
+    "type": "ninja",
+    "nid": "90448",
+    "url": "https://ninja.hyrz.qq.com/hyrz/prod/ninja/90448/bd1.png",
+    "file": "c141327_ninja_90448.png",
+    "w": 460,
+    "h": 500,
+    "mode": "RGBA",
+    "phash_d": 2,
+    "rzfmc": "漂泊浪客",
+    "rzzmc": "宇智波带土",
+    "zx": "A"
+   }
+  ]
+ },
+ {
+  "id": "c141334",
+  "name": "“宇智波斑” · 五影会谈",
+  "old": "art/0271.webp",
+  "old_w": 460,
+  "old_h": 500,
+  "cands": [
+   {
+    "type": "ninja",
+    "nid": "90460",
+    "url": "https://ninja.hyrz.qq.com/hyrz/prod/ninja/90460/bd1.png",
+    "file": "c141334_ninja_90460.png",
+    "w": 460,
+    "h": 500,
+    "mode": "RGBA",
+    "phash_d": 21,
+    "rzfmc": "五影会谈",
+    "rzzmc": "“宇智波斑”",
+    "zx": "S"
+   }
+  ]
+ },
+ {
+  "id": "c141359",
+  "name": "千手扉间 · 永夜逐光",
+  "old": "art/0296.webp",
+  "old_w": 460,
+  "old_h": 500,
+  "cands": [
+   {
+    "type": "ninja",
+    "nid": "90553",
+    "url": "https://ninja.hyrz.qq.com/hyrz/prod/ninja/90553/bd1.png",
+    "file": "c141359_ninja_90553.png",
+    "w": 460,
+    "h": 500,
+    "mode": "RGBA",
+    "phash_d": 6,
+    "rzfmc": "永夜逐光",
+    "rzzmc": "千手扉间",
+    "zx": "A"
+   }
+  ]
+ },
+ {
+  "id": "c141360",
+  "name": "金角 · 尾兽状态",
+  "old": "art/0297.webp",
+  "old_w": 460,
+  "old_h": 500,
+  "cands": [
+   {
+    "type": "ninja",
+    "nid": "90556",
+    "url": "https://ninja.hyrz.qq.com/hyrz/prod/ninja/90556/bd1.png",
+    "file": "c141360_ninja_90556.png",
+    "w": 460,
+    "h": 500,
+    "mode": "RGBA",
+    "phash_d": 3,
+    "rzfmc": "尾兽状态",
+    "rzzmc": "金角",
+    "zx": "S"
+   }
+  ]
+ },
+ {
+  "id": "c141361",
+  "name": "角都 · 晓·北",
+  "old": "art/0298.webp",
+  "old_w": 460,
+  "old_h": 500,
+  "cands": [
+   {
+    "type": "ninja",
+    "nid": "90546",
+    "url": "https://ninja.hyrz.qq.com/hyrz/prod/ninja/90546/bd1.png",
+    "file": "c141361_ninja_90546.png",
+    "w": 460,
+    "h": 500,
+    "mode": "RGBA",
+    "phash_d": 1,
+    "rzfmc": "晓·北",
+    "rzzmc": "角都",
+    "zx": "A"
+   }
+  ]
+ },
+ {
+  "id": "c141363",
+  "name": "千手柱间 · 侠隐江湖",
+  "old": "art/0300.webp",
+  "old_w": 460,
+  "old_h": 500,
+  "cands": [
+   {
+    "type": "ninja",
+    "nid": "90530",
+    "url": "https://ninja.hyrz.qq.com/hyrz/prod/ninja/90530/bd1.png",
+    "file": "c141363_ninja_90530.png",
+    "w": 460,
+    "h": 500,
+    "mode": "RGBA",
+    "phash_d": 0,
+    "rzfmc": "侠隐江湖",
+    "rzzmc": "千手柱间",
+    "zx": "A"
+   }
+  ]
+ },
+ {
+  "id": "c141366",
+  "name": "日向雏田 · 八极宗师",
+  "old": "art/0303.webp",
+  "old_w": 460,
+  "old_h": 500,
+  "cands": [
+   {
+    "type": "ninja",
+    "nid": "90525",
+    "url": "https://ninja.hyrz.qq.com/hyrz/prod/ninja/90525/bd1.png",
+    "file": "c141366_ninja_90525.png",
+    "w": 460,
+    "h": 500,
+    "mode": "RGBA",
+    "phash_d": 1,
+    "rzfmc": "八极宗师",
+    "rzzmc": "日向雏田",
+    "zx": "B"
+   }
+  ]
+ },
+ {
+  "id": "c141371",
+  "name": "夕日红 · 少女",
+  "old": "art/0308.webp",
+  "old_w": 460,
+  "old_h": 500,
+  "cands": [
+   {
+    "type": "ninja",
+    "nid": "90518",
+    "url": "https://ninja.hyrz.qq.com/hyrz/prod/ninja/90518/bd1.png",
+    "file": "c141371_ninja_90518.png",
+    "w": 460,
+    "h": 500,
+    "mode": "RGBA",
+    "phash_d": 0,
+    "rzfmc": "少女",
+    "rzzmc": "夕日红",
+    "zx": "B"
+   }
+  ]
+ },
+ {
+  "id": "c141372",
+  "name": "油女取根 · 漂泊寻者",
+  "old": "art/0309.webp",
+  "old_w": 460,
+  "old_h": 500,
+  "cands": [
+   {
+    "type": "ninja",
+    "nid": "90536",
+    "url": "https://ninja.hyrz.qq.com/hyrz/prod/ninja/90536/bd1.png",
+    "file": "c141372_ninja_90536.png",
+    "w": 460,
+    "h": 500,
+    "mode": "RGBA",
+    "phash_d": 0,
+    "rzfmc": "漂泊寻者",
+    "rzzmc": "油女取根",
+    "zx": "B"
+   }
+  ]
+ },
+ {
+  "id": "c141374",
+  "name": "干柿鬼鲛 · 青年",
+  "old": "art/0311.webp",
+  "old_w": 460,
+  "old_h": 500,
+  "cands": [
+   {
+    "type": "ninja",
+    "nid": "90517",
+    "url": "https://ninja.hyrz.qq.com/hyrz/prod/ninja/90517/bd1.png",
+    "file": "c141374_ninja_90517.png",
+    "w": 460,
+    "h": 500,
+    "mode": "RGBA",
+    "phash_d": 0,
+    "rzfmc": "青年",
+    "rzzmc": "干柿鬼鲛",
+    "zx": "A"
+   }
+  ]
+ },
+ {
+  "id": "c141375",
+  "name": "迪达拉 · 晓创生",
+  "old": "art/0312.webp",
+  "old_w": 460,
+  "old_h": 500,
+  "cands": [
+   {
+    "type": "ninja",
+    "nid": "90289",
+    "url": "https://ninja.hyrz.qq.com/hyrz/prod/ninja/90289/bd1.png",
+    "file": "c141375_ninja_90289.png",
+    "w": 460,
+    "h": 500,
+    "mode": "RGBA",
+    "phash_d": 1,
+    "rzfmc": "晓创生",
+    "rzzmc": "迪达拉",
+    "zx": "A"
+   }
+  ]
+ },
+ {
+  "id": "c141379",
+  "name": "宇智波斑 · 神驹佑将",
+  "old": "art/0316.webp",
+  "old_w": 460,
+  "old_h": 500,
+  "cands": [
+   {
+    "type": "ninja",
+    "nid": "90485",
+    "url": "https://ninja.hyrz.qq.com/hyrz/prod/ninja/90485/bd1.png",
+    "file": "c141379_ninja_90485.png",
+    "w": 460,
+    "h": 500,
+    "mode": "RGBA",
+    "phash_d": 1,
+    "rzfmc": "神驹佑将",
+    "rzzmc": "宇智波斑",
+    "zx": "S"
+   }
+  ]
+ },
+ {
+  "id": "c141380",
+  "name": "静音 · 冬日睡衣",
+  "old": "art/0317.webp",
+  "old_w": 460,
+  "old_h": 500,
+  "cands": [
+   {
+    "type": "ninja",
+    "nid": "90468",
+    "url": "https://ninja.hyrz.qq.com/hyrz/prod/ninja/90468/bd1.png",
+    "file": "c141380_ninja_90468.png",
+    "w": 460,
+    "h": 500,
+    "mode": "RGBA",
+    "phash_d": 1,
+    "rzfmc": "冬日睡衣",
+    "rzzmc": "静音",
+    "zx": "B"
+   }
+  ]
+ },
+ {
+  "id": "c141382",
+  "name": "纲手 · 妖怪奇谭",
+  "old": "art/0319.webp",
+  "old_w": 460,
+  "old_h": 500,
+  "cands": [
+   {
+    "type": "ninja",
+    "nid": "90475",
+    "url": "https://ninja.hyrz.qq.com/hyrz/prod/ninja/90475/bd1.png",
+    "file": "c141382_ninja_90475.png",
+    "w": 460,
+    "h": 500,
+    "mode": "RGBA",
+    "phash_d": 8,
+    "rzfmc": "妖怪奇谭",
+    "rzzmc": "纲手",
+    "zx": "A"
+   }
+  ]
+ },
+ {
+  "id": "c141383",
+  "name": "佩恩 · 畜生道",
+  "old": "art/0320.webp",
+  "old_w": 460,
+  "old_h": 500,
+  "cands": [
+   {
+    "type": "ninja",
+    "nid": "90466",
+    "url": "https://ninja.hyrz.qq.com/hyrz/prod/ninja/90466/bd1.png",
+    "file": "c141383_ninja_90466.png",
+    "w": 460,
+    "h": 500,
+    "mode": "RGBA",
+    "phash_d": 0,
+    "rzfmc": "畜生道",
+    "rzzmc": "佩恩",
+    "zx": "B"
+   },
+   {
+    "type": "ninja",
+    "nid": "90154",
+    "url": "https://ninja.hyrz.qq.com/hyrz/prod/ninja/90154/bd1.png",
+    "file": "c141383_ninja_90154.png",
+    "w": 461,
+    "h": 500,
+    "mode": "RGBA",
+    "phash_d": 10,
+    "rzfmc": "畜生道",
+    "rzzmc": "佩恩",
+    "zx": "B"
+   }
+  ]
+ },
+ {
+  "id": "c141385",
+  "name": "机械鸣人 · 初始形态",
+  "old": "art/0322.webp",
+  "old_w": 460,
+  "old_h": 500,
+  "cands": [
+   {
+    "type": "ninja",
+    "nid": "90269",
+    "url": "https://ninja.hyrz.qq.com/hyrz/prod/ninja/90269/bd1.png",
+    "file": "c141385_ninja_90269.png",
+    "w": 460,
+    "h": 500,
+    "mode": "RGBA",
+    "phash_d": 3,
+    "rzfmc": "初始形态",
+    "rzzmc": "机械鸣人",
+    "zx": "A"
+   }
+  ]
+ },
+ {
+  "id": "c141387",
+  "name": "日向花火 · 武当宗师",
+  "old": "art/0324.webp",
+  "old_w": 460,
+  "old_h": 500,
+  "cands": [
+   {
+    "type": "ninja",
+    "nid": "90459",
+    "url": "https://ninja.hyrz.qq.com/hyrz/prod/ninja/90459/bd1.png",
+    "file": "c141387_ninja_90459.png",
+    "w": 460,
+    "h": 500,
+    "mode": "RGBA",
+    "phash_d": 0,
+    "rzfmc": "武当宗师",
+    "rzzmc": "日向花火",
+    "zx": "B"
+   }
+  ]
+ },
+ {
+  "id": "c141388",
+  "name": "黑土 · 夏日限定",
+  "old": "art/0325.webp",
+  "old_w": 460,
+  "old_h": 500,
+  "cands": [
+   {
+    "type": "ninja",
+    "nid": "99055",
+    "url": "https://ninja.hyrz.qq.com/hyrz/prod/ninja/99055/bd1.png",
+    "file": "c141388_ninja_99055.png",
+    "w": 460,
+    "h": 500,
+    "mode": "RGBA",
+    "phash_d": 0,
+    "rzfmc": "夏日限定",
+    "rzzmc": "黑土",
+    "zx": "A"
+   }
+  ]
+ },
+ {
+  "id": "c141389",
+  "name": "佩恩 · 地狱道",
+  "old": "art/0326.webp",
+  "old_w": 460,
+  "old_h": 500,
+  "cands": [
+   {
+    "type": "ninja",
+    "nid": "90152",
+    "url": "https://ninja.hyrz.qq.com/hyrz/prod/ninja/90152/bd1.png",
+    "file": "c141389_ninja_90152.png",
+    "w": 460,
+    "h": 500,
+    "mode": "RGBA",
+    "phash_d": 0,
+    "rzfmc": "地狱道",
+    "rzzmc": "佩恩",
+    "zx": "B"
+   }
+  ]
+ },
+ {
+  "id": "c141392",
+  "name": "神农 · 羁绊",
+  "old": "art/0329.webp",
+  "old_w": 460,
+  "old_h": 500,
+  "cands": [
+   {
+    "type": "ninja",
+    "nid": "90456",
+    "url": "https://ninja.hyrz.qq.com/hyrz/prod/ninja/90456/bd1.png",
+    "file": "c141392_ninja_90456.png",
+    "w": 460,
+    "h": 500,
+    "mode": "RGBA",
+    "phash_d": 13,
+    "rzfmc": "羁绊",
+    "rzzmc": "神农",
+    "zx": "A"
+   }
+  ]
+ },
+ {
+  "id": "c141395",
+  "name": "佐井 · 最终章",
+  "old": "art/0332.webp",
+  "old_w": 460,
+  "old_h": 500,
+  "cands": [
+   {
+    "type": "ninja",
+    "nid": "90449",
+    "url": "https://ninja.hyrz.qq.com/hyrz/prod/ninja/90449/bd1.png",
+    "file": "c141395_ninja_90449.png",
+    "w": 460,
+    "h": 500,
+    "mode": "RGBA",
+    "phash_d": 0,
+    "rzfmc": "最终章",
+    "rzzmc": "佐井",
+    "zx": "B"
+   }
+  ]
+ },
+ {
+  "id": "c141397",
+  "name": "大蛇丸 · 新春限定",
+  "old": "art/0334.webp",
+  "old_w": 460,
+  "old_h": 500,
+  "cands": [
+   {
+    "type": "ninja",
+    "nid": "90446",
+    "url": "https://ninja.hyrz.qq.com/hyrz/prod/ninja/90446/bd1.png",
+    "file": "c141397_ninja_90446.png",
+    "w": 460,
+    "h": 500,
+    "mode": "RGBA",
+    "phash_d": 18,
+    "rzfmc": "新春限定",
+    "rzzmc": "大蛇丸",
+    "zx": "A"
+   }
+  ]
+ },
+ {
+  "id": "c141398",
+  "name": "御手洗红豆 · 新春限定",
+  "old": "art/0335.webp",
+  "old_w": 460,
+  "old_h": 500,
+  "cands": [
+   {
+    "type": "ninja",
+    "nid": "90432",
+    "url": "https://ninja.hyrz.qq.com/hyrz/prod/ninja/90432/bd1.png",
+    "file": "c141398_ninja_90432.png",
+    "w": 460,
+    "h": 500,
+    "mode": "RGBA",
+    "phash_d": 13,
+    "rzfmc": "新春限定",
+    "rzzmc": "御手洗红豆",
+    "zx": "B"
+   }
+  ]
+ },
+ {
+  "id": "c141400",
+  "name": "夕日红 · 冬日限定",
+  "old": "art/0337.webp",
+  "old_w": 460,
+  "old_h": 500,
+  "cands": [
+   {
+    "type": "ninja",
+    "nid": "90437",
+    "url": "https://ninja.hyrz.qq.com/hyrz/prod/ninja/90437/bd1.png",
+    "file": "c141400_ninja_90437.png",
+    "w": 460,
+    "h": 500,
+    "mode": "RGBA",
+    "phash_d": 19,
+    "rzfmc": "冬日限定",
+    "rzzmc": "夕日红",
+    "zx": "B"
+   }
+  ]
+ },
+ {
+  "id": "c141403",
+  "name": "佩恩 · 饿鬼道",
+  "old": "art/0340.webp",
+  "old_w": 460,
+  "old_h": 500,
+  "cands": [
+   {
+    "type": "ninja",
+    "nid": "90150",
+    "url": "https://ninja.hyrz.qq.com/hyrz/prod/ninja/90150/bd1.png",
+    "file": "c141403_ninja_90150.png",
+    "w": 460,
+    "h": 500,
+    "mode": "RGBA",
+    "phash_d": 4,
+    "rzfmc": "饿鬼道",
+    "rzzmc": "佩恩",
+    "zx": "B"
+   }
+  ]
+ },
+ {
+  "id": "c141410",
+  "name": "佩恩 · 人间道",
+  "old": "art/0347.webp",
+  "old_w": 460,
+  "old_h": 500,
+  "cands": [
+   {
+    "type": "ninja",
+    "nid": "90151",
+    "url": "https://ninja.hyrz.qq.com/hyrz/prod/ninja/90151/bd1.png",
+    "file": "c141410_ninja_90151.png",
+    "w": 460,
+    "h": 500,
+    "mode": "RGBA",
+    "phash_d": 0,
+    "rzfmc": "人间道",
+    "rzzmc": "佩恩",
+    "zx": "B"
+   }
+  ]
+ },
+ {
+  "id": "c141412",
+  "name": "君麻吕 · 漂泊浪客",
+  "old": "art/0349.webp",
+  "old_w": 460,
+  "old_h": 500,
+  "cands": [
+   {
+    "type": "ninja",
+    "nid": "90418",
+    "url": "https://ninja.hyrz.qq.com/hyrz/prod/ninja/90418/bd1.png",
+    "file": "c141412_ninja_90418.png",
+    "w": 460,
+    "h": 500,
+    "mode": "RGBA",
+    "phash_d": 12,
+    "rzfmc": "漂泊浪客",
+    "rzzmc": "君麻吕",
+    "zx": "B"
+   }
+  ]
+ },
+ {
+  "id": "c141415",
+  "name": "鬼灯满月 · 忍刀七人众",
+  "old": "art/0352.webp",
+  "old_w": 460,
+  "old_h": 500,
+  "cands": [
+   {
+    "type": "ninja",
+    "nid": "90165",
+    "url": "https://ninja.hyrz.qq.com/hyrz/prod/ninja/90165/bd1.png",
+    "file": "c141415_ninja_90165.png",
+    "w": 460,
+    "h": 500,
+    "mode": "RGBA",
+    "phash_d": 21,
+    "rzfmc": "忍刀七人众",
+    "rzzmc": "鬼灯满月",
+    "zx": "B"
+   }
+  ]
+ },
+ {
+  "id": "c141417",
+  "name": "纲手 · 侠隐江湖",
+  "old": "art/0354.webp",
+  "old_w": 460,
+  "old_h": 500,
+  "cands": [
+   {
+    "type": "ninja",
+    "nid": "90404",
+    "url": "https://ninja.hyrz.qq.com/hyrz/prod/ninja/90404/bd1.png",
+    "file": "c141417_ninja_90404.png",
+    "w": 460,
+    "h": 500,
+    "mode": "RGBA",
+    "phash_d": 20,
+    "rzfmc": "侠隐江湖",
+    "rzzmc": "纲手",
+    "zx": "A"
+   }
+  ]
+ },
+ {
+  "id": "c141419",
+  "name": "神秘面具男 · 红夜之刃",
+  "old": "art/0356.webp",
+  "old_w": 460,
+  "old_h": 500,
+  "cands": [
+   {
+    "type": "ninja",
+    "nid": "90403",
+    "url": "https://ninja.hyrz.qq.com/hyrz/prod/ninja/90403/bd1.png",
+    "file": "c141419_ninja_90403.png",
+    "w": 460,
+    "h": 500,
+    "mode": "RGBA",
+    "phash_d": 10,
+    "rzfmc": "红夜之刃",
+    "rzzmc": "神秘面具男",
+    "zx": "S"
+   }
+  ]
+ },
+ {
+  "id": "c141421",
+  "name": "李洛克 · 截拳宗师",
+  "old": "art/0358.webp",
+  "old_w": 460,
+  "old_h": 500,
+  "cands": [
+   {
+    "type": "ninja",
+    "nid": "90396",
+    "url": "https://ninja.hyrz.qq.com/hyrz/prod/ninja/90396/bd1.png",
+    "file": "c141421_ninja_90396.png",
+    "w": 460,
+    "h": 500,
+    "mode": "RGBA",
+    "phash_d": 10,
+    "rzfmc": "截拳宗师",
+    "rzzmc": "李洛克",
+    "zx": "B"
+   }
+  ]
+ },
+ {
+  "id": "c141424",
+  "name": "三船 · 青年",
+  "old": "art/0361.webp",
+  "old_w": 460,
+  "old_h": 500,
+  "cands": [
+   {
+    "type": "ninja",
+    "nid": "90376",
+    "url": "https://ninja.hyrz.qq.com/hyrz/prod/ninja/90376/bd1.png",
+    "file": "c141424_ninja_90376.png",
+    "w": 460,
+    "h": 500,
+    "mode": "RGBA",
+    "phash_d": 3,
+    "rzfmc": "青年",
+    "rzzmc": "三船",
+    "zx": "A"
+   }
+  ]
+ },
+ {
+  "id": "c141425",
+  "name": "三代目风影 · 秽土转生",
+  "old": "art/0362.webp",
+  "old_w": 460,
+  "old_h": 500,
+  "cands": [
+   {
+    "type": "ninja",
+    "nid": "90320",
+    "url": "https://ninja.hyrz.qq.com/hyrz/prod/ninja/90320/bd1.png",
+    "file": "c141425_ninja_90320.png",
+    "w": 460,
+    "h": 500,
+    "mode": "RGBA",
+    "phash_d": 22,
+    "rzfmc": "秽土转生",
+    "rzzmc": "三代目风影",
+    "zx": "S"
+   }
+  ]
+ },
+ {
+  "id": "c141426",
+  "name": "迪达拉 · 新春限定",
+  "old": "art/0363.webp",
+  "old_w": 460,
+  "old_h": 500,
+  "cands": [
+   {
+    "type": "ninja",
+    "nid": "90388",
+    "url": "https://ninja.hyrz.qq.com/hyrz/prod/ninja/90388/bd1.png",
+    "file": "c141426_ninja_90388.png",
+    "w": 460,
+    "h": 500,
+    "mode": "RGBA",
+    "phash_d": 2,
+    "rzfmc": "新春限定",
+    "rzzmc": "迪达拉",
+    "zx": "A"
+   }
+  ]
+ },
+ {
+  "id": "c141427",
+  "name": "照美冥 · 侠隐江湖",
+  "old": "art/0364.webp",
+  "old_w": 460,
+  "old_h": 500,
+  "cands": [
+   {
+    "type": "ninja",
+    "nid": "90389",
+    "url": "https://ninja.hyrz.qq.com/hyrz/prod/ninja/90389/bd1.png",
+    "file": "c141427_ninja_90389.png",
+    "w": 460,
+    "h": 500,
+    "mode": "RGBA",
+    "phash_d": 7,
+    "rzfmc": "侠隐江湖",
+    "rzzmc": "照美冥",
+    "zx": "A"
+   }
+  ]
+ },
+ {
+  "id": "c141432",
+  "name": "神秘面具男 · 忍者之路",
+  "old": "art/0369.webp",
+  "old_w": 460,
+  "old_h": 500,
+  "cands": [
+   {
+    "type": "ninja",
+    "nid": "90381",
+    "url": "https://ninja.hyrz.qq.com/hyrz/prod/ninja/90381/bd1.png",
+    "file": "c141432_ninja_90381.png",
+    "w": 460,
+    "h": 500,
+    "mode": "RGBA",
+    "phash_d": 21,
+    "rzfmc": "忍者之路",
+    "rzzmc": "神秘面具男",
+    "zx": "A"
+   }
+  ]
+ },
+ {
+  "id": "c141433",
+  "name": "日向雏田 · 忍者之路",
+  "old": "art/0370.webp",
+  "old_w": 460,
+  "old_h": 500,
+  "cands": [
+   {
+    "type": "ninja",
+    "nid": "90380",
+    "url": "https://ninja.hyrz.qq.com/hyrz/prod/ninja/90380/bd1.png",
+    "file": "c141433_ninja_90380.png",
+    "w": 460,
+    "h": 500,
+    "mode": "RGBA",
+    "phash_d": 20,
+    "rzfmc": "忍者之路",
+    "rzzmc": "日向雏田",
+    "zx": "B"
+   }
+  ]
+ },
+ {
+  "id": "c141437",
+  "name": "纲手 · 少女",
+  "old": "art/0374.webp",
+  "old_w": 460,
+  "old_h": 500,
+  "cands": [
+   {
+    "type": "ninja",
+    "nid": "90301",
+    "url": "https://ninja.hyrz.qq.com/hyrz/prod/ninja/90301/bd1.png",
+    "file": "c141437_ninja_90301.png",
+    "w": 460,
+    "h": 500,
+    "mode": "RGBA",
+    "phash_d": 1,
+    "rzfmc": "少女",
+    "rzzmc": "纲手",
+    "zx": "C"
+   }
+  ]
+ },
+ {
+  "id": "c141440",
+  "name": "自来也 · 舞之豪杰",
+  "old": "art/0377.webp",
+  "old_w": 460,
+  "old_h": 500,
+  "cands": [
+   {
+    "type": "ninja",
+    "nid": "90210",
+    "url": "https://ninja.hyrz.qq.com/hyrz/prod/ninja/90210/bd1.png",
+    "file": "c141440_ninja_90210.png",
+    "w": 460,
+    "h": 500,
+    "mode": "RGBA",
+    "phash_d": 1,
+    "rzfmc": "舞之豪杰",
+    "rzzmc": "自来也",
+    "zx": "S"
+   }
+  ]
+ },
+ {
+  "id": "c141441",
+  "name": "黑土 · 四代目土影",
+  "old": "art/0378.webp",
+  "old_w": 460,
+  "old_h": 500,
+  "cands": [
+   {
+    "type": "ninja",
+    "nid": "99177",
+    "url": "https://ninja.hyrz.qq.com/hyrz/prod/ninja/99177/bd1.png",
+    "file": "c141441_ninja_99177.png",
+    "w": 460,
+    "h": 500,
+    "mode": "RGBA",
+    "phash_d": 7,
+    "rzfmc": "四代目土影",
+    "rzzmc": "黑土",
+    "zx": "A"
+   }
+  ]
+ },
+ {
+  "id": "c141443",
+  "name": "多由也 · 秽土转生",
+  "old": "art/0380.webp",
+  "old_w": 460,
+  "old_h": 500,
+  "cands": [
+   {
+    "type": "ninja",
+    "nid": "90198",
+    "url": "https://ninja.hyrz.qq.com/hyrz/prod/ninja/90198/bd1.png",
+    "file": "c141443_ninja_90198.png",
+    "w": 460,
+    "h": 500,
+    "mode": "RGBA",
+    "phash_d": 6,
+    "rzfmc": "秽土转生",
+    "rzzmc": "多由也",
+    "zx": "C"
+   }
+  ]
+ },
+ {
+  "id": "c141445",
+  "name": "李洛克 · 木叶飞人",
+  "old": "art/0382.webp",
+  "old_w": 460,
+  "old_h": 500,
+  "cands": [
+   {
+    "type": "ninja",
+    "nid": "90360",
+    "url": "https://ninja.hyrz.qq.com/hyrz/prod/ninja/90360/bd1.png",
+    "file": "c141445_ninja_90360.png",
+    "w": 460,
+    "h": 500,
+    "mode": "RGBA",
+    "phash_d": 19,
+    "rzfmc": "木叶飞人",
+    "rzzmc": "李洛克",
+    "zx": "B"
+   }
+  ]
+ },
+ {
+  "id": "c141446",
+  "name": "西瓜山河豚鬼 · 忍刀七人众",
+  "old": "art/0383.webp",
+  "old_w": 460,
+  "old_h": 500,
+  "cands": [
+   {
+    "type": "ninja",
+    "nid": "90159",
+    "url": "https://ninja.hyrz.qq.com/hyrz/prod/ninja/90159/bd1.png",
+    "file": "c141446_ninja_90159.png",
+    "w": 460,
+    "h": 500,
+    "mode": "RGBA",
+    "phash_d": 7,
+    "rzfmc": "忍刀七人众",
+    "rzzmc": "西瓜山河豚鬼",
+    "zx": "B"
+   }
+  ]
+ },
+ {
+  "id": "c141448",
+  "name": "迪达拉 · 秽土转生",
+  "old": "art/0385.webp",
+  "old_w": 460,
+  "old_h": 500,
+  "cands": [
+   {
+    "type": "ninja",
+    "nid": "90248",
+    "url": "https://ninja.hyrz.qq.com/hyrz/prod/ninja/90248/bd1.png",
+    "file": "c141448_ninja_90248.png",
+    "w": 460,
+    "h": 500,
+    "mode": "RGBA",
+    "phash_d": 23,
+    "rzfmc": "秽土转生",
+    "rzzmc": "迪达拉",
+    "zx": "A"
+   }
+  ]
+ },
+ {
+  "id": "c141452",
+  "name": "照美冥 · 夏日泳装",
+  "old": "art/0389.webp",
+  "old_w": 461,
+  "old_h": 500,
+  "cands": [
+   {
+    "type": "ninja",
+    "nid": "90286",
+    "url": "https://ninja.hyrz.qq.com/hyrz/prod/ninja/90286/bd1.png",
+    "file": "c141452_ninja_90286.png",
+    "w": 461,
+    "h": 500,
+    "mode": "RGBA",
+    "phash_d": 20,
+    "rzfmc": "夏日泳装",
+    "rzzmc": "照美冥",
+    "zx": "A"
+   }
+  ]
+ },
+ {
+  "id": "c141454",
+  "name": "林檎雨由利 · 忍刀七人众",
+  "old": "art/0391.webp",
+  "old_w": 461,
+  "old_h": 500,
+  "cands": [
+   {
+    "type": "ninja",
+    "nid": "90161",
+    "url": "https://ninja.hyrz.qq.com/hyrz/prod/ninja/90161/bd1.png",
+    "file": "c141454_ninja_90161.png",
+    "w": 461,
+    "h": 500,
+    "mode": "RGBA",
+    "phash_d": 14,
+    "rzfmc": "忍刀七人众",
+    "rzzmc": "林檎雨由利",
+    "zx": "B"
+   }
+  ]
+ },
+ {
+  "id": "c141456",
+  "name": "干柿鬼鲛 · 鲛肌融合",
+  "old": "art/0393.webp",
+  "old_w": 461,
+  "old_h": 500,
+  "cands": [
+   {
+    "type": "ninja",
+    "nid": "90166",
+    "url": "https://ninja.hyrz.qq.com/hyrz/prod/ninja/90166/bd1.png",
+    "file": "c141456_ninja_90166.png",
+    "w": 461,
+    "h": 500,
+    "mode": "RGBA",
+    "phash_d": 2,
+    "rzfmc": "鲛肌融合",
+    "rzzmc": "干柿鬼鲛",
+    "zx": "A"
+   }
+  ]
+ },
+ {
+  "id": "c141458",
+  "name": "黑土 · 新春限定",
+  "old": "art/0395.webp",
+  "old_w": 460,
+  "old_h": 500,
+  "cands": [
+   {
+    "type": "ninja",
+    "nid": "90386",
+    "url": "https://ninja.hyrz.qq.com/hyrz/prod/ninja/90386/bd1.png",
+    "file": "c141458_ninja_90386.png",
+    "w": 460,
+    "h": 500,
+    "mode": "RGBA",
+    "phash_d": 7,
+    "rzfmc": "新春限定",
+    "rzzmc": "黑土",
+    "zx": "B"
+   }
+  ]
+ },
+ {
+  "id": "c141558",
+  "name": "日向雏田 · 新春限定",
+  "old": "art/0495.webp",
+  "old_w": 461,
+  "old_h": 500,
+  "cands": [
+   {
+    "type": "ninja",
+    "nid": "90281",
+    "url": "https://ninja.hyrz.qq.com/hyrz/prod/ninja/90281/bd1.png",
+    "file": "c141558_ninja_90281.png",
+    "w": 461,
+    "h": 500,
+    "mode": "RGBA",
+    "phash_d": 20,
+    "rzfmc": "新春限定",
+    "rzzmc": "日向雏田",
+    "zx": "B"
+   }
+  ]
+ },
+ {
+  "id": "c141563",
+  "name": "日向雏田 · 忍者少女",
+  "old": "art/0500.webp",
+  "old_w": 460,
+  "old_h": 500,
+  "cands": [
+   {
+    "type": "ninja",
+    "nid": "90351",
+    "url": "https://ninja.hyrz.qq.com/hyrz/prod/ninja/90351/bd1.png",
+    "file": "c141563_ninja_90351.png",
+    "w": 460,
+    "h": 500,
+    "mode": "RGBA",
+    "phash_d": 10,
+    "rzfmc": "忍者少女",
+    "rzzmc": "日向雏田",
+    "zx": "B"
+   }
+  ]
+ },
+ {
+  "id": "c141567",
+  "name": "风祭萌黄 · 古堡奇遇",
+  "old": "art/0504.webp",
+  "old_w": 460,
+  "old_h": 500,
+  "cands": [
+   {
+    "type": "ninja",
+    "nid": "99201",
+    "url": "https://ninja.hyrz.qq.com/hyrz/prod/ninja/99201/bd1.png",
+    "file": "c141567_ninja_99201.png",
+    "w": 460,
+    "h": 500,
+    "mode": "RGBA",
+    "phash_d": 0,
+    "rzfmc": "古堡奇遇",
+    "rzzmc": "风祭萌黄",
+    "zx": "B"
+   }
+  ]
+ },
+ {
+  "id": "c141582",
+  "name": "圈圈脸 · 大和",
+  "old": "art/0519.webp",
+  "old_w": 460,
+  "old_h": 500,
+  "cands": [
+   {
+    "type": "ninja",
+    "nid": "90476",
+    "url": "https://ninja.hyrz.qq.com/hyrz/prod/ninja/90476/bd1.png",
+    "file": "c141582_ninja_90476.png",
+    "w": 460,
+    "h": 500,
+    "mode": "RGBA",
+    "phash_d": 2,
+    "rzfmc": "大和",
+    "rzzmc": "圈圈脸",
+    "zx": "A"
+   }
+  ]
+ },
+ {
+  "id": "c141592",
+  "name": "日向花火 · 冬日限定",
+  "old": "art/0529.webp",
+  "old_w": 460,
+  "old_h": 500,
+  "cands": [
+   {
+    "type": "ninja",
+    "nid": "90409",
+    "url": "https://ninja.hyrz.qq.com/hyrz/prod/ninja/90409/bd1.png",
+    "file": "c141592_ninja_90409.png",
+    "w": 460,
+    "h": 500,
+    "mode": "RGBA",
+    "phash_d": 13,
+    "rzfmc": "冬日限定",
+    "rzzmc": "日向花火",
+    "zx": "B"
+   }
+  ]
+ },
+ {
+  "id": "c141593",
+  "name": "萨姆伊 · 新春限定",
+  "old": "art/0530.webp",
+  "old_w": 460,
+  "old_h": 500,
+  "cands": [
+   {
+    "type": "ninja",
+    "nid": "90413",
+    "url": "https://ninja.hyrz.qq.com/hyrz/prod/ninja/90413/bd1.png",
+    "file": "c141593_ninja_90413.png",
+    "w": 460,
+    "h": 500,
+    "mode": "RGBA",
+    "phash_d": 17,
+    "rzfmc": "新春限定",
+    "rzzmc": "萨姆伊",
+    "zx": "B"
+   }
+  ]
+ },
+ {
+  "id": "c141601",
+  "name": "御手洗红豆 · 冬日限定",
+  "old": "art/0538.webp",
+  "old_w": 460,
+  "old_h": 500,
+  "cands": [
+   {
+    "type": "ninja",
+    "nid": "90287",
+    "url": "https://ninja.hyrz.qq.com/hyrz/prod/ninja/90287/bd1.png",
+    "file": "c141601_ninja_90287.png",
+    "w": 460,
+    "h": 500,
+    "mode": "RGBA",
+    "phash_d": 15,
+    "rzfmc": "冬日限定",
+    "rzzmc": "御手洗红豆",
+    "zx": "B"
+   }
+  ]
+ },
+ {
+  "id": "c141605",
+  "name": "静音 · 元气夏日",
+  "old": "art/0542.webp",
+  "old_w": 460,
+  "old_h": 500,
+  "cands": [
+   {
+    "type": "ninja",
+    "nid": "90377",
+    "url": "https://ninja.hyrz.qq.com/hyrz/prod/ninja/90377/bd1.png",
+    "file": "c141605_ninja_90377.png",
+    "w": 460,
+    "h": 500,
+    "mode": "RGBA",
+    "phash_d": 0,
+    "rzfmc": "元气夏日",
+    "rzzmc": "静音",
+    "zx": "B"
+   }
+  ]
+ },
+ {
+  "id": "c141608",
+  "name": "伊势乌冬 · 木叶上忍",
+  "old": "art/0545.webp",
+  "old_w": 460,
+  "old_h": 500,
+  "cands": [
+   {
+    "type": "ninja",
+    "nid": "99007",
+    "url": "https://ninja.hyrz.qq.com/hyrz/prod/ninja/99007/bd1.png",
+    "file": "c141608_ninja_99007.png",
+    "w": 460,
+    "h": 500,
+    "mode": "RGBA",
+    "phash_d": 6,
+    "rzfmc": "木叶上忍",
+    "rzzmc": "伊势乌冬",
+    "zx": "B"
+   }
+  ]
+ },
+ {
+  "id": "c141609",
+  "name": "佐井 · 新春限定",
+  "old": "art/0546.webp",
+  "old_w": 460,
+  "old_h": 500,
+  "cands": [
+   {
+    "type": "ninja",
+    "nid": "90330",
+    "url": "https://ninja.hyrz.qq.com/hyrz/prod/ninja/90330/bd1.png",
+    "file": "c141609_ninja_90330.png",
+    "w": 460,
+    "h": 500,
+    "mode": "RGBA",
+    "phash_d": 3,
+    "rzfmc": "新春限定",
+    "rzzmc": "佐井",
+    "zx": "B"
+   }
+  ]
+ },
+ {
+  "id": "c141615",
+  "name": "夕日红 · 七夕限定",
+  "old": "art/0552.webp",
+  "old_w": 460,
+  "old_h": 500,
+  "cands": [
+   {
+    "type": "ninja",
+    "nid": "90359",
+    "url": "https://ninja.hyrz.qq.com/hyrz/prod/ninja/90359/bd1.png",
+    "file": "c141615_ninja_90359.png",
+    "w": 460,
+    "h": 500,
+    "mode": "RGBA",
+    "phash_d": 12,
+    "rzfmc": "七夕限定",
+    "rzzmc": "夕日红",
+    "zx": "B"
+   }
+  ]
+ },
+ {
+  "id": "c141617",
+  "name": "风祭萌黄 · 木叶上忍",
+  "old": "art/0554.webp",
+  "old_w": 460,
+  "old_h": 500,
+  "cands": [
+   {
+    "type": "ninja",
+    "nid": "99004",
+    "url": "https://ninja.hyrz.qq.com/hyrz/prod/ninja/99004/bd1.png",
+    "file": "c141617_ninja_99004.png",
+    "w": 460,
+    "h": 500,
+    "mode": "RGBA",
+    "phash_d": 21,
+    "rzfmc": "木叶上忍",
+    "rzzmc": "风祭萌黄",
+    "zx": "B"
+   }
+  ]
+ },
+ {
+  "id": "c141622",
+  "name": "佐井 · 中秋限定",
+  "old": "art/0559.webp",
+  "old_w": 460,
+  "old_h": 500,
+  "cands": [
+   {
+    "type": "ninja",
+    "nid": "90284",
+    "url": "https://ninja.hyrz.qq.com/hyrz/prod/ninja/90284/bd1.png",
+    "file": "c141622_ninja_90284.png",
+    "w": 460,
+    "h": 500,
+    "mode": "RGBA",
+    "phash_d": 18,
+    "rzfmc": "中秋限定",
+    "rzzmc": "佐井",
+    "zx": "B"
+   }
+  ]
+ },
+ {
+  "id": "c141625",
+  "name": "角都 · 晓创生",
+  "old": "art/0562.webp",
+  "old_w": 461,
+  "old_h": 500,
+  "cands": [
+   {
+    "type": "ninja",
+    "nid": "90290",
+    "url": "https://ninja.hyrz.qq.com/hyrz/prod/ninja/90290/bd1.png",
+    "file": "c141625_ninja_90290.png",
+    "w": 461,
+    "h": 500,
+    "mode": "RGBA",
+    "phash_d": 27,
+    "rzfmc": "晓创生",
+    "rzzmc": "角都",
+    "zx": "A"
+   }
+  ]
+ },
+ {
+  "id": "c141633",
+  "name": "鬼童丸 · 秽土转生",
+  "old": "art/0570.webp",
+  "old_w": 461,
+  "old_h": 500,
+  "cands": [
+   {
+    "type": "ninja",
+    "nid": "90200",
+    "url": "https://ninja.hyrz.qq.com/hyrz/prod/ninja/90200/bd1.png",
+    "file": "c141633_ninja_90200.png",
+    "w": 461,
+    "h": 500,
+    "mode": "RGBA",
+    "phash_d": 16,
+    "rzfmc": "秽土转生",
+    "rzzmc": "鬼童丸",
+    "zx": "C"
+   }
+  ]
+ },
+ {
+  "id": "c141634",
+  "name": "日向花火 · 和服",
+  "old": "art/0571.webp",
+  "old_w": 461,
+  "old_h": 500,
+  "cands": [
+   {
+    "type": "ninja",
+    "nid": "90268",
+    "url": "https://ninja.hyrz.qq.com/hyrz/prod/ninja/90268/bd1.png",
+    "file": "c141634_ninja_90268.png",
+    "w": 461,
+    "h": 500,
+    "mode": "RGBA",
+    "phash_d": 5,
+    "rzfmc": "和服",
+    "rzzmc": "日向花火",
+    "zx": "B"
+   }
+  ]
+ },
+ {
+  "id": "c141635",
+  "name": "萨姆伊 · 忍界大战",
+  "old": "art/0572.webp",
+  "old_w": 461,
+  "old_h": 500,
+  "cands": [
+   {
+    "type": "ninja",
+    "nid": "90275",
+    "url": "https://ninja.hyrz.qq.com/hyrz/prod/ninja/90275/bd1.png",
+    "file": "c141635_ninja_90275.png",
+    "w": 461,
+    "h": 500,
+    "mode": "RGBA",
+    "phash_d": 18,
+    "rzfmc": "忍界大战",
+    "rzzmc": "萨姆伊",
+    "zx": "B"
+   }
+  ]
+ },
+ {
+  "id": "c141636",
+  "name": "黑土 · 冬日限定",
+  "old": "art/0573.webp",
+  "old_w": 461,
+  "old_h": 500,
+  "cands": [
+   {
+    "type": "ninja",
+    "nid": "90276",
+    "url": "https://ninja.hyrz.qq.com/hyrz/prod/ninja/90276/bd1.png",
+    "file": "c141636_ninja_90276.png",
+    "w": 461,
+    "h": 500,
+    "mode": "RGBA",
+    "phash_d": 15,
+    "rzfmc": "冬日限定",
+    "rzzmc": "黑土",
+    "zx": "B"
+   }
+  ]
+ },
+ {
+  "id": "c141640",
+  "name": "李洛克 · 夏日泳装",
+  "old": "art/0577.webp",
+  "old_w": 461,
+  "old_h": 500,
+  "cands": [
+   {
+    "type": "ninja",
+    "nid": "90264",
+    "url": "https://ninja.hyrz.qq.com/hyrz/prod/ninja/90264/bd1.png",
+    "file": "c141640_ninja_90264.png",
+    "w": 461,
+    "h": 500,
+    "mode": "RGBA",
+    "phash_d": 18,
+    "rzfmc": "夏日泳装",
+    "rzzmc": "李洛克",
+    "zx": "B"
+   }
+  ]
+ },
+ {
+  "id": "c141644",
+  "name": "静音 · 新春限定",
+  "old": "art/0581.webp",
+  "old_w": 461,
+  "old_h": 500,
+  "cands": [
+   {
+    "type": "ninja",
+    "nid": "90261",
+    "url": "https://ninja.hyrz.qq.com/hyrz/prod/ninja/90261/bd1.png",
+    "file": "c141644_ninja_90261.png",
+    "w": 461,
+    "h": 500,
+    "mode": "RGBA",
+    "phash_d": 8,
+    "rzfmc": "新春限定",
+    "rzzmc": "静音",
+    "zx": "B"
+   }
+  ]
+ },
+ {
+  "id": "c141647",
+  "name": "汉 · 五尾人柱力",
+  "old": "art/0584.webp",
+  "old_w": 461,
+  "old_h": 500,
+  "cands": [
+   {
+    "type": "ninja",
+    "nid": "90088",
+    "url": "https://ninja.hyrz.qq.com/hyrz/prod/ninja/90088/bd1.png",
+    "file": "c141647_ninja_90088.png",
+    "w": 461,
+    "h": 500,
+    "mode": "RGBA",
+    "phash_d": 2,
+    "rzfmc": "五尾人柱力",
+    "rzzmc": "汉",
+    "zx": "B"
+   }
+  ]
+ },
+ {
+  "id": "c141651",
+  "name": "香燐 · 冬日限定",
+  "old": "art/0588.webp",
+  "old_w": 461,
+  "old_h": 500,
+  "cands": [
+   {
+    "type": "ninja",
+    "nid": "90228",
+    "url": "https://ninja.hyrz.qq.com/hyrz/prod/ninja/90228/bd1.png",
+    "file": "c141651_ninja_90228.png",
+    "w": 461,
+    "h": 500,
+    "mode": "RGBA",
+    "phash_d": 8,
+    "rzfmc": "冬日限定",
+    "rzzmc": "香燐",
+    "zx": "B"
+   }
+  ]
+ },
+ {
+  "id": "c141653",
+  "name": "宇智波鼬 · 忍者新秀",
+  "old": "art/0590.webp",
+  "old_w": 461,
+  "old_h": 500,
+  "cands": [
+   {
+    "type": "ninja",
+    "nid": "90206",
+    "url": "https://ninja.hyrz.qq.com/hyrz/prod/ninja/90206/bd1.png",
+    "file": "c141653_ninja_90206.png",
+    "w": 461,
+    "h": 500,
+    "mode": "RGBA",
+    "phash_d": 20,
+    "rzfmc": "忍者新秀",
+    "rzzmc": "宇智波鼬",
+    "zx": "C"
+   }
+  ]
+ },
+ {
+  "id": "c141654",
+  "name": "日向宁次 · 中秋限定",
+  "old": "art/0591.webp",
+  "old_w": 461,
+  "old_h": 500,
+  "cands": [
+   {
+    "type": "ninja",
+    "nid": "90223",
+    "url": "https://ninja.hyrz.qq.com/hyrz/prod/ninja/90223/bd1.png",
+    "file": "c141654_ninja_90223.png",
+    "w": 461,
+    "h": 500,
+    "mode": "RGBA",
+    "phash_d": 21,
+    "rzfmc": "中秋限定",
+    "rzzmc": "日向宁次",
+    "zx": "B"
+   }
+  ]
+ },
+ {
+  "id": "c141655",
+  "name": "纲手 · 夏日泳装",
+  "old": "art/0592.webp",
+  "old_w": 461,
+  "old_h": 500,
+  "cands": [
+   {
+    "type": "ninja",
+    "nid": "90225",
+    "url": "https://ninja.hyrz.qq.com/hyrz/prod/ninja/90225/bd1.png",
+    "file": "c141655_ninja_90225.png",
+    "w": 461,
+    "h": 500,
+    "mode": "RGBA",
+    "phash_d": 22,
+    "rzfmc": "夏日泳装",
+    "rzzmc": "纲手",
+    "zx": "B"
+   }
+  ]
+ },
+ {
+  "id": "c141656",
+  "name": "君麻吕 · 恶灵之影",
+  "old": "art/0593.webp",
+  "old_w": 461,
+  "old_h": 500,
+  "cands": [
+   {
+    "type": "ninja",
+    "nid": "90227",
+    "url": "https://ninja.hyrz.qq.com/hyrz/prod/ninja/90227/bd1.png",
+    "file": "c141656_ninja_90227.png",
+    "w": 461,
+    "h": 500,
+    "mode": "RGBA",
+    "phash_d": 12,
+    "rzfmc": "恶灵之影",
+    "rzzmc": "君麻吕",
+    "zx": "B"
+   }
+  ]
+ },
+ {
+  "id": "c141660",
+  "name": "萨姆伊 · 夏日泳装",
+  "old": "art/0597.webp",
+  "old_w": 461,
+  "old_h": 500,
+  "cands": [
+   {
+    "type": "ninja",
+    "nid": "90224",
+    "url": "https://ninja.hyrz.qq.com/hyrz/prod/ninja/90224/bd1.png",
+    "file": "c141660_ninja_90224.png",
+    "w": 461,
+    "h": 500,
+    "mode": "RGBA",
+    "phash_d": 4,
+    "rzfmc": "夏日泳装",
+    "rzzmc": "萨姆伊",
+    "zx": "B"
+   }
+  ]
+ },
+ {
+  "id": "c141663",
+  "name": "佩恩 · 修罗道",
+  "old": "art/0600.webp",
+  "old_w": 461,
+  "old_h": 500,
+  "cands": [
+   {
+    "type": "ninja",
+    "nid": "90149",
+    "url": "https://ninja.hyrz.qq.com/hyrz/prod/ninja/90149/bd1.png",
+    "file": "c141663_ninja_90149.png",
+    "w": 461,
+    "h": 500,
+    "mode": "RGBA",
+    "phash_d": 2,
+    "rzfmc": "修罗道",
+    "rzzmc": "佩恩",
+    "zx": "B"
+   }
+  ]
+ },
+ {
+  "id": "c141665",
+  "name": "小南 · 青蛙小队",
+  "old": "art/0602.webp",
+  "old_w": 461,
+  "old_h": 500,
+  "cands": [
+   {
+    "type": "ninja",
+    "nid": "90173",
+    "url": "https://ninja.hyrz.qq.com/hyrz/prod/ninja/90173/bd1.png",
+    "file": "c141665_ninja_90173.png",
+    "w": 461,
+    "h": 500,
+    "mode": "RGBA",
+    "phash_d": 27,
+    "rzfmc": "青蛙小队",
+    "rzzmc": "小南",
+    "zx": "C"
+   }
+  ]
+ },
+ {
+  "id": "c141670",
+  "name": "水木 · 咒印",
+  "old": "art/0607.webp",
+  "old_w": 461,
+  "old_h": 500,
+  "cands": [
+   {
+    "type": "ninja",
+    "nid": "90066",
+    "url": "https://ninja.hyrz.qq.com/hyrz/prod/ninja/90066/bd1.png",
+    "file": "c141670_ninja_90066.png",
+    "w": 461,
+    "h": 500,
+    "mode": "RGBA",
+    "phash_d": 9,
+    "rzfmc": "咒印",
+    "rzzmc": "水木",
+    "zx": "C"
+   }
+  ]
+ },
+ {
+  "id": "c141671",
+  "name": "老紫 · 四尾人柱力",
+  "old": "art/0608.webp",
+  "old_w": 461,
+  "old_h": 500,
+  "cands": [
+   {
+    "type": "ninja",
+    "nid": "90087",
+    "url": "https://ninja.hyrz.qq.com/hyrz/prod/ninja/90087/bd1.png",
+    "file": "c141671_ninja_90087.png",
+    "w": 461,
+    "h": 500,
+    "mode": "RGBA",
+    "phash_d": 20,
+    "rzfmc": "四尾人柱力",
+    "rzzmc": "老紫",
+    "zx": "B"
+   }
+  ]
+ },
+ {
+  "id": "c141672",
+  "name": "佩恩 · 女畜生道",
+  "old": "art/0609.webp",
+  "old_w": 461,
+  "old_h": 500,
+  "cands": [
+   {
+    "type": "ninja",
+    "nid": "90466",
+    "url": "https://ninja.hyrz.qq.com/hyrz/prod/ninja/90466/bd1.png",
+    "file": "c141672_ninja_90466.png",
+    "w": 460,
+    "h": 500,
+    "mode": "RGBA",
+    "phash_d": 8,
+    "rzfmc": "畜生道",
+    "rzzmc": "佩恩",
+    "zx": "B"
+   },
+   {
+    "type": "ninja",
+    "nid": "90154",
+    "url": "https://ninja.hyrz.qq.com/hyrz/prod/ninja/90154/bd1.png",
+    "file": "c141672_ninja_90154.png",
+    "w": 461,
+    "h": 500,
+    "mode": "RGBA",
+    "phash_d": 2,
+    "rzfmc": "畜生道",
+    "rzzmc": "佩恩",
+    "zx": "B"
+   }
+  ]
+ },
+ {
+  "id": "c141673",
+  "name": "旗木卡卡西 · 新春限定",
+  "old": "art/0610.webp",
+  "old_w": 461,
+  "old_h": 500,
+  "cands": [
+   {
+    "type": "ninja",
+    "nid": "90203",
+    "url": "https://ninja.hyrz.qq.com/hyrz/prod/ninja/90203/bd1.png",
+    "file": "c141673_ninja_90203.png",
+    "w": 461,
+    "h": 500,
+    "mode": "RGBA",
+    "phash_d": 16,
+    "rzfmc": "新春限定",
+    "rzzmc": "旗木卡卡西",
+    "zx": "B"
+   }
+  ]
+ },
+ {
+  "id": "c141674",
+  "name": "犬塚牙 · 新春限定",
+  "old": "art/0611.webp",
+  "old_w": 461,
+  "old_h": 500,
+  "cands": [
+   {
+    "type": "ninja",
+    "nid": "90204",
+    "url": "https://ninja.hyrz.qq.com/hyrz/prod/ninja/90204/bd1.png",
+    "file": "c141674_ninja_90204.png",
+    "w": 461,
+    "h": 500,
+    "mode": "RGBA",
+    "phash_d": 21,
+    "rzfmc": "新春限定",
+    "rzzmc": "犬塚牙",
+    "zx": "B"
+   }
+  ]
+ },
+ {
+  "id": "c141675",
+  "name": "山中井野 · 新春限定",
+  "old": "art/0612.webp",
+  "old_w": 461,
+  "old_h": 500,
+  "cands": [
+   {
+    "type": "ninja",
+    "nid": "90205",
+    "url": "https://ninja.hyrz.qq.com/hyrz/prod/ninja/90205/bd1.png",
+    "file": "c141675_ninja_90205.png",
+    "w": 461,
+    "h": 500,
+    "mode": "RGBA",
+    "phash_d": 23,
+    "rzfmc": "新春限定",
+    "rzzmc": "山中井野",
+    "zx": "B"
+   }
+  ]
+ },
+ {
+  "id": "c141678",
+  "name": "夕日红 · 和服",
+  "old": "art/0615.webp",
+  "old_w": 461,
+  "old_h": 500,
+  "cands": [
+   {
+    "type": "ninja",
+    "nid": "90176",
+    "url": "https://ninja.hyrz.qq.com/hyrz/prod/ninja/90176/bd1.png",
+    "file": "c141678_ninja_90176.png",
+    "w": 461,
+    "h": 500,
+    "mode": "RGBA",
+    "phash_d": 8,
+    "rzfmc": "和服",
+    "rzzmc": "夕日红",
+    "zx": "B"
+   }
+  ]
+ },
+ {
+  "id": "c141679",
+  "name": "天天 · 冬日限定",
+  "old": "art/0616.webp",
+  "old_w": 461,
+  "old_h": 500,
+  "cands": [
+   {
+    "type": "ninja",
+    "nid": "90202",
+    "url": "https://ninja.hyrz.qq.com/hyrz/prod/ninja/90202/bd1.png",
+    "file": "c141679_ninja_90202.png",
+    "w": 461,
+    "h": 500,
+    "mode": "RGBA",
+    "phash_d": 3,
+    "rzfmc": "冬日限定",
+    "rzzmc": "天天",
+    "zx": "B"
+   }
+  ]
+ },
+ {
+  "id": "c141680",
+  "name": "矢仓 · 三尾人柱力",
+  "old": "art/0617.webp",
+  "old_w": 461,
+  "old_h": 500,
+  "cands": [
+   {
+    "type": "ninja",
+    "nid": "90086",
+    "url": "https://ninja.hyrz.qq.com/hyrz/prod/ninja/90086/bd1.png",
+    "file": "c141680_ninja_90086.png",
+    "w": 461,
+    "h": 500,
+    "mode": "RGBA",
+    "phash_d": 10,
+    "rzfmc": "三尾人柱力",
+    "rzzmc": "矢仓",
+    "zx": "B"
+   }
+  ]
+ },
+ {
+  "id": "c141683",
+  "name": "李洛克 · 醉拳",
+  "old": "art/0620.webp",
+  "old_w": 461,
+  "old_h": 500,
+  "cands": [
+   {
+    "type": "ninja",
+    "nid": "90169",
+    "url": "https://ninja.hyrz.qq.com/hyrz/prod/ninja/90169/bd1.png",
+    "file": "c141683_ninja_90169.png",
+    "w": 461,
+    "h": 500,
+    "mode": "RGBA",
+    "phash_d": 6,
+    "rzfmc": "醉拳",
+    "rzzmc": "李洛克",
+    "zx": "B"
+   }
+  ]
+ },
+ {
+  "id": "c141684",
+  "name": "御手洗红豆 · 夏日泳装",
+  "old": "art/0621.webp",
+  "old_w": 461,
+  "old_h": 500,
+  "cands": [
+   {
+    "type": "ninja",
+    "nid": "90175",
+    "url": "https://ninja.hyrz.qq.com/hyrz/prod/ninja/90175/bd1.png",
+    "file": "c141684_ninja_90175.png",
+    "w": 461,
+    "h": 500,
+    "mode": "RGBA",
+    "phash_d": 7,
+    "rzfmc": "夏日泳装",
+    "rzzmc": "御手洗红豆",
+    "zx": "B"
+   }
+  ]
+ },
+ {
+  "id": "c141685",
+  "name": "药师兜 · 恶灵之影",
+  "old": "art/0622.webp",
+  "old_w": 461,
+  "old_h": 500,
+  "cands": [
+   {
+    "type": "ninja",
+    "nid": "90221",
+    "url": "https://ninja.hyrz.qq.com/hyrz/prod/ninja/90221/bd1.png",
+    "file": "c141685_ninja_90221.png",
+    "w": 461,
+    "h": 500,
+    "mode": "RGBA",
+    "phash_d": 17,
+    "rzfmc": "恶灵之影",
+    "rzzmc": "药师兜",
+    "zx": "B"
+   }
+  ]
+ },
+ {
+  "id": "c141689",
+  "name": "日向雏田 · 元气夏日",
+  "old": "art/0626.webp",
+  "old_w": 461,
+  "old_h": 500,
+  "cands": [
+   {
+    "type": "ninja",
+    "nid": "90168",
+    "url": "https://ninja.hyrz.qq.com/hyrz/prod/ninja/90168/bd1.png",
+    "file": "c141689_ninja_90168.png",
+    "w": 461,
+    "h": 500,
+    "mode": "RGBA",
+    "phash_d": 8,
+    "rzfmc": "元气夏日",
+    "rzzmc": "日向雏田",
+    "zx": "B"
+   }
+  ]
+ },
+ {
+  "id": "c141690",
+  "name": "蝎 · 百机操演",
+  "old": "art/0627.webp",
+  "old_w": 461,
+  "old_h": 500,
+  "cands": [
+   {
+    "type": "ninja",
+    "nid": "90040",
+    "url": "https://ninja.hyrz.qq.com/hyrz/prod/ninja/90040/bd1.png",
+    "file": "c141690_ninja_90040.png",
+    "w": 461,
+    "h": 500,
+    "mode": "RGBA",
+    "phash_d": 7,
+    "rzfmc": "百机操演",
+    "rzzmc": "蝎",
+    "zx": "A"
+   }
+  ]
+ },
+ {
+  "id": "c141691",
+  "name": "二位由木人 · 二尾人柱力",
+  "old": "art/0628.webp",
+  "old_w": 461,
+  "old_h": 500,
+  "cands": [
+   {
+    "type": "ninja",
+    "nid": "90085",
+    "url": "https://ninja.hyrz.qq.com/hyrz/prod/ninja/90085/bd1.png",
+    "file": "c141691_ninja_90085.png",
+    "w": 461,
+    "h": 500,
+    "mode": "RGBA",
+    "phash_d": 28,
+    "rzfmc": "二尾人柱力",
+    "rzzmc": "二位由木人",
+    "zx": "B"
+   }
+  ]
+ },
+ {
+  "id": "c141692",
+  "name": "木叶丸 · 疾风传",
+  "old": "art/0629.webp",
+  "old_w": 461,
+  "old_h": 500,
+  "cands": [
+   {
+    "type": "ninja",
+    "nid": "90117",
+    "url": "https://ninja.hyrz.qq.com/hyrz/prod/ninja/90117/bd1.png",
+    "file": "c141692_ninja_90117.png",
+    "w": 461,
+    "h": 500,
+    "mode": "RGBA",
+    "phash_d": 2,
+    "rzfmc": "疾风传",
+    "rzzmc": "木叶丸",
+    "zx": "B"
+   }
+  ]
+ },
+ {
+  "id": "c141693",
+  "name": "春野樱 · 忍者新秀",
+  "old": "art/0630.webp",
+  "old_w": 461,
+  "old_h": 500,
+  "cands": [
+   {
+    "type": "ninja",
+    "nid": "90172",
+    "url": "https://ninja.hyrz.qq.com/hyrz/prod/ninja/90172/bd1.png",
+    "file": "c141693_ninja_90172.png",
+    "w": 461,
+    "h": 500,
+    "mode": "RGBA",
+    "phash_d": 17,
+    "rzfmc": "忍者新秀",
+    "rzzmc": "春野樱",
+    "zx": "C"
+   }
+  ]
+ },
+ {
+  "id": "c141696",
+  "name": "犬塚牙 · 疾风传",
+  "old": "art/0633.webp",
+  "old_w": 461,
+  "old_h": 500,
+  "cands": [
+   {
+    "type": "ninja",
+    "nid": "90115",
+    "url": "https://ninja.hyrz.qq.com/hyrz/prod/ninja/90115/bd1.png",
+    "file": "c141696_ninja_90115.png",
+    "w": 461,
+    "h": 500,
+    "mode": "RGBA",
+    "phash_d": 16,
+    "rzfmc": "疾风传",
+    "rzzmc": "犬塚牙",
+    "zx": "B"
+   }
+  ]
+ },
+ {
+  "id": "c141697",
+  "name": "漩涡鸣人 · 新春限定",
+  "old": "art/0634.webp",
+  "old_w": 461,
+  "old_h": 500,
+  "cands": [
+   {
+    "type": "ninja",
+    "nid": "90134",
+    "url": "https://ninja.hyrz.qq.com/hyrz/prod/ninja/90134/bd1.png",
+    "file": "c141697_ninja_90134.png",
+    "w": 461,
+    "h": 500,
+    "mode": "RGBA",
+    "phash_d": 5,
+    "rzfmc": "新春限定",
+    "rzzmc": "漩涡鸣人",
+    "zx": "B"
+   }
+  ]
+ },
+ {
+  "id": "c141698",
+  "name": "春野樱 · 新春限定",
+  "old": "art/0635.webp",
+  "old_w": 461,
+  "old_h": 500,
+  "cands": [
+   {
+    "type": "ninja",
+    "nid": "90136",
+    "url": "https://ninja.hyrz.qq.com/hyrz/prod/ninja/90136/bd1.png",
+    "file": "c141698_ninja_90136.png",
+    "w": 461,
+    "h": 500,
+    "mode": "RGBA",
+    "phash_d": 7,
+    "rzfmc": "新春限定",
+    "rzzmc": "春野樱",
+    "zx": "B"
+   }
+  ]
+ },
+ {
+  "id": "c141699",
+  "name": "漩涡鸣人 · 忍者学员",
+  "old": "art/0636.webp",
+  "old_w": 461,
+  "old_h": 500,
+  "cands": [
+   {
+    "type": "ninja",
+    "nid": "90138",
+    "url": "https://ninja.hyrz.qq.com/hyrz/prod/ninja/90138/bd1.png",
+    "file": "c141699_ninja_90138.png",
+    "w": 461,
+    "h": 500,
+    "mode": "RGBA",
+    "phash_d": 8,
+    "rzfmc": "忍者学员",
+    "rzzmc": "漩涡鸣人",
+    "zx": "C"
+   }
+  ]
+ },
+ {
+  "id": "c141700",
+  "name": "大和 · 暗部",
+  "old": "art/0637.webp",
+  "old_w": 461,
+  "old_h": 500,
+  "cands": [
+   {
+    "type": "ninja",
+    "nid": "90170",
+    "url": "https://ninja.hyrz.qq.com/hyrz/prod/ninja/90170/bd1.png",
+    "file": "c141700_ninja_90170.png",
+    "w": 461,
+    "h": 500,
+    "mode": "RGBA",
+    "phash_d": 4,
+    "rzfmc": "暗部",
+    "rzzmc": "大和",
+    "zx": "B"
+   }
+  ]
+ },
+ {
+  "id": "c141704",
+  "name": "日向雏田 · 冬日限定",
+  "old": "art/0641.webp",
+  "old_w": 461,
+  "old_h": 500,
+  "cands": [
+   {
+    "type": "ninja",
+    "nid": "90133",
+    "url": "https://ninja.hyrz.qq.com/hyrz/prod/ninja/90133/bd1.png",
+    "file": "c141704_ninja_90133.png",
+    "w": 461,
+    "h": 500,
+    "mode": "RGBA",
+    "phash_d": 7,
+    "rzfmc": "冬日限定",
+    "rzzmc": "日向雏田",
+    "zx": "B"
+   }
+  ]
+ },
+ {
+  "id": "c141705",
+  "name": "宇智波佐助 · 新春限定",
+  "old": "art/0642.webp",
+  "old_w": 461,
+  "old_h": 500,
+  "cands": [
+   {
+    "type": "ninja",
+    "nid": "90135",
+    "url": "https://ninja.hyrz.qq.com/hyrz/prod/ninja/90135/bd1.png",
+    "file": "c141705_ninja_90135.png",
+    "w": 461,
+    "h": 500,
+    "mode": "RGBA",
+    "phash_d": 5,
+    "rzfmc": "新春限定",
+    "rzzmc": "宇智波佐助",
+    "zx": "B"
+   }
+  ]
+ },
+ {
+  "id": "c141706",
+  "name": "天天 · 疾风传",
+  "old": "art/0643.webp",
+  "old_w": 461,
+  "old_h": 500,
+  "cands": [
+   {
+    "type": "ninja",
+    "nid": "90108",
+    "url": "https://ninja.hyrz.qq.com/hyrz/prod/ninja/90108/bd1.png",
+    "file": "c141706_ninja_90108.png",
+    "w": 461,
+    "h": 500,
+    "mode": "RGBA",
+    "phash_d": 12,
+    "rzfmc": "疾风传",
+    "rzzmc": "天天",
+    "zx": "B"
+   }
+  ]
+ },
+ {
+  "id": "c141707",
+  "name": "秋道丁次 · 疾风传",
+  "old": "art/0644.webp",
+  "old_w": 461,
+  "old_h": 500,
+  "cands": [
+   {
+    "type": "ninja",
+    "nid": "90112",
+    "url": "https://ninja.hyrz.qq.com/hyrz/prod/ninja/90112/bd1.png",
+    "file": "c141707_ninja_90112.png",
+    "w": 461,
+    "h": 500,
+    "mode": "RGBA",
+    "phash_d": 16,
+    "rzfmc": "疾风传",
+    "rzzmc": "秋道丁次",
+    "zx": "B"
+   }
+  ]
+ },
+ {
+  "id": "c141708",
+  "name": "油女志乃 · 疾风传",
+  "old": "art/0645.webp",
+  "old_w": 461,
+  "old_h": 500,
+  "cands": [
+   {
+    "type": "ninja",
+    "nid": "90116",
+    "url": "https://ninja.hyrz.qq.com/hyrz/prod/ninja/90116/bd1.png",
+    "file": "c141708_ninja_90116.png",
+    "w": 461,
+    "h": 500,
+    "mode": "RGBA",
+    "phash_d": 18,
+    "rzfmc": "疾风传",
+    "rzzmc": "油女志乃",
+    "zx": "B"
+   }
+  ]
+ },
+ {
+  "id": "c141709",
+  "name": "手鞠 · 镰多利",
+  "old": "art/0646.webp",
+  "old_w": 461,
+  "old_h": 500,
+  "cands": [
+   {
+    "type": "ninja",
+    "nid": "90137",
+    "url": "https://ninja.hyrz.qq.com/hyrz/prod/ninja/90137/bd1.png",
+    "file": "c141709_ninja_90137.png",
+    "w": 461,
+    "h": 500,
+    "mode": "RGBA",
+    "phash_d": 2,
+    "rzfmc": "镰多利",
+    "rzzmc": "手鞠",
+    "zx": "C"
+   }
+  ]
+ },
+ {
+  "id": "c141712",
+  "name": "山中井野 · 夏日泳装",
+  "old": "art/0649.webp",
+  "old_w": 461,
+  "old_h": 500,
+  "cands": [
+   {
+    "type": "ninja",
+    "nid": "90128",
+    "url": "https://ninja.hyrz.qq.com/hyrz/prod/ninja/90128/bd1.png",
+    "file": "c141712_ninja_90128.png",
+    "w": 461,
+    "h": 500,
+    "mode": "RGBA",
+    "phash_d": 17,
+    "rzfmc": "夏日泳装",
+    "rzzmc": "山中井野",
+    "zx": "B"
+   }
+  ]
+ },
+ {
+  "id": "c141715",
+  "name": "日向宁次 · 疾风传",
+  "old": "art/0652.webp",
+  "old_w": 461,
+  "old_h": 500,
+  "cands": [
+   {
+    "type": "ninja",
+    "nid": "90107",
+    "url": "https://ninja.hyrz.qq.com/hyrz/prod/ninja/90107/bd1.png",
+    "file": "c141715_ninja_90107.png",
+    "w": 461,
+    "h": 500,
+    "mode": "RGBA",
+    "phash_d": 17,
+    "rzfmc": "疾风传",
+    "rzzmc": "日向宁次",
+    "zx": "B"
+   }
+  ]
+ },
+ {
+  "id": "c141716",
+  "name": "李洛克 · 疾风传",
+  "old": "art/0653.webp",
+  "old_w": 461,
+  "old_h": 500,
+  "cands": [
+   {
+    "type": "ninja",
+    "nid": "90109",
+    "url": "https://ninja.hyrz.qq.com/hyrz/prod/ninja/90109/bd1.png",
+    "file": "c141716_ninja_90109.png",
+    "w": 461,
+    "h": 500,
+    "mode": "RGBA",
+    "phash_d": 12,
+    "rzfmc": "疾风传",
+    "rzzmc": "李洛克",
+    "zx": "B"
+   }
+  ]
+ },
+ {
+  "id": "c141717",
+  "name": "春野樱 · 夏日泳装",
+  "old": "art/0654.webp",
+  "old_w": 461,
+  "old_h": 500,
+  "cands": [
+   {
+    "type": "ninja",
+    "nid": "90127",
+    "url": "https://ninja.hyrz.qq.com/hyrz/prod/ninja/90127/bd1.png",
+    "file": "c141717_ninja_90127.png",
+    "w": 461,
+    "h": 500,
+    "mode": "RGBA",
+    "phash_d": 15,
+    "rzfmc": "夏日泳装",
+    "rzzmc": "春野樱",
+    "zx": "B"
+   }
+  ]
+ },
+ {
+  "id": "c141718",
+  "name": "奈良鹿丸 · 疾风传",
+  "old": "art/0655.webp",
+  "old_w": 461,
+  "old_h": 500,
+  "cands": [
+   {
+    "type": "ninja",
+    "nid": "90046",
+    "url": "https://ninja.hyrz.qq.com/hyrz/prod/ninja/90046/bd1.png",
+    "file": "c141718_ninja_90046.png",
+    "w": 461,
+    "h": 500,
+    "mode": "RGBA",
+    "phash_d": 15,
+    "rzfmc": "疾风传",
+    "rzzmc": "奈良鹿丸",
+    "zx": "B"
+   }
+  ]
+ },
+ {
+  "id": "c141720",
+  "name": "山中井野 · 疾风传",
+  "old": "art/0657.webp",
+  "old_w": 461,
+  "old_h": 500,
+  "cands": [
+   {
+    "type": "ninja",
+    "nid": "90113",
+    "url": "https://ninja.hyrz.qq.com/hyrz/prod/ninja/90113/bd1.png",
+    "file": "c141720_ninja_90113.png",
+    "w": 461,
+    "h": 500,
+    "mode": "RGBA",
+    "phash_d": 22,
+    "rzfmc": "疾风传",
+    "rzzmc": "山中井野",
+    "zx": "B"
+   }
+  ]
+ },
+ {
+  "id": "c141722",
+  "name": "天天 · 新春风旗袍",
+  "old": "art/0659.webp",
+  "old_w": 461,
+  "old_h": 500,
+  "cands": [
+   {
+    "type": "ninja",
+    "nid": "90121",
+    "url": "https://ninja.hyrz.qq.com/hyrz/prod/ninja/90121/bd1.png",
+    "file": "c141722_ninja_90121.png",
+    "w": 461,
+    "h": 500,
+    "mode": "RGBA",
+    "phash_d": 17,
+    "rzfmc": "新春风旗袍",
+    "rzzmc": "天天",
+    "zx": "C"
+   }
+  ]
+ },
+ {
+  "id": "c141723",
+  "name": "李洛克 · 杜门",
+  "old": "art/0660.webp",
+  "old_w": 461,
+  "old_h": 500,
+  "cands": [
+   {
+    "type": "ninja",
+    "nid": "90122",
+    "url": "https://ninja.hyrz.qq.com/hyrz/prod/ninja/90122/bd1.png",
+    "file": "c141723_ninja_90122.png",
+    "w": 461,
+    "h": 500,
+    "mode": "RGBA",
+    "phash_d": 22,
+    "rzfmc": "杜门",
+    "rzzmc": "李洛克",
+    "zx": "B"
+   }
+  ]
+ },
+ {
+  "id": "c141728",
+  "name": "旗木卡卡西 · 少年",
+  "old": "art/0665.webp",
+  "old_w": 461,
+  "old_h": 500,
+  "cands": [
+   {
+    "type": "ninja",
+    "nid": "90074",
+    "url": "https://ninja.hyrz.qq.com/hyrz/prod/ninja/90074/bd1.png",
+    "file": "c141728_ninja_90074.png",
+    "w": 461,
+    "h": 500,
+    "mode": "RGBA",
+    "phash_d": 17,
+    "rzfmc": "少年",
+    "rzzmc": "旗木卡卡西",
+    "zx": "B"
+   }
+  ]
+ },
+ {
+  "id": "c141729",
+  "name": "天天 · 少女",
+  "old": "art/0666.webp",
+  "old_w": 461,
+  "old_h": 500,
+  "cands": [
+   {
+    "type": "ninja",
+    "nid": "90349",
+    "url": "https://ninja.hyrz.qq.com/hyrz/prod/ninja/90349/bd1.png",
+    "file": "c141729_ninja_90349.png",
+    "w": 460,
+    "h": 500,
+    "mode": "RGBA",
+    "phash_d": 22,
+    "rzfmc": "忍者少女",
+    "rzzmc": "天天",
+    "zx": "B"
+   }
+  ]
+ },
+ {
+  "id": "c141734",
+  "name": "日向雏田 · 少女",
+  "old": "art/0671.webp",
+  "old_w": 461,
+  "old_h": 500,
+  "cands": [
+   {
+    "type": "ninja",
+    "nid": "90351",
+    "url": "https://ninja.hyrz.qq.com/hyrz/prod/ninja/90351/bd1.png",
+    "file": "c141734_ninja_90351.png",
+    "w": 460,
+    "h": 500,
+    "mode": "RGBA",
+    "phash_d": 37,
+    "rzfmc": "忍者少女",
+    "rzzmc": "日向雏田",
+    "zx": "B"
+   }
+  ]
+ },
+ {
+  "id": "c141742",
+  "name": "山中井野 · 少女",
+  "old": "art/0679.webp",
+  "old_w": 461,
+  "old_h": 500,
+  "cands": [
+   {
+    "type": "ninja",
+    "nid": "90283",
+    "url": "https://ninja.hyrz.qq.com/hyrz/prod/ninja/90283/bd1.png",
+    "file": "c141742_ninja_90283.png",
+    "w": 460,
+    "h": 500,
+    "mode": "RGBA",
+    "phash_d": 19,
+    "rzfmc": "忍者少女",
+    "rzzmc": "山中井野",
+    "zx": "B"
+   }
+  ]
+ },
+ {
+  "id": "c151983",
+  "name": "千手柱间",
+  "old": "art/9120.webp",
+  "old_w": 428,
+  "old_h": 498,
+  "cands": [
+   {
+    "type": "ninja",
+    "nid": "90530",
+    "url": "https://ninja.hyrz.qq.com/hyrz/prod/ninja/90530/bd1.png",
+    "file": "c151983_ninja_90530.png",
+    "w": 460,
+    "h": 500,
+    "mode": "RGBA",
+    "phash_d": 38,
+    "rzfmc": "侠隐江湖",
+    "rzzmc": "千手柱间",
+    "zx": "A"
+   },
+   {
+    "type": "ninja",
+    "nid": "90411",
+    "url": "https://ninja.hyrz.qq.com/hyrz/prod/ninja/90411/bd1.png",
+    "file": "c151983_ninja_90411.png",
+    "w": 460,
+    "h": 500,
+    "mode": "RGBA",
+    "phash_d": 32,
+    "rzfmc": "木叶创立",
+    "rzzmc": "千手柱间",
+    "zx": "S"
+   },
+   {
+    "type": "ninja",
+    "nid": "90305",
+    "url": "https://ninja.hyrz.qq.com/hyrz/prod/ninja/90305/bd1.png",
+    "file": "c151983_ninja_90305.png",
+    "w": 460,
+    "h": 500,
+    "mode": "RGBA",
+    "phash_d": 24,
+    "rzfmc": "少年",
+    "rzzmc": "千手柱间",
+    "zx": "C"
+   },
+   {
+    "type": "ninja",
+    "nid": "90102",
+    "url": "https://ninja.hyrz.qq.com/hyrz/prod/ninja/90102/bd1.png",
+    "file": "c151983_ninja_90102.png",
+    "w": 460,
+    "h": 500,
+    "mode": "RGBA",
+    "phash_d": 44,
+    "rzfmc": "秽土转生",
+    "rzzmc": "千手柱间",
+    "zx": "S"
+   },
+   {
+    "type": "ninja",
+    "nid": "90024",
+    "url": "https://ninja.hyrz.qq.com/hyrz/prod/ninja/90024/bd1.png",
+    "file": "c151983_ninja_90024.png",
+    "w": 461,
+    "h": 500,
+    "mode": "RGBA",
+    "phash_d": 48,
+    "rzfmc": "",
+    "rzzmc": "千手柱间",
+    "zx": "S"
+   }
+  ]
+ },
+ {
+  "id": "c152463",
+  "name": "迈特凯",
+  "old": "art/9348.webp",
+  "old_w": 461,
+  "old_h": 500,
+  "cands": [
+   {
+    "type": "ninja",
+    "nid": "90484",
+    "url": "https://ninja.hyrz.qq.com/hyrz/prod/ninja/90484/bd1.png",
+    "file": "c152463_ninja_90484.png",
+    "w": 460,
+    "h": 500,
+    "mode": "RGBA",
+    "phash_d": 41,
+    "rzfmc": "青春爆炸",
+    "rzzmc": "迈特凯",
+    "zx": "A"
+   },
+   {
+    "type": "ninja",
+    "nid": "90245",
+    "url": "https://ninja.hyrz.qq.com/hyrz/prod/ninja/90245/bd1.png",
+    "file": "c152463_ninja_90245.png",
+    "w": 460,
+    "h": 500,
+    "mode": "RGBA",
+    "phash_d": 27,
+    "rzfmc": "死门",
+    "rzzmc": "迈特凯",
+    "zx": "S"
+   },
+   {
+    "type": "ninja",
+    "nid": "90323",
+    "url": "https://ninja.hyrz.qq.com/hyrz/prod/ninja/90323/bd1.png",
+    "file": "c152463_ninja_90323.png",
+    "w": 460,
+    "h": 500,
+    "mode": "RGBA",
+    "phash_d": 43,
+    "rzfmc": "忍界大战",
+    "rzzmc": "迈特凯",
+    "zx": "A"
+   },
+   {
+    "type": "ninja",
+    "nid": "90096",
+    "url": "https://ninja.hyrz.qq.com/hyrz/prod/ninja/90096/bd1.png",
+    "file": "c152463_ninja_90096.png",
+    "w": 461,
+    "h": 500,
+    "mode": "RGBA",
+    "phash_d": 36,
+    "rzfmc": "惊门",
+    "rzzmc": "迈特凯",
+    "zx": "A"
+   },
+   {
+    "type": "ninja",
+    "nid": "90013",
+    "url": "https://ninja.hyrz.qq.com/hyrz/prod/ninja/90013/bd1.png",
+    "file": "c152463_ninja_90013.png",
+    "w": 460,
+    "h": 500,
+    "mode": "RGBA",
+    "phash_d": 29,
+    "rzfmc": "",
+    "rzzmc": "迈特凯",
+    "zx": "A"
+   }
+  ]
+ },
+ {
+  "id": "c152464",
+  "name": "李洛克",
+  "old": "art/9349.webp",
+  "old_w": 342,
+  "old_h": 470,
+  "cands": [
+   {
+    "type": "ninja",
+    "nid": "90238",
+    "url": "https://ninja.hyrz.qq.com/hyrz/prod/ninja/90238/bd1.png",
+    "file": "c152464_ninja_90238.png",
+    "w": 460,
+    "h": 500,
+    "mode": "RGBA",
+    "phash_d": 44,
+    "rzfmc": "忍界大战",
+    "rzzmc": "李洛克",
+    "zx": "A"
+   },
+   {
+    "type": "ninja",
+    "nid": "90396",
+    "url": "https://ninja.hyrz.qq.com/hyrz/prod/ninja/90396/bd1.png",
+    "file": "c152464_ninja_90396.png",
+    "w": 460,
+    "h": 500,
+    "mode": "RGBA",
+    "phash_d": 42,
+    "rzfmc": "截拳宗师",
+    "rzzmc": "李洛克",
+    "zx": "B"
+   },
+   {
+    "type": "ninja",
+    "nid": "90360",
+    "url": "https://ninja.hyrz.qq.com/hyrz/prod/ninja/90360/bd1.png",
+    "file": "c152464_ninja_90360.png",
+    "w": 460,
+    "h": 500,
+    "mode": "RGBA",
+    "phash_d": 31,
+    "rzfmc": "木叶飞人",
+    "rzzmc": "李洛克",
+    "zx": "B"
+   },
+   {
+    "type": "ninja",
+    "nid": "90264",
+    "url": "https://ninja.hyrz.qq.com/hyrz/prod/ninja/90264/bd1.png",
+    "file": "c152464_ninja_90264.png",
+    "w": 461,
+    "h": 500,
+    "mode": "RGBA",
+    "phash_d": 30,
+    "rzfmc": "夏日泳装",
+    "rzzmc": "李洛克",
+    "zx": "B"
+   },
+   {
+    "type": "ninja",
+    "nid": "90169",
+    "url": "https://ninja.hyrz.qq.com/hyrz/prod/ninja/90169/bd1.png",
+    "file": "c152464_ninja_90169.png",
+    "w": 461,
+    "h": 500,
+    "mode": "RGBA",
+    "phash_d": 38,
+    "rzfmc": "醉拳",
+    "rzzmc": "李洛克",
+    "zx": "B"
+   },
+   {
+    "type": "ninja",
+    "nid": "90109",
+    "url": "https://ninja.hyrz.qq.com/hyrz/prod/ninja/90109/bd1.png",
+    "file": "c152464_ninja_90109.png",
+    "w": 461,
+    "h": 500,
+    "mode": "RGBA",
+    "phash_d": 33,
+    "rzfmc": "疾风传",
+    "rzzmc": "李洛克",
+    "zx": "B"
+   },
+   {
+    "type": "ninja",
+    "nid": "90122",
+    "url": "https://ninja.hyrz.qq.com/hyrz/prod/ninja/90122/bd1.png",
+    "file": "c152464_ninja_90122.png",
+    "w": 461,
+    "h": 500,
+    "mode": "RGBA",
+    "phash_d": 27,
+    "rzfmc": "杜门",
+    "rzzmc": "李洛克",
+    "zx": "B"
+   },
+   {
+    "type": "ninja",
+    "nid": "90005",
+    "url": "https://ninja.hyrz.qq.com/hyrz/prod/ninja/90005/bd1.png",
+    "file": "c152464_ninja_90005.png",
+    "w": 461,
+    "h": 500,
+    "mode": "RGBA",
+    "phash_d": 24,
+    "rzfmc": "",
+    "rzzmc": "李洛克",
+    "zx": "C"
+   }
+  ]
+ },
+ {
+  "id": "c162279",
+  "name": "宇智波带土",
+  "old": "art/12345.webp",
+  "old_w": 353,
+  "old_h": 584,
+  "cands": [
+   {
+    "type": "ninja",
+    "nid": "90448",
+    "url": "https://ninja.hyrz.qq.com/hyrz/prod/ninja/90448/bd1.png",
+    "file": "c162279_ninja_90448.png",
+    "w": 460,
+    "h": 500,
+    "mode": "RGBA",
+    "phash_d": 41,
+    "rzfmc": "漂泊浪客",
+    "rzzmc": "宇智波带土",
+    "zx": "A"
+   },
+   {
+    "type": "ninja",
+    "nid": "90511",
+    "url": "https://ninja.hyrz.qq.com/hyrz/prod/ninja/90511/bd1.png",
+    "file": "c162279_ninja_90511.png",
+    "w": 460,
+    "h": 500,
+    "mode": "RGBA",
+    "phash_d": 44,
+    "rzfmc": "十尾人柱力",
+    "rzzmc": "宇智波带土",
+    "zx": "S"
+   },
+   {
+    "type": "ninja",
+    "nid": "90114",
+    "url": "https://ninja.hyrz.qq.com/hyrz/prod/ninja/90114/bd1.png",
+    "file": "c162279_ninja_90114.png",
+    "w": 460,
+    "h": 500,
+    "mode": "RGBA",
+    "phash_d": 27,
+    "rzfmc": "忍界大战",
+    "rzzmc": "宇智波带土",
+    "zx": "S"
+   },
+   {
+    "type": "ninja",
+    "nid": "90110",
+    "url": "https://ninja.hyrz.qq.com/hyrz/prod/ninja/90110/bd1.png",
+    "file": "c162279_ninja_90110.png",
+    "w": 460,
+    "h": 500,
+    "mode": "RGBA",
+    "phash_d": 39,
+    "rzfmc": "暴怒",
+    "rzzmc": "宇智波带土",
+    "zx": "A"
+   },
+   {
+    "type": "ninja",
+    "nid": "90065",
+    "url": "https://ninja.hyrz.qq.com/hyrz/prod/ninja/90065/bd1.png",
+    "file": "c162279_ninja_90065.png",
+    "w": 461,
+    "h": 500,
+    "mode": "RGBA",
+    "phash_d": 13,
+    "rzfmc": "少年",
+    "rzzmc": "宇智波带土",
+    "zx": "B"
+   }
+  ]
+ }
+]

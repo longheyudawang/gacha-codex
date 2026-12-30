@@ -1,3 +1,9 @@
+- v363 · 立绘专项（冻结新增）：**补缺 48 条 / 42 张**（第五人格 19 条/14 张、阴阳师 8 条/7 张、料理次元 21 条/21 张，全部为 BWIKI biligame 官方立绘原图）+ **纠错 10 条 / 10 张**（火影忍者手游官网忍者图鉴 bd1.png，原图被裁小 → 官方完整 460×500）
+- v363 · 采集：hyrz.qq.com `/act/a20240723fashion/` 官方 ninja_list.json + fashion_list.json（466 忍者 / 82 时装）与 ninja.hyrz.qq.com 立绘 CDN；BWIKI `dwrg|yys|llcy` MediaWiki API（allimages/titles+imageinfo）
+- v363 · 目检剔除：第五人格 囚徒/小说家/哭泣小丑/古董商/作曲家/使徒/守夜人/歌剧演员（带「第5人格」logo 或海报文字）、碧蓝航线 拉菲（游戏 UI 截图）、黑神话悟空/料理次元/明日方舟（该 wiki 无合规立绘或命名不符）
+- v363 · 新图总量 13,898 → **13,950**（52 个文件，编号 13898–13949，不复用不改名）；index.html 56,132,537 B sha16 bff98d0d1b89bdec；sw.js v363 · 13950 张立绘，KEEP_MAX 14600
+- v363 · 回归：check_state fails=0；verify_web 桌面 BOOT 34.47 s / 手机 34.62 s，LOG_COUNT 0 / FAIL_COUNT 0；52 张新图双端 52/52 加载，`__V363_ART_BOUND__` 58（48 补缺 + 10 纠错）
+- v363 · 数据：条目 251,885 / curated 49,086 / works 29,140 未变；curated 缺图 35,672 → **35,624**
 - v362 · 线上：pages 重建后 `verify_live.py` 桌面 BOOT **32.40 s**、手机 **35.67 s**（v361 为 37.79 / 36.19），LOGS 0 / FAILED 0；线上 sw.js = v362 · 13898 张，art/13897.webp 200
 - v362 · 2026-12-31 · 立绘专项（冻结新增，专做纠错）：纠错 **40 条**（火影忍者 39 + 名侦探柯南 1），227×446～460×500 低清/缩略图/错配 → **30 张**萌娘百科词条官方公开主图（art/13868–13897，总立绘 13,898）；旧图 40 个复制归档 `work/artfill/retired/v362/`（原文件未删、编号不复用），MANIFEST 逐条记 id/旧 art/新旧尺寸/词条页/原图
 - v362 · 采集：fix9 火影 113 候选（verified 89，verified&clean 56）+ fix11 柯南 21（clean 9）+ fix12 多作品 14（clean 1）；逐张目检 `work/v362/sheets/`，剔除 base 图错配形如「××·新春限定/侠隐江湖」皮肤条目、真人照、拼贴、带字幕/日文标签、漫画分镜、群像
