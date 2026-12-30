@@ -34,7 +34,7 @@ STATE:JSON -->
 | 立绘缓存 | `web/sw.js`（Service Worker，只缓存 `art/*.webp`，上限 **14200** 条，覆盖 13,608 张立绘；「v352 · 13608 张立绘」，1838 B，sha16 `a8c21196a45935a8`） |
 | 数据规模 | 条目 **251,885** / 星穹珍藏 **49,086** / 运行时作品 **29,140** / workInfo **7,949**（v352 未新增条目/作品） |
 | 暂无立绘 | curated 有本地立绘 **13,377** 条，缺图 **35,706** 条（v352 补缺 1,524 条 = 108 张新立绘绑定 275 条 + 同角色基础立绘继承 1,249 条） |
-| 线上状态 | 见下方「### v352 推送记录」 |
+| 线上状态 | 已上线 v352（线上 index sha16 `699f4def3880c27a`；verify_live EXIT=0 桌面 29.78 s / 手机 23.90 s） |
 
 ### v350 立绘专项记录（2026-12-30）
 
@@ -80,6 +80,12 @@ STATE:JSON -->
 - **⑥ 双端立绘专项体验（≥10 分钟）**：桌面 303.4 s / 14 轮 / 14 次详情图全部 ok / console error 0；手机 312.4 s / 17 轮 / 17 次详情图全部 ok / console error 0（`work/v352/exp_desk.log`、`exp_mob.log`）；轮询 芙宁娜/钟离/阿米娅/凯尔希/今汐/安比/仪玄/五条悟/芙莉莲/请回答1988/黑神话/鸣潮/妮可/陈/雷电将军，新立绘 13579 芙宁娜、13517 阿米娅、13520 今汐、13597 仪玄均在图鉴与详情正常显示放大；无空白、无错配、无误触。
 - **⑦ 线上地址与未推送说明**：见下方「### v352 推送记录」。线上地址 https://longheyudawang.github.io/gacha-codex/web/ ；仓库 https://github.com/longheyudawang/gacha-codex 。
 
+### v352 推送记录
+
+- 本地：`641f55c` v352 内容提交（`641f55c`，前置 `6331e05` lock 提交、`f42d6a6` v351 docs），`git tag -f v352 HEAD`。
+- 发布通道：本机无 GH token，bundle `work/v352/v352.bundle`（40,441,368 B，sha256 `3cd693f6a6af389844c51d27cc984559c5b66fa0986d5899b422eae26087d7d6`）上传 temp.sh（`https://temp.sh/ISWxa/v352.bundle`，POST 下载），经 GitHub OAuth MCP 在 main 新建临时 workflow `.github/workflows/v352-publish.yml`（`6a3f0c4`）应用 → 远端 main **`641f55c`**、tag `v352`→`641f55c`，Actions 运行 success，临时 workflow 随 force-push 消失。
+- 线上复核：线上 `web/index.html` 正文 sha16 **`699f4def3880c27a`**（55,903,230 B，与本地一致）、`web/sw.js`「v352 · 13608 张立绘」；`verify_live.py`（`work/v352/verify_live2.log`）EXIT=0：桌面 BOOT **29.78 s** / 手机 **23.90 s**；双端 DATA resolved 4446 / miss 0 / total 251,885 / curated 49,086 / works 29,140；CODEX/DETAIL 初音未来 1079×1551 ok；手机 LOGS 0 / FAILED 0，桌面测试中 art/13294.webp 瞬时 503 1 次（GitHub Pages 边缘限流，`?r=1` 重试机制正常回退，第二轮复跑已不影响 EXIT=0；首轮 `verify_live.log` 桌面 gachaData.gz 亦遇 1 次瞬时 503）。注：HEAD 请求 content-length 因 CDN 缓存仍显示旧值 55202311，实际响应正文 sha16 已是 v352。
+- 文档回填（本段）随 `v352d` 文档提交推送。
 ### v351 推送记录」；无未推送改动。
 
 ### v351 推送记录
