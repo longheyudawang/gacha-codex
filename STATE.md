@@ -18,7 +18,7 @@
     "task": "v357 立绘专项（补缺+纠错）",
     "now": "2026-12-30T18:58:00+08:00"
   },
-  "updated": "2026-12-30T18:58:00+08:00"
+  "updated": "2026-12-30T19:16:00+08:00"
 }
 STATE:JSON -->
 
@@ -34,7 +34,7 @@ STATE:JSON -->
 | 立绘缓存 | `web/sw.js`（Service Worker，只缓存 `art/*.webp`，上限 **14400** 条，覆盖 13,765 张立绘；「v357 · 13765 张立绘」，1838 B，sha16 `1cc178e21cb3d8a7`） |
 | 数据规模 | 条目 **251,885** / 星穹珍藏 **49,086** / 运行时作品 **29,140** / workInfo **7,949**（v357 冻结新增，与 v356 一致） |
 | 暂无立绘 | curated 有本地立绘 **13,411** 条，缺图 **35,672** 条（v357 纠错 42 条、补缺 0 条，缺图数与 v356 一致） |
-| 线上状态 | **本轮 v357 待推送**（本地构建与测试已完成；上一版 v356 线上 main `f398637`，详见「### v356 推送记录」） |
+| 线上状态 | **v357 已上线**（main `c2e0271`，tag `v357`；Pages 已重建，线上 `sw.js` = v357 · 13765 张；`verify_live.py` 双端 LOGS 0 / FAILED 0，详见「### v357 推送记录」） |
 
 ### v357 立绘专项记录（2026-12-30 第八轮 · 冻结新增，专做纠错；🔒 锁已释放）
 
@@ -49,7 +49,7 @@ STATE:JSON -->
 - **④ 体验与底层优化**：冻结新增，条目 251,885 / curated 49,086 / works 29,140 / workInfo 7,949 与 `gachaData.gz`、`scrapeData.gz` 零改动；`web/index.html` 56,027,268 → **56,052,363 B**（+25,095 B，仅 artIdx 31 占位 + 42 条绑定表与来源说明）；`web/sw.js` 升「v357 · 13765 张立绘」（1838 B，KEEP_MAX 14400，sha16 `1cc178e21cb3d8a7`）；v210 优化链（裸 gzip + b64 回退、`__GZPRE__` 预取、scrape 延后、compileAsync、软件渲染降档、sw 立绘缓存、`?r=1` 重试）与「低多边形线框点云」0 处保留。
 - **⑤ 测试与性能数字**：`check_state.py` 收工复跑 fails=0 / warns=0；`verify_web.py`（`work/v357/verify_web2.log`）EXIT=0、双端 FAIL_COUNT 0 / LOG_COUNT 0 / FAILED [] / LOGS []；BOOT 桌面 **36.27 s** `{"start":4223,"dl":4224,"b64":4224,"unzip":6255,"jsonLen":31797822,"parse":6571,"archive":9122,"loop":25301,"map":25480,"ready":36231}` / 手机 **36.38 s** `{"start":3980,"dl":3980,"b64":3980,"unzip":6091,"jsonLen":31797822,"parse":6500,"archive":8891,"loop":26623,"map":26789,"ready":36172}`；同机 A/B（`work/v357/ab357.log`，2 轮）v356 min 35.42 s / avg 36.10 s vs v357 min **35.01 s** / avg 36.20 s（首屏 2 请求 66.8–66.9MB、jsonLen 31,797,822 不变，无结构性退化）；DATA total 251,885 / curated 49,086 / works 29,140 / artTok 15,294；探针 `work/v357/probe_desk.log` / `probe_mob.log` 双端各 8 例详情 `ok:true`、bound 42 / seen 42、console errs 0 / failed 0；截图目检 `work/v357/shots/desk_v357_园丁_13734.png`、`desk_v357_维娜_维多利亚_13756.png`、`mob_v357_艾玛_伍兹_13734.png`、`mob_v357_德克萨斯_13758.png`、`mob_v357_维里奈_13764.png` 与接触表 `sheet_desk_v357.jpg` 图文相符。
 - **⑥ 双端立绘专项体验（≥10 分钟）**：桌面 **602.5 s** / 81 轮 / 81 次详情全部 `ok:true` / 放大层 81/81 / 平均 89.4 ms（最大 1197 ms）/ art 失败 0 / console error 0 / nofind 0；手机 **603.8 s** / 80 轮 / 80 次详情全部 `ok:true` / 放大层 80/80 / 平均 76.4 ms（最大 1358 ms）/ art 失败 0 / console error 0 / nofind 0（`work/v357/exp357_desk.log`、`exp357_mob.log`；双端 `bound 42 / seen 42`；放大层截图 `work/v357/shots/exp_desk_1_zoom.png`、`exp_mob_1_zoom.png` 目检正常）。
-- **⑦ 线上地址与未推送说明**：本轮 v357 待推送（内容提交后经临时 workflow 推送 main + tag v357，再跑 `verify_live.py` 并回填线上数字）；线上地址 https://longheyudawang.github.io/gacha-codex/web/ ；仓库 https://github.com/longheyudawang/gacha-codex 。
+- **⑦ 线上地址与未推送说明**：**已推送上线**（main `c2e0271`，tag `v357`；Pages 已重建，线上 `sw.js` = v357 · 13765 张；`verify_live.py` 双端 LOGS 0 / FAILED 0）；线上地址 https://longheyudawang.github.io/gacha-codex/web/ ；仓库 https://github.com/longheyudawang/gacha-codex 。
 
 ### v356 立绘专项记录（2026-12-30 第七轮 · 冻结新增，专做纠错；🔒 锁已释放）
 
@@ -116,6 +116,15 @@ STATE:JSON -->
 - **Pages 复核**：线上 `sw.js` 已切「v354 · 13717 张立绘」；浏览器实测线上 index 长度 55,978,185 B、sha16 `775d4daa466745d9` 与本地一致，`__V354_ART_BOUND__=90 / SEEN=90`，线上 `web/art/13631.webp`（103,502 B）、`13688.webp`（179,426 B）、`13716.webp`（203,768 B）均 HTTP 200。
 - **线上实测**：`tools/verify_live.py`（`work/v354/verify_live.log`）EXIT=0；桌面 BOOT **31.60 s**、手机 BOOT **28.90 s**；双端 DATA resolved 4446 / miss 0 / total 251,885 / curated 49,086 / works 29,140 / workInfo 7,949；DRAW true；CODEX 初音未来 1079×1551 ok；LOGS 0 / FAILED 0。
 - **收尾**：STATE lock.owner 已释放为 null；本次文档回填提交后推送 main（bundle 经 `FileBatchUpload` + 临时 workflow 同样方式推送），本地与远端一致、无未推送改动。
+
+### v357 推送记录
+
+- **时间**：2026-12-30（UTC+8）。
+- **无 token 发布方式**：`work/v357/publish/v357.bundle`（`6cea830..main`，含 `refs/heads/main` 与 `refs/tags/v357`，4.9 MB，sha256 `2ef2414cb343e3bbaef3e20987af99d3c29005d4ad2e083460156127ffd76014`）打包 `v357.zip`（4.9 MB，sha256 `b84415bb3b92f2b152531894d1bd552a372fec9a1e13207523c7211a32c48b9c`）经 `FileBatchUpload` 上传 `https://aka.doubaocdn.com/s/o7pTMEwOkA`（GET 下载 sha256 校验一致）；通过 GitHub OAuth MCP 在 main 创建临时 `.github/workflows/v357-publish.yml`（提交 `48a45d2`，push 触发 + `permissions: contents: write`）。首轮失败原因与 v340 相同：`git fetch <bundle> HEAD:...` 在 workflow 内无法解析 `HEAD`（bundle 只含 `refs/heads/main` 与 tag），改为 `git fetch <bundle> refs/heads/main:refs/remotes/bundle/main`（提交 `845ff02`）后成功 force-push main 与 tag，临时 workflow 随 force-push 消失。
+- **远端状态**：main 内容提交 `c2e02713334720c92ef1505a7949f32c3fcff850`（v357，含 `2683f04` lock 提交），tag `v357` 指向同一提交；前置 `6cea830`（v356 docs）。
+- **Pages 复核**：线上 `sw.js` 已切「v357 · 13765 张立绘」（1838 B，sha16 `1cc178e21cb3d8a7`）；线上 `art/13734.webp` HTTP 200（44,000 B）；首次轮询期间遇 Pages 重建瞬时 503，约 2 分钟后恢复；线上 index 56,052,363 B、sha16 `90a18aafff007709` 与本地一致。
+- **线上实测**：`tools/verify_live.py`（最终干净日志 `work/v357/verify_live_v357_2.log`）EXIT=0；桌面 BOOT **30.42 s**、手机 BOOT **30.31 s**；双端 DATA resolved 4446 / miss 0 / total 251,885 / curated 49,086 / works 29,140 / workInfoKeys 7,949；DRAW true；CODEX 初音未来 1079×1551 ok；双端 LOGS 0 / FAILED 0。首轮曾遇手机端 `art/4278.webp` 一次 GitHub Pages 边缘瞬时 503（复核为 200），重跑后双端零失败。
+- **收尾**：STATE lock.owner 已释放为 null；本次文档回填提交后推送 main（delta bundle 经 `FileBatchUpload` + 临时 workflow 同样方式推送），本地与远端一致、无未推送改动。
 
 ### v356 推送记录
 
