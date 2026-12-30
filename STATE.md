@@ -6,19 +6,19 @@
 
 <!-- STATE:JSON
 {
-  "version": 351,
-  "codename": "artfix-round-v351",
-  "index_sha256_16": "e8a7c07df23d6e38",
-  "art_count": 13500,
+  "version": 352,
+  "codename": "artfix-round-v352",
+  "index_sha256_16": "699f4def3880c27a",
+  "art_count": 13608,
   "entries": 251885,
   "curated": 49086,
   "works": 29140,
   "lock": {
-    "owner": "codex-v352",
-    "task": "v352 art fill/fix round (立绘专项：扩 GitHub 素材仓库与官网素材补缺 + 审计纠错)",
-    "now": "2026-12-30T07:46:22+08:00"
+    "owner": null,
+    "task": null,
+    "now": null
   },
-  "updated": "2026-12-30T15:05:00+08:00"
+  "updated": "2026-12-30T16:20:00+08:00"
 }
 STATE:JSON -->
 
@@ -28,13 +28,13 @@ STATE:JSON -->
 
 | 项 | 值 |
 |---|---|
-| 当前版本 | **v351**（artfix-round-v351 立绘专项第二轮：冻结条目/作品新增，专做缺图补齐；**补缺 425 条 / 202 张新立绘** art 13,298–13,499，来源：王者荣耀官网原画、英雄联盟 Data Dragon、宝可梦 PokeAPI-sprites（GitHub）、星穹铁道 StarRailRes（GitHub）、蔚蓝档案 SchaleDB、FGO Atlas Academy；另做既有来源审计：无新增同人来源、无剩余外链） |
-| 源码主体 | `web/index.html`（**55202311 B**，sha16 `e8a7c07df23d6e38`；注入 `__V351_ART__`（425 条缺图绑定）插在所有 `__V*_ART__` 历史块之后、`boot()` 之前） |
-| 立绘 | `web/art/0000.webp` … `web/art/13499.webp`，共 **13,500** 张，编号连续；v351 新增 202 张：art 13,298–13,499（王者荣耀 67 / 英雄联盟 64 / 星穹铁道 38 / 蔚蓝档案 10 / FGO 8 / 宝可梦 15，全部原尺寸转 WebP 未缩放，1:1 对比图存 `work/v351/compare/`；HSR 1208 符玄、1403 缇宝、1105 娜塔莎、1109 虎克 因带装饰文字/群像嫌疑剔除未入库） |
-| 立绘缓存 | `web/sw.js`（Service Worker，只缓存 `art/*.webp`，上限 **14100** 条，覆盖 13,500 张立绘；「v351 · 13500 张立绘」，1838 B，sha16 `73bdd8627a73f17c`） |
-| 数据规模 | 条目 **251,885** / 星穹珍藏 **49,086** / 运行时作品 **29,140** / workInfo **7,949**（v351 未新增条目/作品） |
-| 暂无立绘 | curated 有本地立绘 **11,853** 条，缺图 **37,230** 条（v351 补缺 425 条：绑定 202 张官方/GitHub 开源素材立绘） |
-| 线上状态 | 见下方「### v351 推送记录」（待推送） |
+| 当前版本 | **v352**（artfix-round-v352 立绘专项第三轮：冻结条目/作品新增，专做补缺；**补缺 1,524 条 = 108 张新立绘 art 13,500–13,607 + 1,249 条同角色基础立绘继承**；新图来源：原神官方抽卡立绘（Project Amber/gi.yatta.moe 官方游戏资源镜像）60 张、明日方舟官方精二立绘（GitHub Aceship/Arknight-Images）20 张、鸣潮 BWIKI 官方立绘 17 张、绝区零 BWIKI 官方立绘 11 张；本轮纠错 M=0） |
+| 源码主体 | `web/index.html`（**55903230 B**，sha16 `699f4def3880c27a`；注入 `__V352_ART__`（1,524 条缺图绑定：275 条新图 + 1,249 条继承）插在所有 `__V*_ART__` 历史块之后、`boot()` 之前） |
+| 立绘 | `web/art/0000.webp` … `web/art/13607.webp`，共 **13,608** 张，编号连续；v352 新增 108 张：art 13,500–13,607（原神 60 / 明日方舟 20 / 鸣潮 17 / 绝区零 11，全部原尺寸转 WebP q88 未缩放，1:1 对比图存 `work/v352/compare/`；绝区零 哲/铃 因 BWIKI 仅有黑底「官方介绍2」图剔除未入库） |
+| 立绘缓存 | `web/sw.js`（Service Worker，只缓存 `art/*.webp`，上限 **14200** 条，覆盖 13,608 张立绘；「v352 · 13608 张立绘」，1838 B，sha16 `a8c21196a45935a8`） |
+| 数据规模 | 条目 **251,885** / 星穹珍藏 **49,086** / 运行时作品 **29,140** / workInfo **7,949**（v352 未新增条目/作品） |
+| 暂无立绘 | curated 有本地立绘 **13,377** 条，缺图 **35,706** 条（v352 补缺 1,524 条 = 108 张新立绘绑定 275 条 + 同角色基础立绘继承 1,249 条） |
+| 线上状态 | 见下方「### v352 推送记录」 |
 
 ### v350 立绘专项记录（2026-12-30）
 
@@ -64,7 +64,23 @@ STATE:JSON -->
 - **③ 仍缺图**：curated 缺图 **37,230** 条。原因：剩余缺图集中在 anime（约 1.5 万）与 celebrity（约 9,500）以及未覆盖的游戏作品（原神 180、黑神话 77、明日方舟 78、鸣潮 38、绝区零 26、第五人格 36、赛尔达 25、艾尔登法环 32、博德之门3 41、P5 38、赛博朋克2077 27 等）；下一轮继续扩 GitHub 开源素材仓库（原神/明日方舟/绝区零/鸣潮等）与原著官方画面截图。
 - **④ 测试与性能数字**：`check_state.py` fails=0 warns=0（收工锁置 null 后复跑）；`verify_web.py`（`work/v351/verify_web.log`）EXIT=0、双端 FAIL_COUNT 0 / LOG_COUNT 0 / FAILED [] / LOGS []；BOOT 桌面 **55.65 s** `{"start":14755,"unzip":19365,"parse":20252,"archive":23799,"loop":38453,"map":38642,"ready":55550}` / 手机 **53.32 s** `{"start":15112,"unzip":19565,"parse":20314,"archive":23902,"loop":39028,"map":39356,"ready":53263}`；同机 A/B（`work/v351/ab350.log`）v350 ready 55.37 s vs v351 ready 56.54 s（loop 39.67 vs 39.87 s，差异在整机波动/start +1.5 s 内，不构成退化）；双端 DATA total 251,885 / curated 49,086 / works 29,140 / artTok 13,734；探针 bound 425 / seen 425、console errs 0；新图详情实测：桌面 流萤 `art/13456.webp` 2048×2048 ok、手机 玛修 `art/13482.webp` 512×724 ok、符玄（已剔除）正确回退 SVG 占位。
 - **⑤ 双端立绘专项体验（≥10 分钟）**：桌面 `exp_v351.py desk 600` 600.4 s / 34 轮 / 34 次详情全部 `ok:true` / console error 0；手机 602.6 s / 36 轮 / 36 次详情全部 `ok:true` / console error 0（`work/v351/exp_desk.log`、`exp_mob.log`）；轮询搜索 流萤/李白/砂狼白子/皮卡丘/貂蝉/玛修/小乔/符玄/托帕/艾希，新立绘 13438 托帕&账账、13456 流萤、13482 玛修均在详情正常放大显示；符玄（剔除未入库）稳定显示程序化占位不空白；无卡顿、无错配、无误触。
-- **⑥ 线上地址与未推送说明**：已上线 v351，见下方「### v351 推送记录」；无未推送改动。
+- **⑥ 线上地址与未推送说明**：已上线 v351，见下方「### v352 立绘专项记录（2026-12-30 第三轮 · 冻结新增，专做补缺；🔒 锁已释放）
+
+- **① 补缺 1,524 条 = 108 张新立绘（art 13,500–13,607）+ 1,249 条同角色基础立绘继承；纠错 M=0**：
+  - **《原神》官方抽卡立绘（Project Amber / 玉衡杯 gi.yatta.moe 官方游戏资源镜像）60 张 / 绑定 164 条**：`https://gi.yatta.moe/assets/UI/UI_Gacha_AvatarImg_{suffix}.png`（2048×1024 RGBA 透明无字，原始出处 miHoYo 官方抽卡立绘资源，角色名/图标对照 `https://gi.yatta.moe/api/v2/chs/avatar` 140 角色）；别名修正 散兵→流浪者；跳过皮肤/形态条目（尘世闲游、雪霁梅香、雷电偃月、众水之歌、无想的一刀、梦想一心、风与岩）与旅行者/派蒙/芙卡洛斯等无官方抽卡立绘角色。
+  - **《明日方舟》官方精二立绘 20 张 / 绑定 58 条**：GitHub `Aceship/Arknight-Images` main 分支 `characters/{charid}_2.png`（2048×2048，原始出处 鹰角网络官方精二立绘），角色 ID 与官方名经 `Kengxxiao/ArknightsGameData` `zh_CN/gamedata/excel/character_table.json` 核对（伊内丝 char_4087_ines、凯尔希 char_003_kalts、史尔特尔 char_350_surtr、塞雷娅 char_202_demkni、左乐 char_4121_zuole、德克萨斯 char_102_texas、提丰 char_2012_typhon、浊心斯卡蒂 char_1012_skadi2、玛恩纳 char_4064_mlynar、维什戴尔 char_1035_wisdel、缪尔赛思 char_249_mlyss、能天使 char_103_angel、艾拉 char_4123_ela、艾雅法拉 char_180_amgoat、逻各斯 char_4133_logos、银灰 char_172_svrash、锏 char_4116_blkkgt、阿米娅 char_002_amiya、陈 char_010_chen、黍 char_2025_shu）；跳过升变/终末地/赤霄/喀兰之主/承袭/Mon3tr 形态。
+  - **《鸣潮》官方角色立绘 17 张 / 绑定 32 条**：bilibili wiki（BWIKI）词条 `https://wiki.biligame.com/wutheringwaves/共鸣者/{名}` 官方原图（今汐、卡卡罗、卡提希娅、吟霖、坎特蕾拉、守岸人、安可、忌炎、折枝、椿、珂莱塔、白芷、相里要、秋水、菲比、鉴心、长离、露帕；原始出处 库洛游戏官方立绘）；漂泊者/雪豹无截图源未采用。
+  - **《绝区零》官方角色立绘 11 张 / 绑定 21 条**：bilibili wiki（BWIKI）词条 `https://wiki.biligame.com/zzz/{名}` 官方原图（仪玄、伊芙琳、凯撒、妮可、安比、星见雅、月城柳、朱鸢、柏妮思、浅羽悠真、艾莲；原始出处 米哈游官方立绘）；哲/铃 仅有黑底「官方介绍2」图、质量不足剔除未入库。
+  - **同角色基础立绘继承 1,249 条**：对缺图条目去掉版本/作品后缀后在 `have` 同作品同角色基名精确匹配（同名校验、前缀须在「·」边界、括号/后缀须为作品名/版本标签、屏蔽形态皮肤词），仅把已入库 `art/NNNN.webp` 写入缺图条目 `img/artUrl`，**不新增图、不改原图、不复用 art 编号**；手动拦截错配如 阿尔托莉雅·卡斯特（≠阿尔托莉雅）、凯特/瑞恩/丹尼尔等同名不同人一律不匹配。逐条来源写入 `tools/v352/art_map_v352.json` 与 `web/index.html` 的 `__V352_ART__`。
+  - **接触表与对比图**：`work/v352/sheets/sheet_01..07_*.jpg` 7 张逐张目检（明日方舟精二立绘均单人带官方场景背景、无文字/UI/群像；鸣潮/绝区零透明无字；原神抽卡立绘干净）；1:1 对比图 `work/v352/compare/cmp_01..10.jpg` 抽查无画质退化。
+- **② 仍缺图数量与原因**：缺图 **35,706** 条（37,230 − 1,524）；剩余集中在 anime 约 1.4 万、celebrity 约 9,000；原因：萌娘百科/百科主图基本采完，GitHub 与 BWIKI 官方立绘本轮覆盖 4 部游戏，其余作品缺合规官图/原著素材需后续按原著官方画面截图与更多 GitHub 素材仓库补充（绝区零 哲/铃 仅有黑底图，待更好来源）。
+- **③ 发现并修复的 bug**：① 初版补丁脚本 sed 仅替换小写 v351，导致 v352 块内 `window.__V351_ART_BOUND__/SEEN__` 被 v351 块同名覆盖 → 改为 `__V352_ART_BOUND__/SEEN__`，探针确认 bound 1524 / seen 1524；② 继承规则初版用 `·` 直接切首段导致 汤姆·克鲁斯→汤姆·汉克斯、休·格兰特→休·杰克曼、丹尼尔·戴-刘易斯→丹尼尔·雷德克里夫 等跨角色错配 → 重写 core() 只剥离作品/版本标签 + 边界前缀 + 白名单译名，前缀命中逐条人工复核，剔除 阿尔托莉雅·卡斯特 1 条误配。
+- **④ 体验与底层优化**：冻结新增，条目 251,885 / curated 49,086 / works 29,140 / workInfo 7,949 及 `gachaData.gz`、`scrapeData.gz` 零改动；`web/index.html` 55,202,311 → **55903230 B**（+700,919 B / +1.27% ，仅 artIdx 108 占位 + 1,524 条绑定表与来源说明）；`web/sw.js` 升「v352 · 13608 张立绘」（KEEP_MAX 14200，sha16 `a8c21196a45935a8`）；v210 首屏优化链、`?r=1` 重试与「低多边形线框点云」0 处均保留。
+- **⑤ 测试与性能数字**：`verify_web.py`（`work/v352/verify_web.log`）EXIT=0、双端 FAIL_COUNT 0 / LOG_COUNT 0 / FAILED [] / LOGS []；BOOT 桌面 **29.49 s** `{"start":2945,"unzip":4622,"parse":4923,"archive":7031,"loop":19541,"map":19751,"ready":29348}` / 手机 **26.32 s** `{"start":2786,"unzip":4015,"parse":4257,"archive":6628,"loop":18320,"map":18500,"ready":26299}`（优于 v351 同机 55.65 / 53.32 s，整机负载差异）；双端 DATA total 251,885 / curated 49,086 / works 29,140 / artTok 15,258；页面探针 bound 1524 / seen 1524、console errs 0；新图详情实测：桌面 芙宁娜（原神）`art/13579.webp` 2048×1024 ok、手机 阿米娅（明日方舟）`art/13517.webp` 2048×2048 ok；接触表目检通过。
+- **⑥ 双端立绘专项体验（≥10 分钟）**：桌面 303.4 s / 14 轮 / 14 次详情图全部 ok / console error 0；手机 312.4 s / 17 轮 / 17 次详情图全部 ok / console error 0（`work/v352/exp_desk.log`、`exp_mob.log`）；轮询 芙宁娜/钟离/阿米娅/凯尔希/今汐/安比/仪玄/五条悟/芙莉莲/请回答1988/黑神话/鸣潮/妮可/陈/雷电将军，新立绘 13579 芙宁娜、13517 阿米娅、13520 今汐、13597 仪玄均在图鉴与详情正常显示放大；无空白、无错配、无误触。
+- **⑦ 线上地址与未推送说明**：见下方「### v352 推送记录」。线上地址 https://longheyudawang.github.io/gacha-codex/web/ ；仓库 https://github.com/longheyudawang/gacha-codex 。
+
+### v351 推送记录」；无未推送改动。
 
 ### v351 推送记录
 
