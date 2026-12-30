@@ -14,9 +14,9 @@
   "curated": 49086,
   "works": 29140,
   "lock": {
-    "owner": null,
-    "task": null,
-    "since": null
+    "owner": "codex-v360",
+    "task": "artfix-round-v360 立绘专项：纠错优先，补缺次之",
+    "since": "2026-12-31T00:15:00+08:00"
   },
   "updated": "2026-12-30T23:22:00+08:00"
 }
