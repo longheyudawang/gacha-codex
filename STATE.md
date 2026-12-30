@@ -6,19 +6,19 @@
 
 <!-- STATE:JSON
 {
-  "version": 353,
-  "codename": "artfix-round-v353",
-  "index_sha256_16": "cca41c9602a20a94",
-  "art_count": 13631,
+  "version": 354,
+  "codename": "artfix-round-v354",
+  "index_sha256_16": "775d4daa466745d9",
+  "art_count": 13717,
   "entries": 251885,
   "curated": 49086,
   "works": 29140,
   "lock": {
-    "owner": "codex-v354",
-    "task": "v354 立绘专项（补缺+纠错）",
-    "now": "2026-12-30T12:00:00+08:00"
+    "owner": null,
+    "task": null,
+    "now": null
   },
-  "updated": "2026-12-30T11:10:00+08:00"
+  "updated": "2026-12-30T12:40:00+08:00"
 }
 STATE:JSON -->
 
@@ -28,13 +28,26 @@ STATE:JSON -->
 
 | 项 | 值 |
 |---|---|
-| 当前版本 | **v353**（artfix-round-v353 立绘专项第四轮：冻结条目/作品新增，专做纠错+补缺；**纠错 10 条 + 补缺 34 条 = 44 条**；新增 23 张立绘 art 13,608–13,630 + 同角色基础立绘继承补缺 6 条 + 既有官方立绘纠错替换 6 条 + 新图纠错 4 条。新图来源：原神 yatta 官方抽卡立绘 3 张、星铁 GitHub StarRailRes 4 张、鸣潮 BWIKI 2 张、明日方舟 Aceship 1 张 + PRTS 官方精二 5 张、FGO Atlas 官方卡面 4 张、蔚蓝档案 SchaleDB 3 张、王者荣耀官网 1 张） |
-| 源码主体 | `web/index.html`（**55,928,878 B**，sha16 `cca41c9602a20a94`；注入 `__V353_ART__`（44 条绑定：补缺 34 + 纠错 10），插在所有 `__V*_ART__` 历史块之后、`boot()` 之前） |
-| 立绘 | `web/art/0000.webp` … `web/art/13630.webp`，共 **13,631** 张，编号连续；v353 新增 23 张：art 13,608–13,630（均原尺寸转 WebP q88 未缩放，1:1 对比图与接触表存 `work/v353/compare/`；剔除鸣潮漂泊者男女双人同框、LOL K/DA 阿狸多人同框） |
-| 立绘缓存 | `web/sw.js`（Service Worker，只缓存 `art/*.webp`，上限 **14200** 条，覆盖 13,631 张立绘；「v353 · 13631 张立绘」，1838 B，sha16 `b7ee32971ededde0`） |
-| 数据规模 | 条目 **251,885** / 星穹珍藏 **49,086** / 运行时作品 **29,140** / workInfo **7,949**（v353 冻结新增，与 v352 一致） |
-| 暂无立绘 | curated 有本地立绘 **13,411** 条，缺图 **35,672** 条（v353 补缺 34 条，35,706 − 34） |
+| 当前版本 | **v354**（artfix-round-v354 立绘专项第五轮：冻结新增，专做纠错；**纠错 90 条** = 英雄联盟 58 + 王者荣耀 32 旧同人/错配/带 logo 立绘全部替换为 86 张官方干净原画 art 13,631–13,716，补缺 0；条目与作品零新增） |
+| 源码主体 | `web/index.html`（**55,978,185 B**，sha16 `775d4daa466745d9`；注入 `__V354_ART__`（90 条纠错绑定），插在所有 `__V*_ART__` 历史块之后、`boot()` 之前） |
+| 立绘 | `web/art/0000.webp` … `web/art/13716.webp`，共 **13,717** 张，编号连续；v354 新增 86 张：art 13,631–13,716（Riot Data Dragon 16.24.1 英雄联盟官方原画 57 张 + 王者荣耀官网官方原画 29 张，均原尺寸未缩放转 WebP q88，1:1 对比图 `work/v354/compare/cmp_1..8.jpg` 与接触表 `new_sheet_1..5.jpg` 已目检；90 条纠错去重 4 条） |
+| 立绘缓存 | `web/sw.js`（Service Worker，只缓存 `art/*.webp`，上限 **14300** 条，覆盖 13,717 张立绘；「v354 · 13717 张立绘」，1838 B，sha16 `00e63502e68a8137`） |
+| 数据规模 | 条目 **251,885** / 星穹珍藏 **49,086** / 运行时作品 **29,140** / workInfo **7,949**（v354 冻结新增，与 v353 一致） |
+| 暂无立绘 | curated 有本地立绘 **13,411** 条，缺图 **35,672** 条（v354 纠错 90 条、补缺 0 条，缺图数与 v353 一致） |
 | 线上状态 | 已上线 v353（线上 index sha16 `cca41c9602a20a94`；verify_live EXIT=0 桌面 32.81 s / 手机 36.60 s；详见下方「### v353 推送记录」） |
+
+### v354 立绘专项记录（2026-12-30 第五轮 · 冻结新增，专做纠错；🔒 锁已释放）
+
+- **① 纠错 90 条 + 补缺 0 条 = 90 条**（86 张新立绘 art 13,631–13,716；全部为官方公开原画，原尺寸未缩放转 WebP q88；1:1 对比图 `work/v354/compare/cmp_1..8.jpg` 与 5 张接触表 `new_sheet_1..5.jpg` 逐张目检通过；逐条清单 `tools/v354/ART_REVIEW.md` 与 `tools/v354/art_map_v354.json`）：
+  - **《英雄联盟》纠错 58 条 → 57 张官方英雄原画**（Riot Data Dragon 16.24.1 `https://ddragon.leagueoflegends.com/cdn/img/champion/splash/{Champion}_0.jpg`，1215×717）：旧 art 2609–13200 全部为萌娘/百科旧同人插画或带画师签名/League of Legends 字样图（如 金克丝 2609 画师插画、亚索 2610 带 League of Legends 字样、劫 3866 带签名、阿狸 3323 手绘同人、艾瑞莉娅 8192 带 DeviantArt 水印、赛娜 8960 带画师签名、萨勒芬妮 11017 带画师边框等），现按 Data Dragon 官方 `champion.json` 逐条核对英雄中文名后替换为官方 `_0.jpg` 原画。金克丝重复条目 c159927 与 c143550 共用 `art/13631.webp`（去重 1 条）。
+  - **《王者荣耀》纠错 32 条 → 29 张官网官方原画**（pvp.qq.com 英雄资料页 + game.gtimg.cn `hero-info/{ename}/{ename}-bigskin-1.jpg`，1920×882）：旧 art 2611 貂蝉/2612 赵云（实为真三国无双立绘，错配）、2672 花木兰/3879 孙悟空（非王者官方图）、11998/12069/12070（重复旧同人图）、以及 10699 等带左上角「王者荣耀」logo 的百科截图，全部替换为官网无 logo 官方原画。貂蝉 c160324→13688、赵云 c160782→13689、花木兰 c160783→13691（去重 3 条）。
+  - **来源 URL 逐条写入** `tools/v354/art_map_v354.json`（rebind 90 条含 id、名称、作品、旧 art、新 art、官方 URL 与页面；images 86 条含尺寸/字节/sha16）与 `web/index.html` `__V354_ART__`；旧图 90 个文件复制归档 `work/artfill/retired/v354/`（含 `MANIFEST.txt`，`web/art` 原文件未删、编号不复用）。
+- **② 仍缺图数量与原因**：curated 缺图 **35,672** 条（与 v353 一致）；本轮专注纠错未补缺（M=90 / N=0）；剩余集中在 anime 约 1.4 万、celebrity 约 9,500 及未覆盖游戏，部分无合规单人官方立绘（如星铁符玄/娜塔莎/虎克官方组合图带书法文字或多人同框、鸣潮漂泊者双人同框、原神部分皮肤无官方抽卡立绘）。
+- **③ 发现并修复的 bug**：本轮未发现页面功能性 bug；修正 90 条旧立绘错配/同人/带 logo 问题，其中 王者荣耀 貂蝉/赵云旧图为真三国无双错配、花木兰/孙悟空非王者官方图；英雄联盟旧图大面积存在画师签名/水印/文字与同人画风。补丁变量 `__V354_ART_BOUND__/SEEN__` 独立命名、插在所有历史 `__V*_ART__` 块之后，页面探针双端 `bound 90 / seen 90`，90 条绑定值逐条与 map 校验一致；`verify_web` 双端无 console error、无失败请求；10 分钟体验双端 console error 0、本地 `/art/` 失败 0。
+- **④ 体验与底层优化**：冻结新增，条目 251,885 / curated 49,086 / works 29,140 / workInfo 7,949 与 `gachaData.gz`、`scrapeData.gz` 零改动；`web/index.html` 55,928,878 → **55,978,185 B**（+49,307 B，仅 artIdx 86 占位 + 90 条绑定表与来源说明）；`web/sw.js` 升「v354 · 13717 张立绘」（KEEP_MAX 14300，sha16 `00e63502e68a8137`）；v210 首屏优化链、`?r=1` 重试与「低多边形线框点云」0 处保留。
+- **⑤ 测试与性能数字**：`check_state.py` 收工复跑（fails=0 / warns=0 目标）；`verify_web.py`（`work/v354/verify_web.log`）EXIT=0、双端 FAIL_COUNT 0 / LOG_COUNT 0 / FAILED [] / LOGS []；BOOT 桌面 **52.22 s** `{"start":14506,"dl":14507,"b64":14507,"unzip":19541,"jsonLen":31797822,"parse":20221,"archive":22681,"loop":36384,"map":36527,"ready":51984}` / 手机 **46.92 s** `{"start":13936,"dl":13937,"b64":13937,"unzip":18869,"jsonLen":31797822,"parse":19594,"archive":21971,"loop":35239,"map":35415,"ready":46877}`；同机 A/B `work/v354/ab354.log`：v353(index_before) BOOT 51.10 s vs v354 **48.92 s**（数据 jsonLen 31,797,822 不变、首屏请求 3，不构成退化）；双端 DATA total 251,885 / curated 49,086 / works 29,140 / artTok 15,292；探针 `work/v354/probe_desk.log` / `probe_mob.log` 双端 bound 90 / seen 90、13 张详情截图均 `ok:true`（1215×717 / 1920×882）、console errs 0 / failed 0；截图目检 `work/v354/shots/desk_v354_金克丝_13631.png`、`mob_v354_干将莫邪_13716.png` 图文相符。
+- **⑥ 双端立绘专项体验（≥10 分钟）**：桌面 605.8 s / 65 轮 / 40 次详情全部 `ok:true` / 放大层图片 40/40 加载 / 平均详情加载 139.6 ms（最大 2144 ms）/ 本地 `/art/` 失败 0 / console error 0；手机 604.4 s / 64 轮 / 39 次详情全部 `ok:true` / 放大层图片 39/39 加载 / 平均 156.8 ms（最大 1908 ms）/ 本地 `/art/` 失败 0 / console error 0（`work/v354/exp354_desk.log`、`exp354_mob.log`；25 次同名多结果 nofind 跳过，非加载失败；放大层截图 `shots/exp_desk_2_zoom.png` / `exp_mob_2_zoom.png` 目检正常）。
+- **⑦ 线上地址与未推送说明**：待推送后回填（见「### v354 推送记录」）；线上地址 https://longheyudawang.github.io/gacha-codex/web/ ；仓库 https://github.com/longheyudawang/gacha-codex 。
 
 ### v353 立绘专项记录（2026-12-30 第四轮 · 冻结新增，专做纠错+补缺；🔒 锁已释放）
 
