@@ -4,3 +4,7 @@ __pycache__/
 shots/
 .tmp-tool-results/
 tools/_art_block_web.txt
+
+# v363 采集原始件（体积大，仅本地留存，来源已逐条写进 work/artfill/retired/v363/MANIFEST.md）
+work/v363/bwimg/
+work/v363/official/
