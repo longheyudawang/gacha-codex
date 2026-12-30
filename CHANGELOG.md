@@ -1,3 +1,4 @@
+- v363 · 线上：Pages 重建后 `verify_live.py` 桌面 BOOT **27.64 s**、手机 **28.95 s**（v362：32.40 / 35.67），LOGS 0 / COUNT 0；线上 sw.js = v363 · 13950 张，art/13949.webp 200/41,128 B，`__V363_ART_BOUND__`=58
 - v363 · 立绘专项（冻结新增）：**补缺 48 条 / 42 张**（第五人格 19 条/14 张、阴阳师 8 条/7 张、料理次元 21 条/21 张，全部为 BWIKI biligame 官方立绘原图）+ **纠错 10 条 / 10 张**（火影忍者手游官网忍者图鉴 bd1.png，原图被裁小 → 官方完整 460×500）
 - v363 · 采集：hyrz.qq.com `/act/a20240723fashion/` 官方 ninja_list.json + fashion_list.json（466 忍者 / 82 时装）与 ninja.hyrz.qq.com 立绘 CDN；BWIKI `dwrg|yys|llcy` MediaWiki API（allimages/titles+imageinfo）
 - v363 · 目检剔除：第五人格 囚徒/小说家/哭泣小丑/古董商/作曲家/使徒/守夜人/歌剧演员（带「第5人格」logo 或海报文字）、碧蓝航线 拉菲（游戏 UI 截图）、黑神话悟空/料理次元/明日方舟（该 wiki 无合规立绘或命名不符）
