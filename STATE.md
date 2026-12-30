@@ -14,9 +14,9 @@
   "curated": 49086,
   "works": 29140,
   "lock": {
-    "owner": null,
-    "task": null,
-    "now": null
+    "owner": "codex-v355",
+    "task": "v355 立绘专项（纠错+补缺）",
+    "now": "2026-12-30T14:09:30+08:00"
   },
   "updated": "2026-12-30T12:40:00+08:00"
 }
