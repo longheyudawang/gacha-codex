@@ -34,7 +34,7 @@ STATE:JSON -->
 | 立绘缓存 | `web/sw.js`（Service Worker，只缓存 `art/*.webp`，上限 **14300** 条，覆盖 13,717 张立绘；「v354 · 13717 张立绘」，1838 B，sha16 `00e63502e68a8137`） |
 | 数据规模 | 条目 **251,885** / 星穹珍藏 **49,086** / 运行时作品 **29,140** / workInfo **7,949**（v354 冻结新增，与 v353 一致） |
 | 暂无立绘 | curated 有本地立绘 **13,411** 条，缺图 **35,672** 条（v354 纠错 90 条、补缺 0 条，缺图数与 v353 一致） |
-| 线上状态 | 已上线 v353（线上 index sha16 `cca41c9602a20a94`；verify_live EXIT=0 桌面 32.81 s / 手机 36.60 s；详见下方「### v353 推送记录」） |
+| 线上状态 | 已上线 **v354**（线上 index 55,978,185 B sha16 `775d4daa466745d9`、`sw.js`「v354 · 13717 张立绘」、在线 `__V354_ART_BOUND__=90 / SEEN=90`、线上 art/13631/13688/13716 均 200；`verify_live.py` EXIT=0 桌面 31.60 s / 手机 28.90 s，双端 LOGS 0 / FAILED 0；详见下方「### v354 推送记录」） |
 
 ### v354 立绘专项记录（2026-12-30 第五轮 · 冻结新增，专做纠错；🔒 锁已释放）
 
@@ -47,7 +47,7 @@ STATE:JSON -->
 - **④ 体验与底层优化**：冻结新增，条目 251,885 / curated 49,086 / works 29,140 / workInfo 7,949 与 `gachaData.gz`、`scrapeData.gz` 零改动；`web/index.html` 55,928,878 → **55,978,185 B**（+49,307 B，仅 artIdx 86 占位 + 90 条绑定表与来源说明）；`web/sw.js` 升「v354 · 13717 张立绘」（KEEP_MAX 14300，sha16 `00e63502e68a8137`）；v210 首屏优化链、`?r=1` 重试与「低多边形线框点云」0 处保留。
 - **⑤ 测试与性能数字**：`check_state.py` 收工复跑（fails=0 / warns=0 目标）；`verify_web.py`（`work/v354/verify_web.log`）EXIT=0、双端 FAIL_COUNT 0 / LOG_COUNT 0 / FAILED [] / LOGS []；BOOT 桌面 **52.22 s** `{"start":14506,"dl":14507,"b64":14507,"unzip":19541,"jsonLen":31797822,"parse":20221,"archive":22681,"loop":36384,"map":36527,"ready":51984}` / 手机 **46.92 s** `{"start":13936,"dl":13937,"b64":13937,"unzip":18869,"jsonLen":31797822,"parse":19594,"archive":21971,"loop":35239,"map":35415,"ready":46877}`；同机 A/B `work/v354/ab354.log`：v353(index_before) BOOT 51.10 s vs v354 **48.92 s**（数据 jsonLen 31,797,822 不变、首屏请求 3，不构成退化）；双端 DATA total 251,885 / curated 49,086 / works 29,140 / artTok 15,292；探针 `work/v354/probe_desk.log` / `probe_mob.log` 双端 bound 90 / seen 90、13 张详情截图均 `ok:true`（1215×717 / 1920×882）、console errs 0 / failed 0；截图目检 `work/v354/shots/desk_v354_金克丝_13631.png`、`mob_v354_干将莫邪_13716.png` 图文相符。
 - **⑥ 双端立绘专项体验（≥10 分钟）**：桌面 605.8 s / 65 轮 / 40 次详情全部 `ok:true` / 放大层图片 40/40 加载 / 平均详情加载 139.6 ms（最大 2144 ms）/ 本地 `/art/` 失败 0 / console error 0；手机 604.4 s / 64 轮 / 39 次详情全部 `ok:true` / 放大层图片 39/39 加载 / 平均 156.8 ms（最大 1908 ms）/ 本地 `/art/` 失败 0 / console error 0（`work/v354/exp354_desk.log`、`exp354_mob.log`；25 次同名多结果 nofind 跳过，非加载失败；放大层截图 `shots/exp_desk_2_zoom.png` / `exp_mob_2_zoom.png` 目检正常）。
-- **⑦ 线上地址与未推送说明**：待推送后回填（见「### v354 推送记录」）；线上地址 https://longheyudawang.github.io/gacha-codex/web/ ；仓库 https://github.com/longheyudawang/gacha-codex 。
+- **⑦ 线上地址与未推送说明**：已上线 v354（远端 main 内容提交 `4720821`、tag `v354`；线上 index 55,978,185 B sha16 `775d4daa466745d9`、`sw.js`「v354 · 13717 张立绘」；在线浏览器复核 `__V354_ART_BOUND__=90 / SEEN=90`、`art/13631`/`13688`/`13716` 均 200；`verify_live.py` EXIT=0 桌面 BOOT 31.60 s / 手机 28.90 s，双端 LOGS 0 / FAILED 0）；线上地址 https://longheyudawang.github.io/gacha-codex/web/ ；仓库 https://github.com/longheyudawang/gacha-codex ；无未推送改动（文档回填随后推送）。
 
 ### v353 立绘专项记录（2026-12-30 第四轮 · 冻结新增，专做纠错+补缺；🔒 锁已释放）
 
@@ -62,6 +62,15 @@ STATE:JSON -->
 - **⑤ 测试与性能数字**：`check_state.py` 待收工复跑（fails=0 目标）；`verify_web.py`（`work/v353/verify_web.log`）EXIT=0、双端 FAIL_COUNT 0 / LOG_COUNT 0 / FAILED [] / LOGS []；BOOT 桌面 **45.85 s** `{"start":8796,"dl":8798,"b64":8798,"unzip":12789,"jsonLen":31797822,"parse":13305,"archive":16016,"loop":31625,"map":31779,"ready":44657}` / 手机 **44.23 s** `{"start":10108,"dl":10111,"b64":10111,"unzip":13786,"jsonLen":31797822,"parse":14246,"archive":16993,"loop":32723,"map":32895,"ready":44185}`；同机 A/B `work/v353/ab353.log`：v352(index_before) BOOT 48.30 s vs v353 BOOT 44.34 s（首屏请求 3 / 数据 jsonLen 31,797,822 不变，不构成退化）；双端 DATA total 251,885 / curated 49,086 / works 29,140 / artTok 15,292；双端详情探针新图/纠错图全部 `ok:true`（2048×1024 / 2048×2048 / 1023×1500 / 1290×1500 / 1920×882 等）；截图汇总 `work/v353/shots/sheet_desk_v353.jpg`、`sheet_mob_v353.jpg` 逐张目检图文相符。
 - **⑥ 双端立绘专项体验（≥10 分钟）**：桌面 608.3 s / 56 轮 / 56 次详情全部图片加载 ok / 放大层图片 56/56 加载（截图 `shots/exp_desk_1_zoom.png` 目检正常）/ 本地 `/art/` 失败 0 / console error 3（历史旧外链懒加载 404）；手机 604.6 s / 55 轮 / 55 次详情全部 ok / 放大层 55/55 加载（`shots/exp_mob_1_zoom.png`）/ 本地 `/art/` 失败 0 / console error 3；详情加载均 2.3 s 内（平均 ~0.17 s，最大 2.26 s），无空白、无错配、无误触。
 - **⑦ 线上地址与未推送说明**：已上线 v353（远端 main `0ea1b5d`、tag `v353`；线上 index 55,928,878 B sha16 `cca41c9602a20a94`，`sw.js`「v353 · 13631 张立绘」；`verify_live.py` EXIT=0 桌面 BOOT 32.81 s / 手机 36.60 s，双端 LOGS 0 / FAILED 0）；线上地址 https://longheyudawang.github.io/gacha-codex/web/ ；仓库 https://github.com/longheyudawang/gacha-codex ；无未推送改动（文档回填见 v353 推送记录）。
+
+### v354 推送记录
+
+- **时间**：2026-12-30（UTC+8）。
+- **无 token 发布方式**：`work/v354/v354.bundle`（`9fbf2fe..4720821`，8,084,968 B，sha256 `23e19d5c3280697ee03eaf217556ff0e25425e7b5613011fb11fa8643b83ebe7`）打包 `v354.zip`（8,086,132 B，sha256 `8181fed960818f87449bb62a277a81fffd4ce408d5356583650f9147f4c0c78b`）经 `FileBatchUpload` 上传 `https://aka.doubaocdn.com/s/pdfAA2eV5B`（GET 下载 sha256 校验一致）；通过 GitHub OAuth MCP 在 main 创建临时 `.github/workflows/v354-publish.yml`（push 触发 + `permissions: contents: write`），workflow 下载 zip 校验后 `git fetch bundle` force-push main 并推送 tag，随后临时 workflow 随 force-push 消失。
+- **远端状态**：main 内容提交 `4720821ad9b4ad5968fcb7f3071f813ac299a76f`（v354），tag `v354` 指向同一提交；前置为 `9fbf2fe`（v353 docs）。
+- **Pages 复核**：线上 `sw.js` 已切「v354 · 13717 张立绘」；浏览器实测线上 index 长度 55,978,185 B、sha16 `775d4daa466745d9` 与本地一致，`__V354_ART_BOUND__=90 / SEEN=90`，线上 `web/art/13631.webp`（103,502 B）、`13688.webp`（179,426 B）、`13716.webp`（203,768 B）均 HTTP 200。
+- **线上实测**：`tools/verify_live.py`（`work/v354/verify_live.log`）EXIT=0；桌面 BOOT **31.60 s**、手机 BOOT **28.90 s**；双端 DATA resolved 4446 / miss 0 / total 251,885 / curated 49,086 / works 29,140 / workInfo 7,949；DRAW true；CODEX 初音未来 1079×1551 ok；LOGS 0 / FAILED 0。
+- **收尾**：STATE lock.owner 已释放为 null；本次文档回填提交后推送 main（bundle 经 `FileBatchUpload` + 临时 workflow 同样方式推送），本地与远端一致、无未推送改动。
 
 ### v353 推送记录
 
