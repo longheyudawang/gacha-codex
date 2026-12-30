@@ -6,19 +6,19 @@
 
 <!-- STATE:JSON
 {
-  "version": 361,
-  "codename": "artfix-round-v361",
-  "index_sha256_16": "41a7383e87b2b82f",
-  "art_count": 13868,
+  "version": 362,
+  "codename": "artfix-round-v362",
+  "index_sha256_16": "5fce2ed714c2c915",
+  "art_count": 13898,
   "entries": 251885,
   "curated": 49086,
   "works": 29140,
   "lock": {
-    "owner": null,
-    "task": null,
-    "since": null
+    "owner": "codex-v362",
+    "task": "artfix-round-v362 立绘专项：纠错优先",
+    "since": "2026-12-31T03:30:00+08:00"
   },
-  "updated": "2026-12-31T03:10:00+08:00"
+  "updated": "2026-12-31T05:20:00+08:00"
 }
 STATE:JSON -->
 
@@ -28,10 +28,10 @@ STATE:JSON -->
 
 | 项 | 值 |
 |---|---|
-| 当前版本 | **v361**（artfix-round-v361：冻结新增，专做纠错；**纠错 47 条** = 火影 40 + 柯南 7，460×500 级低清 → 33 张萌娘百科官方公开主图 art/13835–13867；旧图 47 个归档 `work/artfill/retired/v361/`；补缺 0；线上已更新，verify_live 桌面 BOOT 37.79s / 手机 36.19s，0 报错） |
+| 当前版本 | **v362**（artfix-round-v362：冻结新增，专做纠错；**纠错 40 条** = 火影忍者 39 + 名侦探柯南 1，227×446～460×500 级低清 → 30 张萌娘百科词条官方公开主图 art/13868–13897；旧图 40 个归档 `work/artfill/retired/v362/`；补缺 0；本机 verify_web 双端 0/0，桌面 ready 47,906 / 手机 47,183） |
 | 源码主体 | `web/index.html`（**56,087,401 B**，sha16 `b36642a0580fd518`；注入 `__V359_ART__`（55 条纠错绑定），插在所有 `__V*_ART__` 历史块之后、`boot()` 之前） |
-| 立绘 | `web/art/0000.webp` … `web/art/13802.webp`，共 **13,803** 张，编号连续；v359 新增 26 张：art 13,777–13,802（火影忍者纠错用，1:1 对比图 `work/v359/compare/pair_01…19.jpg` 已目检）｜v358 新增 12 张：art 13,765–13,776（黑神话 2、艾尔登法环 1、三角洲行动 3、巫师3 3、只狼 3；1:1 对比图 `work/v358/compare/` 与接触表 `compare_sheet_1.jpg`/`compare_sheet_2.jpg` 已目检） |
-| 立绘缓存 | `web/sw.js`（Service Worker，只缓存 `art/*.webp`，上限 **14400** 条，覆盖 13,803 张立绘；「v359 · 13803 张立绘」，1838 B，sha16 `bc42100abe64f8bb`） |
+| 立绘 | `web/art/0000.webp` … `web/art/13897.webp`，共 **13,898** 张，编号连续；v362 新增 30 张：art 13,868–13,897（火影忍者纠错 39 + 柯南 1，1:1 目检表 `work/v362/sheets/chk_01…08.jpg`）｜v361 新增 33 张：13,835–13,867｜v360 新增 32 张：13,803–13,834 |
+| 立绘缓存 | `web/sw.js`（Service Worker，只缓存 `art/*.webp`，上限 **14500** 条，覆盖 13,898 张立绘；「v362 · 13898 张立绘」，1838 B，sha16 `049205f9c907fa34`） |
 | 数据规模 | 条目 **251,885** / 星穹珍藏 **49,086** / 运行时作品 **29,140** / workInfo **7,949**（v358 冻结新增，与 v357 一致） |
 | 暂无立绘 | curated 有本地立绘 **13,411** 条，缺图 **35,672** 条（v359 纠错 55 条、补缺 0 条；纠错只换图不改条目，缺图数与 v358 一致） |
 | 线上状态 | **v359 已上线**（main `4a59f5d`；Pages 已重建，线上 `sw.js` = v359 · 13803 张立绘、`web/art/13777.webp` 200/42,894 B；`verify_live.py` 桌面 LOGS 0 / FAILED 0、手机 LOGS 1 / FAILED 1 均为 art/4278.webp 的 Pages CDN 503 瞬时错误，重试机制 `?r=1` 生效，非代码问题） |
