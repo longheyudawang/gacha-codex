@@ -6,9 +6,9 @@
 
 <!-- STATE:JSON
 {
-  "version": 371,
-  "codename": "perf-v371-curated-prefetch",
-  "index_sha256_16": "ce35f88601175770",
+  "version": 372,
+  "codename": "revert-v372-inline-restored",
+  "index_sha256_16": "0cc50d4b89935678",
   "art_count": 14137,
   "entries": 251885,
   "curated": 49086,
@@ -18,7 +18,7 @@
     "task": null,
     "since": null
   },
-  "updated": "2026-12-31T22:22:17+08:00"
+  "updated": "2026-12-31T22:37:34+08:00"
 }
 STATE:JSON -->
 
@@ -43,12 +43,12 @@ STATE:JSON -->
 | 项 | 值 |
 |---|---|
 | 当前版本 | **v370**（perf-v370，档案分片外置：`web/index.html` 56.2MB → 13.2MB，323 段内嵌数组搬到 `web/data/curated.gz`） |
-| 源码主体 | `web/index.html`（**13,812,845 B**，sha16 `ce35f88601175770`；数据段外置 + head 预取 `__CUPRE__`） |
+| 源码主体 | `web/index.html`（**56,232,528 B**，sha16 `0cc50d4b89935678`；v372 回退分片，内嵌数组恢复内联） |
 | 立绘 | **14,137 张**（web/art/0000.webp … 14136.webp；v369 新增 36 张 = 14101–14136，其中 14136 为玉藻前纠错重入） |
-| 立绘缓存 | `web/sw.js`（Service Worker，只缓存 `art/*.webp`，上限 **14800** 条；「v371 · 14137 张立绘」，1838 B，sha16 `62a0bbe0b7df7854`） |
+| 立绘缓存 | `web/sw.js`（Service Worker，只缓存 `art/*.webp`，上限 **14800** 条；「v372 · 14137 张立绘」，1838 B，sha16 `62a0bbe0b7df7854`） |
 | 数据规模 | 条目 **251,885** / 星穹珍藏 **49,086** / 运行时作品 **29,140** / workInfo **7,949**（v358 冻结新增，与 v357 一致） |
 | 暂无立绘 | curated **49,085** 唯一条目中，有本地立绘 **13,571** 条，缺图 **35,514** 条（v369 补缺 60 条、纠错 1 张（玉藻前改绑新号 art/14136，条目原本已有图，不改变缺图数）） |
-| 线上状态 | **v369 在线**（远端 main `d03304b1`，`web/index.html` blob `8161a6c8`、`web/sw.js` `2cf4101d` 与本地逐字节一致；art 远端 14,137 张，线上 `sw.js` 首行「v371 · 14137 张立绘」）。`verify_live.py` 双端：桌面 BOOT 27.18s LOG 0 / FAIL 0，手机 BOOT 25.55s LOG 0 / FAIL 0；新图线上抽检 art/14101、14102、14121、14132、14135、14136 全 200 且字节数与本地一致 |
+| 线上状态 | **v369 在线**（远端 main `d03304b1`，`web/index.html` blob `8161a6c8`、`web/sw.js` `2cf4101d` 与本地逐字节一致；art 远端 14,137 张，线上 `sw.js` 首行「v372 · 14137 张立绘」）。`verify_live.py` 双端：桌面 BOOT 27.18s LOG 0 / FAIL 0，手机 BOOT 25.55s LOG 0 / FAIL 0；新图线上抽检 art/14101、14102、14121、14132、14135、14136 全 200 且字节数与本地一致 |
 
 ### v369 立绘专项记录（2026-12-31）
 
