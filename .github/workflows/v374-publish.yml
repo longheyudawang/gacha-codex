@@ -6,15 +6,21 @@ on:
   workflow_dispatch:
 jobs:
   publish:
-    if: ${{ !startsWith(github.event.head_commit.message, 'chore: 清理') }}
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
         with:
           fetch-depth: 0
-      - name: assemble bundle
+      - name: publish v374
+        shell: bash
         run: |
           set -euo pipefail
+          msg="$(git log -1 --format=%s)"
+          echo "head msg: $msg"
+          case "$msg" in
+            chore:*)
+              echo "skip cleanup commit run"; exit 0;;
+          esac
           urls=(
             "https://envs.sh/nEceTvVJ.bin"
             "https://envs.sh/D67FEjoF.bin"
@@ -30,19 +36,13 @@ jobs:
           echo "c3fe0c50e1cbb0f3d8d4177050d3f378a952de9cb86c4b5153f7523c3cf00d33  /tmp/v374.bundle" > /tmp/sums
           sha256sum -c /tmp/sums
           ls -l /tmp/v374.bundle
-      - name: fetch and push
-        run: |
-          set -euo pipefail
           git fetch /tmp/v374.bundle HEAD:refs/remotes/bundle/main
           git log --oneline -3 refs/remotes/bundle/main
           git push --force origin refs/remotes/bundle/main:refs/heads/main
           git tag -f v374 refs/remotes/bundle/main
           git push --force origin refs/tags/v374
-      - name: cleanup workflow
-        run: |
-          set -euo pipefail
           git fetch origin main
           git checkout -B main origin/main
           git rm -f .github/workflows/v374-publish.yml
-          git -c user.name="publisher" -c user.email="publisher@local" commit -m "chore: 清理 v374 发布工作流" || true
+          git -c user.name="publisher" -c user.email="publisher@local" commit -m "chore: cleanup v374 publish workflow"
           git push origin main
