@@ -1,0 +1,33 @@
+name: publish-v368
+on: [push]
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@v4
+      - name: fetch chunks
+        run: |
+          mkdir -p /tmp/p
+          i=0
+          while read -r u; do
+            if [ -z "$u" ]; then continue; fi
+            i=$((i+1)); n=$(printf "c%02d" $i)
+            curl -fsSL --retry 3 --retry-delay 2 -o /tmp/p/$n "$u"
+            echo "$n $(wc -c < /tmp/p/$n)"
+          done < .github/push368/chunks.txt
+          cat /tmp/p/c* > /tmp/payload.tar.gz
+          ls -l /tmp/payload.tar.gz
+      - name: verify + apply
+        run: |
+          sha256sum -c .github/push368/sha256.txt
+          tar -xzf /tmp/payload.tar.gz -C .
+          git config user.email "bot@users.noreply.github.com"
+          git config user.name "v368-publisher"
+          git rm -q .github/workflows/publish-v368.yml .github/push368/chunks.txt .github/push368/sha256.txt
+          git add -A
+          git commit -m "v368 立绘专项：补缺 39 条 / 26 张（赛马娘 12 + FGO 5 + 英雄联盟 9），立绘 14075→14101"
+          git tag -f v368
+          git push origin HEAD:main
+          git push -f origin refs/tags/v368
