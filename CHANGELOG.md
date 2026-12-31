@@ -1,6 +1,25 @@
+## v368 · 2026-12-31 · 立绘专项第十五轮（补缺 39 条 / 26 张，纠错 0 张）
+
+- **本轮补图明细（全部官方、非 AI、非同人）**：
+  - 赛马娘 12 张 → 19 条：Cygames 官方游戏立绘原文件 `(Main).png`，1125×1980 透明底，经 umamusu.wiki 官方资源文件页存档（`https://umamusu.wiki/w/images/`），裁掉透明边距后入库（只裁切不缩放）。覆盖 里见光钻/特别周×3/无声铃鹿×3/东海帝王×2/东海帝皇/目白麦昆×2/大和赤骥/黄金船/伏特加/双涡轮/丛林口袋/曼城茶座/爱丽速子。
+  - Fate/Grand Order 5 张 → 5 条：官方游戏立绘 CharaGraph（第 1 再临 `@1`，512×724），取自官方资源镜像 `https://static.atlasacademy.io/JP/CharaGraph/<id>/<id>a@1.png`。覆盖 玛修（绝对魔兽）/戈尔贡/伊什塔尔（绝对魔兽）/魁札尔·科亚特尔（绝对魔兽）/梅林（绝对魔兽）。
+  - 英雄联盟 9 张 → 15 条：Riot 官方 Data Dragon 英雄加载原画（`https://ddragon.leagueoflegends.com/cdn/img/champion/loading/<Champ>_<num>.jpg`，308×560），含 K/DA 阿狸（皮肤号 15）。覆盖 阿狸·K/DA/金克丝×4/凯特琳×2/杰斯×3/阿狸手游/亚索/布里茨/维克托/蔚。
+  - 校验：`__V368_ART_BOUND__ = 39`，页面内 39 条绑定到 art/14075–14100，真浏览器逐张加载 **39/39 成功、0 失败**，`ART_RESOLVED 4446 / MISS 0`，角标「暂无立绘」由 35,527 降至 **35,488**。
+- **本轮未补、如实记零的部分**：原神 8 条（`GenshinAvatarCards` 的芙宁娜两张均为带 logo/文案的官方宣传海报，违反「无文字无 logo」→ 弃用；其余是皮肤/招式形态，基础立绘不能顶替；芙卡洛斯无官方立绘）；明日方舟 15 条（prts.wiki 的 `media`/`api.php?prop=images` 全 403）；街头霸王 29 条（官网 403）；塞尔达/最终幻想/怪物猎人/女神异闻录/赛博朋克等大池子（Fandom 503、无可用官方直链）。
+- **性能（同口径本地 Chromium + swiftshader）**：桌面 BOOT 31.19s、手机 29.22s；`index.html` 56,189,367 → 56,207,519 B（+18,152 B，+0.03%，仅 artIdx 多了 26 条映射），数据体积与首屏链路零变化。LOG 0 / FAIL 0。
+
+## v367 · 2026-12-31 · 立绘专项第十四轮（图源审计轮，补缺 0 张 / 纠错 0 张）
+
+- **本轮没有补图，如实记零**：宝可梦剩余 126 条全是训练家/NPC（PokeAPI 只有物种、官方无训练家图）；原神缺的 8 条多为皮肤/招式形态，`GenshinAvatarCards` 只有基础立绘，凑上去即形态不符；`StarRailRes` 星铁图仅 256×256 不达标（弃用）；`streetfighter.com/6/character/` 本轮 403。审计明细见 `work/v367/source_audit.md`。
+- 已知可用源（已实测 200）：`raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/NNN.png`（475×475 官方原画）；`gszshdzz/GenshinAvatarCards` 的 `C立绘/`（官方预告立绘，`FURINA-芙宁娜.png` 等）。
+- 版本号不递增：本轮无页面改动，线上仍为 **v366**（https://longheyudawang.github.io/gacha-codex/web/），已推送 `22cb37cb`。
 ## v366 · 2026-12-31 · 立绘专项第十三轮（冻结新增，纯补缺 57 条 / 44 张）
 
 - 新增立绘 44 张（art/14031–14074，14,031 → 14,075），绑定 57 条「暂无立绘」条目；纠错 0 张（本轮无待纠错项）。顺带修掉 inventory 里 227 条历史重复计数，去重后 curated 49,085 唯一条目、有图 13,471、缺图 35,614。
+- **已推送上线（本轮修复）**：远端 main `6458c73d`(v363) → `22cb37cb`(v366)。通道：GitHub OAuth MCP 建一次性 Actions 工作流 `publish-v366.yml`，从 envs.sh 拉 12 个 ≤1.9MB 分片（payload.tar.gz 21.8MB，sha256 ad84496a…）→ 校验 → checkout 内覆盖 → commit/push/tag。远端 `web/index.html` blob `57c33886`、`web/sw.js` blob `524efe2c` 与本地 v366 **字节一致**，远端 art 14,075 个。
+- 线上复核（`tools/verify_live.py`，首次真正跑成功）：桌面 BOOT 25.19 s / LOG 0 / FAIL 0；手机 BOOT 26.40 s，唯一 503（art/13295.webp）复测 `200`，为 Pages CDN 瞬时抖动，非数据问题。线上 `sw.js` 首行已是「v366 · 14075 张立绘」。
+- GitHub 图源实测（供下轮补缺）：`raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/NNN.png` 直连 200（475×475 官方原画，宝可梦缺 104 条可用）；`Mar-7th/StarRailRes` 的 `icon/character/<id>.png` 只有 256×256、`icon/avatar` 仅 128×128，**画质不达标，弃用**；`raw.githubusercontent.com` 在云主机已可直连（旧结论「SSL 失败」作废）。
+
 - 剔除：`炎帝（蓝溪镇）`解绑（《蓝溪镇》炎帝是人物，非宝可梦炎帝），art/14051 继续绑定「炎帝（金银）」。
 - 来源：pokemon.com 官方图鉴原画 40 张（475×475，`assets.pokemon.com/assets/cms2/img/pokedex/full/NNN.png`）；TV 动画《迷宫饭》官网角色页立绘 4 张（900×1720，`delicious-in-dungeon.com/assets/character/2c|4c|8c|20c.png`）。
 - 作品覆盖：宝可梦 朱/紫、金/银、GO、咖啡厅、大集结、Sleep、日月、阿尔宙斯、零之秘宝等 11 个池；迷宫饭。

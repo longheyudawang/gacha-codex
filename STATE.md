@@ -6,10 +6,10 @@
 
 <!-- STATE:JSON
 {
-  "version": 366,
-  "codename": "artfix-round-v366",
-  "index_sha256_16": "ceff30e7fa24f00b",
-  "art_count": 14075,
+  "version": 368,
+  "codename": "artfix-round-v368-uma-fgo-lol",
+  "index_sha256_16": "91773fca632ba6ad",
+  "art_count": 14101,
   "entries": 251885,
   "curated": 49086,
   "works": 29140,
@@ -18,7 +18,7 @@
     "task": null,
     "since": null
   },
-  "updated": "2026-12-31T21:20:00+08:00"
+  "updated": "2026-12-31T19:30:00+08:00"
 }
 STATE:JSON -->
 
