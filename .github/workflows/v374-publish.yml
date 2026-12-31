@@ -26,14 +26,11 @@ jobs:
           cat /tmp/p0 /tmp/p1 /tmp/p2 /tmp/p3 > /tmp/payload374.tgz
           echo "7a2146102ee792341ac5700518d58ff0df56c41eb6778154afe9f269e7bb9362  /tmp/payload374.tgz" | sha256sum -c
           tar xzf /tmp/payload374.tgz -C "$GITHUB_WORKSPACE"
-          ls web/art | wc -l
+          echo "art files: $(ls web/art | wc -l)"
           python3 work/v374/patch_runner.py
-          python3 - <<'PY'
-          import hashlib
-          h=hashlib.sha256(open('web/index.html','rb').read()).hexdigest()[:16]
-          print('sha16', h)
-          assert h=='2bec7fa5bf42f35a', h
-          PY
+          h=$(sha256sum web/index.html | cut -c1-16)
+          echo "index16=$h"
+          test "$h" = "2bec7fa5bf42f35a"
           git config user.name publisher
           git config user.email publisher@local
           git add -A
@@ -44,3 +41,4 @@ jobs:
           git rm -f .github/workflows/v374-publish.yml
           git commit -m "chore: cleanup v374 publish workflow"
           git push origin HEAD:main
+          echo done
