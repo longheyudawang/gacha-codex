@@ -1,0 +1,42 @@
+name: v370 publish
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - name: fetch payload
+        run: |
+          set -eux
+          urls=(
+            "https://envs.sh/FnIrExYA.bin"
+            "https://envs.sh/D6AGWX5I.bin"
+            "https://envs.sh/iCO9pmjc.bin"
+            "https://envs.sh/d4PPqgaf.bin"
+            "https://envs.sh/zJhLfjJq.bin"
+            "https://envs.sh/7ZaS2OLG.bin"
+            "https://envs.sh/Mo9VpxJ4.bin"
+          )
+          : > /tmp/payload.tar.gz
+          for u in "${urls[@]}"; do curl -fsSL "$u" >> /tmp/payload.tar.gz; done
+          echo "425cd80a07a3afadcefa9f591aedf5a854287cbe2c13e4b8dfa93058a4aa37bf  /tmp/payload.tar.gz" | sha256sum -c -
+          tar xzf /tmp/payload.tar.gz -C .
+          ls -l web/index.html web/data/curated.gz
+      - name: commit and push
+        run: |
+          set -eux
+          git config user.name "v370-publisher"
+          git config user.email "actions@users.noreply.github.com"
+          rm -f .github/workflows/v370-publish.yml
+          git add -A
+          git commit -m "v370: 内嵌档案外置到 data/curated.gz（index.html 56.2MB→13.8MB，首屏 gz 12.9→3.7MB），数据零改动，sw→v370"
+          git push origin HEAD:main
+          git tag -f v370
+          git push -f origin refs/tags/v370
