@@ -11,6 +11,7 @@
 <link rel="dns-prefetch" href="https://images.weserv.nl"/>
 <!-- v210：页面刚开始解析就把 14.2MB 档案拉起来，与 index.html 的解析/编译并行 -->
 <script>window.__GZPRE__=fetch('data/gachaData.gz',{cache:'force-cache'}).catch(function(){return null;});</script>
+ <script>window.__CUPRE__=fetch('data/curated.gz',{cache:'force-cache'}).catch(function(){return null;});</script>
 <meta name="description" content="深夜街机厅里的 3D 扭蛋剧场：68 位带内嵌立绘的星穹珍藏 × 20 万+ 位角色档案 × 2.2 万部作品档案，中文译名 / 作品简介 / 角色介绍 / 六维属性 / 来源归档、立绘缺失明确标注与失效兜底、手机竖屏适配；离线引擎，单文件即开即玩。"/>
 <meta name="robots" content="index,follow,max-image-preview:large"/>
 <meta name="author" content="STARGA WORKS"/>
@@ -6479,7 +6480,10 @@ const __INL = await (async () => {
   let __last = null;
   for (let __try = 0; __try < 3; __try += 1) {
     try {
-      const __r = await __race(fetch('data/curated.gz', { cache: 'force-cache' }), 60000);
+      const __pre = window.__CUPRE__;
+      let __r = null;
+      try { __r = __pre ? await __race(__pre, 55000) : null; } catch (e) { __r = null; }
+      if (!__r || !__r.ok) __r = await __race(fetch('data/curated.gz', { cache: 'force-cache' }), 60000);
       if (__r && __r.ok) {
         const __txt = await new Response(__r.body.pipeThrough(new DecompressionStream('gzip'))).text();
         return JSON.parse(__txt);

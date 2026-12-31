@@ -1,3 +1,4 @@
+- v371（2026-12-31）把 data/curated.gz 的预取提到 <head>（window.__CUPRE__），模块顶部 await 复用同一句柄：本地 T.start 2082→1637ms，双视口 BOOT 34.2s/31.3s（v370 33.2/29.7，噪声内），LOGS 0 FAIL 0；数据 251885/49086/29140 不变；sw→v371。
 - v370（2026-12-31）弱网/手机专项：323 段内嵌档案数组外置到 web/data/curated.gz（9.00MB），web/index.html 56,232,528→13,812,566 B（sha16 1cec9131dd95ba9e，gz 12.92→3.74MB），首屏总传输 26.8MB（v369 27.0MB，未涨）；手机 390×844 DPR3 + 2.5Mbps 限速实测 BOOT 115.7s（下载占 86s、对象构建占 20s+），据此确认「卡在等」的根因并给出 jsDelivr 镜像 https://cdn.jsdelivr.net/gh/longheyudawang/gacha-codex@v370/web/ ；sw.js → v370；check_state fails=0，verify_web 双视口 LOG 0 / FAIL 0，DATA 251885/49086/29140 与 v369 一致。
 ## v369 · 2026-12-31 · 立绘专项第十六轮（补缺 60 条 / 35 张，纠错 1 张，合计 36 张 / 61 条）
 
