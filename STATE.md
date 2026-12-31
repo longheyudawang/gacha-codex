@@ -6,9 +6,9 @@
 
 <!-- STATE:JSON
 {
-  "version": 369,
-  "codename": "artfix-round-v369-ff16-fgo-ak-zelda-p5",
-  "index_sha256_16": "0cc50d4b89935678",
+  "version": 370,
+  "codename": "perf-v370-curated-split",
+  "index_sha256_16": "1cec9131dd95ba9e",
   "art_count": 14137,
   "entries": 251885,
   "curated": 49086,
@@ -18,9 +18,23 @@
     "task": null,
     "since": null
   },
-  "updated": "2026-12-31T21:10:00+08:00"
+  "updated": "2026-12-31T22:09:20+08:00"
 }
 STATE:JSON -->
+
+---
+
+## 〇、v370 弱网/手机加载专项（2026-12-31 用户反馈「手机浏览器加载不出来」）
+
+**实测结论（本机 Chromium，手机 390×844 DPR3 + 链路限速 2.5Mbps/150ms）**：首屏要下 26.8MB（HTML 12.9MB gz + gachaData.gz 14.1MB），限速下 `BTNREADY` 在 **115.7s**，其中下载占 ≈86s；本机全速时 30s 里 ≈20s 是 251,885 条档案的对象构建（`T.loop`），手机上 CPU 更慢会成倍放大。so 慢不是坏了，是「27MB + 25 万对象」太重。
+
+**v370 已做（不改任何数据，只搬位置）**：
+- 把 `web/index.html` 里 323 段内嵌档案数组（`__V*_NEW__` / `__V*_ITEMS__` / `__V208_AOT_FIX__` …，42.3MB JSON）原样搬到 **`web/data/curated.gz`**（9.00MB，gzip -9），模块顶部 `await fetch('data/curated.gz')` → `__INL["名字"]`，数组内容/顺序/引用点一字未变（`entries 251885 / curated 49086 / works 29140` 与 v369 完全一致）。
+- `web/index.html` **56,232,528 B → 13,812,566 B**（sha16 `1cec9131dd95ba9e`），gz 12.92MB → 3.74MB：**首屏白屏/等待从「下载完 12.9MB」缩到 3.7MB**，加载骨架和进度能立刻出现。
+- 体积账：3.74 + 9.00 + 14.06 = **26.8MB**（v369 为 27.0MB，不涨）；换来的是 HTML 体积降到 jsDelivr 单文件 20MB 限制以内 → **可用 CDN 镜像**：`https://cdn.jsdelivr.net/gh/longheyudawang/gacha-codex@v370/web/`（国内手机优先走这条，jsDelivr 有国内节点）。
+- `web/sw.js` → v370（仍只缓存 art/*.webp）。
+
+**下一步（未做，明确待办）**：把 251,885 条档案从「启动全量构建对象」改成「按需实例化」（行数据保留，卡片/详情用到哪条建哪条），目标 BOOT 从 30s 降到 8s 内、首屏下载再砍到 15MB 以内。
 
 ---
 
@@ -28,13 +42,13 @@ STATE:JSON -->
 
 | 项 | 值 |
 |---|---|
-| 当前版本 | **v369**（artfix-round-v369，立绘专项：补缺 60 条 / 35 张 + 纠错 1 张，共 36 张 / 61 条） |
-| 源码主体 | `web/index.html`（**56,232,528 B**，sha16 `0cc50d4b89935678`；注入 `__V369_ART__`（61 条补缺绑定），插在所有 `__V*_ART__` 历史块之后、`boot()` 之前） |
+| 当前版本 | **v370**（perf-v370，档案分片外置：`web/index.html` 56.2MB → 13.2MB，323 段内嵌数组搬到 `web/data/curated.gz`） |
+| 源码主体 | `web/index.html`（**13,812,566 B**，sha16 `1cec9131dd95ba9e`；数据段已外置，模块顶部 `await fetch('data/curated.gz')` 取回 `__INL`） |
 | 立绘 | **14,137 张**（web/art/0000.webp … 14136.webp；v369 新增 36 张 = 14101–14136，其中 14136 为玉藻前纠错重入） |
-| 立绘缓存 | `web/sw.js`（Service Worker，只缓存 `art/*.webp`，上限 **14800** 条；「v369 · 14137 张立绘」，1838 B，sha16 `62a0bbe0b7df7854`） |
+| 立绘缓存 | `web/sw.js`（Service Worker，只缓存 `art/*.webp`，上限 **14800** 条；「v370 · 14137 张立绘」，1838 B，sha16 `62a0bbe0b7df7854`） |
 | 数据规模 | 条目 **251,885** / 星穹珍藏 **49,086** / 运行时作品 **29,140** / workInfo **7,949**（v358 冻结新增，与 v357 一致） |
-| 暂无立绘 | curated **49,085** 唯一条目中，有本地立绘 **13,572** 条，缺图 **35,513** 条（v369 补缺 60 条、纠错 1 张） |
-| 线上状态 | **v368 在线**（远端 main `30922c12`，线上 `sw.js` 首行 v368 · 14101；v369 本地提交后按分片 payload + 一次性自删 Actions 工作流推送） |
+| 暂无立绘 | curated **49,085** 唯一条目中，有本地立绘 **13,571** 条，缺图 **35,514** 条（v369 补缺 60 条、纠错 1 张（玉藻前改绑新号 art/14136，条目原本已有图，不改变缺图数）） |
+| 线上状态 | **v369 在线**（远端 main `d03304b1`，`web/index.html` blob `8161a6c8`、`web/sw.js` `2cf4101d` 与本地逐字节一致；art 远端 14,137 张，线上 `sw.js` 首行「v370 · 14137 张立绘」）。`verify_live.py` 双端：桌面 BOOT 27.18s LOG 0 / FAIL 0，手机 BOOT 25.55s LOG 0 / FAIL 0；新图线上抽检 art/14101、14102、14121、14132、14135、14136 全 200 且字节数与本地一致 |
 
 ### v369 立绘专项记录（2026-12-31）
 

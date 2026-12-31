@@ -1,3 +1,4 @@
+- v370（2026-12-31）弱网/手机专项：323 段内嵌档案数组外置到 web/data/curated.gz（9.00MB），web/index.html 56,232,528→13,812,566 B（sha16 1cec9131dd95ba9e，gz 12.92→3.74MB），首屏总传输 26.8MB（v369 27.0MB，未涨）；手机 390×844 DPR3 + 2.5Mbps 限速实测 BOOT 115.7s（下载占 86s、对象构建占 20s+），据此确认「卡在等」的根因并给出 jsDelivr 镜像 https://cdn.jsdelivr.net/gh/longheyudawang/gacha-codex@v370/web/ ；sw.js → v370；check_state fails=0，verify_web 双视口 LOG 0 / FAIL 0，DATA 251885/49086/29140 与 v369 一致。
 ## v369 · 2026-12-31 · 立绘专项第十六轮（补缺 60 条 / 35 张，纠错 1 张，合计 36 张 / 61 条）
 
 - **本轮补图明细（全部官方、非 AI、非同人、无文字无 logo）**：
@@ -8,6 +9,7 @@
   - 女神异闻录5R 1 张 → 5 条：Atlus 官方角色页 `persona.atlus.com/p5r/` 的 `chara1_costume1_*.png`（465×545）→ Joker×5。
   - 校验：`__V369_ART_BOUND__ = 61`，artIdx 14,101 → 14,137；`web/art` 现 14,137 张。
   - **纠错 1 张（优先级最高·错配类）**：玉藻前（c165104）首版误用 CharaGraph `302400a@1.png`（玉藻前〔Lancer·夏日泳装〕形态），与条目「玉藻前」本体不符 → 换为本体 Caster 第 1 再临 `500300a@1.png`（512×724，同分辨率不降画质），新号 **art/14136**（编号不复用、不重排），旧图归档 `work/artfill/retired/v369/14112_tamamo_lancer_swimsuit.webp` 并从绑定表中解绑；art/14112 编号保留不动。
+- **上线复核（v369 已推送）**：经 GitHub Actions 一次性工作流推送（v369-publisher），远端 main `d03304b1`（`web/index.html` blob `8161a6c8`、`web/sw.js` `2cf4101d`，与本地逐字节一致），tag `v369`；Pages 重建后线上 `sw.js` 首行翻为「v369 · 14137 张立绘」。`verify_live.py` 双端：桌面 BOOT 27.18s / 手机 25.55s，LOG 0 / FAIL 0；线上 art/14101、14102、14121、14132、14135、14136 全部 200 且字节数与本地一致。本轮踩坑：临时工作流 YAML 里 URL 行未缩进导致 block scalar 提前截断（第 1、2 版工作流均报 Invalid workflow file / L21），第 3 版改为 bash 数组写法后一次跑通。
 - **本轮剔除（如实记录，避免下轮重复试）**：胆大党 Shueisha 特设站 22 个角色 618×625 官方图**全为黑白漫画线稿**→按红线整批弃用；女神异闻录4 黄金版官方图**带英文名/PERSONA 文字标签**→弃用；最终幻想15 官网角色图为 800×450 横版截图→弃用；FF7 系列官网 nav 图直链 404；海贼王官网角色图为含 logo 的 OGP 卡→弃用；第五人格/赛博朋克官网无角色立绘图。
 - **性能（同口径本地 Chromium + swiftshader）**：`index.html` 56,207,519 → 56,232,508 B（+24,989 B，+0.044%，仅 artIdx 新增 35 条映射）；数据链路与首屏体积零变化。
 

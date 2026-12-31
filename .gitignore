@@ -8,3 +8,13 @@ tools/_art_block_web.txt
 # v363 采集原始件（体积大，仅本地留存，来源已逐条写进 work/artfill/retired/v363/MANIFEST.md）
 work/v363/bwimg/
 work/v363/official/
+work/v364/wk/
+work/v364/wk2/
+work/v364/th/
+work/v364/x2/
+work/v364/gm/
+work/v364/lb/
+work/v364/mg/
+work/v364/sheet_*.jpg
+work/v364/*.jpg
+work/v370/curated_raw.json
