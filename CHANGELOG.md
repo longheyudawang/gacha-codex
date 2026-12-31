@@ -1,3 +1,22 @@
+## v366 · 2026-12-31 · 立绘专项第十三轮（冻结新增，纯补缺 57 条 / 44 张）
+
+- 新增立绘 44 张（art/14031–14074，14,031 → 14,075），绑定 57 条「暂无立绘」条目；纠错 0 张（本轮无待纠错项）。顺带修掉 inventory 里 227 条历史重复计数，去重后 curated 49,085 唯一条目、有图 13,471、缺图 35,614。
+- 剔除：`炎帝（蓝溪镇）`解绑（《蓝溪镇》炎帝是人物，非宝可梦炎帝），art/14051 继续绑定「炎帝（金银）」。
+- 来源：pokemon.com 官方图鉴原画 40 张（475×475，`assets.pokemon.com/assets/cms2/img/pokedex/full/NNN.png`）；TV 动画《迷宫饭》官网角色页立绘 4 张（900×1720，`delicious-in-dungeon.com/assets/character/2c|4c|8c|20c.png`）。
+- 作品覆盖：宝可梦 朱/紫、金/银、GO、咖啡厅、大集结、Sleep、日月、阿尔宙斯、零之秘宝等 11 个池；迷宫饭。
+- web/index.html 56,189,367 B sha16 ceff30e7fa24f00b（注入 `__V366_ART__`，57 条 / artIdx 14,075）；web/sw.js「v366 · 14075 张立绘」，KEEP_MAX 14700。
+- 测试：check_state.py fails=0；verify_web.py 双端 FAIL_COUNT 0 / LOG_COUNT 0，BOOT 桌面 **28.53 s**、手机 **27.40 s**（v365：31.92 / 28.93），`__T__` 桌面 start 2755 / dl 2757 / unzip 4385 / parse 4620 / loop 18558 / map 18663 / ready 28510，手机 start 2970 / dl 2971 / unzip 4460 / parse 4685 / loop 19118 / map 19264 / ready 27378；ART_RESOLVED 4446 / MISS 0。
+- 新图探针：BOUND 57 / SEEN 57，44/44 文件双端加载成功、页面零报错；详情页实测 14071 玛露西尔 900×1720、14068 故勒顿 475×475、14074 米斯伦 900×1720 图文一致。
+- 未推送：本地提交；远端 main 仍为 `6458c73d`（仅临时工作流），线上 v363。
+
+## v365 · 2026-12-31 · 立绘专项第十二轮（冻结新增，纯补缺 59 条 / 40 张）
+
+- 补缺 59 条 / 40 张（纠错 0 张），缺图 35,561 → 35,502；条目 251,885 / curated 49,086 / works 29,140 零改动。
+- 葬送的芙莉莲 21 条 / 13 张：frieren-anime.jp 官方角色页设定画，裁切正面单人视图（原图为正/背双视图）。
+- 石纪元 17 条 / 9 张：dr-stone.jp 官方角色页 712×1362 单人全身立绘。
+- 海贼王 21 条 / 19 张：one-piece.com 官方角色页立绘（1,200×998 级；克比为官网 320² 最大尺寸并标注）。
+- web/index.html 56,168,296 B sha16 660ce28984300c7f；web/sw.js v365 · 14031 张立绘（1838 B，sha16 22c19269bac7e16f）；art 13,991 → 14,031。
+
 - v363 · 线上：Pages 重建后 `verify_live.py` 桌面 BOOT **27.64 s**、手机 **28.95 s**（v362：32.40 / 35.67），LOGS 0 / COUNT 0；线上 sw.js = v363 · 13950 张，art/13949.webp 200/41,128 B，`__V363_ART_BOUND__`=58
 - v363 · 立绘专项（冻结新增）：**补缺 48 条 / 42 张**（第五人格 19 条/14 张、阴阳师 8 条/7 张、料理次元 21 条/21 张，全部为 BWIKI biligame 官方立绘原图）+ **纠错 10 条 / 10 张**（火影忍者手游官网忍者图鉴 bd1.png，原图被裁小 → 官方完整 460×500）
 - v363 · 采集：hyrz.qq.com `/act/a20240723fashion/` 官方 ninja_list.json + fashion_list.json（466 忍者 / 82 时装）与 ninja.hyrz.qq.com 立绘 CDN；BWIKI `dwrg|yys|llcy` MediaWiki API（allimages/titles+imageinfo）
@@ -1493,6 +1512,17 @@
 - **浏览器实测（双视口 1440×900 / 390×844 DPR2）**：图鉴搜索「三眼神童」出 3 卡，写乐保介详情正常（暂无立绘 · 程序化档案卡、作品档案卡、source.form=""、无「卍解形态/BLEACH」）；`setGachaMode('classic')` 十连桌面 / 手机均 10/10 新收录；LOGS [] / FAIL []；截图 `work/shots/v217_{desk,mob}_{newwork,classic10}.png`。
 
 # CHANGELOG
+
+- 修复 bug：v364 注入块 `const __V364_ART__` 在 index.html 里被二次声明（补丁脚本标识符大小写未随版本改），导致整页 SyntaxError、`window.__gacha` 不出现、bootReady 永不置位；已改名为 `__V365_ART__` 并回归（`probe2.py` 双端 BOUND 59 / SEEN 59、页面 bootReady true）。
+- 本地 1440×900 / 390×844 DPR2 实测：`verify_web.py` BOOT 桌面 31.92 s、手机 28.93 s，LOGS [] FAILED [] LOG_COUNT 0 FAIL_COUNT 0，图鉴详情可开（初音未来 1079×1551）。
+- 未推送：Actions 无 run，需 token 或手动同步。
+
+## v364 · 2026-12-31（立绘专项第十一轮，冻结新增，纯补缺 63 条 / 41 张）
+- 补缺 63 条：黑神话：悟空 26（BWIKI 官方原画+实机图 16 张）、东方 Project 9（THBWiki 人妖名鉴官方插画 10 张）、解神者:X2 15（BWIKI 官方立绘 15 张）；art 13950–13990 连续 41 张，立绘 13,950 → 13,991，缺图 35,672 → 35,561。
+- 剔除：边狱公司 7 张带英文大字立绘、原神/星铁带字号卡立绘与星魂图、黑神话亢金龙带作者署名图、影神图竖排文字图、THBWiki 群像/错配主图。
+- 指纹：web/index.html 56,148,989 B sha16 `27022fc84e7c6f2b`；web/sw.js v364 · 13991 张、KEEP_MAX 14600、sha16 `58d11a8bef3f36dd`。
+- 回归：probe_v364 双端 41/41 张加载、BOUND 63 / SEEN 63、0 console error；无头环境 `Store.state` 卡 `loading` 与 v363 一致（非回归），详情页截图缺位已如实记录。
+
 
 一行一条，最新在上。格式：`版本 · 一句话` + 必要的破折号说明。
 
