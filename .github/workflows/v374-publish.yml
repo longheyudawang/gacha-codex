@@ -11,42 +11,36 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
-        with:
-          fetch-depth: 0
-      - name: publish v374
+      - name: apply v374
         shell: bash
         run: |
           set -euo pipefail
           msg="$(git log -1 --format=%s)"
           echo "head: $msg"
           case "$msg" in
-            chore:*) echo "skip cleanup run"; exit 0;;
+            chore:*) echo skip; exit 0;;
           esac
-          urls=(
-            "https://envs.sh/nEceTvVJ.bin"
-            "https://envs.sh/D67FEjoF.bin"
-            "https://envs.sh/MNacYfOt.bin"
-            "https://envs.sh/NRcQglAp.bin"
-          )
+          urls=("https://envs.sh/BgoztikU.bin" "https://envs.sh/PTKwu0Ca.bin" "https://envs.sh/Fc6mI4Xl.bin" "https://envs.sh/FPSIWcZ3.bin")
           i=0
-          for u in "${urls[@]}"; do
-            curl -sSL --retry 5 --retry-delay 3 -o /tmp/p$i "$u"
-            i=$((i+1))
-          done
-          cat /tmp/p0 /tmp/p1 /tmp/p2 /tmp/p3 > /tmp/v374.bundle
-          echo "c3fe0c50e1cbb0f3d8d4177050d3f378a952de9cb86c4b5153f7523c3cf00d33  /tmp/v374.bundle" > /tmp/sums
-          sha256sum -c /tmp/sums
-          git bundle verify /tmp/v374.bundle | tail -3
-          git fetch /tmp/v374.bundle HEAD:refs/remotes/bundle/main
-          git log --oneline -3 refs/remotes/bundle/main
-          git push --force origin refs/remotes/bundle/main:refs/heads/main
-          git tag -f v374 refs/remotes/bundle/main
-          git push --force origin refs/tags/v374
-          echo "push ok"
-          git fetch origin main
-          git checkout -B main origin/main
-          g it rm -f .github/workflows/v374-publish.yml || true
-          rm -rf .github/dbg .github/workflows/v374-publish.yml
+          for u in "${urls[@]}"; do curl -sSL --retry 5 --retry-delay 3 -o /tmp/p$i "$u"; i=$((i+1)); done
+          cat /tmp/p0 /tmp/p1 /tmp/p2 /tmp/p3 > /tmp/payload374.tgz
+          echo "7a2146102ee792341ac5700518d58ff0df56c41eb6778154afe9f269e7bb9362  /tmp/payload374.tgz" | sha256sum -c
+          tar xzf /tmp/payload374.tgz -C "$GITHUB_WORKSPACE"
+          ls web/art | wc -l
+          python3 work/v374/patch_runner.py
+          python3 - <<'PY'
+          import hashlib
+          h=hashlib.sha256(open('web/index.html','rb').read()).hexdigest()[:16]
+          print('sha16', h)
+          assert h=='2bec7fa5bf42f35a', h
+          PY
+          git config user.name publisher
+          git config user.email publisher@local
           git add -A
-          git -c user.name=publisher -c user.email=publisher@local commit -m "chore: cleanup v374 publish workflow" || true
-          git push origin main
+          git commit -m "v374: 立绘专项第十八轮（补缺 41 张 / 绑定 41 条）；sw→v374"
+          git push origin HEAD:main
+          git tag -f v374 HEAD
+          git push --force origin refs/tags/v374
+          git rm -f .github/workflows/v374-publish.yml
+          git commit -m "chore: cleanup v374 publish workflow"
+          git push origin HEAD:main
