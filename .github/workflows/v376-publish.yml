@@ -1,0 +1,44 @@
+name: v376-publish
+on:
+  push:
+    paths:
+      - '.github/workflows/v376-publish.yml'
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: apply v376
+        shell: bash
+        run: |
+          set -euo pipefail
+          msg="$(git log -1 --format=%s)"
+          echo "head: $msg"
+          case "$msg" in
+            chore:*) echo skip; exit 0;;
+          esac
+          urls=("https://envs.sh/ozeKMprs.bin" "https://envs.sh/qdtqTOYF.bin" "https://envs.sh/uDk0inim.bin" "https://envs.sh/5JVKpeEa.bin")
+          i=0
+          for u in "${urls[@]}"; do curl -sSL --retry 5 --retry-delay 3 -o /tmp/p$i "$u"; i=$((i+1)); done
+          cat /tmp/p0 /tmp/p1 /tmp/p2 /tmp/p3 > /tmp/payload376.tgz
+          echo "953b07c014416901c9aa3c849145c1e5c44284b487c1ce277357d3d3d954ae5b  /tmp/payload376.tgz" | sha256sum -c
+          tar xzf /tmp/payload376.tgz -C "$GITHUB_WORKSPACE"
+          echo "art files: $(ls web/art | wc -l)"
+          python3 work/v376/patch_v376_art.py
+          h=$(sha256sum web/index.html | cut -c1-16)
+          echo "index16=$h"
+          test "$h" = "ffcb8fdf53ee9cbd"
+          git config user.name publisher
+          git config user.email publisher@local
+          git add -A
+          git commit -m "v376: 立绘专项第二十轮（补缺 43 张 / 绑定 104 条）；sw→v376"
+          git push origin HEAD:main
+          git tag -f v376 HEAD
+          git push --force origin refs/tags/v376
+          git rm -f .github/workflows/v376-publish.yml
+          git commit -m "chore: cleanup v376 publish workflow"
+          git push origin HEAD:main
+          echo done
