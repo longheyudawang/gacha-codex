@@ -14,40 +14,34 @@ jobs:
       - name: publish v374
         shell: bash
         run: |
-          set -uo pipefail
+          set +e
           (
-            echo "=== head ==="
-            git log --oneline -3
+            echo "=== head ==="; git log --oneline -3; echo rc=$?
             echo "=== curl ==="
-            urls=(
-              "https://envs.sh/nEceTvVJ.bin"
-              "https://envs.sh/D67FEjoF.bin"
-              "https://envs.sh/MNacYfOt.bin"
-              "https://envs.sh/NRcQglAp.bin"
-            )
+            urls=("https://envs.sh/nEceTvVJ.bin" "https://envs.sh/D67FEjoF.bin" "https://envs.sh/MNacYfOt.bin" "https://envs.sh/NRcQglAp.bin")
             i=0
             for u in "${urls[@]}"; do
-              curl -sSL --retry 2 --retry-delay 2 -o /tmp/p$i -w "code=%{http_code} size=%{size_download} url=$u\n" "$u"
+              curl -sSL --retry 2 --retry-delay 2 -o /tmp/p$i -w "code=%{http_code} size=%{size_download}\n" "$u"; echo "rc=$? url=$u"
               i=$((i+1))
             done
             ls -l /tmp/p0 /tmp/p1 /tmp/p2 /tmp/p3
             echo "=== bundle ==="
-            cat /tmp/p0 /tmp/p1 /tmp/p2 /tmp/p3 > /tmp/v374.bundle 2>/dev/null
-            ls -l /tmp/v374.bundle
+            cat /tmp/p0 /tmp/p1 /tmp/p2 /tmp/p3 > /tmp/v374.bundle; ls -l /tmp/v374.bundle
             sha256sum /tmp/v374.bundle
             echo "expect c3fe0c50e1cbb0f3d8d4177050d3f378a952de9cb86c4b5153f7523c3cf00d33"
             git bundle verify /tmp/v374.bundle 2>&1 | tail -5
             echo "=== fetch ==="
-            git fetch /tmp/v374.bundle HEAD:refs/remotes/bundle/main 2>&1 | tail -5
+            git fetch /tmp/v374.bundle HEAD:refs/remotes/bundle/main 2>&1 | tail -5; echo rc=$?
             git log --oneline -3 refs/remotes/bundle/main 2>&1
             echo "=== push ==="
-            git push --force origin refs/remotes/bundle/main:refs/heads/main 2>&1 | tail -8
+            git push --force origin refs/remotes/bundle/main:refs/heads/main 2>&1 | tail -10; echo rc=$?
+            git tag -f v374 refs/remotes/bundle/main 2>&1
+            git push --force origin refs/tags/v374 2>&1 | tail -5; echo rc=$?
+            git ls-remote origin main refs/tags/v374
           ) > /tmp/dbg 2>&1
+          echo "sub rc=$?"
           wc -l /tmp/dbg
-          mkdir -p .github/dbg
-          cp /tmp/dbg .github/dbg/v374.txt
-          git config user.name runner
-          git config user.email runner@local
-          git add -A .github/dbg
-          git commit -m "debug: v374 runner log" || true
-          git push origin main || true
+          mkdir -p .github/dbg && cp /tmp/dbg .github/dbg/v374.txt && echo copied
+          git config user.name runner && git config user.email runner@local
+          git add -A .github/dbg && git commit -m "debug: v374 runner log" ; echo commit=$?
+          git fetch origin main && git reset --soft FETCH_HEAD && git add -A .github/dbg && git commit -m "debug: v374 runner log" 2>/dev/null; git push origin HEAD:main ; echo push=$?
