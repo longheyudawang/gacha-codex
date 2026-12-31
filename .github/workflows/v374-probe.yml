@@ -1,0 +1,31 @@
+name: v374-probe
+on:
+  push:
+    paths:
+      - '.github/workflows/v374-probe.yml'
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  probe:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: probe
+        shell: bash
+        run: |
+          set +e
+          git config user.name probe
+          git config user.email probe@local
+          echo "probe start $(date -u)" > probe.txt
+          git add probe.txt
+          git commit -m "probe: start" ; echo "commit_rc=$?" >> probe.txt
+          git checkout -B probe-branch
+          git push --force origin probe-branch ; echo "push1=$?" >> probe.txt
+          git add probe.txt && git commit -m "probe: push1 result" || true
+          git push --force origin probe-branch ; echo "push2=$?" >> probe.txt
+          curl -sSL --retry 2 -o /tmp/p0 -w "dl_code=%{http_code} dl_size=%{size_download}" "https://envs.sh/nEceTvVJ.bin" >> probe.txt 2>&1
+          curl -sS -o /dev/null -w "gh_code=%{http_code}" https://raw.githubusercontent.com/longheyudawang/gacha-codex/main/README.md >> probe.txt 2>&1
+          echo "" >> probe.txt
+          git add probe.txt && git commit -m "probe: download result" || true
+          git push --force origin probe-branch ; echo "push3=$?" >> probe.txt
