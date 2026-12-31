@@ -1,3 +1,16 @@
+## v369 · 2026-12-31 · 立绘专项第十六轮（补缺 60 条 / 35 张，纠错 1 张，合计 36 张 / 61 条）
+
+- **本轮补图明细（全部官方、非 AI、非同人、无文字无 logo）**：
+  - 最终幻想16 8 张 → 11 条：Square Enix 官方角色页 `https://na.finalfantasyxvi.com/characters/` 的透明底角色原画（`fyre.cdn.sewest.net/ff-xvi/…-present/-dominant.png`，裁透明留白后 521×1394~1183×1150）。覆盖 克莱夫×2/约书亚×2/吉尔×2/希德/托尔加尔/贝妮迪克塔/狄翁/巴拿巴斯。
+  - Fate/Grand Order 20 张 → 27 条：官方 CharaGraph 第 1 再临 `https://static.atlasacademy.io/JP/CharaGraph/<id>/<id>a@1.png`（512×724）。覆盖 阿尔托莉雅（〔Saber〕/〔Saber Lily〕/〔Alter〕/hollow ataraxia Saber）/库丘林·库·丘林/玉藻前/伊斯坎达尔/黑贞德/葛饰北斋/迦摩/提亚马特/尼禄/斯卡哈/埃列什基伽勒/开膛手杰克/南丁格尔/达·芬奇/莫德雷德/贝狄威尔/尼托克丽丝/吉尔斯·德·莱斯；梅林、伊什塔尔复用 art/14078、art/14076 已入库官方图。
+  - 明日方舟 3 张 → 4 条：官方游戏资源镜像 `github.com/yuanyan3060/ArknightsGameResource` 的 `skin/char_1001_amiya2_2b.png`(1889×2042)、`skin/char_1035_wisdel_2b.png`(2489×2113)、`skin/char_172_svrash_2b.png`(1019×943)。覆盖 阿米娅·升变×2/维什戴尔·承袭/银灰·喀兰之主。
+  - 塞尔达传说 王国之泪 3 张 → 16 条：任天堂官方角色页 `nintendo.com/jp/zelda/totk/character/` 的 `chara_link/zelda/ganondorf.webp`（3000×2596 等透明底）。只绑条目名明确写「王国之泪」的同作形态。
+  - 女神异闻录5R 1 张 → 5 条：Atlus 官方角色页 `persona.atlus.com/p5r/` 的 `chara1_costume1_*.png`（465×545）→ Joker×5。
+  - 校验：`__V369_ART_BOUND__ = 61`，artIdx 14,101 → 14,137；`web/art` 现 14,137 张。
+  - **纠错 1 张（优先级最高·错配类）**：玉藻前（c165104）首版误用 CharaGraph `302400a@1.png`（玉藻前〔Lancer·夏日泳装〕形态），与条目「玉藻前」本体不符 → 换为本体 Caster 第 1 再临 `500300a@1.png`（512×724，同分辨率不降画质），新号 **art/14136**（编号不复用、不重排），旧图归档 `work/artfill/retired/v369/14112_tamamo_lancer_swimsuit.webp` 并从绑定表中解绑；art/14112 编号保留不动。
+- **本轮剔除（如实记录，避免下轮重复试）**：胆大党 Shueisha 特设站 22 个角色 618×625 官方图**全为黑白漫画线稿**→按红线整批弃用；女神异闻录4 黄金版官方图**带英文名/PERSONA 文字标签**→弃用；最终幻想15 官网角色图为 800×450 横版截图→弃用；FF7 系列官网 nav 图直链 404；海贼王官网角色图为含 logo 的 OGP 卡→弃用；第五人格/赛博朋克官网无角色立绘图。
+- **性能（同口径本地 Chromium + swiftshader）**：`index.html` 56,207,519 → 56,232,508 B（+24,989 B，+0.044%，仅 artIdx 新增 35 条映射）；数据链路与首屏体积零变化。
+
 ## v368 · 2026-12-31 · 立绘专项第十五轮（补缺 39 条 / 26 张，纠错 0 张）
 
 - **本轮补图明细（全部官方、非 AI、非同人）**：
@@ -5,6 +18,8 @@
   - Fate/Grand Order 5 张 → 5 条：官方游戏立绘 CharaGraph（第 1 再临 `@1`，512×724），取自官方资源镜像 `https://static.atlasacademy.io/JP/CharaGraph/<id>/<id>a@1.png`。覆盖 玛修（绝对魔兽）/戈尔贡/伊什塔尔（绝对魔兽）/魁札尔·科亚特尔（绝对魔兽）/梅林（绝对魔兽）。
   - 英雄联盟 9 张 → 15 条：Riot 官方 Data Dragon 英雄加载原画（`https://ddragon.leagueoflegends.com/cdn/img/champion/loading/<Champ>_<num>.jpg`，308×560），含 K/DA 阿狸（皮肤号 15）。覆盖 阿狸·K/DA/金克丝×4/凯特琳×2/杰斯×3/阿狸手游/亚索/布里茨/维克托/蔚。
   - 校验：`__V368_ART_BOUND__ = 39`，页面内 39 条绑定到 art/14075–14100，真浏览器逐张加载 **39/39 成功、0 失败**，`ART_RESOLVED 4446 / MISS 0`，角标「暂无立绘」由 35,527 降至 **35,488**。
+- **上线复核（v368 已推送）**：远端 main `30922c12`（`web/index.html` blob `4c98bfd5`、`web/sw.js` `556800c0`，与本地逐字节一致），art 远端 14,101 张；Pages 重建后线上 `sw.js` 首行已翻为「v368 · 14101 张立绘」。`verify_live.py` 双端：桌面 BOOT 26.7s LOG 0 / FAIL 0；手机 BOOT 24.26s，LOG 2 / FAIL 2 均为 art/13295.webp、art/4278.webp 的 **Pages CDN 瞬时 503**，复测均 200（与 v366 同一条已知抖动，非数据问题）。新图线上抽检 art/14075、14085、14095、14100 全部 200。
+
 - **本轮未补、如实记零的部分**：原神 8 条（`GenshinAvatarCards` 的芙宁娜两张均为带 logo/文案的官方宣传海报，违反「无文字无 logo」→ 弃用；其余是皮肤/招式形态，基础立绘不能顶替；芙卡洛斯无官方立绘）；明日方舟 15 条（prts.wiki 的 `media`/`api.php?prop=images` 全 403）；街头霸王 29 条（官网 403）；塞尔达/最终幻想/怪物猎人/女神异闻录/赛博朋克等大池子（Fandom 503、无可用官方直链）。
 - **性能（同口径本地 Chromium + swiftshader）**：桌面 BOOT 31.19s、手机 29.22s；`index.html` 56,189,367 → 56,207,519 B（+18,152 B，+0.03%，仅 artIdx 多了 26 条映射），数据体积与首屏链路零变化。LOG 0 / FAIL 0。
 

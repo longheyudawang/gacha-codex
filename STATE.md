@@ -6,10 +6,10 @@
 
 <!-- STATE:JSON
 {
-  "version": 368,
-  "codename": "artfix-round-v368-uma-fgo-lol",
-  "index_sha256_16": "91773fca632ba6ad",
-  "art_count": 14101,
+  "version": 369,
+  "codename": "artfix-round-v369-ff16-fgo-ak-zelda-p5",
+  "index_sha256_16": "0cc50d4b89935678",
+  "art_count": 14137,
   "entries": 251885,
   "curated": 49086,
   "works": 29140,
@@ -18,7 +18,7 @@
     "task": null,
     "since": null
   },
-  "updated": "2026-12-31T19:30:00+08:00"
+  "updated": "2026-12-31T21:10:00+08:00"
 }
 STATE:JSON -->
 
@@ -28,13 +28,25 @@ STATE:JSON -->
 
 | 项 | 值 |
 |---|---|
-| 当前版本 | **v366**（artfix-round-v366，立绘专项：纯补缺 57 条 / 44 张） |
-| 源码主体 | `web/index.html`（**56,189,367 B**，sha16 `ceff30e7fa24f00b`；注入 `__V366_ART__`（57 条补缺绑定），插在所有 `__V*_ART__` 历史块之后、`boot()` 之前） |
-| 立绘 | **14,075 张**（web/art/0.webp … 14074.webp；v366 新增 44 张 = 14031–14074） |
-| 立绘缓存 | `web/sw.js`（Service Worker，只缓存 `art/*.webp`，上限 **14700** 条；「v366 · 14075 张立绘」，1838 B，sha16 `a5be845052265769`） |
+| 当前版本 | **v369**（artfix-round-v369，立绘专项：补缺 60 条 / 35 张 + 纠错 1 张，共 36 张 / 61 条） |
+| 源码主体 | `web/index.html`（**56,232,528 B**，sha16 `0cc50d4b89935678`；注入 `__V369_ART__`（61 条补缺绑定），插在所有 `__V*_ART__` 历史块之后、`boot()` 之前） |
+| 立绘 | **14,137 张**（web/art/0000.webp … 14136.webp；v369 新增 36 张 = 14101–14136，其中 14136 为玉藻前纠错重入） |
+| 立绘缓存 | `web/sw.js`（Service Worker，只缓存 `art/*.webp`，上限 **14800** 条；「v369 · 14137 张立绘」，1838 B，sha16 `62a0bbe0b7df7854`） |
 | 数据规模 | 条目 **251,885** / 星穹珍藏 **49,086** / 运行时作品 **29,140** / workInfo **7,949**（v358 冻结新增，与 v357 一致） |
-| 暂无立绘 | curated **49,085** 唯一条目中，有本地立绘 **13,471** 条，缺图 **35,614** 条（v366 补缺 57 条、纠错 0 条；本轮同时修掉 `work/v359/inventory.json` 里 227 条历史重复计数，去重后条目 49,085） |
-| 线上状态 | **v363 在线（v365 / v366 均未推送）**：本地提交 `668d3fc5`，远端 main 停在 `6458c73d`（仅临时工作流 sync_v364.yml / sync_v365.yml）；bundle `https://aka.doubaocdn.com/s/dSKsoVFQDp` 已上传但 Actions 未产生任何 run（`/actions/runs` 查询为空 14 轮 × 25s），线上 `sw.js` 仍为 v363 · 13950 张立绘 |
+| 暂无立绘 | curated **49,085** 唯一条目中，有本地立绘 **13,572** 条，缺图 **35,513** 条（v369 补缺 60 条、纠错 1 张） |
+| 线上状态 | **v368 在线**（远端 main `30922c12`，线上 `sw.js` 首行 v368 · 14101；v369 本地提交后按分片 payload + 一次性自删 Actions 工作流推送） |
+
+### v369 立绘专项记录（2026-12-31）
+
+- 冻结新增第 16 轮，只做补缺 + 纠错：**61 条 / 36 张唯一文件**，art 14101–14136，artIdx 14,101 → 14,137。
+- **最终幻想16 11 条 / 8 张**：SE 官方角色页 `https://na.finalfantasyxvi.com/characters/` 的透明底角色原画（`fyre.cdn.sewest.net/ff-xvi/…-present/-dominant.png`，裁透明留白后 521×1394 ~ 1183×1150）→ 克莱夫×2 / 约书亚×2 / 吉尔×2 / 希德 / 托尔加尔 / 贝妮迪克塔 / 狄翁 / 巴拿巴斯。
+- **Fate/Grand Order 27 条 / 20 张**：Atlas Academy 官方 CharaGraph `…/CharaGraph/<id>/<id>a@1.png`（512×724 第1再临）→ 阿尔托莉雅（含〔Saber〕/〔Saber Lily〕/〔Alter〕/hollow ataraxia 的 Saber）/ 库丘林·库·丘林 / 玉藻前 / 伊斯坎达尔 / 黑贞德 / 葛饰北斋 / 迦摩 / 提亚马特 / 尼禄 / 斯卡哈 / 埃列什基伽勒 / 开膛手杰克 / 南丁格尔 / 达·芬奇 / 莫德雷德 / 贝狄威尔 / 尼托克丽丝 / 吉尔斯·德·莱斯；梅林与伊什塔尔复用 v368 已入库官方立绘（art/14078、art/14076），不重复下载。
+- **明日方舟 4 条 / 3 张**：官方游戏资源镜像 `github.com/yuanyan3060/ArknightsGameResource` 的 `skin/char_1001_amiya2_2b.png`（1889×2042）、`skin/char_1035_wisdel_2b.png`（2489×2113）、`skin/char_172_svrash_2b.png`（1019×943）→ 阿米娅·升变×2 / 维什戴尔·承袭 / 银灰·喀兰之主。
+- **塞尔达传说 王国之泪 16 条 / 3 张**：任天堂官方角色页 `nintendo.com/jp/zelda/totk/character/` 的 `chara_link/zelda/ganondorf.webp`（3000×2596 等透明底原画）→ 只绑定条目名里明确写「王国之泪」的同作形态，未用旷野之息/时之笛等其他作形态硬凑。
+- **女神异闻录5R 5 条 / 1 张**：Atlus 官方角色页 `persona.atlus.com/p5r/` 的 `chara1_costume1_*.png`（465×545）→ Joker×5。
+- **纠错 1 张**：玉藻前（c165104）首版误绑 art/14112（CharaGraph 302400 = 玉藻前〔Lancer/夏日泳装〕，与「玉藻前」本体条目形态不符）→ 已改用本体 Caster 第 1 再临 `500300a@1.png`，落新号 art/14136（art 编号不复用、不重排），art/14112 旧图归档 `work/artfill/retired/v369/14112_tamamo_lancer_swimsuit.webp` 并在 STATE 记录。
+- **本轮剔除（记录，避免下轮重复试）**：① 胆大党 `promo.shonenjump.com/dandadan/19cp/images/*.webp` 虽有 22 个角色 618×625 官方图，但**全部为黑白漫画线稿/网点**，按「剔除漫画分镜」红线整批弃用；② 女神异闻录4 黄金版 `persona.atlus.com/p4g/…/chara*.png` 1312×1113 官方图**带英文角色名/Persona 名文字标签**，整批弃用；③ 最终幻想15 官网角色页 `…/character/images/*_img_01.jpg` 为 800×450 横版游戏截图，弃用；④ 最终幻想7 系列官网 `ffvii_rebirth/_assets/…/nav/*.png` 直链 404（需站内 JS 路由），未取到；⑤ 海贼王 `one-piece.com` 角色页 `img.jpg/face.jpg` 全为 1200×630 OGP 卡（含 ONE PIECE logo 与「尾田栄一郎公認」文案），弃用；⑥ 第五人格 `id5.163.com` 官网只有版本宣传 SPA，无角色立绘图；赛博朋克 2077 `cyberpunk.net` 角色页无图。
+- 未绑定：「罗曼医生」「奥尔加玛丽」（非英灵）「肯尼斯·埃尔梅罗」「索拉·娜泽莱」「岸波白野」「拉妮八世」「特维斯·H·皮斯曼」「卫宫士郎（Fate）」「间桐樱（Fate）」「伊莉雅（Fate）」「卡莲（Fate）」「梅菲斯特」「克里斯滕」「博士」「凯尔希·终末地」「陈·赤霄」等继续保留「暂无立绘 · 程序化档案卡」，不猜、不用错图。
 
 ### v366 立绘专项记录（2026-12-31）
 
