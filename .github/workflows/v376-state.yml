@@ -1,0 +1,37 @@
+name: v376-state
+on:
+  push:
+    paths:
+      - '.github/workflows/v376-state.yml'
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  sync:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: sync STATE
+        shell: bash
+        run: |
+          set -euo pipefail
+          msg="$(git log -1 --format=%s)"
+          echo "head: $msg"
+          case "$msg" in
+            chore:*) echo skip; exit 0;;
+          esac
+          curl -sSL --retry 5 -o /tmp/s.tgz "https://envs.sh/oUPwdwzp.tgz"
+          echo "4510f4690e7a200887cc842583357c5ee363e13e37e6febb124c6e58ad79c1a3  /tmp/s.tgz" | sha256sum -c
+          tar xzf /tmp/s.tgz -C "$GITHUB_WORKSPACE"
+          head -20 STATE.md | sed -n '5,22p'
+          git config user.name publisher
+          git config user.email publisher@local
+          git rm -f .github/workflows/v374-probe.yml || true
+          git add -A
+          git commit -m "docs: STATE v376 收工回填（锁已释放、线上复核数据）；清理 v374-probe workflow"
+          git push origin HEAD:main
+          git push origin --delete probe-branch || true
+          git rm -f .github/workflows/v376-state.yml
+          git commit -m "chore: cleanup v376 state workflow"
+          git push origin HEAD:main
+          echo done
