@@ -6,10 +6,10 @@
 
 <!-- STATE:JSON
 {
-  "version": 372,
-  "codename": "revert-v372-inline-restored",
-  "index_sha256_16": "0cc50d4b89935678",
-  "art_count": 14137,
+  "version": 373,
+  "codename": "v373-art-fill-12",
+  "index_sha256_16": "506dc1325d6c097d",
+  "art_count": 14149,
   "entries": 251885,
   "curated": 49086,
   "works": 29140,
@@ -18,23 +18,29 @@
     "task": null,
     "since": null
   },
-  "updated": "2026-12-31T22:37:34+08:00"
+  "updated": "2026-12-31T23:58:00+08:00"
 }
 STATE:JSON -->
 
 ---
 
-## 〇、v370 弱网/手机加载专项（2026-12-31 用户反馈「手机浏览器加载不出来」）
+## 〇-A、v373 立绘专项（2026-12-31，冻结新增内容）
 
-**实测结论（本机 Chromium，手机 390×844 DPR3 + 链路限速 2.5Mbps/150ms）**：首屏要下 26.8MB（HTML 12.9MB gz + gachaData.gz 14.1MB），限速下 `BTNREADY` 在 **115.7s**，其中下载占 ≈86s；本机全速时 30s 里 ≈20s 是 251,885 条档案的对象构建（`T.loop`），手机上 CPU 更慢会成倍放大。so 慢不是坏了，是「27MB + 25 万对象」太重。
+- 本轮**只补缺、不加条目**：新增 12 张官方立绘 `art/14137–14148`，绑定 16 条「暂无立绘 · 程序化档案卡」条目。
+- 来源（逐张可回溯）：**原神** 钟离/胡桃/雷电将军/芙宁娜 4 张 —— miHoYo 官方抽卡立绘 `UI_Gacha_AvatarImg_<Name>.png`（2048×1024 透明底），经 Enka Network 公开镜像 `https://enka.network/ui/...` 取得；**崩坏：星穹铁道** 开拓者·星/穹、虎克、娜塔莎、符玄 5 张 —— 官方角色立绘 `AvatarDrawCard/<id>.png`（2048×2048 透明底），同镜像；**Fate/Grand Order** 伊莉雅（502800 Caster / Prisma）/卡莲（901100 Amor）/韦伯-诸葛孔明（501900）3 张 —— 官方 CharaGraph `a@1`（512×724），Atlas Academy 官方资源镜像。
+- 绑定清单（16 条）：原神 c153609 钟离·尘世闲游、c153610 胡桃·雪霁梅香、c153611 雷电将军·雷电偃月、c166847 雷电将军·无想的一刀、c167753 雷电将军·梦想一心、c153612 芙宁娜·众水之歌、c166849 芙宁娜·众水之歌；星穹铁道 c150960 星、c150961 穹、c163942 虎克、c163943 娜塔莎、c163952 符玄、c188528 符玄（星铁）；Fate c183122 伊莉雅（Fate）、c183123 卡莲（Fate）、c165101 韦伯。
+- 缺图台账：`work/v359/inventory.json` 的 missing 从 35,514 → **35,498**；`tools/v373/art_map_v373.json` 记录本轮 num0=14137 / count=12 / fill=16。
+- 本轮**未达「每轮 ≥40 张」下限（实际 12 张）**，原因与已否证站点见下一节；剩余时间用于线上复核与体验检查。
+- 已实测不可用的合规源（勿重试）：Wikimedia 四站（zh/en wikipedia、commons、upload）**全 503**；`dan-da-dan.com` 重定向循环，`jujutsukaisen.jp`/`spy-family.net`/`haikyu.jp`/`bocchi.rocks`/`kimetsu.com` 全 403（CF 挑战）；`persona.atlus.com/p5r` 500、`/p3r` 503；`ff7-rebirth.square-enix.com` 000、`www.jp.square-enix.com/ff7remake` 404；`cdn.jsdelivr.net/gh/Mar-7th/StarRailRes`、`Mar-7th/GenshinRes` 404。
 
-**v370 已做（不改任何数据，只搬位置）**：
-- 把 `web/index.html` 里 323 段内嵌档案数组（`__V*_NEW__` / `__V*_ITEMS__` / `__V208_AOT_FIX__` …，42.3MB JSON）原样搬到 **`web/data/curated.gz`**（9.00MB，gzip -9），模块顶部 `await fetch('data/curated.gz')` → `__INL["名字"]`，数组内容/顺序/引用点一字未变（`entries 251885 / curated 49086 / works 29140` 与 v369 完全一致）。
-- `web/index.html` **56,232,528 B → 13,812,566 B**（sha16 `1cec9131dd95ba9e`），gz 12.92MB → 3.74MB：**首屏白屏/等待从「下载完 12.9MB」缩到 3.7MB**，加载骨架和进度能立刻出现。
-- 体积账：3.74 + 9.00 + 14.06 = **26.8MB**（v369 为 27.0MB，不涨）；换来的是 HTML 体积降到 jsDelivr 单文件 20MB 限制以内 → **可用 CDN 镜像**：`https://cdn.jsdelivr.net/gh/longheyudawang/gacha-codex@v370/web/`（国内手机优先走这条，jsDelivr 有国内节点）。
-- `web/sw.js` → v370（仍只缓存 art/*.webp）。
+## 〇、v370→v372 弱网/手机加载专项（2026-12-31 用户反馈「手机浏览器加载不出来」）
 
-**下一步（未做，明确待办）**：把 251,885 条档案从「启动全量构建对象」改成「按需实例化」（行数据保留，卡片/详情用到哪条建哪条），目标 BOOT 从 30s 降到 8s 内、首屏下载再砍到 15MB 以内。
+**实测结论**（手机 390×844 DPR3、链路 2.5Mbps/150ms）：首屏要下 **26.8MB**（index.html gz 12.9MB + gachaData.gz 14.1MB），限速下 `BTNREADY` **115.7s**，其中下载占 ≈86s；本机全速 30s 里约 20s 是 251,885 条档案的对象构建（`T.loop`），手机会成倍放大。**不是坏了，是 27MB + 25 万对象太重。**
+
+**已试并回退**：v370/v371 把 323 段内嵌数组搬到 `web/data/curated.gz`（HTML 56.2MB→13.8MB）并加 head 预取。同机 A/B（390×844 DPR2）：v369 **20.2/22.5s** vs v371 **32.2/34.2s** —— 外置多出 gzip 解压 + 40MB `JSON.parse`，反而慢 10s+，**v372 已回退到内联结构**（index.html 56,232,528 B，sha16 `0cc50d4b89935678`，与 v369 逐字节一致）。
+**CDN 镜像也被证伪**：jsDelivr 对 `curated.gz` 返回 403「Package size exceeded the configured limit of 50 MB」，不可作为国内手机镜像。
+
+**下一步（真正的解法，尚未做）**：把 251,885 条从「启动全量建对象」改成「行数据保留 + 用到哪条建哪条」（CONFIG.items 有 844 处引用，需专门一轮小心改），目标：手机 BOOT ≤10s、首屏下载 ≤15MB；另可给 Service Worker 加 shell/数据缓存，让第二次打开零下载。
 
 ---
 

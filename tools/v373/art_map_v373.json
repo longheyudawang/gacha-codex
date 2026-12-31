@@ -1,0 +1,185 @@
+{
+ "version": 373,
+ "num0": 14137,
+ "count": 12,
+ "fill": 16,
+ "items": [
+  {
+   "id": "c150960",
+   "file": "art/14141.webp",
+   "src": "《崩坏：星穹铁道》(miHoYo) 官方角色立绘「开拓者·星」AvatarDrawCard/8002.png（2048×2048 透明底，Enka Network 公开镜像）：https://enka.network/ui/hsr/SpriteOutput/AvatarDrawCard/8002.png",
+   "channel": "崩坏：星穹铁道 官方立绘（Enka Network 官方资源镜像）",
+   "name": "星",
+   "work": "崩坏星穹铁道",
+   "w": 1890,
+   "h": 2001,
+   "bytes": 606454
+  },
+  {
+   "id": "c150961",
+   "file": "art/14142.webp",
+   "src": "《崩坏：星穹铁道》(miHoYo) 官方角色立绘「开拓者·穹」AvatarDrawCard/8001.png（2048×2048 透明底，Enka Network 公开镜像）：https://enka.network/ui/hsr/SpriteOutput/AvatarDrawCard/8001.png",
+   "channel": "崩坏：星穹铁道 官方立绘（Enka Network 官方资源镜像）",
+   "name": "穹",
+   "work": "崩坏星穹铁道",
+   "w": 1890,
+   "h": 2001,
+   "bytes": 607038
+  },
+  {
+   "id": "c153609",
+   "file": "art/14137.webp",
+   "src": "《原神》(miHoYo) 官方抽卡立绘 UI_Gacha_AvatarImg_Zhongli.png（2048×1024 透明底，Enka Network 公开镜像）：https://enka.network/ui/UI_Gacha_AvatarImg_Zhongli.png",
+   "channel": "原神 官方立绘（Enka Network 官方资源镜像）",
+   "name": "钟离·尘世闲游",
+   "work": "原神",
+   "w": 2048,
+   "h": 1024,
+   "bytes": 264458
+  },
+  {
+   "id": "c153610",
+   "file": "art/14138.webp",
+   "src": "《原神》(miHoYo) 官方抽卡立绘 UI_Gacha_AvatarImg_Hutao.png（2048×1024 透明底，Enka Network 公开镜像）：https://enka.network/ui/UI_Gacha_AvatarImg_Hutao.png",
+   "channel": "原神 官方立绘（Enka Network 官方资源镜像）",
+   "name": "胡桃·雪霁梅香",
+   "work": "原神",
+   "w": 2048,
+   "h": 1024,
+   "bytes": 370732
+  },
+  {
+   "id": "c153611",
+   "file": "art/14139.webp",
+   "src": "《原神》(miHoYo) 官方抽卡立绘 UI_Gacha_AvatarImg_Shougun.png（2048×1024 透明底，Enka Network 公开镜像）：https://enka.network/ui/UI_Gacha_AvatarImg_Shougun.png",
+   "channel": "原神 官方立绘（Enka Network 官方资源镜像）",
+   "name": "雷电将军·雷电偃月",
+   "work": "原神",
+   "w": 1636,
+   "h": 1024,
+   "bytes": 284368
+  },
+  {
+   "id": "c153612",
+   "file": "art/14140.webp",
+   "src": "《原神》(miHoYo) 官方抽卡立绘 UI_Gacha_AvatarImg_Furina.png（2048×1024 透明底，Enka Network 公开镜像）：https://enka.network/ui/UI_Gacha_AvatarImg_Furina.png",
+   "channel": "原神 官方立绘（Enka Network 官方资源镜像）",
+   "name": "芙宁娜·众水之歌",
+   "work": "原神",
+   "w": 2048,
+   "h": 1024,
+   "bytes": 553216
+  },
+  {
+   "id": "c163942",
+   "file": "art/14143.webp",
+   "src": "《崩坏：星穹铁道》(miHoYo) 官方角色立绘「虎克」AvatarDrawCard/1310.png（2048×2048 透明底，Enka Network 公开镜像）：https://enka.network/ui/hsr/SpriteOutput/AvatarDrawCard/1310.png",
+   "channel": "崩坏：星穹铁道 官方立绘（Enka Network 官方资源镜像）",
+   "name": "虎克",
+   "work": "崩坏：星穹铁道",
+   "w": 2048,
+   "h": 2048,
+   "bytes": 778890
+  },
+  {
+   "id": "c163943",
+   "file": "art/14144.webp",
+   "src": "《崩坏：星穹铁道》(miHoYo) 官方角色立绘「娜塔莎」AvatarDrawCard/1106.png（2048×2048 透明底，Enka Network 公开镜像）：https://enka.network/ui/hsr/SpriteOutput/AvatarDrawCard/1106.png",
+   "channel": "崩坏：星穹铁道 官方立绘（Enka Network 官方资源镜像）",
+   "name": "娜塔莎",
+   "work": "崩坏：星穹铁道",
+   "w": 2048,
+   "h": 2048,
+   "bytes": 838172
+  },
+  {
+   "id": "c163952",
+   "file": "art/14145.webp",
+   "src": "《崩坏：星穹铁道》(miHoYo) 官方角色立绘「符玄」AvatarDrawCard/1208.png（2048×2048 透明底，Enka Network 公开镜像）：https://enka.network/ui/hsr/SpriteOutput/AvatarDrawCard/1208.png",
+   "channel": "崩坏：星穹铁道 官方立绘（Enka Network 官方资源镜像）",
+   "name": "符玄",
+   "work": "崩坏：星穹铁道",
+   "w": 2048,
+   "h": 2048,
+   "bytes": 710282
+  },
+  {
+   "id": "c165101",
+   "file": "art/14148.webp",
+   "src": "《Fate/Grand Order》(TYPE-MOON/Lasengle) 官方立绘 CharaGraph「诸葛孔明〔埃尔梅罗Ⅱ世〕」第1再临 501900a@1.png（512×724）：https://static.atlasacademy.io/JP/CharaGraph/501900/501900a@1.png",
+   "channel": "Fate/Grand Order 官方游戏立绘（Atlas Academy 官方资源镜像）",
+   "name": "韦伯",
+   "work": "Fate 系列",
+   "w": 512,
+   "h": 724,
+   "bytes": 63660
+  },
+  {
+   "id": "c166847",
+   "file": "art/14139.webp",
+   "src": "《原神》(miHoYo) 官方抽卡立绘 UI_Gacha_AvatarImg_Shougun.png（2048×1024 透明底，Enka Network 公开镜像）：https://enka.network/ui/UI_Gacha_AvatarImg_Shougun.png",
+   "channel": "原神 官方立绘（Enka Network 官方资源镜像）",
+   "name": "雷电将军 · 无想的一刀",
+   "work": "原神",
+   "w": 1636,
+   "h": 1024,
+   "bytes": 284368
+  },
+  {
+   "id": "c166849",
+   "file": "art/14140.webp",
+   "src": "《原神》(miHoYo) 官方抽卡立绘 UI_Gacha_AvatarImg_Furina.png（2048×1024 透明底，Enka Network 公开镜像）：https://enka.network/ui/UI_Gacha_AvatarImg_Furina.png",
+   "channel": "原神 官方立绘（Enka Network 官方资源镜像）",
+   "name": "芙宁娜 · 众水之歌",
+   "work": "原神",
+   "w": 2048,
+   "h": 1024,
+   "bytes": 553216
+  },
+  {
+   "id": "c167753",
+   "file": "art/14139.webp",
+   "src": "《原神》(miHoYo) 官方抽卡立绘 UI_Gacha_AvatarImg_Shougun.png（2048×1024 透明底，Enka Network 公开镜像）：https://enka.network/ui/UI_Gacha_AvatarImg_Shougun.png",
+   "channel": "原神 官方立绘（Enka Network 官方资源镜像）",
+   "name": "雷电将军 · 梦想一心",
+   "work": "原神",
+   "w": 1636,
+   "h": 1024,
+   "bytes": 284368
+  },
+  {
+   "id": "c183122",
+   "file": "art/14146.webp",
+   "src": "《Fate/Grand Order》(TYPE-MOON/Lasengle) 官方立绘 CharaGraph「伊莉雅斯菲尔·冯·爱因兹贝伦（Caster / Prisma Illya）」第1再临 502800a@1.png（512×724）：https://static.atlasacademy.io/JP/CharaGraph/502800/502800a@1.png",
+   "channel": "Fate/Grand Order 官方游戏立绘（Atlas Academy 官方资源镜像）",
+   "name": "伊莉雅（Fate）",
+   "work": "Fate/hollow ataraxia",
+   "w": 512,
+   "h": 724,
+   "bytes": 136426
+  },
+  {
+   "id": "c183123",
+   "file": "art/14147.webp",
+   "src": "《Fate/Grand Order》(TYPE-MOON/Lasengle) 官方立绘 CharaGraph「卡莲·奥尔黛西亚（Amor）」第1再临 901100a@1.png（512×724）：https://static.atlasacademy.io/JP/CharaGraph/901100/901100a@1.png",
+   "channel": "Fate/Grand Order 官方游戏立绘（Atlas Academy 官方资源镜像）",
+   "name": "卡莲（Fate）",
+   "work": "Fate/hollow ataraxia",
+   "w": 512,
+   "h": 724,
+   "bytes": 154448
+  },
+  {
+   "id": "c188528",
+   "file": "art/14145.webp",
+   "src": "《崩坏：星穹铁道》(miHoYo) 官方角色立绘「符玄」AvatarDrawCard/1208.png（2048×2048 透明底，Enka Network 公开镜像）：https://enka.network/ui/hsr/SpriteOutput/AvatarDrawCard/1208.png",
+   "channel": "崩坏：星穹铁道 官方立绘（Enka Network 官方资源镜像）",
+   "name": "符玄（星铁）",
+   "work": "崩坏：星穹铁道",
+   "w": 2048,
+   "h": 2048,
+   "bytes": 710282
+  }
+ ],
+ "rebind": []
+}
