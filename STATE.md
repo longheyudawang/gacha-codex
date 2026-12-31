@@ -6,10 +6,10 @@
 
 <!-- STATE:JSON
 {
-  "version": 373,
-  "codename": "v373-art-fill-12",
-  "index_sha256_16": "506dc1325d6c097d",
-  "art_count": 14149,
+  "version": 374,
+  "codename": "v374-art-fill-43",
+  "index_sha256_16": "2bec7fa5bf42f35a",
+  "art_count": 14190,
   "entries": 251885,
   "curated": 49086,
   "works": 29140,
@@ -18,11 +18,22 @@
     "task": null,
     "since": null
   },
-  "updated": "2026-12-31T23:58:00+08:00"
+  "updated": "2026-12-31T00:00:00+08:00"
 }
 STATE:JSON -->
 
 ---
+
+## 〇-0、v374 立绘专项第十八轮（2026-12-31，冻结新增内容）
+
+- 本轮**只补缺、不加条目**：新增 41 张图 `art/14149–14189`，绑定 41 条「暂无立绘」条目（名人池 39 条 + 游戏 2 条）。
+- 名人池 39 张来源：**百度百科词条主图**（`bkimg.cdn.bcebos.com/pic/...` 官方图床原件，非 AI 生成、非二创），逐条记录词条 h1 与原件 URL，见 `tools/v374/art_map_v374.json` 的 `src`；覆盖 中国大陆影视名人 6 / 华语影坛 6 / 欧美电影名人 7 / 世界体育传奇 6 / 日本名人 4 / 韩国名人 6 / 欧美音乐文学名人 4。
+- 游戏 2 张来源：塞尔达传说 王国之泪 **劳鲁**（任天堂官方角色渲染 PNG，透明底 1080×1080）；黑神话：悟空 **二郎神**（官方游戏内过场画面，无字无水印）—— 均为萌娘百科存档的官方素材。
+- **同轮自检拦下 2 张**：黑神话「天命人」半身渲染原本合格，但满尺寸复核发现画面底部有竖排「悟空」字样（属作品标识文字）→ 作废；塞尔达「普尔亚」在萌娘百科上的图同时画着成年 + 幼年两个人物（多人物、疑似周边插画）→ 作废。两条已从 `plan.json` 剔除并重排 art 编号，未进库。
+- 采集通道（写在这里供后续复用）：v373 时的出口网络已把公开 CDN 走完，**改在用户 Windows 机上取图**——`baike.baidu.com/item/*` 直连 403，但**内置浏览器可正常渲染**，读 `meta[property="og:image"]` 去掉 `?x-bce-process` 参数即得图床原图（常见 1000–5700px）；`storage.moegirl.org.cn` 直连可取（需 UA+Referer）。
+- 剔除记录（同轮否证，勿重做）：马特乌斯（百科命中巴西球员，非洛塔尔）、市川海老藏（命中市川团十郎，不同人）、舍甫琴科（发布会背景带乌克兰国旗与文字）、三笘薰（球衣 AMERICAN EXPRESS 赞助字样）、羽生善治（背景横幅带字）、麦嘉/托尔金/小仲马/申敏儿（<500px 或身份存疑）；黑神话影神图 10 张（竖排名字牌 + 底部版权行裁不掉）全部作废。
+- 缺图台账：`work/v359/inventory.json` 的 missing 从 35,498 → **35,457**；`tools/v374/art_map_v374.json` 记录 num0=14149 / count=41 / fill=41。
+- 口径说明：新图 webp 统一做长边 1600 归一（`quality=92`），源图更大、URL 全部保留可回溯；**未改动任何既有 art 编号、未删任何条目或立绘**。
 
 ## 〇-A、v373 立绘专项（2026-12-31，冻结新增内容）
 
@@ -32,6 +43,12 @@ STATE:JSON -->
 - 缺图台账：`work/v359/inventory.json` 的 missing 从 35,514 → **35,498**；`tools/v373/art_map_v373.json` 记录本轮 num0=14137 / count=12 / fill=16。
 - 本轮**未达「每轮 ≥40 张」下限（实际 12 张）**，原因与已否证站点见下一节；剩余时间用于线上复核与体验检查。
 - 已实测不可用的合规源（勿重试）：Wikimedia 四站（zh/en wikipedia、commons、upload）**全 503**；`dan-da-dan.com` 重定向循环，`jujutsukaisen.jp`/`spy-family.net`/`haikyu.jp`/`bocchi.rocks`/`kimetsu.com` 全 403（CF 挑战）；`persona.atlus.com/p5r` 500、`/p3r` 503；`ff7-rebirth.square-enix.com` 000、`www.jp.square-enix.com/ff7remake` 404；`cdn.jsdelivr.net/gh/Mar-7th/StarRailRes`、`Mar-7th/GenshinRes` 404。
+
+
+### v373 线上复核（2026-12-31 23:5x，verify_live.py 双视口）
+- 第 1 次：桌面 BOOT 32.44s / 手机 30.29s；桌面 LOG 0 FAIL 0；手机 1 条 503（art/13295.webp，旧图）。第 2 次：手机 BOOT 28.32s LOG 0 FAIL 0；桌面 BOOT 104.56s 且多条 503。
+- 同窗口抽测 GitHub Pages 资产：art 随机 30 次 → 200×15 / 503×7 / 超时×4（另有 4 次是我的脚本没补零导致的假 404），index.html 10 次 → 200×8 / 503×2。**结论：这是 Pages/CDN 侧的间歇性 503，与 v373 内容无关（命中的 4278/13295 都是旧图），也是「手机等很久才出来」的一个叠加因素。** 页面已有 art 请求 `?r=1` 重试一次；HTML 与数据无法在页面内重试。
+- 远端 main 现为 publisher 提交 `317f3d9eb14c`（内容与本地 `d806bc05` 相同），`web/index.html` 56,239,528 B sha16 `506dc1325d6c097d`，`sw.js` 首行 v373，art/14137–14148 线上可取（14141=607,038 B、14146=136,426 B，与本地一致）。
 
 ## 〇、v370→v372 弱网/手机加载专项（2026-12-31 用户反馈「手机浏览器加载不出来」）
 

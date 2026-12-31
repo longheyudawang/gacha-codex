@@ -18,3 +18,10 @@ work/v364/mg/
 work/v364/sheet_*.jpg
 work/v364/*.jpg
 work/v370/curated_raw.json
+
+# v373 立绘原图（来源已逐条写进 tools/v373/art_map_v373.json 与 STATE.md）
+work/v373/raw/
+
+# v374 采集中间件（原始 webp 与筛选副本，正式图已进 web/art/）
+work/v374/webp/
+work/v374/pick/
