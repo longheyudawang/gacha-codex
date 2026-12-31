@@ -11,21 +11,27 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
       - name: probe
         shell: bash
         run: |
           set +e
           git config user.name probe
           git config user.email probe@local
-          echo "probe start $(date -u)" > probe.txt
-          git add probe.txt
-          git commit -m "probe: start" ; echo "commit_rc=$?" >> probe.txt
           git checkout -B probe-branch
-          git push --force origin probe-branch ; echo "push1=$?" >> probe.txt
-          git add probe.txt && git commit -m "probe: push1 result" || true
-          git push --force origin probe-branch ; echo "push2=$?" >> probe.txt
-          curl -sSL --retry 2 -o /tmp/p0 -w "dl_code=%{http_code} dl_size=%{size_download}" "https://envs.sh/nEceTvVJ.bin" >> probe.txt 2>&1
-          curl -sS -o /dev/null -w "gh_code=%{http_code}" https://raw.githubusercontent.com/longheyudawang/gacha-codex/main/README.md >> probe.txt 2>&1
-          echo "" >> probe.txt
-          git add probe.txt && git commit -m "probe: download result" || true
-          git push --force origin probe-branch ; echo "push3=$?" >> probe.txt
+          : > probe.txt
+          urls=("https://envs.sh/nEceTvVJ.bin" "https://envs.sh/D67FEjoF.bin" "https://envs.sh/MNacYfOt.bin" "https://envs.sh/NRcQglAp.bin")
+          i=0
+          for u in "${urls[@]}"; do curl -sSL --retry 2 -o /tmp/p$i "$u"; i=$((i+1)); done
+          cat /tmp/p0 /tmp/p1 /tmp/p2 /tmp/p3 > /tmp/b.bundle
+          echo "sha_local=$(sha256sum /tmp/b.bundle | cut -d' ' -f1)" >> probe.txt
+          echo "sha_expect=c3fe0c50e1cbb0f3d8d4177050d3f378a952de9cb86c4b5153f7523c3cf00d33" >> probe.txt
+          echo "c3fe0c50e1cbb0f3d8d4177050d3f378a952de9cb86c4b5153f7523c3cf00d33  /tmp/b.bundle" > /tmp/sums
+          sha256sum -c /tmp/sums >> probe.txt 2>&1; echo "sumrc=$?" >> probe.txt
+          git bundle verify /tmp/b.bundle >> probe.txt 2>&1; echo "verifyrc=$?" >> probe.txt
+          git fetch /tmp/b.bundle HEAD:refs/remotes/bundle/main >> probe.txt 2>&1; echo "fetchrc=$?" >> probe.txt
+          git log --oneline -1 refs/remotes/bundle/main >> probe.txt 2>&1
+          git push --force origin refs/remotes/bundle/main:refs/heads/probe-bundle >> probe.txt 2>&1; echo "pushbundle_rc=$?" >> probe.txt
+          git add probe.txt && git commit -m "probe: bundle info" >/dev/null 2>&1
+          git push --force origin probe-branch >> probe.txt 2>&1
