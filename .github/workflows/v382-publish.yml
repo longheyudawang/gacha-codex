@@ -10,27 +10,29 @@ jobs:
   publish:
     runs-on: ubuntu-latest
     timeout-minutes: 60
+    env:
+      IDS: "qxrpESXfzM tvvBxg8sSi RFYTZNjlVJ MEVnslcy8X MTODTBF9W3 oKZE2LaXWP Noz4hVlxUN m8HTVdGJUf RK9WrcnTkq Tipvk8Dby4 XzYh2OPpzh VSo0K0keou JFZw4eClV2"
     steps:
       - uses: actions/checkout@v4
 
       - name: fetch payload
         run: |
-          set -e
+          set -u
           mkdir -p /tmp/p
-          curl -fsSL --max-time 300 --connect-timeout 20 --retry 2 --retry-all-errors -o /tmp/p/chunk_00 "https://aka.doubaocdn.com/s/qxrpESXfzM"
-          curl -fsSL --max-time 300 --connect-timeout 20 --retry 2 --retry-all-errors -o /tmp/p/chunk_01 "https://aka.doubaocdn.com/s/tvvBxg8sSi"
-          curl -fsSL --max-time 300 --connect-timeout 20 --retry 2 --retry-all-errors -o /tmp/p/chunk_02 "https://aka.doubaocdn.com/s/RFYTZNjlVJ"
-          curl -fsSL --max-time 300 --connect-timeout 20 --retry 2 --retry-all-errors -o /tmp/p/chunk_03 "https://aka.doubaocdn.com/s/MEVnslcy8X"
-          curl -fsSL --max-time 300 --connect-timeout 20 --retry 2 --retry-all-errors -o /tmp/p/chunk_04 "https://aka.doubaocdn.com/s/MTODTBF9W3"
-          curl -fsSL --max-time 300 --connect-timeout 20 --retry 2 --retry-all-errors -o /tmp/p/chunk_05 "https://aka.doubaocdn.com/s/oKZE2LaXWP"
-          curl -fsSL --max-time 300 --connect-timeout 20 --retry 2 --retry-all-errors -o /tmp/p/chunk_06 "https://aka.doubaocdn.com/s/Noz4hVlxUN"
-          curl -fsSL --max-time 300 --connect-timeout 20 --retry 2 --retry-all-errors -o /tmp/p/chunk_07 "https://aka.doubaocdn.com/s/m8HTVdGJUf"
-          curl -fsSL --max-time 300 --connect-timeout 20 --retry 2 --retry-all-errors -o /tmp/p/chunk_08 "https://aka.doubaocdn.com/s/RK9WrcnTkq"
-          curl -fsSL --max-time 300 --connect-timeout 20 --retry 2 --retry-all-errors -o /tmp/p/chunk_09 "https://aka.doubaocdn.com/s/Tipvk8Dby4"
-          curl -fsSL --max-time 300 --connect-timeout 20 --retry 2 --retry-all-errors -o /tmp/p/chunk_10 "https://aka.doubaocdn.com/s/XzYh2OPpzh"
-          curl -fsSL --max-time 300 --connect-timeout 20 --retry 2 --retry-all-errors -o /tmp/p/chunk_11 "https://aka.doubaocdn.com/s/VSo0K0keou"
-          curl -fsSL --max-time 300 --connect-timeout 20 --retry 2 --retry-all-errors -o /tmp/p/chunk_12 "https://aka.doubaocdn.com/s/JFZw4eClV2"
-          for i in $(seq -w 0 12); do echo "bytes chunk_$i $(stat -c%s /tmp/p/chunk_$i)"; done
+          i=0
+          for id in $IDS; do
+            f=$(printf '/tmp/p/chunk_%02d' $i)
+            ok=0
+            for t in 1 2 3 4 5 6 7 8; do
+              out=$(curl -fsSL --http1.1 --max-time 600 --connect-timeout 60 --retry 3 --retry-delay 5 --retry-all-errors -o "$f" -w 'code=%{http_code} size=%{size_download} conn=%{time_connect} total=%{time_total}' "https://aka.doubaocdn.com/s/$id" 2>&1) && rc=0 || rc=$?
+              echo "try$t id=$id rc=$rc $out"
+              if [ $rc -eq 0 ] && [ $(stat -c%s "$f") -gt 1000 ]; then ok=1; break; fi
+              sleep 20
+            done
+            if [ $ok -ne 1 ]; then echo "CHUNK_FAIL $id"; exit 1; fi
+            i=$((i+1))
+          done
+          echo "chunks done: $i"
           cat /tmp/p/chunk_00 /tmp/p/chunk_01 /tmp/p/chunk_02 /tmp/p/chunk_03 /tmp/p/chunk_04 /tmp/p/chunk_05 /tmp/p/chunk_06 /tmp/p/chunk_07 /tmp/p/chunk_08 /tmp/p/chunk_09 /tmp/p/chunk_10 /tmp/p/chunk_11 /tmp/p/chunk_12 > /tmp/p/payload.tgz
           ls -l /tmp/p/payload.tgz
           echo 'c9080eb1c5561458c0a736a6c29b92d6c5a4d0abf4385ac7e06447419a85be68  /tmp/p/payload.tgz' | sha256sum -c
@@ -68,7 +70,7 @@ jobs:
           git config user.name gacha-bot
           git config user.email bot@example.com
           git add -A
-          git commit -m 'v382: 立绘专项第26轮 补缺46+纠错1（art/14595-14641）绑定91条 missing 33270->33182，art 总数 14642'
+          git commit -m 'v382: 立绘专项第26轮 补缺46+纠错1（art/14595-14641）绑定91条 missing 33270->33182，art 总数 14642' || true
           git tag -f v382
           for t in 1 2 3; do
             git push origin HEAD:main && break || sleep 10
