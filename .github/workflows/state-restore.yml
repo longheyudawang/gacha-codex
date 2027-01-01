@@ -1,0 +1,32 @@
+name: state restore
+on:
+  workflow_dispatch:
+  push:
+    paths:
+      - .github/workflows/state-restore.yml
+permissions:
+  contents: write
+jobs:
+  fix:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - name: get
+        run: |
+          for t in 1 2 3 4 5 6; do curl -fsSL --http1.1 --retry 3 --retry-delay 5 --max-time 240 -o s.tar.gz 'https://aka.doubaocdn.com/s/reOwVvGTGZ' && break; sleep 4; done
+          ls -l s.tar.gz
+          echo "754658f66bd5788a33c9ae5b1d4764243bb9158dd41ecda7192370c73e883666  s.tar.gz" | sha256sum -c
+          tar xzf s.tar.gz -C /tmp
+          cp /tmp/STATE.md STATE.md
+          wc -c STATE.md
+          grep -c '"version": 385' STATE.md
+          grep -q '待办（v385 收工）' STATE.md
+          grep -q 'Pages 边缘' STATE.md
+      - name: commit
+        run: |
+          git config user.name gacha-bot
+          git config user.email bot@example.com
+          git add -A STATE.md
+          git commit -m "docs(v385): STATE 回滚恢复完整版（含 Pages 503 记录与下轮待办）" || true
+          git push origin HEAD:main
