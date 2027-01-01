@@ -18,10 +18,10 @@ jobs:
         run: |
           set -uo pipefail
           URLS=(
-          https://aka.doubaocdn.com/s/YiYx6ovnsU
-          https://aka.doubaocdn.com/s/dZITpAoq61
-          https://aka.doubaocdn.com/s/04Jq7Lnnwa
-          https://aka.doubaocdn.com/s/hYmp753hOF
+          https://aka.doubaocdn.com/s/TZig9tZ5fg
+          https://aka.doubaocdn.com/s/Fpsbc6nSU6
+          https://aka.doubaocdn.com/s/2wkRIUXCK4
+          https://aka.doubaocdn.com/s/0LlWCh0zUs
           )
           i=0
           for u in "${URLS[@]}"; do
@@ -29,9 +29,9 @@ jobs:
             n=$(printf "p380_%02d" "$i")
             ok=0
             for t in 1 2 3 4 5 6; do
-              if curl -fsSL --max-time 300 --connect-timeout 20 --retry 2 --retry-all-errors -o "$n.part" "$u"; then ok=1; break; fi
+              if curl -fsSL --max-time 180 --connect-timeout 15 --retry 1 --retry-all-errors -o "$n.part" "$u"; then ok=1; break; fi
               echo "retry $t for $n"
-              sleep 4
+              sleep 3
             done
             if [ "$ok" -ne 1 ]; then echo "FATAL download $n"; exit 1; fi
             mv "$n.part" "$n"
@@ -39,9 +39,9 @@ jobs:
           done
           cat p380_[0-9][0-9] > payload380.tgz
           ls -l payload380.tgz
-          echo "6723dfca5d007844e53349544ab2e60f8bfbf4ba7a881eebc7dd40e337d47cfe  payload380.tgz" | sha256sum -c -
+          echo "30a71f690a4b01b4cd3708d34f9934c9ad321861734cbbffdde8f589bf130b28  payload380.tgz" | sha256sum -c -
           mkdir -p /tmp/keep && mv payload380.tgz p380_[0-9][0-9] /tmp/keep/ && tar xzf /tmp/keep/payload380.tgz
-          ls web/art | wc -l
+          python3 -c "import os;n=len([f for f in os.listdir('web/art') if f.endswith('.webp')]);print('art before patch',n);assert n==14555,n"
       - name: patch
         run: |
           python3 work/v380/patch_v380_art.py
