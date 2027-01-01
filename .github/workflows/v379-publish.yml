@@ -1,52 +1,8 @@
 name: v379 publish
 on:
-  push:
-    branches: [main]
+  workflow_dispatch:
 jobs:
-  publish:
-    if: "!contains(github.event.head_commit.message, 'chore:')"
+  noop:
     runs-on: ubuntu-latest
-    permissions:
-      contents: write
     steps:
-      - uses: actions/checkout@v4
-        with:
-          fetch-depth: 0
-      - name: fetch payload
-        run: |
-          curl -sSL -o p379_a https://aka.doubaocdn.com/s/fXsBZ5LM0k
-          curl -sSL -o p379_b https://aka.doubaocdn.com/s/4VVPUz08Wy
-          curl -sSL -o p379_c https://aka.doubaocdn.com/s/GVYbEUDc7p
-          curl -sSL -o p379_d https://aka.doubaocdn.com/s/EzmFxdfKp9
-          curl -sSL -o p379_e https://aka.doubaocdn.com/s/yVSnLhJAd7
-          curl -sSL -o p379_f https://aka.doubaocdn.com/s/GmKw2RQp7V
-          curl -sSL -o p379_g https://aka.doubaocdn.com/s/qgWUW9aGJU
-          curl -sSL -o p379_h https://aka.doubaocdn.com/s/VNdlCs85h3
-          curl -sSL -o p379_i https://aka.doubaocdn.com/s/YnLKvnuZNJ
-          curl -sSL -o p379_j https://aka.doubaocdn.com/s/VU9BOSPW6X
-          curl -sSL -o p379_k https://aka.doubaocdn.com/s/pGfCADL0HR
-          curl -sSL -o p379_l https://aka.doubaocdn.com/s/as3Dlidw1g
-          curl -sSL -o p379_m https://aka.doubaocdn.com/s/pzuB9UbxP6
-          curl -sSL -o p379_n https://aka.doubaocdn.com/s/U9eka7p3R3
-          cat p379_a p379_b p379_c p379_d p379_e p379_f p379_g p379_h p379_i p379_j p379_k p379_l p379_m p379_n > payload379.tgz
-          echo "deabf30b80dfa343ae3fe03859d7c0a9e4d211008017370d8af3dfc7fddfc40c  payload379.tgz" | sha256sum -c -
-          tar xzf payload379.tgz
-          ls web/art | wc -l
-      - name: patch
-        run: |
-          python3 work/v379/patch_v379_art.py
-          python3 -c "import hashlib;h=hashlib.sha256(open('web/index.html','rb').read()).hexdigest()[:16];print('index sha16',h);assert h=='2630078784667296',h"
-          python3 -c "import os;print('art files',len([f for f in os.listdir('web/art') if f.endswith('.webp')]))"
-      - name: commit
-        run: |
-          git config user.name "doubao-bot"
-          git config user.email "bot@local"
-          git add -A
-          git commit -m "v379: 立绘专项第二十三轮（补缺 87 张 / 绑定 389 条）；通道升级为词条副图枚举+md5 直取；sw→v379"
-          git tag -f v379
-          git push origin HEAD:main --tags
-      - name: cleanup workflow
-        run: |
-          git rm -q .github/workflows/v379-publish.yml
-          git commit -q -m "chore: cleanup v379 publish workflow"
-          git push origin HEAD:main
+      - run: echo disabled
