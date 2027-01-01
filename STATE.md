@@ -6,10 +6,10 @@
 
 <!-- STATE:JSON
 {
-  "version": 385,
-  "codename": "v385-art-fill-20",
-  "index_sha256_16": "fec8c2c101671f03",
-  "art_count": 14784,
+  "version": 386,
+  "codename": "v386-art-mario-30",
+  "index_sha256_16": "048990dfa001e3ca",
+  "art_count": 14824,
   "entries": 251885,
   "curated": 49086,
   "works": 29140,
@@ -18,11 +18,25 @@
     "task": null,
     "since": null
   },
-  "updated": "2027-01-03T03:20:00+08:00"
+  "updated": "2027-01-01T22:48:00+08:00"
 }
 STATE:JSON -->
 
 ---
+
+## 〇-v386、v386 立绘专项第三十轮（2027-01-01，冻结新增内容）
+
+- 本轮**补缺 39 图 + 纠错 1 图 = 40 张**，`art/14784–14823`，绑定 **70 条**（补缺 68 + 纠错 2）；缺图台账 missing **32,959 → 32,891**（-68）。条目/作品/curated 零变化（251,885 / 29,140 / 49,086）。
+- **本轮主攻方向：第一次系统拿下「超级马力欧」整族 + 任天堂同盟 wiki 池**：
+  - Super Mario Wiki（`https://www.mariowiki.com/api.php`，任天堂官方 artwork 托管）**26 张**：奥德赛 马里奥 `SMO Art - Mario.png`(2967×3354)→14784（绑 5 条）、凯皮 `SMO Art - Cappy (Alt).png`(1868×2500)→14785（绑 5 条）、64 马里奥 `Mario Victory Pose Artwork - Super Mario 64.png`→14786（2）、阳光 马里奥 `SMS Mario Landing Artwork.png`(1548×1914)→14787（2）、阳光 碧姬 `SM3DAS-SMS-PrincessPeach.png`(844×1946)→14788（2）、银河 马里奥 `SMG Artwork Mario (Spin).png`(2340×1695)→14789（4）、马车8 马里奥 `MK8 Mario Anti-Gravity Standard Kart Artwork.png`→14790（2）、马车8 路易吉 `Luigi Artwork (alt) - Mario Kart 8.png`→14791（2）、洋馆3 路易吉 `ScaredLuigiLM3.png`(4096²)→14792、傀易吉 `LM3GooigiArt2.png`(4096²)→14793、纸马千年门 马里奥 `PMTTYD Mario Thinking Artwork.png`→14794（2）、派对 马里奥 `MP Mario.png`→14795、派对 路易吉 `Luigi Artwork - Mario Party 7.png`(1990×3261)→14796、派对 碧姬 `Peach Artwork - Mario Party 4.png`(1369×1871)→14797、派对 瓦力欧 `Wario MPT artwork.png`→14798、克兰奇 `Cranky Kong Artwork - DKC Tropical Freeze.png`(3400×2368)→14799（2）、芬克 `DKCTF Funky Kong Artwork.png`(3943×3448)→14800、小金刚 `Donkey Kong Jr MT64 art.png`→14801、布鲁达斯 `Bulrush (render) - SMBW.png`→14802、花毛毛 `SMBWPoplin.png`→14803、惊奇 马里奥 `SMBW Mario Jump.png`→14804（4）、吉米·T `Jimmy T Artwork - Game & Wario.png`(1502×2675)→14805、大电影 碧琪 `TSMBM Peach poster render.png`(1397×1720)→14806、纸马 碧姬 `PM Peach Main Artwork.png`→14807（2）、纸马 马力欧 `PM Mario Hammer Artwork.png`→14808（2）。
+  - SmashWiki（`ssbwiki.com/api.php`，官方 SSBU 渲染）4 张：马里奥 `Mario SSBU.png`(3200²)→14809（2）、林克 `Link SSBU.png`(3950²)→14810（2）、卡比 `Kirby SSBU.png`(4389²)→14811（2）、索尼克 `Sonic SSBU.png`(4103×4037)→14812。
+  - ZeldaWiki 4 张：希克 `OoT Sheik Artwork.png`(1635×3780)→14813、露珠 `TotK Riju Artwork.png`(2703×3500)→14814、海拉鲁国王 `EoW King of Hyrule Render.png`→14815、普尔亚（王国之泪，官方模型渲染）`TotK Purah Model.png`(1700×3800)→14816（绑 2 条）。
+  - Metroid Wiki 5 张：利德雷 `Ridley sm Artwork.png`(2451×3408)→14817（绑 3 条）、雷文毕克 `M5 art Raven Beak 01.png`(1725×2490)→14818、密特罗德 `Metroid art.png`→14819、太空海盗 `MP3 Pirate.png`(1280×1522)→14820、法赞 `Flaahgra.png`→14821。
+  - Kingdom Hearts Wiki 1 张：利库（记忆之链）`Riku (KH) (Art).png`(1330×2925)→14822。
+  - **纠错 1 张**：娜薇 `OoT Navi Artwork.png`(723×691)→14823，替换旧 art/14739（404×295），两条目 c167725 / c187174 改指新图；旧图**保留不删**，编号不复用。
+- **目检否证 8 张（未入库，记入 `tools/v386/art_map_v386.json.rejected`）**：`Crazy8MK8.png`（实为 MK8「Crazy 8」道具图标）、`Dread Kraid.png`（带 UI 的游戏截图）、`MM Darmani III Artwork.png`（黑底低清模型）、`DQVII Hero.png`（黑底扫描稿）、`Chozo Trilogy Artwork 01.png`（暗底画稿）、`Mario Artwork TSMBM.png`（仅 261px 宽）、`Kraid md Artwork 1.png`（褪色发灰）、`Princess Rosalina Super Mario Galaxy.png`（无对应条目可绑）。
+- **网络面实测（下轮可复用）**：可用 = `mariowiki.com`（`/api.php`）、`ssbwiki.com/api.php`、`pikminwiki.com/api.php`、`zeldawiki.wiki/w/api.php`、`metroidwiki.org/w/api.php`、`khwiki.com/api.php`、`dragon-quest.org/w/api.php`、`bg3.wiki/w/api.php`、`warswiki.org/w/api.php`、`nookipedia.com/w/api.php`、`strategywiki.org/w/api.php`；`wiki.biligame.com`（部分子站 API 200）。**整族被封**：全系 fandom（503/000）、全系 `*.wiki.gg`（Cloudflare 401/429，含 arknights/hades/hollowknight/finalfantasy/cyberpunk 等）、Wikimedia 全系（503）、`zh.moegirl.org.cn`（列表/搜索/revisions 类 action 已 "action-notallowed"，只剩 prop=images 且不稳定，本轮弃用）、`fireemblemwiki`/`wikirby`/`bulbapedia`（403）、`liquipedia`（400）。
+- **绑定方法**：本轮的绑定表按「同一形态跨作品别名」合并——例如奥德赛马里奥 5 条（c166476/c170764/c175448/c181143/c189939）共用一张 `SMO Art - Mario.png`，避免同一张图重复下载；纠错条目仍走 `replaces` 字段记录旧 art 编号。
 
 ## 〇-v385、v385 立绘专项第二十九轮（2027-01-03，冻结新增内容）
 
@@ -477,6 +491,13 @@ STATE:JSON -->
 - [ ] 开辟真人/名人池通道（占缺图三分之一以上）：优先复测 Wikimedia 全系（长期 503）与各国官方体育/唱片/影视官网角色页，仍无合规图就记待补，绝不硬凑；
 - [ ] GitHub Pages 边缘 **503 抖动**（v385 实测：art 冷缓存请求 15 抽样 4 次 503、约 20–25%，新旧图一视同仁；手机端 dpr2 加载更多缩略图，BOOT 因此出现 82–140 s 异常读数，桌面稳定 32.5 s）→ 下一轮把 `?r=1` 单次重试扩为 2 次退避重试（400ms/900ms），降低 4% → 0.8% 的占位概率，并复测；
 - [x] 发布后确认 GitHub Pages 与 `verify_live.py` 双端通过且线上版本/哈希/art 数量一致（v385 已完成）。
+
+## 待办（v386 收工）
+
+- [ ] 继续立绘专项：马力欧族剩余约 40 条（惊奇 路易吉/碧姬、银河2 四条、折纸国王两条、马车8 碧姬、瓦力欧制造、电影 马力欧等）待补；精灵宝可梦 95 / 火焰之纹章 189 / 星之卡比 25 / 异度 54 仍无通道（bulbapedia、fireemblemwiki、wikirby 均 403）；
+- [ ] `*.wiki.gg` 与 fandom 全族被 Cloudflare 拦（401/429），下轮尝试更换出口或改用官方站；`zh.moegirl.org.cn` 的列表类 action 已被禁，只能靠精确标题 + prop=images，效率低；
+- [ ] 手机端 `.aigc-note`(top 66px) 与 `.codex-head`(63px) 轻微压线仍未修（为不打断发布链路暂缓）；
+- [ ] art 冷缓存 503 抖动（Pages 边缘，约 20%）下轮把 `?r=1` 扩为 2 次退避重试。
 
 ## 待办（v355 收工）
 
