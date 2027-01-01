@@ -1,0 +1,47 @@
+== dns ==
+2607:a400:c:312::9 l7-online-self-max-v6.s.dsa.cdnbuild.net aka.doubaocdn.com aka.doubaocdn.com.bytedns3.com aka.doubaocdn.com.c.dsa.cdnbuild.net
+2604:980:3007:124::2a l7-online-self-max-v6.s.dsa.cdnbuild.net aka.doubaocdn.com aka.doubaocdn.com.bytedns3.com aka.doubaocdn.com.c.dsa.cdnbuild.net
+2404:a140:5:5::f6 k5-toutiao-ipv6-ml.gslb.ksyuncdn.com p6-flow-sign.byteimg.com p6-flow-sign.byteimg.com.download.ks-cdn.com
+2a01:4f9:4b:1f95::2 filebin.net
+== aka with -L ==
+code=200 size=1700000 conn=0.425086 total=2.705528 url=https://p6-flow-sign.byteimg.com/tos-cn-i-ik7evvg4ik/rc/pc/super_tool/d8ec7bd9a1524cf9838317e887e8683e?lk3s=8e244e95&rcl=021798783237379fdbdfdbdfdbdfdbdffffffff0000005277d661&rrcfp=cb23d0ed&x-expires=1799392906&x-signature=5RHRaKBRfj%2Bw5KpUoE8h%2BF9R9rc%3D
+exit=0
+== aka headers only ==
+HTTP/2 302 
+server: volc-dcdn
+content-type: application/json
+content-length: 2
+location: https://p6-flow-sign.byteimg.com/tos-cn-i-ik7evvg4ik/rc/pc/super_tool/d8ec7bd9a1524cf9838317e887e8683e?lk3s=8e244e95&rcl=021798783237379fdbdfdbdfdbdfdbdffffffff0000005277d661&rrcfp=cb23d0ed&x-expires=1799392906&x-signature=5RHRaKBRfj%2Bw5KpUoE8h%2BF9R9rc%3D
+date: Fri, 01 Jan 2027 07:34:33 GMT
+cache-control: public, max-age=604800
+x-tt-logid: 20270101153433BFB21AB9663929874A8E
+server-timing: inner; dur=17, cdn-cache;desc=MISS, origin;dur=265, edge;dur=0, tt_agw; dur=6
+strict-transport-security: max-age=31536000; includeSubDomains
+x-tt-trace-host: 0199ece982be4baab96491bfd76e771f0dcce470c831c26e55550d71bc9470736a8e4a29f8384a5a7fabe0019a4547c5cb51b158555364ec1dcd021dfb3fe42a4907c7dbb2efdb74f95bf5197a9e53f08fde50458c6ec973a13e6db703627eca10
+x-tt-trace-tag: id=5
+x-tt-trace-id: 00-270101153433BFB21AB9663929874A8E-0F74C38E4B94C8C3-00
+x-tt-timestamp: 1798788873.608
+via: n098-096-213-026.oversea-US-MIO2.Creative
+x-request-ip: 48.217.25.161
+x-dsa-trace-id: 17987888730ac5b3be7994ad9260d52d5f60093bac
+x-dsa-origin-status: 302
+
+== filebin plain ==
+code=200 size=5394 url=https://filebin.net/v382payload2027/chunk_00
+exit=0 head=<!doctype html><html lang="en">    <head>        <meta charset="utf-8">        <meta name="viewport" content="width=
+== filebin octet ==
+code=200 size=5394
+exit=0 head=<!doctype html><html lang="en">    <head>        <meta charset="utf-8">        <meta name="viewport" content="width=
+== filebin json ==
+code=200 size=8262
+{
+    "bin": {
+        "id": "v382payload2027",
+        "readonly": false,
+        "bytes": 20860048,
+        "bytes_readable": "21 MB",
+        "files": 13,
+        "updated_at": "2027-01-01T07:33:24.401108Z",
+        "updated_at_relative": "1 minute ago",
+        "created_at": "2027-01-01T07:32:41
+== done ==
