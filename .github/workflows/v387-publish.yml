@@ -1,0 +1,71 @@
+name: v387 publish
+on:
+  push:
+    branches: [main]
+permissions:
+  contents: write
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - name: fetch payload
+        run: |
+          set -euo pipefail
+          mkdir -p /tmp/dl
+          i=0
+          for u in 1pIp8cQAr3 HizsKl9qNT suqHOq3UVU VOs4XOohxP xLkWvQnx6V O2YL72cgsF 4HZGO8hRNZ dlkOkzbxAR 56WQCq5URO hHSpoMVWwd g7DIRnZCPa; do
+            f=$(printf "/tmp/dl/part_%02d" $i)
+            ok=0
+            for k in 1 2 3 4 5 6; do
+              if curl -fsSL --http1.1 --retry 3 --retry-delay 5 --max-time 240 --connect-timeout 40 -o "$f" "https://aka.doubaocdn.com/s/$u" && [ -s "$f" ]; then ok=1; break; fi
+              sleep 3
+            done
+            if [ "$ok" != "1" ]; then echo "PART $i FAIL"; exit 1; fi
+            i=$((i+1))
+          done
+          cat /tmp/dl/part_* > /tmp/payload.tgz
+          echo "21030603ca7b3cbdfd4271da9fc5ae3d02b42e2486ece1874ec8eb819835f634  /tmp/payload.tgz" | sha256sum -c -
+          mkdir -p /tmp/out
+          tar xzf /tmp/payload.tgz -C /tmp/out
+          ls /tmp/out
+      - name: apply and assert
+        run: |
+          set -euo pipefail
+          cp -a /tmp/out/. .
+          python3 - <<'PY'
+          import hashlib, json, os
+          idx = open('web/index.html','rb').read()
+          sha16 = hashlib.sha256(idx).hexdigest()[:16]
+          print('index bytes', len(idx), 'sha16', sha16)
+          assert sha16 == 'e4571c96fbe7d235', 'index sha mismatch'
+          assert idx.count(b'/* v387-art-fill') >= 1, 'mark missing'
+          assert b'__V387_ART_BOUND__' in idx, 'bound missing'
+          arts = [f for f in os.listdir('web/art') if f.endswith('.webp')]
+          print('art', len(arts))
+          assert len(arts) == 14855, 'art count mismatch'
+          sw = open('web/sw.js',encoding='utf-8').read().splitlines()[0]
+          print('sw', sw)
+          assert 'v387' in sw, 'sw version mismatch'
+          m = json.load(open('tools/v387/art_map_v387.json',encoding='utf-8'))
+          print('map count', m['count'], 'fill', m['fill'])
+          assert m['count'] == 31 and m['fill'] == 38
+          st = open('STATE.md',encoding='utf-8').read()
+          assert '"version": 387' in st, 'STATE version'
+          assert '"art_count": 14855' in st, 'STATE art count'
+          assert '"owner": null' in st, 'lock not free'
+          print('ALL ASSERT OK')
+          PY
+      - name: commit and push
+        run: |
+          set -euo pipefail
+          git config user.name gacha-bot
+          git config user.email bot@local
+          git add -A
+          if git diff --cached --quiet; then echo nothing; else git commit -m "v387 立绘专项第三十一轮：第五人格官方立绘22张(含纠错6)+黑神话悟空原画9张"; fi
+          git tag -f v387
+          git push origin HEAD:main
+          git push -f origin v387
