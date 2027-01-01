@@ -1,8 +1,75 @@
 name: v379 publish
 on:
-  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - .github/workflows/v379-publish.yml
 jobs:
-  noop:
+  publish:
     runs-on: ubuntu-latest
+    timeout-minutes: 45
+    permissions:
+      contents: write
     steps:
-      - run: echo disabled
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - name: fetch payload (robust)
+        run: |
+          set -uo pipefail
+          URLS=(
+          https://aka.doubaocdn.com/s/fXsBZ5LM0k
+          https://aka.doubaocdn.com/s/4VVPUz08Wy
+          https://aka.doubaocdn.com/s/GVYbEUDc7p
+          https://aka.doubaocdn.com/s/EzmFxdfKp9
+          https://aka.doubaocdn.com/s/yVSnLhJAd7
+          https://aka.doubaocdn.com/s/GmKw2RQp7V
+          https://aka.doubaocdn.com/s/qgWUW9aGJU
+          https://aka.doubaocdn.com/s/VNdlCs85h3
+          https://aka.doubaocdn.com/s/YnLKvnuZNJ
+          https://aka.doubaocdn.com/s/VU9BOSPW6X
+          https://aka.doubaocdn.com/s/pGfCADL0HR
+          https://aka.doubaocdn.com/s/as3Dlidw1g
+          https://aka.doubaocdn.com/s/pzuB9UbxP6
+          https://aka.doubaocdn.com/s/U9eka7p3R3
+          )
+          i=0
+          for u in "${URLS[@]}"; do
+            i=$((i+1))
+            n=$(printf "p379_%02d" "$i")
+            ok=0
+            for t in 1 2 3 4 5 6; do
+              if curl -fsSL --max-time 300 --connect-timeout 20 --retry 2 --retry-all-errors -o "$n.part" "$u"; then ok=1; break; fi
+              echo "retry $t for $n"
+              sleep 4
+            done
+            if [ "$ok" -ne 1 ]; then echo "FATAL download $n"; exit 1; fi
+            mv "$n.part" "$n"
+            echo "$n $(stat -c%s "$n") bytes"
+          done
+          cat p379_[0-9][0-9] > payload379.tgz
+          ls -l payload379.tgz
+          echo "deabf30b80dfa343ae3fe03859d7c0a9e4d211008017370d8af3dfc7fddfc40c  payload379.tgz" | sha256sum -c -
+          mkdir -p /tmp/keep
+          mv payload379.tgz p379_[0-9][0-9] /tmp/keep/
+          tar xzf /tmp/keep/payload379.tgz
+          ls web/art | wc -l
+      - name: patch
+        run: |
+          python3 work/v379/patch_v379_art.py
+          python3 -c "import hashlib;h=hashlib.sha256(open('web/index.html','rb').read()).hexdigest()[:16];print('index sha16',h);assert h=='2630078784667296',h"
+          python3 -c "import os;n=len([f for f in os.listdir('web/art') if f.endswith('.webp')]);print('art files',n);assert n==14540,n"
+          grep -c "低多边形" web/index.html || true
+      - name: commit
+        run: |
+          git config user.name "doubao-bot"
+          git config user.email "bot@local"
+          git add -A web tools work STATE.md CHANGELOG.md
+          git commit -m "v379: 立绘专项第二十三轮（补缺 87 张 / 绑定 389 条）；通道升级为词条副图枚举+md5 直取；sw→v379"
+          git tag -f v379
+          git push origin HEAD:main --tags
+      - name: cleanup
+        run: |
+          git rm -q .github/workflows/v379-publish.yml .github/workflows/probe-net.yml
+          git commit -q -m "chore: cleanup v379 publish workflow"
+          git push origin HEAD:main
