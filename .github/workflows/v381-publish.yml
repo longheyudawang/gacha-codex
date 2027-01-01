@@ -1,0 +1,67 @@
+name: v381 publish
+on:
+  push:
+    paths:
+      - .github/workflows/v381-publish.yml
+  workflow_dispatch:
+timeout-minutes: 45
+permissions:
+  contents: write
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: fetch payload
+        run: |
+          set -e
+          mkdir -p /tmp/p
+          ids=(Y5GPHolLvA YLu4mMsKdV vFLfJyPw0N pSVRjORB6A)
+          i=0
+          for id in "${ids[@]}"; do
+            f=$(printf '/tmp/p/chunk_%02d' $i); i=$((i+1))
+            ok=0
+            for t in 1 2 3 4 5 6; do
+              if curl -fsSL --max-time 300 --connect-timeout 20 --retry 2 --retry-all-errors -o "$f" "https://aka.doubaocdn.com/s/$id"; then ok=1; break; fi
+              echo "retry $id ($t)"; sleep 5
+            done
+            if [ $ok -ne 1 ]; then echo "chunk $id failed"; exit 1; fi
+            echo "bytes $f $(stat -c%s $f)"
+          done
+          cat /tmp/p/chunk_00 /tmp/p/chunk_01 /tmp/p/chunk_02 /tmp/p/chunk_03 > /tmp/p/payload.tgz
+          ls -l /tmp/p/payload.tgz
+          echo 'b7e1afce26b41a706cb1156ba2fe6af2b0375e5ba9469c0e1b4a2a3bd5dd514a  /tmp/p/payload.tgz' | sha256sum -c
+          tar xzf /tmp/p/payload.tgz
+          ls web/art | wc -l
+
+      - name: patch index
+        run: |
+          set -e
+          python3 work/v381/patch_v381_art.py
+          python3 - <<'PY'
+          import hashlib, glob
+          h = hashlib.sha256(open('web/index.html','rb').read()).hexdigest()[:16]
+          n = len(glob.glob('web/art/*.webp'))
+          print('index sha16', h, 'art', n)
+          assert h == 'd6008341ab1ffca2', h
+          assert n == 14595, n
+          assert open('web/sw.js').readline().startswith('// v381'), open('web/sw.js').readline()
+          print('patch assertions OK')
+          PY
+
+      - name: commit and tag
+        run: |
+          git config user.name gacha-bot
+          git config user.email bot@example.com
+          git add -A
+          git commit -m 'v381: 立绘补缺 40 张（art/14555-14594），art 总数 14595'
+          git tag -f v381
+          git push origin HEAD:main
+          git push -f origin v381
+
+      - name: self remove
+        run: |
+          git rm -q .github/workflows/v381-publish.yml
+          git commit -m 'chore: drop v381 publish workflow'
+          git push origin HEAD:main
