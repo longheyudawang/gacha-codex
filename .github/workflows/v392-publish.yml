@@ -1,0 +1,63 @@
+name: v392-publish
+on:
+  push:
+    branches: [ main ]
+
+permissions:
+  contents: write
+
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+          token: ${{ secrets.GITHUB_TOKEN }}
+
+      - name: Fetch payload parts
+        run: |
+          set -e
+          fetch_one() {
+            url="$1"; out="$2"; n=0
+            while [ $n -lt 6 ]; do
+              n=$((n+1))
+              if curl -fsSL --http1.1 --retry 4 --retry-all-errors --retry-delay 4 --max-time 300 -o "$out" "$url" && [ -s "$out" ]; then
+                echo "ok $out $(stat -c%s "$out")"; return 0
+              fi
+              echo "retry $n $out"; sleep 5
+            done
+            echo "FAILED $out"; return 1
+          }
+          fetch_one "https://aka.doubaocdn.com/s/bi5xagmW2A" part_00
+          fetch_one "https://aka.doubaocdn.com/s/w2UdNAGQq2" part_01
+          fetch_one "https://aka.doubaocdn.com/s/nXaflqRtXX" part_02
+          fetch_one "https://aka.doubaocdn.com/s/z5O6U5VWip" part_03
+          fetch_one "https://aka.doubaocdn.com/s/29HZ3IOOTR" part_04
+          fetch_one "https://aka.doubaocdn.com/s/I4imNVR2Im" part_05
+          fetch_one "https://aka.doubaocdn.com/s/jVCDLmaLXy" part_06
+          fetch_one "https://aka.doubaocdn.com/s/tCGxmStUlv" part_07
+          fetch_one "https://aka.doubaocdn.com/s/yWfcy0baje" part_08
+          fetch_one "https://aka.doubaocdn.com/s/gfEOZUTreN" part_09
+          cat part_00 part_01 part_02 part_03 part_04 part_05 part_06 part_07 part_08 part_09 > payload.tgz
+          echo "e076a64eb8eb606ab4379c8333d2732416115848a28946fd5eb080b64a6e4493  payload.tgz" | sha256sum -c -
+
+      - name: Extract and commit
+        run: |
+          set -e
+          tar xzf payload.tgz
+          rm -f payload.tgz part_*
+          head -c 120 web/sw.js
+          git config user.email "ai@local"
+          git config user.name "assistant"
+          git add -A
+          git commit -m "v390 立绘专项第三十四轮：补缺74条(新增3张+复用改绑67张)，art/14890-14892" || echo "nothing to commit"
+          for i in 1 2 3 4 5; do
+            if git push origin HEAD:main; then echo "pushed"; exit 0; fi
+            git fetch origin main
+            git rebase origin/main || git rebase --abort || true
+            sleep 6
+          done
+          exit 1
