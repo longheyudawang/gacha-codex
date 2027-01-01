@@ -6,10 +6,10 @@
 
 <!-- STATE:JSON
 {
-  "version": 384,
-  "codename": "v384-art-fill-19",
-  "index_sha256_16": "239a9caf2a1072fd",
-  "art_count": 14729,
+  "version": 385,
+  "codename": "v385-art-fill-20",
+  "index_sha256_16": "fec8c2c101671f03",
+  "art_count": 14784,
   "entries": 251885,
   "curated": 49086,
   "works": 29140,
@@ -18,11 +18,35 @@
     "task": null,
     "since": null
   },
-  "updated": "2027-01-02T19:20:00+08:00"
+  "updated": "2027-01-03T03:20:00+08:00"
 }
 STATE:JSON -->
 
 ---
+
+## 〇-v385、v385 立绘专项第二十九轮（2027-01-03，冻结新增内容）
+
+- 本轮**补缺 53 图 + 纠错 2 图 = 55 张**，`art/14729–14783`，绑定 **88 条**（补缺 86 + 纠错 2）；缺图台账 missing **33,045 → 32,959**（-86）。条目/作品/curated 零变化（251,885 / 29,140 / 49,086）。
+- **本轮主攻方向（第一次系统拿下「塞尔达传说」整族）**：`https://zeldawiki.wiki/w/api.php`（NIWA 塞尔达官方 wiki，托管任天堂官方 artwork / 官方角色渲染）→ **52 张**，覆盖 9 部正作 + 2 部无双：
+  - 旷野之息：林克 `File:BotW Link Shooting Artwork.png`（2849×3591）→ art/14729；塞尔达 `File:BotW Zelda Artwork.png`（2645×2992）→ 14730；力巴尔 `File:BotW Revali Artwork.png` → 14731；乌尔波扎 `File:BotW Urbosa Artwork.png` → 14732；米法 `File:BotW Mipha Artwork 2.png` → 14733。
+  - 王国之泪：劳鲁 `File:TotK Rauru Artwork 2.png` → 14734；米涅鲁 `File:TotK Mineru Artwork.png` → 14735；希多 `File:TotK Sidon Artwork.png`（4000×2609）→ 14736。
+  - 时之笛：林克 `File:OoT Link Artwork.png`（2782×3463）→ 14737；加侬多夫 `File:OoT3D Ganondorf Artwork.png`（1300×1810）→ 14738；娜薇 `File:OoT3D Navi Artwork.png` → 14739。
+  - 黄昏公主：林克 `File:TPHD Link Artwork.png`（3650×3359）→ 14740；塞尔达 `File:TPHD Zelda Artwork.png`（1800×3028）→ 14741；米多娜 `File:TPHD Midna Artwork.png`（1679×3108）→ 14742。
+  - 御天之剑：林克 `File:SS Link Artwork.png`（3000×2984）→ 14743；塞尔达 `File:SS Zelda Artwork.png` → 14744；法伊 `File:SS Fi Artwork.png`（3200×3200）→ 14745；基拉希姆/吉拉希姆 `File:SS Ghirahim Artwork.png`（2978×4150）→ 14746。
+  - 风之杖：林克 `File:TWWHD Link Artwork.png`（3238×2761）→ 14747；塞尔达 `File:TWWHD Princess Zelda Artwork.png` → 14748。
+  - 织梦岛：林克 `File:LA Link Artwork.png` → 14749；玛琳 `File:LA Marin Artwork 3.png` → 14750；塔林 `File:LA Tarin Artwork.png` → 14751。
+  - 大地的汽笛：林克 `File:ST Link Artwork.png` → 14752；塞尔达 `File:ST Princess Zelda Artwork.png` → 14753。
+  - 缩小帽：林克 `File:TMC Link Artwork 7.png` → 14754；塞尔达 `File:TMC Princess Zelda Artwork.png` → 14755；艾泽罗 `File:TMC Ezlo Artwork.png` → 14756。
+  - 众神的三角力量：林克 `File:ALBW Link Artwork.png`（3373×3609）→ 14757；塞尔达公主 `File:ALBW Princess Zelda Artwork.png` → 14758。
+  - 梅祖拉的假面：林克 `File:MM3D Link Razor Sword Artwork.png` → 14759；骷髅小子 `File:MM3D Skull Kid Artwork.png` → 14760。
+  - 智慧的再现：塞尔达 `File:EoW Princess Zelda Render 4.png` → 14761；加侬多夫 `File:EoW Ganon Render.png` → 14762；林克 `File:EoW Link Render.png` → 14763。
+  - 塞尔达无双：林克 `File:HW Link Render.png` → 14764；塞尔达 `File:HW Zelda Polished Rapier.png` → 14765。
+  - 灾厄启示录：林克 `File:AoC Link Artwork.png` → 14766；塞尔达 `File:AoC Zelda Artwork.png` → 14767；乌尔波扎 `File:AoC Urbosa Artwork.png` → 14768。
+- **王国之心（`https://khwiki.com/w/api.php`）3 张**：索拉·KH2 `File:Sora (KHII) (Art).png`（2800×4500）→ 14769；索拉·记忆之链 `File:Sora (KH) (Art).png` → 14770；索拉·KH3 `File:Sora (KHII outfit) KHIII.png` → 14771；利库 `File:Riku (Blindfolded) KHII.png` → 14772；利克·KH3 `File:Riku KHIII.png` → 14773；凯莉 `File:Kairi (KH) (Art).png` → 14774；维恩图斯 `File:Ventus (Art) 02.png`（3258×4603）→ 14775；阿库娅 `File:Aqua (Battle) KHBBS.png` → 14776；泰拉 `File:Terra (Art) 02.png` → 14777；唐老鸭 `File:Donald Duck KHIII.png`（3904×4528）→ 14778；高飞 `File:Goofy KHIII.png` → 14779；米奇 `File:Mickey Mouse KHIII.png` → 14780；赛阿诺特 `File:Master Xehanort KHIII.png` → 14781。
+- **纠错 2 图 / 2 条**（旧图归档 `work/artfill/retired/v385/`，编号不复用不改名）：索拉 c144391 art/3344（415×645）→ **art/14782**（`File:Sora (KH) (Art).png` 903×1600）；里克 c144394 art/3345（408×600）→ **art/14783**（`File:Riku KHIII.png` 1041×1532）。1:1 目视比对图 `work/v385/sheet/cmp_00.jpg`。
+- **否证（逐条目检剔除，未入库）**：`File:OoT Princess Zelda Adult Concept Artwork.png`（三视图设定表＋英文标注，带字/多视图 → 弃）、`File:OoT Princess Zelda.png`（800×600 实为游戏内模型贴墙特写，低清带背景 → 弃）、`File:TotK Purah Artwork.png`（普尔亚与随从双人图 → 弃）、`File:ALBW Ganon Artwork.png`（兽形加侬，与「加侬多夫」人形形态不符 → 弃）、`File:HW Link Ancient Spinner Artwork.png`（幼年林克，与无双成年林克不符 → 换 `File:HW Link Render.png`）。
+- **绑定规则坑（本轮修复）**：上一轮「base 名子串匹配」仍会误绑同名前缀的无关角色（凯莉 → 凯莉·布拉德肖等 12 条、米奇 → 寄生兽米奇 9 条、玛琳 → 玛琳·黛德丽 4 条、阿库娅 → 火纹阿库娅 4 条、法伊 → 翼年代记法伊）。本轮改为「base 精确或 base（括号形式）+ fromZh 正则」双条件匹配，误绑清零（`tools/v385/art_map_v385.json` 逐条可查）。
+- 仍缺图 **32,959 条**；塞尔达族剩 普尔亚×2（仅有双人图/设定表）、希克、卡邦达、森布、露珠、达鲁尼亚、神之塔 等无合规单图；真人/名人池与电影角色池仍无通道。
 
 ## 〇-v384、v384 立绘专项第二十八轮（2027-01-02，冻结新增内容）
 
