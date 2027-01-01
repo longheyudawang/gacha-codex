@@ -1,3 +1,11 @@
+## v384 · 2027-01-02 · 立绘专项第二十八轮（冻结新增内容）
+- 立绘：**补缺 35 图 + 纠错 7 图 = 42 张**，新增 `art/14687–14728`，art 总数 **14,729**；绑定 **94 条**（补缺 84 / 纠错 10），缺图台账 missing **33,129 → 33,045**（-84）。条目/作品/curated 零变化（251,885 / 29,140 / 49,086）。
+- 新通道：① `dragon-quest.org/w/api.php`（NIWA 勇者斗恶龙 wiki，官方设定集/官方渲染）**24 张**（巴拉莫斯/特鲁尼克/玛尼亚/米蕾雅/比安卡/杨格斯/洁西卡/库库鲁/基法/玛丽贝尔/加波/梅尔文/DQ11勇者/卡缪/维罗妮卡/塞妮娅/希尔维亚/玛尔蒂娜/老罗/葛雷格/艾玛/特瑞/席德/露露）；② `metroidwiki.org/w/api.php` **7 张**（萨姆斯/雷德利/亚当/E.M.M.I./黑暗萨姆斯/母亲大脑/西拉克斯）；③ `nookipedia.com/w/api.php`（原图 `dodo.ac`）**8 张**（狸克/K.K./航平/粒狸/傅达/阿獭/法蓝琪/章丸丸）；④ `zeldawiki.wiki` + `mariowiki.com` 纠错 3 张。逐条记页面 URL + 文件名，见 `tools/v384/art_map_v384.json`。
+- 纠错 7 图 / 10 条（旧图保留在库内、编号不复用不改名）：格雷格 272×380→607×1600、K.K. 362×534→938×1600、法蓝琪 400×813→578×1170、章丸丸 279×488→1007×1600、萨利亚 300×900→573×1600、英帕 400×1100→854×1600、奇诺比奥 380×526→1178×1600。
+- 否证：东方「魂魄妖梦&西行寺幽幽子」「蕾米莉亚&芙兰朵露」人妖名鉴为双人图；`File:Mordegon rivals 1.png` 带卡牌边框；`File:DQB2 Pippa/Rollo`、`Builder's memory*.png`（截图）、`Bianca DQM4 key artwork`（像素图）不合格；`limbuscompany.com` 官方角色滑图（1920×1080 暗色 key visual）10 张全部不入库。
+- 网络面：新可用 `dragon-quest.org`/`metroidwiki.org`/`nookipedia.com`（偶发 503 重试即通）/`www.dota2.com/datafeed`（英雄立绘仅 256×144 不用）；仍不可用 Wikimedia 全系 503、`fireemblemwiki.org` 403、`wikirby.com` 403、`splatoonwiki.org` 503、`xenoserieswiki.org` 503、`archives.bulbagarden.net` 403、`liquipedia.net` 400、`heishenhua.com`（SPA 取不到 assets）、`id5.163.com/role/*` 404。
+- 测试：check_state fails=0（warns=1 锁占用）→ verify_web 双视口 LOG 0 / FAIL 0（桌面 BOOT 39.33s、手机 37.16s，ART_RESOLVED 4446 / MISS 0）→ check_bind_v384 BOUND 94 / SEEN 94 / PATH_OK 94 / LOAD_FAIL 0。
+
 ## v383 · 2027-01-02 · 立绘专项第二十七轮（冻结新增内容）
 - 立绘：补缺 **45 张**、纠错 **0 张**，新增 `art/14642–14686`，art 总数 **14,687**；缺图台账 missing **33,182 → 33,129**（-53），绑定 **53 条**条目。条目/作品/curated 零变化（251,885 / 29,140 / 49,086）。
 - 新通道：① `zeldawiki.wiki/w/api.php`（`prop=pageimages&piprop=original` → `cdn.wikimg.net` 原图）塞尔达官方渲染/插画 **23 张**；② `www.mariowiki.com/api.php`（原图在 `mario.wiki.gallery`）任天堂马力欧系列官方渲染 **22 张**。逐条记页面 URL + 文件名，见 `tools/v383/art_map_v383.json`。

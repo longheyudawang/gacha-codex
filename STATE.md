@@ -6,10 +6,10 @@
 
 <!-- STATE:JSON
 {
-  "version": 383,
-  "codename": "v383-art-fill-18",
-  "index_sha256_16": "987880a382633e53",
-  "art_count": 14687,
+  "version": 384,
+  "codename": "v384-art-fill-19",
+  "index_sha256_16": "239a9caf2a1072fd",
+  "art_count": 14729,
   "entries": 251885,
   "curated": 49086,
   "works": 29140,
@@ -18,11 +18,23 @@
     "task": null,
     "since": null
   },
-  "updated": "2027-01-02T09:20:00+08:00"
+  "updated": "2027-01-02T19:20:00+08:00"
 }
 STATE:JSON -->
 
 ---
+
+## 〇-v384、v384 立绘专项第二十八轮（2027-01-02，冻结新增内容）
+
+- 本轮**补缺 35 图 + 纠错 7 图 = 42 张**，`art/14687–14728`，绑定 **94 条**条目（补缺 84 条 + 纠错 10 条）；缺图台账 missing **33,129 → 33,045**（-84）。条目/作品/curated 零变化（251,885 / 29,140 / 49,086）。
+- **本轮破题（真人池之外的新通道，全部官方/权威站点公开主图）**：
+  - ① `https://dragon-quest.org/w/api.php`（NIWA 勇者斗恶龙 wiki，官方设定集/官方渲染）→ **24 张**：巴拉莫斯（`File:DQIII Baramos artwork.png` 806×724）、特鲁尼克（`File:Torneko.png` 1387×1500）、玛尼亚（`File:Yumiko Murakami Maya PSX artwork alternative.png`）、米蕾雅（`File:Yumiko Murakami Meena PlayStation art.png`）、比安卡（`File:Bianca Young Super Famicom.png`）、杨格斯（`File:Yangus-Press.png`）、洁西卡（`File:Jessica Albert.png`）、库库鲁（`File:Angelo.png`）、基法/玛丽贝尔/加波/梅尔文（`File:Yumiko Murakami …… alternative art.png`）、DQ11 勇者（`File:DQXI Hero.png`）、卡缪（`File:DQXI Erik render.jpg`）、维罗妮卡（`File:DQXI Veronica render.png`）、塞妮娅（`File:DQXI Serena render.jpg`）、希尔维亚（`File:DQXI Sylvando combat.jpg`）、玛尔蒂娜（`File:Jade alternate artwork 1.png`）、老罗（`File:DQXI Rab combat.jpg`）、葛雷格（`File:DQXI Hendrik.png`）、艾玛（`File:DQXI - Gemma.png`）、特瑞（`File:DQVI DS Terry.png`）、席德（`File:Malroth Switch.png`）、露露（`File:DQB2 Lulu.png`）。
+  - ② `https://metroidwiki.org/w/api.php` → **7 张**：萨姆斯（`File:Samus Aran Metroid Prime Render.png` 1413×3000）、雷德利（`File:Ridley m1 Artwork.png`）、亚当（`File:Adam Malkovich om Artwork 2.png`）、E.M.M.I.（`File:Metroid Dread E.M.M.I. Artwork.png`）、黑暗萨姆斯（`File:Dark Samus mp3 Artwork.png`）、母亲大脑（`File:SM Mother Brain Artwork.png`）、西拉克斯（`File:Sylux mp4 Artwork.png`）。
+  - ③ `https://nookipedia.com/w/api.php`（原图域 `dodo.ac`）→ **8 张**：狸克（`File:Tom Nook NH.png`）、K.K.（`File:K.K. Slider NH.png`）、航平（`File:Kapp'n GDnM Artwork.png`）、粒狸（`File:Timmy PC.png`）、傅达（`File:Blathers NL.png`）、阿獭（`File:Pascal NL.png`）、法蓝琪（`File:Francine NH.png`）、章丸丸（`File:Octavian NH 2.png`）。
+- **纠错 7 图 / 10 条**（旧图一律保留在库内、编号不复用不改名，见 `tools/v384/art_map_v384.json` 的 `retired` 段）：格雷格 c144352 272×380→art/14706（607×1600）、K.K. c150343 362×534→art/14719（938×1600）、法蓝琪 c150366 400×813→art/14724（578×1170）、章丸丸 c150367 279×488→art/14725（1007×1600）、萨利亚 c150044+c187175 300×900→art/14726（573×1600，`File:OoT Saria Artwork.png` 1017×2835）、英帕 c162024+c177253 400×1100→art/14727（854×1600，`File:SS Impa Artwork.png` 2211×4139）、奇诺比奥 c148724+c160551 380×526→art/14728（1178×1600，`File:Super Mario Galaxy Toad Artwork.png`）。
+- **否证（逐条目检剔除，未入库）**：东方 `魂魄妖梦&西行寺幽幽子（人妖名鉴）`、`蕾米莉亚&芙兰朵露（人妖名鉴）` 均为双人图；`File:Mordegon rivals 1.png` 带卡牌边框；`File:DQB2 Pippa/Rollo`、`File:Builder's memory *.png`（截图）、`File:Bianca DQM4 key artwork`（像素图）均不合格；`File:Samus Aran manga 0x.png`（漫画分镜）不用；`limbuscompany.com` 官方角色滑图（1920×1080 暗色场景 key visual，非独立立绘）10 张全部不入库；宝可梦训练家池无官方主图通道。
+- **网络面结论（本轮实测）**：可用 = `dragon-quest.org/w/api.php`（`prop=images`+`prop=imageinfo` 全通，`list=allimages&aiprefix=` 可按角色名前缀精确取官方 artwork）、`metroidwiki.org/w/api.php`（同 mariowiki/zeldawiki 结构）、`nookipedia.com/w/api.php`（原图 `dodo.ac`，偶发 503 重试即通）、`www.dota2.com/datafeed/herolist`（官方英雄列表 200，但英雄立绘仅 256×144，画质不合格不用）、`limbuscompany.com`（200 但只有 key visual）、`13sar.jp`/`ace.qq.com`/`www.stardewvalley.net` 200（SPA，未取到角色立绘）；不可用 = Wikimedia 全系仍 503、`fireemblemwiki.org` 403、`wikirby.com` 403、`splatoonwiki.org` 503、`xenoserieswiki.org` 503、`archives.bulbagarden.net` 403、`liquipedia.net` 400、`www.capcom.co.jp` 202、`www.heishenhua.com`（Vite SPA，assets 取不到）、`id5.163.com/role/*` 404。
+- 仍缺图 **33,045 条**（页面口径 33,04x）。真人/名人池与电影角色池**仍无可用通道**（Wikimedia 503 / baike 403 / imdb 202 / douban 418），本轮未破题。
 
 ## 〇-v383、v383 立绘专项第二十七轮（2027-01-02，冻结新增内容）
 
