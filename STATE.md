@@ -6,23 +6,33 @@
 
 <!-- STATE:JSON
 {
-  "version": 382,
-  "codename": "v382-art-fill-17",
-  "index_sha256_16": "6d0978451e5dd83f",
-  "art_count": 14642,
+  "version": 383,
+  "codename": "v383-art-fill-18",
+  "index_sha256_16": "987880a382633e53",
+  "art_count": 14687,
   "entries": 251885,
   "curated": 49086,
   "works": 29140,
   "lock": {
     "owner": "m_0cwrM9n0Szp",
-    "task": "v382 立绘专项：补缺+纠错",
-    "since": "2027-01-01T21:10:00+08:00"
+    "task": "v383 立绘专项：补缺（马力欧/塞尔达官方渲染）",
+    "since": "2027-01-02T07:05:00+08:00"
   },
-  "updated": "2027-01-01T22:05:00+08:00"
+  "updated": "2027-01-02T08:45:00+08:00"
 }
 STATE:JSON -->
 
 ---
+
+## 〇-v383、v383 立绘专项第二十七轮（2027-01-02，冻结新增内容）
+
+- 本轮**补缺 45 张、纠错 0 张**，`art/14642–14686`，绑定 **53 条**条目；缺图台账 missing **33,182 → 33,129**（-53）。条目/作品/curated 零变化（251,885 / 29,140 / 49,086）。
+- **新通道（本轮真正新增的路，均为作品地图 wiki 收录的官方渲染图/官方插画）**：
+  - ① `https://zeldawiki.wiki/w/api.php`（`prop=pageimages&piprop=original` 直给 `cdn.wikimg.net` 原图）→ 塞尔达传说官方渲染/官方插画 **23 张**：萨利亚、露多、达鲁尼亚、劳鲁、力巴尔、乌尔波扎、艾泽罗、古夫、英帕、希克、米多娜、盖侬多夫、泰特拉、扎特、加侬、托力、骷髅小子、风鱼、安洁、伯恩、柯尔、法伊（`File:SS Fi Artwork.png` 3200×3200）、玛琳（`File:LA Marin Artwork 3.png` 1000×1356）。
+  - ② `https://www.mariowiki.com/api.php`（同上，原图在 `mario.wiki.gallery`）→ 任天堂超级马力欧系列官方渲染 **22 张**：马里奥、凯皮、罗洁塔、提亚拉、哈瑞特、卢玛、害羞幽灵、森喜刚、瓦力欧、诺库龟、保琳、路易吉、奇诺比奥、纳比特、玛罗、吉诺、栗宝宝（`File:NSMBU Goomba Artwork.png` 1471×1825）、奥莉维亚、奥利王、维维安、巴雷尔（`File:PMTTYD Bobbery Artwork.png` 2255×1892）、诺可太郎。
+- **否证（逐条目检剔除，未入库）**：塞尔达 `Mineru`（灵体+多项构造手臂同框）、`File:SS Ghirahim Artwork` 取自游戏截图带对话框与台词 → 拒；`File:Nintendo Today! OoTNS2 Navi Collectible Card Icon`（卡牌边框+编号+logo）、`File:LA Marin Artwork 4`（盒绘含 logo）、`Paper Mario`（盒绘群像+logo）、`File:LANS Release Day Artwork`（群像）→ 拒；`Fi`/`Navi`/`Goomba`/`Bobbery` 的低清词条主图（180×530 / 322×433 / 252×309 / 225×205）改取同名高分辨率官方 artwork 后再入库。
+- **网络面结论（可复用）**：可用 = `zeldawiki.wiki/w/api.php`、`www.mariowiki.com/api.php`（均 `prop=pageimages`/`prop=images`+`prop=imageinfo` 全通，原图 CDN 直连 200）、`assets.pokemon.com`（官方图鉴 PNG 200，但宝可梦池缺图全是训练家、不可用）、`ak.hypergryph.com`（首页 200）；不可用（本轮复测）= `www.monsterhunter.com` 403、`www.streetfighter.com/6` 403、`prts.wiki/api.php` 403、Wikimedia 全系（`commons.wikimedia.org/w/api.php`、`upload.wikimedia.org`、`en.wikipedia.org/api/rest_v1`）仍 503。
+- 仍缺图 **33,129 条**（页面口径 33,127）。真人/名人池（日本名人 83、欧美流行音乐新声 76、欧洲足坛名将 70、韩国名人 58、欧美电影名人 57、中国书画名家 56…）与电影角色池**仍无任何可用通道**（Wikimedia 503 / baike 403 / imdb 202 / douban 418），本轮未破题。
 
 ## 〇-v382、v382 立绘专项第二十六轮（2027-01-01，冻结新增内容）
 

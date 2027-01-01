@@ -1,3 +1,10 @@
+## v383 · 2027-01-02 · 立绘专项第二十七轮（冻结新增内容）
+- 立绘：补缺 **45 张**、纠错 **0 张**，新增 `art/14642–14686`，art 总数 **14,687**；缺图台账 missing **33,182 → 33,129**（-53），绑定 **53 条**条目。条目/作品/curated 零变化（251,885 / 29,140 / 49,086）。
+- 新通道：① `zeldawiki.wiki/w/api.php`（`prop=pageimages&piprop=original` → `cdn.wikimg.net` 原图）塞尔达官方渲染/插画 **23 张**；② `www.mariowiki.com/api.php`（原图在 `mario.wiki.gallery`）任天堂马力欧系列官方渲染 **22 张**。逐条记页面 URL + 文件名，见 `tools/v383/art_map_v383.json`。
+- 否证：塞尔达 Mineru（灵体+构造手臂同框）、Ghirahim（游戏截图带对话框台词）、Navi 集换式卡牌（边框+编号+logo）、Marin 盒绘（logo）、Paper Mario 盒绘（群像+logo）→ 拒；Fi/Navi/Goomba/Bobbery 低清主图改取同名高分辨率官方 artwork 后再入库。
+- 网络面：新可用 `zeldawiki.wiki`/`www.mariowiki.com`/`assets.pokemon.com`/`ak.hypergryph.com`；仍不可用 `monsterhunter.com` 403、`streetfighter.com/6` 403、`prts.wiki` 403、Wikimedia 全系 503。
+- 发布：v382 已于本轮开头补推成功（远端 main `5868e46f`，13 分片在 runner 侧全部一次下载成功并 sha256 校验通过），线上从 v381 切至 v382；v383 随后推送。
+
 ## v382 · 2027-01-01 · 立绘专项第二十六轮（冻结新增内容）
 - 立绘：补缺 **46 张** + 纠错 **1 张** = **47 张**，新增 `art/14595–14641`，art 总数 14,642；缺图台账 missing **33,270 → 33,182**（-88），绑定 **91 条**条目。条目/作品/curated 零变化（251,885 / 29,140 / 49,086）。
 - 通道突破（全部官方站直出原图）：① `anime-dandadan.com` 角色页 `char/visual/<slug>.png` 1180×1850 RGBA 透明底官方立绘 → 9 张；② `bg3.wiki` API 原图（博德之门3 官方美术/角色创建肖像）→ 12 张；③ `zeldawiki.wiki` API 官方渲染 → 10 张；④ `thwiki.cc` 东方人妖名鉴（ZUN 官方设定集）→ 9 张；⑤ `one-piece.com/character/<slug>/index.html` 官方角色页 `img.jpg`（**需 Referer 头，否则 403**）→ 7 张 + 纠错索隆 1 张。
