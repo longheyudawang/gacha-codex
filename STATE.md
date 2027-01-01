@@ -6,10 +6,10 @@
 
 <!-- STATE:JSON
 {
-  "version": 389,
-  "codename": "v389-art-moegirl-batch",
-  "index_sha256_16": "bd7d9552d5896d00",
-  "art_count": 14890,
+  "version": 388,
+  "codename": "v388-art-idv-yys-fix",
+  "index_sha256_16": "29a2f032386d61c1",
+  "art_count": 14873,
   "entries": 251885,
   "curated": 49086,
   "works": 29140,
@@ -18,21 +18,9 @@
     "task": null,
     "since": null
   },
-  "updated": "2027-01-02T05:05:00+08:00"
+  "updated": "2027-01-02T02:40:00+08:00"
 }
 STATE:JSON -->
-
-## 〇-v389、v389 立绘专项第三十三轮（2027-01-02，冻结新增内容）
-
-- 本轮**补缺 114 张（新增文件 17 张 + 复用库内同图改绑 97 张）**，绑定 **357 条**缺图条目；`art/14873–14889`（17 张），art 总数 **14,873 → 14,890**；缺图台账 missing **32,851 → 32,494**（-357）。条目/作品/curated 零变化（251,885 / 29,140 / 49,086）。
-- **通道（本轮实测）**：`zh.moegirl.org.cn/api.php` 恢复可用，但 `list=search` / `list=prefixsearch` / `action=opensearch` 一律 `action-notallowed`，**只剩 `action=query&titles=<精确标题>&prop=pageimages&piprop=original`** 可用 → 改为「按缺图条目的精确名批量取主图」。三批 harvest（前 600 高频名、第 600–3600 名、836 个重点作品名）共命中 449 张候选，下载 446 张（`work/v389/dl*/`，原文件全部保留）。
-- **全系不可用（本轮实测）**：`xenoserieswiki`/`splatoonwiki`/`commons.wikimedia`/`upload.wikimedia`/`en·zh.wikipedia`/`bulbapedia`/`wikirby`/`fireemblemwiki`/`ffxiv.consolegameswiki`（503 或 Cloudflare 403）、`warswiki.org`（503）、`baike.baidu.com`（403）；可用但本轮**未采**：mariowiki/zeldawiki/ssbwiki/metroidwiki/khwiki/nookipedia/strategywiki/bg3/dragon-quest/pikminwiki（200）。
-- **逐张目检**：12 格接触表 38 页（`work/v389/sheet/ sheet2/ sheet3/`）+ 2×N 放大复核 9 组（`zoom1..9.jpg`、`cropcheck*.jpg`、`dupcheck*.jpg`、`final17.jpg`）。**否证 12 张**：黄前久美子、高坂丽奈（黑板上手写人名）、凯尔希（官方图上极小小字）、东野圭吾（胸前受赏红绸日文）、普尔亚（同一图并列大+Q 版两个身位）、优妮（泳装插画右下版权小字）、梵（左下 Baidu 百科水印 + 右下镜像 FINAL FANTASY 字）、张震（车内自拍微博水印）、卡缪·维丹（推特画师签名 @okane_y_y）、尾田荣一郎（323px 偏小低清）、阿尔萨斯·米奈希尔（魔兽官方从未出版此萌化画风，疑似同人）、朵莉欧（角色名手写签名 + EDGERUNNERS logo 横压面部无法裁净）。
-- **重要发现：97 张候选与库内已有立绘是同一张图**（32×32 归一化像素差 <0.12，其中 87 张 <0.02）。处理方式改为**改绑已入库编号**（如碧昂丝 → art/11959、周杰伦 → art/11943、蕾雅 → art/12719），**不再重复落盘**，因此本轮只新增 17 个文件、index.html 仅 +7.6 KB（57,000,073 → 57,077,627 B），首屏体积基本不涨。比对图见 `work/v389/dupcheck.jpg`、`dupcheck2.jpg`。
-- **新增 17 张文件（art/14873–14889）**：桐生一马（如龙0，裁掉底部 YAKUZA 标）、卡美拉（火焰纹章if）、菲尔迪南特/杜笃/莉丝缇亚/玛莉安奴/康丝坦洁（风花雪月官方立绘）、萨菲罗斯（FF7R，左切 14.5% 去竖排 SEPHIROTH、下拉至 72% 去 FINAL FANTASY VII REMAKE logo）、大卫·马丁内斯/法拉第（赛博朋克 边缘行者官方主视觉，切掉底部 CYBERPUNK EDGERUNNERS/NETFLIX 条）、莱恩（异度神剑 决定版）、艾米尔（尼尔 人工生命）、A2（尼尔 机械纪元）、火炮兰（剑灵）、马里奥·奥迪托雷（刺客信条2）、中岛美雪、查莉娅（守望先锋2，切掉底部 OVERWATCH logo）。
-- **绑定纠偏**：蕾雅只绑火焰纹章那条（c163343），**不绑伊苏：起源的蕾雅**（c175147，两个作品同名不同人）；韩立只绑真人剧《凡人风起天南》（c169225），不绑动画《人界篇》；布鲁斯·韦恩只绑《蝙蝠侠：元年》《黑暗骑士归来》两条漫画条目，不绑真人电影/剧集条目。
-- **未达本轮 40 张定额？已达标**：按「入库立绘张数」计 114 张（17 新 + 97 复用）。真实新增磁盘文件只有 17 张，差额由「同图改绑」承担，已在正文如实说明。
-- 未推送改动：本轮提交后随发布同步。
 
 ## 〇-v388、v388 立绘专项第三十二轮（2027-01-02，冻结新增内容）
 
