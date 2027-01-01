@@ -14,11 +14,11 @@
   "curated": 49086,
   "works": 29140,
   "lock": {
-    "owner": "m_0cwrM9n0Szp",
-    "task": "v383 立绘专项：补缺（马力欧/塞尔达官方渲染）",
-    "since": "2027-01-02T07:05:00+08:00"
+    "owner": null,
+    "task": null,
+    "since": null
   },
-  "updated": "2027-01-02T08:45:00+08:00"
+  "updated": "2027-01-02T09:20:00+08:00"
 }
 STATE:JSON -->
 
