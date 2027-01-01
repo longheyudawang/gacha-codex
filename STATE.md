@@ -6,23 +6,37 @@
 
 <!-- STATE:JSON
 {
-  "version": 381,
-  "codename": "v381-art-fill-16",
-  "index_sha256_16": "532bd900c0cd5bbb",
-  "art_count": 14595,
+  "version": 382,
+  "codename": "v382-art-fill-17",
+  "index_sha256_16": "6d0978451e5dd83f",
+  "art_count": 14642,
   "entries": 251885,
   "curated": 49086,
   "works": 29140,
   "lock": {
-    "owner": null,
-    "task": null,
-    "since": null
+    "owner": "m_0cwrM9n0Szp",
+    "task": "v382 立绘专项：补缺+纠错",
+    "since": "2027-01-01T21:10:00+08:00"
   },
-  "updated": "2027-01-01T19:40:00+08:00"
+  "updated": "2027-01-01T22:05:00+08:00"
 }
 STATE:JSON -->
 
 ---
+
+## 〇-v382、v382 立绘专项第二十六轮（2027-01-01，冻结新增内容）
+
+- 本轮**补缺 46 张 + 纠错 1 张 = 47 张**，`art/14595–14641`，绑定 **91 条**条目；缺图台账 missing **33,270 → 33,182**（-88）。条目/作品/curated 三项与 v381 完全一致（251,885 / 29,140 / 49,086），本轮零新增内容。
+- **通道突破（本轮真正新增的路，全部为官方站直出原图，非 AI、非二创、非玩家截图）**：
+  - ① 官方动画站：`https://anime-dandadan.com/character/` 的 `themes/dandadan-portal-theme/assets/images/char/visual/<slug>.png`，全部 1180×1850 RGBA 透明底官方角色立绘 → 采 9 张（绫濑桃/高仓健/厄卡伦变身/绫濑星子/爱罗/寺仁/坂田金太/高速婆婆/芭莫拉）。
+  - ② `bg3.wiki/w/api.php`（MediaWiki API 直给原图 URL）→ 博德之门3 官方美术/角色创建肖像 12 张（盖尔/卡拉克/威尔/阿斯代伦/明斯克/奥林/凯瑟里克/阿尔菲拉/瓦罗/邪念/影心）。
+  - ③ `zeldawiki.wiki/w/api.php` → 塞尔达传说官方渲染 10 张（希多/帕雅/加侬多夫/普尔亚/米多娜/狼林克/米法/图林/可盖大人/盖侬）。
+  - ④ `thwiki.cc/api.php` 东方人妖名鉴（ZUN 官方设定集）→ 9 张（琪露诺/东风谷早苗/十六夜咲夜/雾雨魔理沙/博丽灵梦/红美铃/帕秋莉/藤原妹红/射命丸文）。
+  - ⑤ `https://one-piece.com/character/<slug>/index.html` 官方角色页 `o/assets/images/anime/character/data/<slug>/img.jpg`（**必须带 `Referer` 头，否则 403**）→ 7 张（妮可·罗宾/弗兰奇/萨博/库赞/加洛特/锦卫门/贝拉米）+ 纠错 1 张（索隆）。
+- **纠错**：`art/14641.webp` 罗罗诺亚·索隆 1200×998 官方主图，替换原 `art/11293.webp`（242×499 低清），绑定 c152859/c155903/c160578；旧图复制归档 `work/artfill/retired/v382/11293.webp`（原文件仍在库内未删，编号不复用不改名）。
+- 否证记录：`tools/v382/audit_v382.json`。biligame 20 个 wiki 的 `list=allimages` 共 35,204 个文件名，按缺图角色名匹配 69 条命中，逐格目检全为活动贺图/三视图/群像 → 本轮 0 张入库；官方站剔除项——胆大党 jashi（双主体）、reiko（中文名对应不确定）、naki/flatwoods/acrobatic-silky（缺图池无对应条目）、四个变身形态（无对应条目）；bg3 `Shadowheart-artbook-concept2`（8 格预设拼图）、`Lae'zel-artbook-concept1`（多套造型设定表）；东方「蕾米莉亚&芙兰朵露」双人图、「魂魄妖梦/西行寺幽幽子」同一张双人图，均不可单人使用。
+- **网络面结论（可复用）**：可用 = raw.githubusercontent/api.github.com、zh.moegirl（仅 `prop=images`/`prop=pageimages`）、wiki.biligame（`list=allimages` 可用）、thwiki、zeldawiki、bg3.wiki、gfwiki、stardewvalleywiki、mariowiki、dota2 datafeed；不可用 = wiki.gg 全家族（403 CF）、fandom/wikia（503）、bulbapedia（403）、huijiwiki（403）、prts（403）、Wikimedia 全系含 api.wikimedia（503）、baike.baidu（403，但 bkimg CDN 200）、imdb（202 挑战）、asianwiki/mydramalist（403）、douban CDN（418）、pixiv（503）。
+- 仍缺图 **33,182 条**（页面口径 33,127）。真人/名人池与电影角色池本轮**仍无任何可用通道**（Wikimedia 503 / baike 403 / imdb 202 / douban 418），尚未破题。
 
 ## 〇-v381、v381 立绘专项第二十五轮（2027-01-01，冻结新增内容）
 

@@ -1,3 +1,10 @@
+## v382 · 2027-01-01 · 立绘专项第二十六轮（冻结新增内容）
+- 立绘：补缺 **46 张** + 纠错 **1 张** = **47 张**，新增 `art/14595–14641`，art 总数 14,642；缺图台账 missing **33,270 → 33,182**（-88），绑定 **91 条**条目。条目/作品/curated 零变化（251,885 / 29,140 / 49,086）。
+- 通道突破（全部官方站直出原图）：① `anime-dandadan.com` 角色页 `char/visual/<slug>.png` 1180×1850 RGBA 透明底官方立绘 → 9 张；② `bg3.wiki` API 原图（博德之门3 官方美术/角色创建肖像）→ 12 张；③ `zeldawiki.wiki` API 官方渲染 → 10 张；④ `thwiki.cc` 东方人妖名鉴（ZUN 官方设定集）→ 9 张；⑤ `one-piece.com/character/<slug>/index.html` 官方角色页 `img.jpg`（**需 Referer 头，否则 403**）→ 7 张 + 纠错索隆 1 张。
+- 纠错：索隆 `art/14641`（1200×998 官方主图）替换 `art/11293`（242×499），绑 c152859/c155903/c160578，旧图归档 `work/artfill/retired/v382/11293.webp`。
+- 否证：`tools/v382/audit_v382.json`。biligame 20 wiki `list=allimages` 35,204 文件名 → 69 命中全为活动贺图/三视图/群像 → 0 入库；dandadan jashi（双主体）/reiko（名不对应）/naki/flatwoods/acrobatic-silky（无对应条目）/四个变身形态（无条目）；bg3 Shadowheart 8 格预设拼图、Lae'zel 多造型设定表；东方蕾米莉亚&芙兰朵露双人图、魂魄妖梦/西行寺幽幽子双人图。
+- 校验：`check_state.py` fails=0（warns=1 仅锁占用）；`verify_web.py` 双视口 LOG 0 / FAIL 0（数字见下）；`tools/v382/check_bind_v382.py` BOUND 91/91、PATH_OK 91/91、新图 47/47 加载、0 console error；线上 `verify_live.py` 见本轮汇报。
+
 ## v381 · 2027-01-01 · 立绘专项第二十五轮（冻结新增内容）
 - 立绘：补缺 **40 张**、纠错入库 **0 张**，新增 `art/14555–14594`，art 总数 14,595；缺图台账 missing **33,310 → 33,270**（-40）。
 - 通道切换：① 萌娘百科 `prop=images` 全库枚举（33,237 名 / 665 chunk / 8 线程 → 1,392 页 → 1,516 张候选 → 10+3 张接触表目检 → 入选 35 张）；② bilibili wiki `prop=images`+`prop=imageinfo` 未封，直接给 `patchwiki.biligame.com` 原图与尺寸（1,217 slug → 229 可用 → 与缺图交集 43 部/228 条 → 39 候选 → 合格 5 张）。

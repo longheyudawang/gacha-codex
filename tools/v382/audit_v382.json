@@ -1,0 +1,87 @@
+{
+ "round": "v382",
+ "date": "2027-01-01",
+ "accepted_images": 47,
+ "accepted_fill": 46,
+ "accepted_fix": 1,
+ "bindings": 91,
+ "channels": {
+  "official-anime-site（anime-dandadan.com/character/）": 9,
+  "bg3-wiki-official（bg3.wiki 官方游戏渲染/角色创建肖像）": 12,
+  "zeldawiki-official（zeldawiki.wiki 官方渲染）": 10,
+  "thwiki-official-artbook（thwiki.cc 东方人妖名鉴 ZUN 官方设定集）": 9,
+  "onepiece-official（one-piece.com/character/ 官方角色页主图）": 7
+ },
+ "rejected": [
+  {
+   "item": "胆大党 aira_changed / jiji_changed / turbo-granny_changed / vamola_changed",
+   "reason": "形态图无对应条目，绑不上（不硬凑）",
+   "count": 4
+  },
+  {
+   "item": "胆大党 reiko（玲子）",
+   "reason": "中文名与词条（妙子/玲子）对应关系不确定，宁缺勿错",
+   "count": 1
+  },
+  {
+   "item": "胆大党 naki（奈基）",
+   "reason": "缺图池中无对应条目",
+   "count": 1
+  },
+  {
+   "item": "胆大党 jashi（邪视）",
+   "reason": "画面为两个主体（大小两形态同框）",
+   "count": 1
+  },
+  {
+   "item": "胆大党 flatwoods-monster / acrobatic-silky",
+   "reason": "缺图池中无对应条目",
+   "count": 2
+  },
+  {
+   "item": "bg3 Shadowheart-artbook-concept2.png",
+   "reason": "8 格人物创建预设拼图（多视点）",
+   "count": 1
+  },
+  {
+   "item": "bg3 Lae'zel-artbook-concept1.png",
+   "reason": "多套造型并排设定表（多视点）",
+   "count": 1
+  },
+  {
+   "item": "bg3 Lae'zel-character-creator.png",
+   "reason": "莱埃泽尔已有立绘，缺图池无对应条目",
+   "count": 1
+  },
+  {
+   "item": "东方 蕾米莉亚·斯卡蕾特（人妖名鉴）",
+   "reason": "文件名标注「蕾米莉亚&芙兰朵露」，实际画面为双人图",
+   "count": 1
+  },
+  {
+   "item": "东方 魂魄妖梦 / 西行寺幽幽子（人妖名鉴）",
+   "reason": "同一张「妖梦&幽幽子」双人图，无法单人使用",
+   "count": 1
+  },
+  {
+   "item": "海贼王 各角色 0X*.jpg 动画截图",
+   "reason": "官方动画画面但带背景/群像构图，本机没有片源时间戳可回溯，改用角色页主图",
+   "count": 7
+  },
+  {
+   "item": "海贼王 sabo_02/sabo_03/bellamy_02 等",
+   "reason": "官方站返回 503/404，取不到原图",
+   "count": 3
+  },
+  {
+   "item": "biligame 第五人格/赛博朋克2077 等 allimages 命中 69 个文件名",
+   "reason": "多为「国际服XXX」活动贺图（多角色+装饰边框）、三视图时装稿，非单人干净立绘",
+   "count": 69
+  }
+ ],
+ "notes": [
+  "本轮新增通道：官方动画站角色页（anime-dandadan.com）、official-wiki 家族（bg3.wiki / zeldawiki.wiki / thwiki.cc，均在 prefetch 阶段验证 200 且未封）、one-piece.com 官方角色页（需带 Referer 取 img.jpg，否则 403）。",
+  "不可用：wiki.gg 家族（api.php 403 Cloudflare）、fandom/wikia（503）、bulbapedia（403 cloudflare）、huijiwiki（403）、prts.wiki（403）、mydramalist/asianwiki/imdb（403/202 challenge）、doubanio 图片 CDN（418）。",
+  "PIL 处理规则沿用：P/LA/RGBA 先 convert('RGBA') 再按 alpha 合成白底，避免调色板透明图出现彩色条纹/黑块。"
+ ]
+}
