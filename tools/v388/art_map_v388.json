@@ -1,0 +1,422 @@
+{
+ "version": 388,
+ "num0": 14855,
+ "count": 18,
+ "fill": 32,
+ "items": [
+  {
+   "num": 14855,
+   "name": "使徒",
+   "file": "art/14855.webp",
+   "file_src": "“使徒”立绘.png",
+   "sub": "dwrg",
+   "url": "https://patchwiki.biligame.com/images/dwrg/7/70/a4fvpf7aqz3szcvxlmrqh8i4u3op6ek.png"
+  },
+  {
+   "num": 14856,
+   "name": "园丁",
+   "file": "art/14856.webp",
+   "file_src": "园丁立绘.png",
+   "sub": "dwrg",
+   "url": "https://patchwiki.biligame.com/images/dwrg/7/76/sa81sximslip5qe5kgtm8wc63qp6ord.png"
+  },
+  {
+   "num": 14857,
+   "name": "杰克",
+   "file": "art/14857.webp",
+   "file_src": "“杰克”立绘.png",
+   "sub": "dwrg",
+   "url": "https://patchwiki.biligame.com/images/dwrg/1/18/rhupjraz91iyusrjzjykfmogduwusbn.png"
+  },
+  {
+   "num": 14858,
+   "name": "慈善家",
+   "file": "art/14858.webp",
+   "file_src": "“慈善家”立绘.png",
+   "sub": "dwrg",
+   "url": "https://patchwiki.biligame.com/images/dwrg/b/b8/4tx5be04i2pkhu5uiasjl1fexbrp5bm.png"
+  },
+  {
+   "num": 14859,
+   "name": "咒术师",
+   "file": "art/14859.webp",
+   "file_src": "咒术师立绘.png",
+   "sub": "dwrg",
+   "url": "https://patchwiki.biligame.com/images/dwrg/1/13/fb2g3tuhcf708oanici8foorir9on1a.png"
+  },
+  {
+   "num": 14860,
+   "name": "昆虫学者",
+   "file": "art/14860.webp",
+   "file_src": "昆虫学者立绘.png",
+   "sub": "dwrg",
+   "url": "https://patchwiki.biligame.com/images/dwrg/4/4d/s17zutgciax1vkn5sl3ropcq4w8wbi5.png"
+  },
+  {
+   "num": 14861,
+   "name": "击球手",
+   "file": "art/14861.webp",
+   "file_src": "击球手立绘.png",
+   "sub": "dwrg",
+   "url": "https://patchwiki.biligame.com/images/dwrg/2/22/a5a8lcwixoawtucxf2sorw94pqxvd6b.png"
+  },
+  {
+   "num": 14862,
+   "name": "黄衣之主",
+   "file": "art/14862.webp",
+   "file_src": "黄衣之主立绘.png",
+   "sub": "dwrg",
+   "url": "https://patchwiki.biligame.com/images/dwrg/1/17/br75pqkgw7h529bq5tysvrf34dbfzk6.png"
+  },
+  {
+   "num": 14863,
+   "name": "梦之女巫",
+   "file": "art/14863.webp",
+   "file_src": "梦之女巫立绘.png",
+   "sub": "dwrg",
+   "url": "https://patchwiki.biligame.com/images/dwrg/f/fe/kzk6rfqxc5kvedt02866ikijd8eb3xu.png"
+  },
+  {
+   "num": 14864,
+   "name": "疯眼",
+   "file": "art/14864.webp",
+   "file_src": "疯眼立绘.png",
+   "sub": "dwrg",
+   "url": "https://patchwiki.biligame.com/images/dwrg/2/21/o8bqx3xw31mz7q4k35ak1wvfirqghal.png"
+  },
+  {
+   "num": 14865,
+   "name": "红夫人",
+   "file": "art/14865.webp",
+   "file_src": "红夫人立绘.png",
+   "sub": "dwrg",
+   "url": "https://patchwiki.biligame.com/images/dwrg/a/a8/tr1llcmy2cm3mocq7akblcj22kuvvkl.png"
+  },
+  {
+   "num": 14866,
+   "name": "心理学家",
+   "file": "art/14866.webp",
+   "file_src": "“心理学家”立绘.png",
+   "sub": "dwrg",
+   "url": "https://patchwiki.biligame.com/images/dwrg/7/72/dy7mj7ospsk39cydxi32qsmleal9h04.png"
+  },
+  {
+   "num": 14867,
+   "name": "律师",
+   "file": "art/14867.webp",
+   "file_src": "律师立绘.png",
+   "sub": "dwrg",
+   "url": "https://patchwiki.biligame.com/images/dwrg/7/71/srz5pkkol0wqpec93qimc05efy7g94z.png"
+  },
+  {
+   "num": 14868,
+   "name": "调香师",
+   "file": "art/14868.webp",
+   "file_src": "调香师立绘.png",
+   "sub": "dwrg",
+   "url": "https://patchwiki.biligame.com/images/dwrg/a/a9/16adtlji229g5lryk09gjpq6ahs2zz0.png"
+  },
+  {
+   "num": 14869,
+   "name": "酒吞童子",
+   "file": "art/14869.webp",
+   "file_src": "酒吞童子 觉醒前.png",
+   "sub": "yys",
+   "url": "https://patchwiki.biligame.com/images/yys/9/91/5xj5iyh5ce5ilmm6qj2jk2y4nmtsg1i.png"
+  },
+  {
+   "num": 14870,
+   "name": "茨木童子",
+   "file": "art/14870.webp",
+   "file_src": "茨木童子 觉醒前.png",
+   "sub": "yys",
+   "url": "https://patchwiki.biligame.com/images/yys/e/ed/fe2zux11no91ckjoocen5fpb6nkg4u7.png"
+  },
+  {
+   "num": 14871,
+   "name": "妖刀姬",
+   "file": "art/14871.webp",
+   "file_src": "妖刀姬 觉醒前.png",
+   "sub": "yys",
+   "url": "https://patchwiki.biligame.com/images/yys/e/ed/qml4orib90ht7b497rkjcfkcvvvr8vp.png"
+  },
+  {
+   "num": 14872,
+   "name": "亢金龙",
+   "file": "art/14872.webp",
+   "file_src": "亢金龙（原画）.jpg",
+   "sub": "wukong",
+   "url": "https://patchwiki.biligame.com/images/wukong/3/38/38e5vp3qpby6dlab6iw9746bpddtcri.jpg"
+  }
+ ],
+ "bind": [
+  {
+   "id": "c176516",
+   "name": "使徒",
+   "art": "art/14855.webp",
+   "kind": "fill",
+   "src": "wiki.biligame.com/dwrg · “使徒”立绘.png · https://patchwiki.biligame.com/images/dwrg/7/70/a4fvpf7aqz3szcvxlmrqh8i4u3op6ek.png"
+  },
+  {
+   "id": "c178423",
+   "name": "酒吞童子（百闻牌）",
+   "art": "art/14869.webp",
+   "kind": "fill",
+   "src": "wiki.biligame.com/yys · 酒吞童子 觉醒前.png · https://patchwiki.biligame.com/images/yys/9/91/5xj5iyh5ce5ilmm6qj2jk2y4nmtsg1i.png"
+  },
+  {
+   "id": "c178424",
+   "name": "茨木童子（百闻牌）",
+   "art": "art/14870.webp",
+   "kind": "fill",
+   "src": "wiki.biligame.com/yys · 茨木童子 觉醒前.png · https://patchwiki.biligame.com/images/yys/e/ed/fe2zux11no91ckjoocen5fpb6nkg4u7.png"
+  },
+  {
+   "id": "c178425",
+   "name": "妖刀姬（百闻牌）",
+   "art": "art/14871.webp",
+   "kind": "fill",
+   "src": "wiki.biligame.com/yys · 妖刀姬 觉醒前.png · https://patchwiki.biligame.com/images/yys/e/ed/qml4orib90ht7b497rkjcfkcvvvr8vp.png"
+  },
+  {
+   "id": "c153283",
+   "name": "亢金龙",
+   "art": "art/14872.webp",
+   "kind": "fill",
+   "src": "wiki.biligame.com/wukong · 亢金龙（原画）.jpg · https://patchwiki.biligame.com/images/wukong/3/38/38e5vp3qpby6dlab6iw9746bpddtcri.jpg"
+  },
+  {
+   "id": "c161744",
+   "name": "亢金龙 · 黑神话：悟空",
+   "art": "art/14872.webp",
+   "kind": "fill",
+   "src": "wiki.biligame.com/wukong · 亢金龙（原画）.jpg · https://patchwiki.biligame.com/images/wukong/3/38/38e5vp3qpby6dlab6iw9746bpddtcri.jpg"
+  },
+  {
+   "id": "c162437",
+   "name": "亢金龙（黑神话：悟空）",
+   "art": "art/14872.webp",
+   "kind": "fill",
+   "src": "wiki.biligame.com/wukong · 亢金龙（原画）.jpg · https://patchwiki.biligame.com/images/wukong/3/38/38e5vp3qpby6dlab6iw9746bpddtcri.jpg"
+  },
+  {
+   "id": "c165447",
+   "name": "亢金龙 · 黑神话：悟空Ⅱ",
+   "art": "art/14872.webp",
+   "kind": "fill",
+   "src": "wiki.biligame.com/wukong · 亢金龙（原画）.jpg · https://patchwiki.biligame.com/images/wukong/3/38/38e5vp3qpby6dlab6iw9746bpddtcri.jpg"
+  },
+  {
+   "id": "c143618",
+   "name": "园丁",
+   "art": "art/14856.webp",
+   "kind": "fix",
+   "replaces": "art/13734.webp",
+   "src": "wiki.biligame.com/dwrg · 园丁立绘.png · https://patchwiki.biligame.com/images/dwrg/7/76/sa81sximslip5qe5kgtm8wc63qp6ord.png"
+  },
+  {
+   "id": "c152325",
+   "name": "艾玛·伍兹",
+   "art": "art/14856.webp",
+   "kind": "fix",
+   "replaces": "art/13734.webp",
+   "src": "wiki.biligame.com/dwrg · 园丁立绘.png · https://patchwiki.biligame.com/images/dwrg/7/76/sa81sximslip5qe5kgtm8wc63qp6ord.png"
+  },
+  {
+   "id": "c164793",
+   "name": "园丁 · 第五人格",
+   "art": "art/14856.webp",
+   "kind": "fix",
+   "replaces": "art/13734.webp",
+   "src": "wiki.biligame.com/dwrg · 园丁立绘.png · https://patchwiki.biligame.com/images/dwrg/7/76/sa81sximslip5qe5kgtm8wc63qp6ord.png"
+  },
+  {
+   "id": "c176190",
+   "name": "艾玛·伍兹（第五人格）",
+   "art": "art/14856.webp",
+   "kind": "fix",
+   "replaces": "art/13734.webp",
+   "src": "wiki.biligame.com/dwrg · 园丁立绘.png · https://patchwiki.biligame.com/images/dwrg/7/76/sa81sximslip5qe5kgtm8wc63qp6ord.png"
+  },
+  {
+   "id": "c188927",
+   "name": "园丁（v346）",
+   "art": "art/14856.webp",
+   "kind": "fix",
+   "replaces": "art/13734.webp",
+   "src": "wiki.biligame.com/dwrg · 园丁立绘.png · https://patchwiki.biligame.com/images/dwrg/7/76/sa81sximslip5qe5kgtm8wc63qp6ord.png"
+  },
+  {
+   "id": "c189668",
+   "name": "园丁（五人格）",
+   "art": "art/14856.webp",
+   "kind": "fix",
+   "replaces": "art/13734.webp",
+   "src": "wiki.biligame.com/dwrg · 园丁立绘.png · https://patchwiki.biligame.com/images/dwrg/7/76/sa81sximslip5qe5kgtm8wc63qp6ord.png"
+  },
+  {
+   "id": "c143619",
+   "name": "杰克",
+   "art": "art/14857.webp",
+   "kind": "fix",
+   "replaces": "art/13898.webp",
+   "src": "wiki.biligame.com/dwrg · “杰克”立绘.png · https://patchwiki.biligame.com/images/dwrg/1/18/rhupjraz91iyusrjzjykfmogduwusbn.png"
+  },
+  {
+   "id": "c164794",
+   "name": "杰克 · 第五人格",
+   "art": "art/14857.webp",
+   "kind": "fix",
+   "replaces": "art/13898.webp",
+   "src": "wiki.biligame.com/dwrg · “杰克”立绘.png · https://patchwiki.biligame.com/images/dwrg/1/18/rhupjraz91iyusrjzjykfmogduwusbn.png"
+  },
+  {
+   "id": "c176191",
+   "name": "杰克（第五人格）",
+   "art": "art/14857.webp",
+   "kind": "fix",
+   "replaces": "art/13898.webp",
+   "src": "wiki.biligame.com/dwrg · “杰克”立绘.png · https://patchwiki.biligame.com/images/dwrg/1/18/rhupjraz91iyusrjzjykfmogduwusbn.png"
+  },
+  {
+   "id": "c188928",
+   "name": "杰克（v346）",
+   "art": "art/14857.webp",
+   "kind": "fix",
+   "replaces": "art/13898.webp",
+   "src": "wiki.biligame.com/dwrg · “杰克”立绘.png · https://patchwiki.biligame.com/images/dwrg/1/18/rhupjraz91iyusrjzjykfmogduwusbn.png"
+  },
+  {
+   "id": "c189670",
+   "name": "杰克（五人格）",
+   "art": "art/14857.webp",
+   "kind": "fix",
+   "replaces": "art/13898.webp",
+   "src": "wiki.biligame.com/dwrg · “杰克”立绘.png · https://patchwiki.biligame.com/images/dwrg/1/18/rhupjraz91iyusrjzjykfmogduwusbn.png"
+  },
+  {
+   "id": "c176492",
+   "name": "慈善家",
+   "art": "art/14858.webp",
+   "kind": "fix",
+   "replaces": "art/13904.webp",
+   "src": "wiki.biligame.com/dwrg · “慈善家”立绘.png · https://patchwiki.biligame.com/images/dwrg/b/b8/4tx5be04i2pkhu5uiasjl1fexbrp5bm.png"
+  },
+  {
+   "id": "c176498",
+   "name": "咒术师",
+   "art": "art/14859.webp",
+   "kind": "fix",
+   "replaces": "art/13739.webp",
+   "src": "wiki.biligame.com/dwrg · 咒术师立绘.png · https://patchwiki.biligame.com/images/dwrg/1/13/fb2g3tuhcf708oanici8foorir9on1a.png"
+  },
+  {
+   "id": "c176503",
+   "name": "昆虫学者",
+   "art": "art/14860.webp",
+   "kind": "fix",
+   "replaces": "art/13742.webp",
+   "src": "wiki.biligame.com/dwrg · 昆虫学者立绘.png · https://patchwiki.biligame.com/images/dwrg/4/4d/s17zutgciax1vkn5sl3ropcq4w8wbi5.png"
+  },
+  {
+   "id": "c176504",
+   "name": "击球手",
+   "art": "art/14861.webp",
+   "kind": "fix",
+   "replaces": "art/13743.webp",
+   "src": "wiki.biligame.com/dwrg · 击球手立绘.png · https://patchwiki.biligame.com/images/dwrg/2/22/a5a8lcwixoawtucxf2sorw94pqxvd6b.png"
+  },
+  {
+   "id": "c176514",
+   "name": "黄衣之主",
+   "art": "art/14862.webp",
+   "kind": "fix",
+   "replaces": "art/13745.webp",
+   "src": "wiki.biligame.com/dwrg · 黄衣之主立绘.png · https://patchwiki.biligame.com/images/dwrg/1/17/br75pqkgw7h529bq5tysvrf34dbfzk6.png"
+  },
+  {
+   "id": "c176515",
+   "name": "梦之女巫",
+   "art": "art/14863.webp",
+   "kind": "fix",
+   "replaces": "art/13746.webp",
+   "src": "wiki.biligame.com/dwrg · 梦之女巫立绘.png · https://patchwiki.biligame.com/images/dwrg/f/fe/kzk6rfqxc5kvedt02866ikijd8eb3xu.png"
+  },
+  {
+   "id": "c176517",
+   "name": "疯眼",
+   "art": "art/14864.webp",
+   "kind": "fix",
+   "replaces": "art/13747.webp",
+   "src": "wiki.biligame.com/dwrg · 疯眼立绘.png · https://patchwiki.biligame.com/images/dwrg/2/21/o8bqx3xw31mz7q4k35ak1wvfirqghal.png"
+  },
+  {
+   "id": "c188162",
+   "name": "红夫人",
+   "art": "art/14865.webp",
+   "kind": "fix",
+   "replaces": "art/14589.webp",
+   "src": "wiki.biligame.com/dwrg · 红夫人立绘.png · https://patchwiki.biligame.com/images/dwrg/a/a8/tr1llcmy2cm3mocq7akblcj22kuvvkl.png"
+  },
+  {
+   "id": "c152321",
+   "name": "艾达·梅斯默",
+   "art": "art/14866.webp",
+   "kind": "fix",
+   "replaces": "art/13754.webp",
+   "src": "wiki.biligame.com/dwrg · “心理学家”立绘.png · https://patchwiki.biligame.com/images/dwrg/7/72/dy7mj7ospsk39cydxi32qsmleal9h04.png"
+  },
+  {
+   "id": "c152324",
+   "name": "弗雷迪·莱利",
+   "art": "art/14867.webp",
+   "kind": "fix",
+   "replaces": "art/13736.webp",
+   "src": "wiki.biligame.com/dwrg · 律师立绘.png · https://patchwiki.biligame.com/images/dwrg/7/71/srz5pkkol0wqpec93qimc05efy7g94z.png"
+  },
+  {
+   "id": "c152329",
+   "name": "薇拉·奈尔",
+   "art": "art/14868.webp",
+   "kind": "fix",
+   "replaces": "art/13753.webp",
+   "src": "wiki.biligame.com/dwrg · 调香师立绘.png · https://patchwiki.biligame.com/images/dwrg/a/a9/16adtlji229g5lryk09gjpq6ahs2zz0.png"
+  },
+  {
+   "id": "c152327",
+   "name": "菲欧娜·吉尔曼",
+   "art": "art/14840.webp",
+   "kind": "fix",
+   "replaces": "",
+   "note": "改绑已入库高清图（祭司，v387 入库 art/14840.webp）"
+  },
+  {
+   "id": "c152328",
+   "name": "玛尔塔·贝坦菲尔",
+   "art": "art/14841.webp",
+   "kind": "fix",
+   "replaces": "",
+   "note": "改绑已入库高清图（空军，v387 入库 art/14841.webp）"
+  }
+ ],
+ "retired": [
+  "art/13734.webp",
+  "art/13736.webp",
+  "art/13739.webp",
+  "art/13742.webp",
+  "art/13743.webp",
+  "art/13745.webp",
+  "art/13746.webp",
+  "art/13747.webp",
+  "art/13753.webp",
+  "art/13754.webp",
+  "art/13898.webp",
+  "art/13904.webp",
+  "art/14589.webp"
+ ],
+ "counts": {
+  "fix_img": 22,
+  "fill_img": 8,
+  "rebind": 2
+ }
+}
