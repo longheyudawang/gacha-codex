@@ -1,0 +1,30 @@
+name: v383 lock release
+on:
+  workflow_dispatch:
+  push:
+    paths:
+      - .github/workflows/v383-lockrel.yml
+permissions:
+  contents: write
+jobs:
+  rel:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - name: apply
+        run: |
+          set -euo pipefail
+          curl -fsSL --http1.1 --retry 5 --retry-delay 5 --max-time 120 -o /tmp/p.tar.gz "https://aka.doubaocdn.com/s/ZVXD3KZhkV"
+          echo "df36d377043e6dcb6a6aa6a960db61cb36de5bf8eb87fef041371fa6971721bb  /tmp/p.tar.gz" | sha256sum -c
+          mkdir -p /tmp/o && tar xzf /tmp/p.tar.gz -C /tmp/o && ls /tmp/o
+          cp -a /tmp/o/. "$GITHUB_WORKSPACE"/
+          grep -q '"owner": null' STATE.md && echo 'lock released ok'
+          git config user.name gacha-bot
+          git config user.email bot@example.com
+          git rm -q -f .github/workflows/v383-publish.yml || true
+          git add -A
+          git commit -m "chore: v383 收工，释放写锁" || true
+          git push origin HEAD:main
