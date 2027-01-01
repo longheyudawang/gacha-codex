@@ -1,0 +1,47 @@
+name: v382 diag
+on:
+  workflow_dispatch:
+  push:
+    paths:
+      - .github/workflows/v382-diag.yml
+permissions:
+  contents: write
+jobs:
+  diag:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - name: probe transports
+        run: |
+          mkdir -p diag
+          exec > diag/v382_probe.txt 2>&1
+          set +e
+          echo "== dns =="
+          getent hosts aka.doubaocdn.com || echo "dns aka fail"
+          getent hosts p6-flow-sign.byteimg.com || echo "dns p6 fail"
+          getent hosts filebin.net || echo "dns filebin fail"
+          echo "== aka with -L =="
+          curl -fsSL --http1.1 --max-time 120 --connect-timeout 30 -o /tmp/a1 -w 'code=%{http_code} size=%{size_download} conn=%{time_connect} total=%{time_total} url=%{url_effective}\n' "https://aka.doubaocdn.com/s/qxrpESXfzM"
+          echo "exit=$?"
+          echo "== aka headers only =="
+          curl -sS -D - -o /dev/null --max-time 60 "https://aka.doubaocdn.com/s/qxrpESXfzM" | head -20
+          echo "== filebin plain =="
+          curl -sSL -A "Mozilla/5.0" --max-time 120 -o /tmp/f1 -w 'code=%{http_code} size=%{size_download} url=%{url_effective}\n' "https://filebin.net/v382payload2027/chunk_00"
+          echo "exit=$? head=$(head -c 120 /tmp/f1 | tr -d '\n')"
+          echo "== filebin octet =="
+          curl -sSL -A "Mozilla/5.0" -H "Accept: application/octet-stream" --max-time 120 -o /tmp/f2 -w 'code=%{http_code} size=%{size_download}\n' "https://filebin.net/v382payload2027/chunk_00"
+          echo "exit=$? head=$(head -c 120 /tmp/f2 | tr -d '\n')"
+          echo "== filebin json =="
+          curl -sS -A "Mozilla/5.0" -H "Accept: application/json" --max-time 60 "https://filebin.net/v382payload2027" -o /tmp/f3 -w 'code=%{http_code} size=%{size_download}\n'
+          head -c 300 /tmp/f3
+          echo ""
+          echo "== done =="
+      - name: publish diag
+        if: always()
+        run: |
+          git config user.name gacha-bot
+          git config user.email bot@example.com
+          git add -A diag || true
+          git commit -m "diag: v382 transport probe" || true
+          git push origin HEAD:main || true
