@@ -1,0 +1,52 @@
+name: v388b-publish
+permissions:
+  contents: write
+on:
+  push:
+    branches: [main]
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    steps:
+      - uses: actions/checkout@v4
+      - name: fetch parts
+        run: |
+          set -e
+          rm -rf /tmp/p && mkdir -p /tmp/p && cd /tmp/p
+          curl -sSL --http1.1 --retry 4 --max-time 240 -o part_00 "https://aka.doubaocdn.com/s/ZgbrLI06XX"
+          curl -sSL --http1.1 --retry 4 --max-time 240 -o part_01 "https://aka.doubaocdn.com/s/wqW5qcLXH8"
+          curl -sSL --http1.1 --retry 4 --max-time 240 -o part_02 "https://aka.doubaocdn.com/s/WIyCLvfATZ"
+          curl -sSL --http1.1 --retry 4 --max-time 240 -o part_03 "https://aka.doubaocdn.com/s/TqJV4V1YQe"
+          curl -sSL --http1.1 --retry 4 --max-time 240 -o part_04 "https://aka.doubaocdn.com/s/AVfFhsE3Gy"
+          curl -sSL --http1.1 --retry 4 --max-time 240 -o part_05 "https://aka.doubaocdn.com/s/CdsuaFwVWj"
+          curl -sSL --http1.1 --retry 4 --max-time 240 -o part_06 "https://aka.doubaocdn.com/s/cebfk4nnmt"
+          curl -sSL --http1.1 --retry 4 --max-time 240 -o part_07 "https://aka.doubaocdn.com/s/pMiqN85YK1"
+          curl -sSL --http1.1 --retry 4 --max-time 240 -o part_08 "https://aka.doubaocdn.com/s/oVvayGr8u5"
+          curl -sSL --http1.1 --retry 4 --max-time 240 -o part_09 "https://aka.doubaocdn.com/s/lhTtrbSuEj"
+          curl -sSL --http1.1 --retry 4 --max-time 240 -o part_10 "https://aka.doubaocdn.com/s/j1SNJC8iJR"
+          ls -l
+      - name: verify + apply
+        run: |
+          set -e
+          cd /tmp/p && cat part_* > payload.tgz
+          echo "27566d62587a7cb9dc6003e6f49f404cbd8ee844a05efb11ff9b8b64f5e46033  payload.tgz" > sum.txt
+          sha256sum -c sum.txt
+          tar xzf payload.tgz
+          cp -a index/index.html "$GITHUB_WORKSPACE/web/index.html"
+          cp -a sw/sw.js "$GITHUB_WORKSPACE/web/sw.js"
+          cp -a STATE.md CHANGELOG.md "$GITHUB_WORKSPACE/"
+          mkdir -p "$GITHUB_WORKSPACE/work/v359" "$GITHUB_WORKSPACE/tools"
+          cp -a inventory.json "$GITHUB_WORKSPACE/work/v359/inventory.json"
+          cp -a tools/v388 "$GITHUB_WORKSPACE/tools/"
+          cp -a art/*.webp "$GITHUB_WORKSPACE/web/art/"
+          cd "$GITHUB_WORKSPACE"
+          sha256sum web/index.html | cut -c1-16
+          ls web/art | wc -l
+          git config user.name gacha-bot
+          git config user.email bot@local
+          git add -A
+          git commit -m "v388 立绘专项第三十二轮：补缺4+纠错14=18张，art/14855-14872，绑32条（第五人格14/阴阳师3/黑神话1），台账刷新"
+          git tag -f v388
+          for i in 1 2 3; do git pull --rebase --autostash origin main || true; git push origin HEAD:main && break; sleep 5; done
+          git push -f origin v388 || true
