@@ -1,1 +1,83 @@
-PLACEHOLDER
+name: v382 publish
+on:
+  push:
+    paths:
+      - .github/workflows/v382-publish.yml
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: fetch payload
+        run: |
+          set -e
+          mkdir -p /tmp/p
+          curl -fsSL --max-time 300 --connect-timeout 20 --retry 2 --retry-all-errors -o /tmp/p/chunk_00 "https://aka.doubaocdn.com/s/qxrpESXfzM"
+          curl -fsSL --max-time 300 --connect-timeout 20 --retry 2 --retry-all-errors -o /tmp/p/chunk_01 "https://aka.doubaocdn.com/s/tvvBxg8sSi"
+          curl -fsSL --max-time 300 --connect-timeout 20 --retry 2 --retry-all-errors -o /tmp/p/chunk_02 "https://aka.doubaocdn.com/s/RFYTZNjlVJ"
+          curl -fsSL --max-time 300 --connect-timeout 20 --retry 2 --retry-all-errors -o /tmp/p/chunk_03 "https://aka.doubaocdn.com/s/MEVnslcy8X"
+          curl -fsSL --max-time 300 --connect-timeout 20 --retry 2 --retry-all-errors -o /tmp/p/chunk_04 "https://aka.doubaocdn.com/s/MTODTBF9W3"
+          curl -fsSL --max-time 300 --connect-timeout 20 --retry 2 --retry-all-errors -o /tmp/p/chunk_05 "https://aka.doubaocdn.com/s/oKZE2LaXWP"
+          curl -fsSL --max-time 300 --connect-timeout 20 --retry 2 --retry-all-errors -o /tmp/p/chunk_06 "https://aka.doubaocdn.com/s/Noz4hVlxUN"
+          curl -fsSL --max-time 300 --connect-timeout 20 --retry 2 --retry-all-errors -o /tmp/p/chunk_07 "https://aka.doubaocdn.com/s/m8HTVdGJUf"
+          curl -fsSL --max-time 300 --connect-timeout 20 --retry 2 --retry-all-errors -o /tmp/p/chunk_08 "https://aka.doubaocdn.com/s/RK9WrcnTkq"
+          curl -fsSL --max-time 300 --connect-timeout 20 --retry 2 --retry-all-errors -o /tmp/p/chunk_09 "https://aka.doubaocdn.com/s/Tipvk8Dby4"
+          curl -fsSL --max-time 300 --connect-timeout 20 --retry 2 --retry-all-errors -o /tmp/p/chunk_10 "https://aka.doubaocdn.com/s/XzYh2OPpzh"
+          curl -fsSL --max-time 300 --connect-timeout 20 --retry 2 --retry-all-errors -o /tmp/p/chunk_11 "https://aka.doubaocdn.com/s/VSo0K0keou"
+          curl -fsSL --max-time 300 --connect-timeout 20 --retry 2 --retry-all-errors -o /tmp/p/chunk_12 "https://aka.doubaocdn.com/s/JFZw4eClV2"
+          for i in $(seq -w 0 12); do echo "bytes chunk_$i $(stat -c%s /tmp/p/chunk_$i)"; done
+          cat /tmp/p/chunk_00 /tmp/p/chunk_01 /tmp/p/chunk_02 /tmp/p/chunk_03 /tmp/p/chunk_04 /tmp/p/chunk_05 /tmp/p/chunk_06 /tmp/p/chunk_07 /tmp/p/chunk_08 /tmp/p/chunk_09 /tmp/p/chunk_10 /tmp/p/chunk_11 /tmp/p/chunk_12 > /tmp/p/payload.tgz
+          ls -l /tmp/p/payload.tgz
+          echo 'c9080eb1c5561458c0a736a6c29b92d6c5a4d0abf4385ac7e06447419a85be68  /tmp/p/payload.tgz' | sha256sum -c
+          tar xzf /tmp/p/payload.tgz
+          ls web/art | wc -l
+          ls -l web/index.html
+
+      - name: verify payload
+        run: |
+          set -e
+          python3 - <<'PY'
+          import hashlib, glob, json, os
+          html = open('web/index.html','rb').read()
+          h = hashlib.sha256(html).hexdigest()[:16]
+          n = len(glob.glob('web/art/*.webp'))
+          sw = open('web/sw.js', encoding='utf-8').readline()
+          print('index sha16', h, 'art', n, 'sw', sw[:18])
+          assert h == '6d0978451e5dd83f', h
+          assert n == 14642, n
+          assert 'v382' in sw, sw
+          assert b'v382-art-fill' in html
+          assert os.path.exists('web/art/14641.webp') and os.path.getsize('web/art/14641.webp') > 200000
+          inv = json.load(open('work/v359/inventory.json'))
+          print('inventory missing', len(inv['missing']))
+          assert len(inv['missing']) == 33182, len(inv['missing'])
+          m = json.load(open('tools/v382/art_map_v382.json'))
+          print('map items', len(m['items']), 'binds', len(m['bind']))
+          assert len(m['items']) == 47 and len(m['bind']) == 91
+          print('all assertions OK')
+          PY
+
+      - name: commit and tag
+        run: |
+          set -e
+          git config user.name gacha-bot
+          git config user.email bot@example.com
+          git add -A
+          git commit -m 'v382: 立绘专项第26轮 补缺46+纠错1（art/14595-14641）绑定91条 missing 33270->33182，art 总数 14642'
+          git tag -f v382
+          for t in 1 2 3; do
+            git push origin HEAD:main && break || sleep 10
+          done
+          git push -f origin v382
+
+      - name: self remove
+        run: |
+          git pull --rebase --autostash origin main || true
+          git rm -q .github/workflows/v382-publish.yml || true
+          git commit -m 'chore: drop v382 publish workflow' || true
+          git push origin HEAD:main || true
