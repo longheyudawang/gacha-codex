@@ -1,0 +1,83 @@
+name: v390-publish
+on:
+  push:
+    branches: [ main ]
+
+permissions:
+  contents: write
+
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+          token: ${{ secrets.GITHUB_TOKEN }}
+
+      - name: Skip if already published
+        run: |
+          if grep -q 'v389 · Service Worker' web/sw.js; then
+            echo "already v389, skip"; echo "SKIP=1" >> "$GITHUB_ENV"
+          else
+            echo "need publish"
+          fi
+
+      - name: Fetch payload parts
+        if: env.SKIP != '1'
+        run: |
+          set -e
+          fetch_one() {
+            url="$1"; out="$2"; n=0
+            while [ $n -lt 8 ]; do
+              n=$((n+1))
+              if curl -fsSL --http1.1 --retry 4 --retry-all-errors --retry-delay 4 --max-time 300 -o "$out" "$url" && [ -s "$out" ]; then
+                echo "ok $out $(stat -c%s "$out")"; return 0
+              fi
+              echo "retry $n $out"; sleep 5
+            done
+            echo "FAILED $out"; return 1
+          }
+          fetch_one "https://aka.doubaocdn.com/s/0MxtolTZI6" part_00
+          fetch_one "https://aka.doubaocdn.com/s/Z0phzFgtic" part_01
+          fetch_one "https://aka.doubaocdn.com/s/IVRj5lllZL" part_02
+          fetch_one "https://aka.doubaocdn.com/s/a4VDc9wN6u" part_03
+          fetch_one "https://aka.doubaocdn.com/s/MRh7apThmF" part_04
+          fetch_one "https://aka.doubaocdn.com/s/arUqRpyVvA" part_05
+          fetch_one "https://aka.doubaocdn.com/s/EuE9zXIQFp" part_06
+          fetch_one "https://aka.doubaocdn.com/s/ttUEh14Zv5" part_07
+          fetch_one "https://aka.doubaocdn.com/s/e6xihFFVhR" part_08
+          fetch_one "https://aka.doubaocdn.com/s/kVkJIQyLUI" part_09
+          fetch_one "https://aka.doubaocdn.com/s/FG62WMRJ4F" part_10
+          cat part_00 part_01 part_02 part_03 part_04 part_05 part_06 part_07 part_08 part_09 part_10 > payload.tgz
+          echo "aa0df065f4c2db14934b663c0f883861d8fbbf5cb703d276f59a736f988aaa22  payload.tgz" | sha256sum -c -
+
+      - name: Extract and commit
+        if: env.SKIP != '1'
+        run: |
+          set -e
+          tar xzf payload.tgz
+          rm -f payload.tgz part_*
+          git config user.email "ai@local"
+          git config user.name "assistant"
+          git add -A
+          git commit -m "v389 立绘专项第三十三轮：补缺114张(新增17+复用改绑97)，绑357条，art/14873-14889"
+          for i in 1 2 3; do
+            git pull --rebase --autostash origin main || true
+            if git push origin HEAD:main; then echo "pushed"; break; fi
+            echo "push retry $i"; sleep 8
+          done
+
+      - name: Remove this workflow
+        if: env.SKIP != '1'
+        run: |
+          set -e
+          git rm -q .github/workflows/v390-publish.yml || true
+          git commit -m "chore: 清理 v390 发布 workflow" || true
+          for i in 1 2 3; do
+            git pull --rebase --autostash origin main || true
+            if git push origin HEAD:main; then echo "cleanup pushed"; break; fi
+            sleep 8
+          done
