@@ -1,0 +1,74 @@
+name: v383 publish
+on:
+  workflow_dispatch:
+  push:
+    paths:
+      - .github/workflows/v383-publish.yml
+permissions:
+  contents: write
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - name: download chunks
+        run: |
+          set -euo pipefail
+          mkdir -p /tmp/pay
+          IDS="iw1RBlwDCo vzYZOuM6Bp uVVvXj0jFq LI0UUrYk2h gGKw2OJ39s 5BoPTIbrMK PZxYuwxfLR 3Hpk5PUxqU Yoq2EyZ75h EvphLFgWkQ XUUvYYxrih nUWKltRtmU"
+          i=0
+          for id in $IDS; do
+            n=$(printf '%02d' $i); i=$((i+1))
+            ok=0
+            for t in 1 2 3 4 5 6; do
+              if curl -fsSL --http1.1 --retry 3 --retry-delay 5 --max-time 240 --connect-timeout 40 -o /tmp/pay/c$n "https://aka.doubaocdn.com/s/$id"; then ok=1; break; fi
+              echo "retry chunk_$n try=$t"
+              sleep 8
+            done
+            [ $ok -eq 1 ] || { echo "FAILED chunk_$n"; exit 1; }
+            echo "chunk_$n $(stat -c%s /tmp/pay/c$n)"
+          done
+          cat /tmp/pay/c00 /tmp/pay/c01 /tmp/pay/c02 /tmp/pay/c03 /tmp/pay/c04 /tmp/pay/c05 /tmp/pay/c06 /tmp/pay/c07 /tmp/pay/c08 /tmp/pay/c09 /tmp/pay/c10 /tmp/pay/c11 > /tmp/pay/payload.tar.gz
+          echo "583f7c2d8426422e1856ff4aa96d265049cd88548abcde621a866f4c0422d628  /tmp/pay/payload.tar.gz" | sha256sum -c
+      - name: extract
+        run: |
+          set -euo pipefail
+          mkdir -p /tmp/out
+          tar xzf /tmp/pay/payload.tar.gz -C /tmp/out
+          ls /tmp/out
+          cp -a /tmp/out/. "$GITHUB_WORKSPACE"/
+      - name: assert
+        run: |
+          set -euo pipefail
+          cd "$GITHUB_WORKSPACE"
+          S=$(sha256sum web/index.html | cut -c1-16); echo "index_sha16=$S"; [ "$S" = "987880a382633e53" ] || { echo 'SHA MISMATCH'; exit 1; }
+          A=$(ls web/art/*.webp | wc -l); echo "art_count=$A"; [ "$A" = "14687" ] || { echo 'ART COUNT MISMATCH'; exit 1; }
+          grep -q 'v383-art-fill' web/index.html || { echo 'MARKER MISSING'; exit 1; }
+          grep -q '__V383_ART_BOUND__' web/index.html || { echo 'BOUND MISSING'; exit 1; }
+          head -1 web/sw.js | grep -q v383 || { echo 'SW MISSING'; exit 1; }
+          python3 - <<'PY'
+          import json
+          d=json.load(open('work/v359/inventory.json'))
+          print('inventory_missing=',len(d['missing'])); assert len(d['missing'])==33129
+          mp=json.load(open('tools/v383/art_map_v383.json'))
+          print('map_items=',len(mp['items']),'binds=',len(mp['bind']))
+          assert len(mp['items'])==45 and len(mp['bind'])==53
+          PY
+          ls web/art/14642.webp web/art/14686.webp
+          test ! -f web/art/14687.webp && echo 'no extra art ok'
+      - name: commit and push
+        run: |
+          set -euo pipefail
+          cd "$GITHUB_WORKSPACE"
+          git config user.name gacha-bot
+          git config user.email bot@example.com
+          git rm -q -f .github/workflows/v382-publish.yml .github/workflows/v382-diag.yml .github/workflows/v382-diag2.yml || true
+          git add -A
+          git status --short | wc -l
+          git commit -m "v383: 立绘专项第27轮 补缺45张(art/14642-14686) 绑定53条 missing 33182->33129" || true
+          git tag -f v383
+          git push origin HEAD:main
+          git push -f origin v383
