@@ -25,3 +25,6 @@ work/v373/raw/
 # v374 采集中间件（原始 webp 与筛选副本，正式图已进 web/art/）
 work/v374/webp/
 work/v374/pick/
+
+# 发布分片临时文件（禁止入库）
+/c[0-9][0-9]
