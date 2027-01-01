@@ -1,0 +1,180 @@
+{
+ "version": 380,
+ "channel": "moegirl-pageimg(prop=images + md5 直取 storage)",
+ "pool_names_scanned": 3000,
+ "pages_with_images": "~90",
+ "files_after_name_filter": "~430",
+ "downloaded_dim_ok": 335,
+ "first_pass": 15,
+ "ingested": 15,
+ "fill": 13,
+ "fix": 2,
+ "bind": 15,
+ "rejected_categories": {
+  "漫画/单行本/轻小说封面带日文或中文标题字": 150,
+  "周边/杂志/宣传海报(含珠宝品牌)": 20,
+  "游戏资料卡/属性面板/技能说明": 45,
+  "群像/双人 key visual/多视点设定表": 55,
+  "真人 selfie/带微博水印/滤镜照": 40,
+  "Q版挂件/手办/周边商品图": 20,
+  "透明底破损(黑块)、模糊、尺寸不合格": 45
+ },
+ "notes": "萌娘百科副图通道在 v379 后接近枯竭：335 张尺寸合格候选中仅 15 张（4.5%）通过目检；下轮改 GitHub 官方素材镜像 + 原著官方画面截图。",
+ "retired": [
+  {
+   "id": "c144055",
+   "name": "李世民",
+   "old_art": "art/3644.webp",
+   "old_w": 434,
+   "old_h": 900,
+   "new": "14553.webp",
+   "archived": "work/artfill/retired/v380/art/3644.webp.webp"
+  },
+  {
+   "id": "c147510",
+   "name": "椎名林檎",
+   "old_art": "art/6790.webp",
+   "old_w": 601,
+   "old_h": 900,
+   "new": "14554.webp",
+   "archived": "work/artfill/retired/v380/art/6790.webp.webp"
+  }
+ ],
+ "items": [
+  {
+   "num": 14540,
+   "name": "布莱恩·梅",
+   "src": "https://zh.moegirl.org.cn/皇后乐队",
+   "img_name": "Brian May.JPG",
+   "w": 973,
+   "h": 1399,
+   "kind": "fill"
+  },
+  {
+   "num": 14541,
+   "name": "弗雷迪·墨丘利",
+   "src": "https://zh.moegirl.org.cn/皇后乐队",
+   "img_name": "Freddie Mercury.JPG",
+   "w": 1036,
+   "h": 1387,
+   "kind": "fill"
+  },
+  {
+   "num": 14542,
+   "name": "约翰·迪肯",
+   "src": "https://zh.moegirl.org.cn/皇后乐队",
+   "img_name": "John Deacon.JPG",
+   "w": 997,
+   "h": 1377,
+   "kind": "fill"
+  },
+  {
+   "num": 14543,
+   "name": "罗杰·泰勒",
+   "src": "https://zh.moegirl.org.cn/皇后乐队",
+   "img_name": "Roger Taylor.JPG",
+   "w": 1012,
+   "h": 1405,
+   "kind": "fill"
+  },
+  {
+   "num": 14544,
+   "name": "西蒙娜·德·波伏娃",
+   "src": "https://zh.moegirl.org.cn/西蒙·德·波娃",
+   "img_name": "Simone de Beauvoir.png",
+   "w": 600,
+   "h": 640,
+   "kind": "fill"
+  },
+  {
+   "num": 14545,
+   "name": "保罗·塞尚",
+   "src": "https://zh.moegirl.org.cn/保罗·塞尚",
+   "img_name": "保罗·塞尚 4.png",
+   "w": 636,
+   "h": 800,
+   "kind": "fill"
+  },
+  {
+   "num": 14546,
+   "name": "李立宏",
+   "src": "https://zh.moegirl.org.cn/李立宏",
+   "img_name": "Lilihon.jpg",
+   "w": 1181,
+   "h": 1600,
+   "kind": "fill"
+  },
+  {
+   "num": 14547,
+   "name": "诸星琪拉莉",
+   "src": "https://zh.moegirl.org.cn/诸星琪拉莉",
+   "img_name": "CGSS-3DPORTRAIT-KIRARI-1.PNG",
+   "w": 1024,
+   "h": 1024,
+   "kind": "fill"
+  },
+  {
+   "num": 14548,
+   "name": "早濑未沙",
+   "src": "https://zh.moegirl.org.cn/早濑未沙",
+   "img_name": "Misa-Macross.png",
+   "w": 640,
+   "h": 480,
+   "kind": "fill"
+  },
+  {
+   "num": 14549,
+   "name": "奥特之父",
+   "src": "https://zh.moegirl.org.cn/奥特之父",
+   "img_name": "Father of Ultra.png",
+   "w": 800,
+   "h": 800,
+   "kind": "fill"
+  },
+  {
+   "num": 14550,
+   "name": "赫普",
+   "src": "https://zh.moegirl.org.cn/赫普",
+   "img_name": "Hop .png",
+   "w": 1122,
+   "h": 1360,
+   "kind": "fill"
+  },
+  {
+   "num": 14551,
+   "name": "加侬多夫",
+   "src": "https://zh.moegirl.org.cn/加侬多夫",
+   "img_name": "OoT Ganon.png",
+   "w": 1230,
+   "h": 1600,
+   "kind": "fill"
+  },
+  {
+   "num": 14552,
+   "name": "加侬多夫",
+   "src": "https://zh.moegirl.org.cn/加侬多夫",
+   "img_name": "TWW Ganondorf.png",
+   "w": 1000,
+   "h": 1029,
+   "kind": "fill"
+  },
+  {
+   "num": 14553,
+   "name": "李世民",
+   "src": "https://zh.moegirl.org.cn/李世民(原型)",
+   "img_name": "李世民画像.png",
+   "w": 800,
+   "h": 800,
+   "kind": "fix"
+  },
+  {
+   "num": 14554,
+   "name": "椎名林檎",
+   "src": "https://zh.moegirl.org.cn/椎名林檎",
+   "img_name": "Sheena Ringo.jpg",
+   "w": 800,
+   "h": 1199,
+   "kind": "fix"
+  }
+ ]
+}
