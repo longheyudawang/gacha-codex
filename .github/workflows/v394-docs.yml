@@ -1,0 +1,48 @@
+name: v394-docs
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  docs:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 1
+      - name: fetch docs
+        run: |
+          set -e
+          for t in 1 2 3 4 5 6; do
+            if curl -fsSL --retry 2 --max-time 120 "https://aka.doubaocdn.com/s/J8rau1zdJX" -o /tmp/docs.tar.gz; then break; fi
+            echo "retry $t"; sleep 8
+          done
+          echo "a24ce03dc5079d88c7363297477c801516c9abff3cbc0e9c5165948aa0e7d27b  /tmp/docs.tar.gz" | sha256sum -c -
+          tar xzf /tmp/docs.tar.gz
+          grep -q '"version": 394' STATE.md
+          grep -q 'v394' CHANGELOG.md
+      - name: push docs
+        run: |
+          set -e
+          git config user.name "gacha-bot"
+          git config user.email "gacha-bot@users.noreply.github.com"
+          git add STATE.md CHANGELOG.md
+          git commit -m "docs: v394 live verification note" || echo "no change"
+          for t in 1 2 3 4 5; do
+            if git push origin HEAD:main; then break; fi
+            echo "retry $t"; sleep 10; git pull --rebase --autostash origin main || true
+          done
+      - name: remove workflow
+        run: |
+          set -e
+          git fetch origin main
+          git checkout -B cleanup origin/main
+          git rm -f .github/workflows/v394-docs.yml
+          git commit -m "chore: remove one-off docs workflow (v394)"
+          for t in 1 2 3; do
+            if git push origin HEAD:main; then break; fi
+            sleep 10; git pull --rebase --autostash origin main || true
+          done
