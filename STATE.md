@@ -6,21 +6,44 @@
 
 <!-- STATE:JSON
 {
-  "version": 391,
-  "codename": "v391-art-biligame-pcr",
-  "index_sha256_16": "7548e835d4857089",
-  "art_count": 14969,
+  "version": 392,
+  "codename": "v392-art-pcr-fullres",
+  "index_sha256_16": "a813889109d00ec5",
+  "art_count": 15254,
   "entries": 251885,
   "curated": 49086,
   "works": 29140,
   "lock": {
-    "owner": null,
-    "task": null,
-    "since": null
+    "owner": "assistant-v392",
+    "task": "art fill+correct round 36",
+    "since": "2027-01-02T10:00:00+08:00"
   },
-  "updated": "2027-01-02T09:10:00+08:00"
+  "updated": "2027-01-02T10:40:00+08:00"
 }
 STATE:JSON -->
+
+## 〇-v392、v392 立绘专项第三十六轮（2027-01-02，冻结内容新增）
+
+- 本轮**纠错 285 张 / 补缺 0 张**（合计 285 张，超每轮 ≥40 张定额），art 总数 **14,969 → 15,254**（art/14969–15253，连续无断号）；条目 / 作品 / curated 零变化（251,885 / 29,140 / 49,086）；缺图台账 missing 仍为 **32,404**（本轮纯纠错，不增减缺图）。
+- **纠错内容**：v391 已升清 64 条后，库内仍有 **288 条「公主连结 Re:Dive」用 720×405 缩略图**。本轮把 288 条全部按 MediaWiki 缩略图路径反推官方原图（`/images/pcr/thumb/<a>/<b>/<hash>.jpg/720px-Chr_N.jpg` → `/images/pcr/<a>/<b>/<hash>.jpg`），**288/288 下载成功**，原生尺寸实测 1410×792–8192×4608（150 张 2816×1584、113 张 1408×792、11 张 5632×3168、其余 1036×583–8192×4608），**同名同图、分辨率提升 1.4–11 倍**。
+- **同图验证（不只抽查）**：270 张同时下载旧缩略图做逐像素比对（原图缩到缩略图尺寸后求三通道平均绝对差），**全部 MAD < 18，绝大多数 3–4**（仅 JPEG 重采样噪声），0 张疑似异图；另 18 张缩略图下载失败，但 MediaWiki 的 thumb 路径与原名文件 hash 一致，同图由路径语义保证。
+- **逐张目检**：285 张原图分 12 页接触表（`work/v392/sheets/s01–s12.jpg`）+ 6 组四象限放大复核（`zoom_15040/15065/15187/15199/15227/15244.jpg`）。
+- **本轮剔除 3 张（记待办，不升清）**：`流夏`（g17298，原图左侧带日文活动标题「サムライの桜舞う日はお花見ざむらい」+ Q 版同伴，裁切必切人物）、`咲恋`（g17420，原图手持「限定ショップ／最終尾！」日文广告牌，字压在人物手臂区域）、`优妮（圣学祭）`（g17460，同一张图里站着+躺着两个同位角色，属同图多身位）。三者**保持原 720px 缩略图不变**（旧图不删、不降质），记为「需换图而非升清」。
+- **绑定方式**：沿用 v391 的「按旧图 URL 精确替换」通道（`__V392_BYOLD__`，运行时 `norm(u)=u.split('?')[0]` 建表比对 `it.img/portrait/artUrl`），不再依赖 id 硬绑；运行时计数器 `__V392_OLD_FIXED__ = 285`、`__V392_OLD_SEEN__ = 285`（命中率 100%）。
+- 归一化：透明图白底合成、长边 >1600 LANCZOS 缩到 1600、WebP q92 method 5；新增磁盘 75.3 MB。index.html 仅 +75,359 B（57,110,050 → **57,185,409 B**，sha16 **a813889109d00ec5**）；artIdx 14,969 → 15,254。
+- **测试**：`check_state.py` **fails=0 warns=1**（唯一 warn 是本任务自己占的锁）；`verify_web.py` 双视口 **FAIL_COUNT 0 / LOG_COUNT 0**，BOOT 桌面 **32.42 s** / 手机 **30.47 s**（宿主本轮较空闲，明显优于 v391 本地 47.07/48.70），`ART_RESOLVED 4446 / MISS 0`；详情截图 desk+mob × 嘉夜（时间旅行）g17202 / 镜华（夏日）g17207 / 静流 g17208 全部解析到 `art/14969`、`art/14974`、`art/14975`，`naturalWidth/Height` 与归一化尺寸一致，`errs []`。
+- **体积预警（重要）**：`web/art` 已 **1.1 GB**、`.git` 已 **3.6 GB**、本轮再 +75 MB。GitHub Pages 站点体积软上限 1 GB，已超；后续若要继续大批量升清，需要先做体积治理（老图重压缩到 q88 或把 art 迁到 jsDelivr/外部 CDN），否则迟早触发 Pages 限流/构建失败。
+- **清理**：本地仍残留 `.github/workflows/v382-publish.yml / v385-publish.yml / sync_v364.yml / sync_v365.yml`（远端早已删除），本轮已本地删除并 `git rm`，避免下次 payload 把它们带上远端又被 `on: push` 触发回写旧版本。
+- 回滚点：`work/v392/index.v391.bak.html`（v391 版）。
+
+### v391 推送记录
+
+- **发布方式**：tar（34,596,846 B，sha256 `157936de…1212de`）→ `split -b 4000000` 共 9 片 → `FileBatchUpload` → 一次性 workflow `.github/workflows/v393-publish.yml`（校验 payload sha256、index sha16 `7548e835d4857089`、art 14,969、sw v391、missing 32,404、map 76/16/64）→ 成功落盘并自删。
+- **线上已更新**：`web/index.html` `content-length: 57110050`（= 本地）、`last-modified: Sat, 02 Jan 2027 00:54:26 GMT`、`sw.js` 首行 `/* v391 · Service Worker … 14969 张立绘`、`art/14893.webp` 200（180,040 B）、`art/14968.webp` 200（219,588 B）。
+- **线上实测**（`tools/verify_live.py`）：桌面 BOOT **37.70 s** / 手机 **37.92 s**；桌面出现 1 次 `art/4278.webp` 503（Pages 部署瞬间的边缘 503，随后连续两次 curl 均 200 / 20,056 B，非页面问题）；手机端 LOGS 0 / FAILED 0；详情「初音未来」1079×1551 ok。
+- **本地测试**（`tools/verify_web.py`）：桌面 BOOT 47.07 s / 手机 48.70 s，双视口 FAIL_COUNT 0 / LOG_COUNT 0；`__V391_FILL_BOUND__ = 16`、`__V391_OLD_FIXED__ = 64`、`ART_RESOLVED 4446 / MISS 0`。
+- **线上复测（第二次取稳定值）**：桌面 **37.32 s** / 手机 **35.40 s**，双端 LOGS 0 / FAILED 0 —— 与 v390 线上（37.25 / 32.37 s）基本持平，手机端抖动来自宿主负载。
+- 本地提交 `6bbaa5ef`（v391 内容）与 `e38d12b4`（sw.js 注释对齐）；远端由 workflow 落地，`web/index.html` 与本地逐字节一致（57,110,050 B）。
 
 ## 〇-v391、v391 立绘专项第三十五轮（2027-01-02，冻结内容新增）
 
