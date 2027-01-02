@@ -1,0 +1,84 @@
+name: v395-publish
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: v395-publish
+  cancel-in-progress: false
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - name: download payload parts
+        run: |
+          set -e
+          mkdir -p /tmp/pl && cd /tmp/pl
+          urls=(
+            "https://aka.doubaocdn.com/s/j8TjcU4S2e"
+            "https://aka.doubaocdn.com/s/HNknpTmAIM"
+            "https://aka.doubaocdn.com/s/b2cacTUH5A"
+            "https://aka.doubaocdn.com/s/V8c7UZMTt0"
+            "https://aka.doubaocdn.com/s/JTtCUIoAUu"
+            "https://aka.doubaocdn.com/s/miiC6ueFg9"
+          )
+          i=0
+          for u in "${urls[@]}"; do
+            nm=$(printf 'part-%02d' "$i")
+            ok=0
+            for t in 1 2 3 4 5 6; do
+              if curl -fsSL --retry 3 --retry-delay 5 --max-time 600 -o "$nm" "$u"; then ok=1; break; fi
+              echo "retry $nm #$t"; sleep 10
+            done
+            test "$ok" = "1"
+            test -s "$nm"
+            i=$((i+1))
+          done
+          cat part-* > payload.tar.gz
+          ls -l payload.tar.gz
+          echo "7ed94c15b2f678489c30ebb8e1bf7ba97cc22e8027ae5b9235d1c73681d5e657  payload.tar.gz" | sha256sum -c -
+      - name: extract and verify
+        run: |
+          set -e
+          cd /tmp/pl && mkdir -p out && tar xzf payload.tar.gz -C out
+          S=$(sha256sum out/web/index.html | cut -c1-16)
+          echo "payload index sha16=$S"
+          test "$S" = "829623e91cf468bf"
+          grep -q "v395" out/web/sw.js
+          grep -q '"version": 395' out/STATE.md
+          cp -f out/web/index.html web/index.html
+          cp -f out/web/sw.js web/sw.js
+          cp -f out/STATE.md STATE.md
+          cp -f out/CHANGELOG.md CHANGELOG.md
+          cp -f out/web/art/*.webp web/art/
+          N=$(ls web/art/*.webp | wc -l)
+          A=$(sha256sum web/index.html | cut -c1-16)
+          echo "art total=$N index sha16=$A"
+          test "$N" -eq 15560
+          test "$A" = "829623e91cf468bf"
+      - name: commit and push
+        run: |
+          git config user.name "gacha-bot"
+          git config user.email "bot@local"
+          git add -A
+          git commit -m "v395 publish: art 15560 / index sha16 829623e91cf468bf" || echo "nothing to commit"
+          for t in 1 2 3 4 5; do
+            git push origin HEAD:main && break || sleep 20
+          done
+      - name: self delete one-shot workflow
+        if: always()
+        run: |
+          git fetch origin main
+          git checkout -B main origin/main
+          rm -f .github/workflows/v395-publish.yml
+          git add -A
+          git commit -m "chore: remove one-shot v395 publish workflow" || echo "already gone"
+          for t in 1 2 3 4 5; do
+            git push origin main && break || sleep 20
+          done
