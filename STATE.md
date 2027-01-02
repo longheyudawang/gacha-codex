@@ -6,21 +6,34 @@
 
 <!-- STATE:JSON
 {
-  "version": 392,
-  "codename": "v392-art-pcr-fullres",
-  "index_sha256_16": "a813889109d00ec5",
-  "art_count": 15254,
+  "version": 393,
+  "codename": "v393-art-wuwa-fullbody",
+  "index_sha256_16": "256a684d32ea21c3",
+  "art_count": 15299,
   "entries": 251885,
   "curated": 49086,
   "works": 29140,
   "lock": {
-    "owner": "assistant-v392",
-    "task": "art fill+correct round 36",
-    "since": "2027-01-02T10:00:00+08:00"
+    "owner": null,
+    "task": "art fill+correct round 37",
+    "since": "2027-01-02T11:00:00+08:00"
   },
-  "updated": "2027-01-02T10:40:00+08:00"
+  "updated": "2027-01-02T13:20:00+08:00"
 }
 STATE:JSON -->
+
+## 〇-v393、v393 立绘专项第三十七轮（2027-01-02，冻结内容新增）
+
+- 本轮**纠错 67 张 + 本地化补录 45 张 = 112 条绑定**（超每轮 ≥40 张定额）；art 总数 **15,254 → 15,299**（art/15254–15298，45 个新编号，连续无断号）；条目 / 作品 / curated 零变化（251,885 / 29,140 / 49,086）；缺图台账 missing 仍 **32,404**（本轮不动台账）。
+- **纠错（67 张）**：全库 67 条「鸣潮 · 头像 NNNN」原本用的是 **256×256 官方圆形头像（role_head_*.png）**，作角色档案主图偏小。本轮改为**同 id 的官方全身立绘**：45 张用 GitHub 镜像仓库 `MoonShadow1976/WutheringWaves_OverSea_StaticAssets` 的 `data/resource/role_pile/role_pile_<id>.png`（原生 **696×960 RGBA**，单人、无字 / 无水印 / 无 logo / 无群像），22 张复用库内已有的 652×900 本地立绘。逐张目检接触表 `work/v393/ww_sheet1.jpg`（45 张）、`work/v393/ww_panel_sheet.jpg`（面板立绘抽样 12 张）、`work/v393/ww_1104_cmp.jpg`（三联对比）——45 张全部干净；`1202` 画面含该角色的猫形召唤物，属设计本身，非第二人物。
+- **本地化（45 张）**：同名「鸣潮 · 角色面板立绘 NNNN」45 条原本走 jsDelivr 远端直链，本轮把同一张官方原图落到本地 `art/15254–15298`（WebP q92 method 5，696×960 原生尺寸未缩放、未降质），彻底摆脱外部 CDN 抖动；归一化仅做无损编码，无任何画质牺牲。
+- **否证记录（避免下轮重复试）**：芙莉莲 21 条弃用。`Furinaaa-Cancan/sousou-no-frieren-archive` 的 `assets/characters/*.png`（750×683）虽能回溯到官方站 `https://frieren-anime.jp/wp-content/uploads/2023/11/chara1_full1-1.png` 并 21/21 下载成功，但官方角色图是**「正面 + 背面」双身位设定图**（左侧人物仅约 242×650，5170 还有双身位相连无法干净切分），触「多视图 / 同图多身位」红线，整批不采用，存档在 `work/v393/raw/fri_*.png` 与 `work/v393/fri_pairs.jpg`。另 `zh.moegirl.org.cn` 的 pageimage original 本身就是小图（酷拉皮卡 319×344、派大星 320×320、克劳德 400×400），`static.wikia.nocookie.net` 503、`s4.anilist.co` 的 large 即 anilist 上限，均无法升清（`work/v393/low_rows.json` 记录 325 条低清候选及成因：moegirl 87 / baidu 73 / jsdelivr 47 / anilist 34 / digimon.net 27 …）。
+- **文案同步（v392 待办 ② 落地）**：67 条头像条改名 **「鸣潮 · 角色立绘 NNNN」**，并把 zh / role / title / bio 一并从「头像」改成「角色立绘 / 立绘」——这些字段是 boot 期间按数据生成的（`title`/`bio` 是原型上的 getter、`bio` 还被 `profileOf` 记忆化），直接赋值无效；最终做法是**等条目全量装配完成后**（`artFixed === 'v393'` 共 112 条）再统一改写，并 `delete _prof/_t/_ns` 让 bio/title 按新名字重算，全部改完即 `clearInterval`（不常驻扫描 25 万条）。顺手抹平模板句产生的「的角色角色立绘」「官方／社区公开立绘」两处措辞。运行时计数 `__V393_TEXT_FIXED__ = 112`、`__V393_TEXT_LEFT__ = 0`、`__V393_BIO_FIXED__ = 40`。
+- **无立绘提示（v392 待办 ① 落地）**：新增 `setNoArtHint(item)`，无立绘条目（`!img && !portrait && !artUrl`，例「甘尼克斯」c157343）在全息揭晓卡顶部横幅追加「暂无立绘 · 程序化档案卡（官方公开立绘待补）」，单抽与十连最高卡两处调用；样式 `#v393-holo-noart`。双端截图 `work/shots/v393/v393_{desk,mob}_holo_noart.png`、真实十连 `..._holo_ten.png` 验证生效。
+- **artIdx 同步**：按 v392 写法把 45 个 `[off,size]` 连续追加到 15,299（check_state 首跑即会拿 artIdx 长度对账）。index.html 57,185,409 → **57,231,428 B**，sha16 **256a684d32ea21c3**；`sw.js` 升 `/* v393 · … 15299 张立绘`、`KEEP_MAX = 16600`。
+- **测试**：`check_state.py` **fails=0 warns=1**（唯一 warn 是本任务自己占的锁）；`verify_web.py` 双视口 **FAIL_COUNT 0 / LOG_COUNT 0**，BOOT 桌面 **31.86 s** / 手机 **28.29 s**（v392 同口径 32.42 / 30.47，未倒退），`ART_RESOLVED 4446 / MISS 0`；走查脚本 `work/v393/walk.py` 双端真实点击：单抽 → 十连 → 图鉴搜索「鸣潮」80 张卡 → 首条详情 `art/15254.webp` 696×960 → 放大满屏，桌面 BOOT 31.33 s / 手机 30.83 s，`errs 0`。
+- **体积现状（继续预警）**：`web/art` 约 1.11 GB、`.git` 4.1 GB，本轮再 +7.13 MB；仍超 GitHub Pages 1 GB 软上限，建议下轮先做体积治理（老图重压 q88 / art 迁 jsDelivr），待用户拍板。
+- 回滚点：`work/v393/index.v392.bak.html`（v392 版，57,185,409 B）。
 
 ## 〇-v392、v392 立绘专项第三十六轮（2027-01-02，冻结内容新增）
 
@@ -35,6 +48,16 @@ STATE:JSON -->
 - **体积预警（重要）**：`web/art` 已 **1.1 GB**、`.git` 已 **3.6 GB**、本轮再 +75 MB。GitHub Pages 站点体积软上限 1 GB，已超；后续若要继续大批量升清，需要先做体积治理（老图重压缩到 q88 或把 art 迁到 jsDelivr/外部 CDN），否则迟早触发 Pages 限流/构建失败。
 - **清理**：本地仍残留 `.github/workflows/v382-publish.yml / v385-publish.yml / sync_v364.yml / sync_v365.yml`（远端早已删除），本轮已本地删除并 `git rm`，避免下次 payload 把它们带上远端又被 `on: push` 触发回写旧版本。
 - 回滚点：`work/v392/index.v391.bak.html`（v391 版）。
+
+### v392 推送记录
+
+- **发布方式**：payload tar 92,494,567 B（sha256 `f6e8fc76…8d738ede`）→ `split -b 7000000` 共 14 片（part_aa…part_an）→ `FileBatchUpload` → 一次性 workflow `.github/workflows/v394-publish.yml`（`permissions: contents: write`、`timeout-minutes: 40`、每片 6 次重试、`sha256sum -c`、断言 index sha16 `a813889109d00ec5` / art 15,254 / sw v392 / map 285 / STATE version 392）→ 落地提交并**自删**（远端 `.github/workflows` 目录现在不存在，即证明已跑完自删）。
+- **线上已更新**：`web/index.html` `content-length: 57185409`（= 本地）、`last-modified: Sat, 02 Jan 2027 02:26:13 GMT`、`sw.js` 首行 `/* v392 · Service Worker … 15254 张立绘`、`art/14969.webp` 200（327,376 B）、`art/15000.webp` 200（308,662 B）、`art/15253.webp` 200（216,758 B）。
+- **线上实测第一次（部署后冷缓存）**：桌面 BOOT **234.61 s** / 手机 71.99 s，双端 LOGS 0 / FAILED 0 —— Pages 边缘冷缓存拉 57 MB index 导致的异常值，非页面问题。
+- **线上实测第二次（取稳定值）**：桌面 **26.50 s** / 手机 **27.43 s**，双端 LOGS 0 / FAILED 0，CODEX 详情「初音未来」1079×1551 ok —— 明显优于 v391 线上（37.32 / 35.40 s）。
+- **真人走查（约 28 分钟，桌面 + 手机）**：首屏 34.07 s / 进厅 45.13 s；图鉴打开 4.01 s、搜索「镜华」2.53 s 出 35 张卡、首条详情 3.13 s（art/14970 1600×900）、放大 2.51 s、收藏 1.21 s、刷新 37.11 s；手机首屏 34.71 s / 进厅 44.78 s。全息拉杆实测：`#btnPrimary` → HOLOBOX 4.01 s 就绪，拖拽 `[data-hid=knob]` 蓄力到 100%、松手发射成功，揭晓卡（乔哈恩内艾伊玛恩 / art 正常渲染），全程零 console error。
+- **走查发现（记待办，未改代码）**：① 无立绘条目（如「甘尼克斯」c157343）在全息揭晓卡上卡面是纯全息底纹、没有「暂无立绘 · 程序化档案卡」提示，容易让人以为加载失败；② 个别条目 name 直接是素材文件名（如 `char_4220_kormr_1b · 高清立绘 1b`），需改名；③ 部署后首次实测因 Pages 冷缓存出现 234 s 异常值，复测即恢复。
+- 本地提交 `39831754`（v392 内容）；远端由一次性 workflow 落地，`web/index.html` 与本地逐字节一致（57,185,409 B）。
 
 ### v391 推送记录
 

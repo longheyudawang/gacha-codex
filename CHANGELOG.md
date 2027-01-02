@@ -1,3 +1,13 @@
+## v393（2027-01-02）立绘专项第三十七轮：纠错 67 张（鸣潮头像→官方全身立绘）+ 本地化 45 张
+- 纠错：67 条「鸣潮 · 头像 NNNN」原用 256×256 官方圆形头像，本轮换成同 id 官方全身立绘（45 张取自 GitHub 镜像 MoonShadow1976/WutheringWaves_OverSea_StaticAssets 的 data/resource/role_pile/role_pile_<id>.png，696×960 RGBA 单人无字无水印；22 张复用库内 652×900 本地立绘），逐张目检 45 张接触表全部干净。
+- 本地化：45 条「鸣潮 · 角色面板立绘 NNNN」由 jsDelivr 远端直链改本地 art/15254–15298（同图同尺寸，WebP q92 method 5，696×960 原生未缩放），去掉外链抖动。
+- 否证：芙莉莲 21 张官方站图是「正+背」双身位设定画，触多视图红线整批不采用；moegirl 原图本身即小图、nocookie 503、anilist large 即上限，325 条低清候选成因记录在 work/v393/low_rows.json。
+- 文案：67 条改名「鸣潮 · 角色立绘 NNNN」，zh/role/title/bio 同步改写（boot 后等 112 条全装配再统一改，改完即 clearInterval），抹平「角色角色」「官方／社区公开立绘」措辞；`__V393_TEXT_FIXED__=112`、`__V393_BIO_FIXED__=40`。
+- 修复 v392 待办：无立绘条目在全息揭晓卡显示「暂无立绘 · 程序化档案卡（官方公开立绘待补）」（setNoArtHint，单抽+十连）。
+- art 15,254 → 15,299（+45 号，新增 7.13 MB）；index.html 57,185,409 → 57,231,428 B / sha16 `256a684d32ea21c3`；sw.js v393 / 15,299 张 / KEEP_MAX 16,600；entries/works/curated/missing 零变化。
+- 测试：check_state fails=0（warn 仅锁）；verify_web 双视口 FAIL_COUNT 0 / LOG_COUNT 0，BOOT 桌面 31.86 s / 手机 28.29 s（v392 32.42/30.47 未倒退），ART_RESOLVED 4446 / MISS 0；走查脚本双端 单抽→十连→图鉴搜索「鸣潮」80 卡→详情 art/15254 696×960→放大满屏，errs 0。
+- 体积：web/art ≈1.11 GB、.git 4.1 GB，仍超 Pages 1 GB 软上限，建议下轮先做体积治理。
+
 ## v392（2027-01-02）立绘专项第三十六轮：纠错 285 张（公主连结剩余缩略图全部升到官方原尺寸）
 - 库内 288 条「公主连结 Re:Dive」仍是 720×405 缩略图（v391 已升 64 条），本轮按 MediaWiki thumb 路径反推官方原图，288/288 下载成功，原生 1408×792–8192×4608，同名同图、分辨率提升 1.4–11 倍；落盘 art/14969–15253 共 285 张（WebP q92、长边 1600）。
 - 同图验证：270 张与旧缩略图逐像素比对，全部 MAD<18（多数 3–4），0 张异图；另 18 张缩略图下载失败但 hash 同名同源。
