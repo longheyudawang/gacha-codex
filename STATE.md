@@ -6,10 +6,10 @@
 
 <!-- STATE:JSON
 {
-  "version": 390,
-  "codename": "v390-art-moegirl-batch2",
-  "index_sha256_16": "bc2337a96f6abad3",
-  "art_count": 14893,
+  "version": 391,
+  "codename": "v391-art-biligame-pcr",
+  "index_sha256_16": "7548e835d4857089",
+  "art_count": 14969,
   "entries": 251885,
   "curated": 49086,
   "works": 29140,
@@ -18,9 +18,30 @@
     "task": null,
     "since": null
   },
-  "updated": "2027-01-02T06:45:00+08:00"
+  "updated": "2027-01-02T09:10:00+08:00"
 }
 STATE:JSON -->
+
+## 〇-v391、v391 立绘专项第三十五轮（2027-01-02，冻结内容新增）
+
+- 本轮**补缺 12 张（绑 16 条）+ 纠错 64 张（绑 64 条）**，合计 **76 张 / 80 条绑定**；art 总数 **14,893 → 14,969**；缺图台账 missing **32,420 → 32,404**（-16）。条目/作品/curated 零变化（251,885 / 29,140 / 49,086）。
+- **补缺 12 张（art/14893–14904）**，全部为 `wiki.biligame.com` 托管的游戏官方素材：
+  - 第五人格（网易）官方全身立绘 5 张：`14893 杰克`（5695×7763 原生，绑 5 条同名/变体条目 c143619/c164794/c176191/c188928/c189670）、`14894 慈善家`、`14895 心理学家`（阿达·梅斯默）、`14896 奥尔菲斯`（=「小说家」，裁去右上角第5人格/IDENTITY V 角标）、`14897 古董商`（裁去左上角同一角标）；
+  - 阴阳师（网易）官方「觉醒前」立绘 7 张：`14898 茨木童子`、`14899 酒吞童子`、`14900 晴明`、`14901 鬼切`、`14902 不知火`、`14903 玉藻前`、`14904 缘结神`（均 1160×1160 透明底，白底合成）。
+  - 来源逐条记录在 `tools/v391/art_map_v391.json` 的 `fill[]`（含 wiki 词条名与站点）。
+- **纠错 64 张（art/14905–14968）**：库内 352 条「公主连结 Re:Dive」条目的图片用的是 biligame 的 **720px 缩略图**（`/images/pcr/thumb/.../720px-Chr_*.jpg`，720×405），本轮按缩略图路径反推出官方原图（`/images/pcr/<a>/<b>/<hash>.jpg`），实测原生尺寸 1408×792 / 2816×1584 / 4224×2376 / 5632×3168，**同名同图、仅分辨率提升 2–7.8 倍**，长边压到 1600 存 webp q92。绑定方式为「按旧图 URL 精确替换」，运行时计数器 `__V391_OLD_FIXED__` 校验命中数。
+- **否证（有据，全部未入库）**：`歌剧演员 / 桑格莉娅`（立绘上覆盖「歌劇演員」「桑格莉娅」「新監管者」大字，裁切会切到人物）；`企业`（碧蓝航线 logo 压在披风上，缩到 0.90 仍残留）；`拉菲`、`贝尔法斯特`（wiki 仅有 350×525 的带斜纹水印小图，属降画质，宁缺不用）；`拉菲II`（II 型是不同舰船形态，形态不符）；`啦啦队员`（仅有「预告」海报，带宣传文字）。
+- 通道实测（迭代记录）：`zh.moegirl.org.cn` 精确标题取图已采尽（v390 全量扫完 29,812 个缺图名）；`commons/upload.wikimedia/wikipedia/api.wikimedia` 全部 503（被封）；`baike.baidu.com` 403、`baike.sogou.com` 返回 996B 反爬页；本轮新打通 `wiki.biligame.com` 的 `blhx/yys/dwrg/hsqsl/bh3/kancolle/stardewvalley` 子站（其中 `hsqsl/bh3/kancolle/stardewvalley` 的 File 搜索对中文名检索为空，只能按 `立绘` 关键词或 allimages 取，产出有限）。
+- index.html 57,110,050 B / sha16 **7548e835d4857089**；sw.js v391 / 14,969 张 / KEEP_MAX 16,200；artIdx 14,893 → 14,969（偏移按实际字节数续接）。
+- 回滚点：`work/v391/index.v390.bak.html`（v390 版）。
+
+### v390 推送记录
+
+- **发布方式**：tar → `split -b 1700000` 分片（10 片）→ `FileBatchUpload` → GitHub OAuth 建临时 workflow `.github/workflows/v392-publish.yml`（`permissions: contents: write`、`timeout-minutes: 25`，每片 6 次重试，`sha256sum -c` 校验 `e076a64e…6e4493`）→ GitHub Pages 自动重建 → `tools/verify_live.py` 线上复核。
+- **线上已更新**：`web/index.html` `content-length: 57089491`（与本地一致）、`sw.js` 首行 `/* v390 · Service Worker … 14893 张立绘`、`art/14892.webp` HTTP 200（34,418 B）。
+- **线上实测**：`verify_live.py` 桌面 BOOT **37.25 s**、手机 BOOT **32.37 s**；双端 LOGS 0 / FAILED 0；CODEX 详情「初音未来」1079×1551 ok。
+- **本轮修掉的一个真 bug（重要）**：仓库里残留的 `v382/v385/v386/v387/v388/v388b/v388c/sync_v364/sync_v365` 九个旧发布 workflow **都在 `on: push` 触发**，一次 push 会同时重跑它们，用各自旧的分片把线上**回写成旧版本**（本轮就出现过线上被写回 v388、内容长度 57,000,073）。已把它们**全部删除**，发布流程改为「一次性 workflow + 发布后自行删除」，避免再次回写。
+- 本地提交 `04727534`（v390）；远端内容由 workflow 落地，与本地文件逐字节一致（index 57,089,491 B / sw v390 / art 14,893 张）。
 
 ## 〇-v390、v390 立绘专项第三十四轮（2027-01-02，冻结新增内容）
 
