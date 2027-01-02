@@ -1,0 +1,69 @@
+name: v394-publish
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 1
+      - name: download payload parts
+        run: |
+          set -e
+          mkdir -p /tmp/pl
+          urls=(
+            "https://aka.doubaocdn.com/s/ZXse8UNRAL"
+            "https://aka.doubaocdn.com/s/ALfaIQ3gsl"
+            "https://aka.doubaocdn.com/s/mkWoquGT1W"
+            "https://aka.doubaocdn.com/s/pPOjlAn1ff"
+          )
+          names=(part_aa part_ab part_ac part_ad)
+          for i in 0 1 2 3; do
+            ok=0
+            for t in 1 2 3 4 5 6; do
+              if curl -fsSL --retry 2 --max-time 180 "${urls[$i]}" -o "/tmp/pl/${names[$i]}"; then ok=1; break; fi
+              echo "retry $t for ${names[$i]}"; sleep 8
+            done
+            test "$ok" = "1"
+          done
+          cat /tmp/pl/part_aa /tmp/pl/part_ab /tmp/pl/part_ac /tmp/pl/part_ad > /tmp/pl/payload.tar.gz
+          echo "a3478570b5f2a4762aab5e1de45fa9971e60226c54c31ab4b03bb66b3e5ecc7f  /tmp/pl/payload.tar.gz" | sha256sum -c -
+      - name: extract and assert
+        run: |
+          set -e
+          tar xzf /tmp/pl/payload.tar.gz
+          S=$(sha256sum web/index.html | cut -c1-16)
+          echo "index sha16=$S"
+          test "$S" = "d5ca9055239264da"
+          N=$(ls web/art | wc -l); echo "art=$N"; test "$N" = "15373"
+          grep -q "v394" web/sw.js
+          grep -q '"version": 394' STATE.md
+          test -f web/art/15372.webp
+      - name: commit and push
+        run: |
+          set -e
+          git config user.name "gacha-bot"
+          git config user.email "gacha-bot@users.noreply.github.com"
+          git add -A
+          git commit -m "publish v394 artwork fill (76 entries, art 15299-15372)" || echo "nothing to commit"
+          for t in 1 2 3 4 5; do
+            if git push origin HEAD:main; then break; fi
+            echo "push retry $t"; sleep 10; git pull --rebase --autostash origin main || true
+          done
+      - name: remove this workflow
+        run: |
+          set -e
+          git fetch origin main
+          git checkout -B cleanup origin/main
+          git rm -f .github/workflows/v394-publish.yml
+          git commit -m "chore: remove one-off publish workflow (v394)"
+          for t in 1 2 3; do
+            if git push origin HEAD:main; then break; fi
+            echo "cleanup retry $t"; sleep 10; git pull --rebase --autostash origin main || true
+          done
