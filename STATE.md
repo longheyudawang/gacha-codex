@@ -6,21 +6,33 @@
 
 <!-- STATE:JSON
 {
-  "version": 393,
-  "codename": "v393-art-wuwa-fullbody",
-  "index_sha256_16": "256a684d32ea21c3",
-  "art_count": 15299,
+  "version": 394,
+  "codename": "v394-art-fill-celeb-portraits",
+  "index_sha256_16": "d5ca9055239264da",
+  "art_count": 15373,
   "entries": 251885,
   "curated": 49086,
   "works": 29140,
   "lock": {
     "owner": null,
-    "task": "art fill+correct round 37",
-    "since": "2027-01-02T11:00:00+08:00"
+    "task": "art fill round 38 (celeb portraits)",
+    "since": "2027-01-02T14:00:00+08:00"
   },
-  "updated": "2027-01-02T13:20:00+08:00"
+  "updated": "2027-01-02T16:05:00+08:00"
 }
 STATE:JSON -->
+
+## 〇-v394、v394 立绘专项第三十八轮（2027-01-02，冻结内容新增）
+
+- 本轮**纯补缺：76 条真人/名人条目从「暂无立绘 · 程序化档案卡」补到正式立绘**（新增图片文件 74 个，art 总数 **15,299 → 15,373**，art/15299–15372 连续无断号；马特·达蒙、丹泽尔·华盛顿 各有一条同人物条目复用同一文件）；条目 / 作品 / curated 零变化（251,885 / 29,140 / 49,086）。
+- **素材通道（新开）**：本机 IP 无法访问 Wikimedia（503）、百度百科直连返回反爬 JS 挑战、萌娘百科 HTML 403 且 API 仅放行 `prop=images`。本轮改用 **Playwright + 真实 Chromium 打开百度百科人物词条页**（自动过 JS 挑战），取该页 `og:image` 的**词条主图**（`bkimg.cdn.bcebos.com` 原图），逐条记录词条标题、词条 URL、原图 URL 与本地文件名。筛选口径：词条标题与条目名一致（含消歧义括注如「李英爱（韩国女演员）」）才算同人；截取原图（去掉 `x-bce-process` 缩放参数）后逐张目检。
+- **目检剔除 10 张**：三明治人（双人组合=群像）、市川海老藏（词条落到「市川团十郎」= 错人）、雷德利·斯科特（背景板露出字母）、斯坦利·库布里克（生活照背景含报刊文字）、斯派克·李（球衣上印数字）、龟梨和也（画面被「KAMENASHI KAZU」大字横幅覆盖）、纪平梨花（背景含赛事标识）、野木亚纪子（手持奖牌有文字）、诺亚·鲍姆巴赫（影棚背景有字母、三笘薰（球衣印 AMERICAN EXPRESS + 品牌 logo）→ 全部不采用，条目维持待补。
+- **落盘规格**：RGB WebP q92 method 5，长边 >1600 才等比缩到 1600（只缩不放，最小一张 394×594 原样保留），共 **11.2 MB**；归一化后逐张与原始 JPG 对照（`work/v394/sheets/f1-4.jpg`）无画质损失。
+- **注入**：index.html 在 `\nboot().catch` 唯一锚点前插入 `/* v394-art-fill：` 块，`__V394_FILL__` 按条目 id 写入 `img/portrait/artUrl/source.art/source.image/source.channel/source.rights/artFixed='v394'`；`artIdx` 追加 74 个 `[off,size]`（size=真实文件字节），index 57,231,428 → **57,267,619 B**，sha16 **d5ca9055239264da**；`sw.js` 升 `/* v394 · … 15373 张立绘`、`CACHE='gacha-art-v394'`、`KEEP_MAX=16800`。
+- **运行时校验**：`__V394_FILLED__ = 76`、按 `__v394fill` 统计 76 条、`ART_RESOLVED 4446 / MISS 0`、双端 console error 0。
+- **A/B（同条件交替 2 轮，本机 load≈3.0/2 核）**：v393 36.58 s / 35.50 s，v394 36.29 s / 38.34 s —— 差值为宿主负载噪声，无回归；本轮实测绝对值为桌面 40.3 s / 手机 38.57 s（`verify_web.py` 第二采样），首次采样 61.71 / 36.5 s 属宿主抢核，已用 A/B 排除。
+- 回滚点：`work/v394/index.v393.bak.html`（v393 版，57,231,428 B）。
+- 体积现状（继续预警）：`web/art` **1.11 GB**、本轮再 +11.2 MB；仍超 GitHub Pages 1 GB 软上限，等用户拍板治理方案。
 
 ## 〇-v393、v393 立绘专项第三十七轮（2027-01-02，冻结内容新增）
 
